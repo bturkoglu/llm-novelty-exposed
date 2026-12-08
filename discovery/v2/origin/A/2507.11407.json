@@ -1,0 +1,25 @@
+{
+ "arxiv": "2507.11407",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "recent studies [14, 15, 36] suggested that utilizing a larger window size (e.g., from 512 to 1,024 or 4,096) and applying global attention to only a minority of layers can still achieve excellent long-context performance",
+    "page": 2,
+    "source": "Gemma 2 / Gemma 3 / Llama 4 [14, 15, 36]",
+    "note": "On p.1 the report says the hybrid global/local design 'is adopted'. On p.2 it points to recent studies [14, 15, 36] (Gemma 2, Gemma 3, Llama 4) that use the same pattern, and calls sliding window attention 'a well-established form of sparse attention'. 'We modify the approach to the attention mechanism' only describes the change from the authors' earlier EXAONE 3.5, where every layer used global attention. The report never presents the hybrid design itself as new. The 3:1 ratio, the 4K window and dropping RoPE on global layers are the authors' own settings. ADAPTED is a possible second reading."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "138b5082ad656092d72419304049eaeb6113a961bd9e3e9e7999209cc538b081",
+  "session_id": "32e30403-c929-4653-8888-d5ad0a200b67",
+  "cost_usd": 0.38222900000000004,
+  "timestamp": "2026-12-07T23:02:39+00:00"
+ }
+}

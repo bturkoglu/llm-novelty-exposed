@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-11T22:09:39Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1701.06538" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1701.06538</identifier>
+        <datestamp>2017-01-24</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:NE</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1701.06538</id>
+        <created>2017-01-23</created>
+            <updated>2017-01-24</updated>
+        <authors>
+                <author>
+                    <keyname>Shazeer</keyname>
+                        <forenames>Noam</forenames>
+                </author>
+                <author>
+                    <keyname>Mirhoseini</keyname>
+                        <forenames>Azalia</forenames>
+                </author>
+                <author>
+                    <keyname>Maziarz</keyname>
+                        <forenames>Krzysztof</forenames>
+                </author>
+                <author>
+                    <keyname>Davis</keyname>
+                        <forenames>Andy</forenames>
+                </author>
+                <author>
+                    <keyname>Le</keyname>
+                        <forenames>Quoc</forenames>
+                </author>
+                <author>
+                    <keyname>Hinton</keyname>
+                        <forenames>Geoffrey</forenames>
+                </author>
+                <author>
+                    <keyname>Dean</keyname>
+                        <forenames>Jeff</forenames>
+                </author>
+        </authors>
+        <title>Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer</title>
+            <categories>cs.LG cs.CL cs.NE stat.ML</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>The capacity of a neural network to absorb information is limited by its number of parameters. Conditional computation, where parts of the network are active on a per-example basis, has been proposed in theory as a way of dramatically increasing model capacity without a proportional increase in computation. In practice, however, there are significant algorithmic and performance challenges. In this work, we address these challenges and finally realize the promise of conditional computation, achieving greater than 1000x improvements in model capacity with only minor losses in computational efficiency on modern GPU clusters. We introduce a Sparsely-Gated Mixture-of-Experts layer (MoE), consisting of up to thousands of feed-forward sub-networks. A trainable gating network determines a sparse combination of these experts to use for each example. We apply the MoE to the tasks of language modeling and machine translation, where model capacity is critical for absorbing the vast quantities of knowledge available in the training corpora. We present model architectures in which a MoE with up to 137 billion parameters is applied convolutionally between stacked LSTM layers. On large language modeling and machine translation benchmarks, these models achieve significantly better results than state-of-the-art at lower computational cost.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

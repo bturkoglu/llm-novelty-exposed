@@ -1,0 +1,57 @@
+{
+ "arxiv": "2501.00656",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Our architecture is very similar to the first iteration of OLMo (Groeneveld et al., 2024), with several changes to improve training stability (see Section §3) and performance.",
+    "page": 4,
+    "source": "OLMo (Groeneveld et al., 2024)",
+    "note": "The authors present the architecture as their own changes to the first OLMo. Each listed change comes from earlier work: RMSNorm (Zhang and Sennrich, 2019), reordered norm (Liu et al., 2021), QK-norm (following Dehghani et al., 2023b). Taken together, this is a modified combination of earlier parts, so ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "We switch from scaled initialization (Zhang et al., 2019) to initializing all parameters with a mean of 0 and a standard deviation of 0.02 (§3.2).",
+    "page": 10,
+    "source": "OLMo-0424; Zhang et al., 2019",
+    "note": "This is a bundle. Z-loss is adopted ('Following Chowdhery et al. (2022)...', p.5/16), and the AdamW eps of 1e-8 is the PyTorch default. The initialization switch, turning off weight decay on embeddings (after trying the remedies in Takase et al.), and n-gram filtering are presented as the authors' own changes to the OLMo-0424 setup. So at least one part is the authors' own modification, which gives ADAPTED."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "Following previous OLMo models, as well as recent advances in curriculum learning (Blakeney et al., 2024; Ibrahim et al., 2024), base OLMo 2 models are trained in two stages each with its corresponding data mix.",
+    "page": 6,
+    "source": "previous OLMo models; Blakeney et al., 2024; Ibrahim et al., 2024",
+    "note": "The report says the two-stage approach follows earlier work, and it takes the term mid-training from Abdin et al. (2024a). Dolmino Mix is new data, but the staging itself is adopted."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "In the following, we will discuss the experiments and results that led us to these interventions. We compare our revised strategies with OLMo-0424, the most recent version of OLMo with fully-open model weights, data, and documentation.",
+    "page": 12,
+    "source": "OLMo-0424",
+    "note": "Same bundle as C2. The interventions are presented as revisions of the OLMo-0424 setup; some parts are cited (z-loss, QK-norm, reordered norm), others are the authors' own changes (init, embedding weight decay, n-gram filter). This is the least certain code: the quote shows a revision of the authors' earlier model but names no outside source."
+   },
+   {
+    "id": "C5",
+    "origin": "ADOPTED",
+    "quote": "Following previous OLMo models, as well as recent advances in curriculum learning (Blakeney et al., 2024; Ibrahim et al., 2024), base OLMo 2 models are trained in two stages each with its corresponding data mix.",
+    "page": 6,
+    "source": "previous OLMo models; Blakeney et al., 2024; Ibrahim et al., 2024",
+    "note": "The two-stage split with mid-training is presented as following earlier OLMo models and the cited curriculum work. The footnote says the term mid-training is adopted from Abdin et al. (2024a) and OpenAI (2024)."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "b7e380111c1d8b1c74c25fd66526ad5f507a81aa54be5a02dffd9e299ccd5edb",
+  "session_id": "ec376a67-9731-4c59-95c7-e3563d3ec4b4",
+  "cost_usd": 0.766229,
+  "timestamp": "2026-12-07T23:02:08+00:00"
+ }
+}

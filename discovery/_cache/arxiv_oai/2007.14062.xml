@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-09T02:23:26Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2007.14062" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2007.14062</identifier>
+        <datestamp>2021-01-11</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2007.14062</id>
+        <created>2021-01-08</created>
+            <updated>2021-01-11</updated>
+        <authors>
+                <author>
+                    <keyname>Zaheer</keyname>
+                        <forenames>Manzil</forenames>
+                </author>
+                <author>
+                    <keyname>Guruganesh</keyname>
+                        <forenames>Guru</forenames>
+                </author>
+                <author>
+                    <keyname>Dubey</keyname>
+                        <forenames>Avinava</forenames>
+                </author>
+                <author>
+                    <keyname>Ainslie</keyname>
+                        <forenames>Joshua</forenames>
+                </author>
+                <author>
+                    <keyname>Alberti</keyname>
+                        <forenames>Chris</forenames>
+                </author>
+                <author>
+                    <keyname>Ontanon</keyname>
+                        <forenames>Santiago</forenames>
+                </author>
+                <author>
+                    <keyname>Pham</keyname>
+                        <forenames>Philip</forenames>
+                </author>
+                <author>
+                    <keyname>Ravula</keyname>
+                        <forenames>Anirudh</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Qifan</forenames>
+                </author>
+                <author>
+                    <keyname>Yang</keyname>
+                        <forenames>Li</forenames>
+                </author>
+                <author>
+                    <keyname>Ahmed</keyname>
+                        <forenames>Amr</forenames>
+                </author>
+        </authors>
+        <title>Big Bird: Transformers for Longer Sequences</title>
+            <categories>cs.LG cs.CL stat.ML</categories>
+            <journal-ref>Neural Information Processing Systems (NeurIPS) 2020</journal-ref>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Transformers-based models, such as BERT, have been one of the most successful deep learning models for NLP. Unfortunately, one of their core limitations is the quadratic dependency (mainly in terms of memory) on the sequence length due to their full attention mechanism. To remedy this, we propose, BigBird, a sparse attention mechanism that reduces this quadratic dependency to linear. We show that BigBird is a universal approximator of sequence functions and is Turing complete, thereby preserving these properties of the quadratic, full attention model. Along the way, our theoretical analysis reveals some of the benefits of having $O(1)$ global tokens (such as CLS), that attend to the entire sequence as part of the sparse attention mechanism. The proposed sparse attention can handle sequences of length up to 8x of what was previously possible using similar hardware. As a consequence of the capability to handle longer context, BigBird drastically improves performance on various NLP tasks such as question answering and summarization. We also propose novel applications to genomics data.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

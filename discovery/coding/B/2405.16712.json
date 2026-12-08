@@ -1,0 +1,138 @@
+{
+ "arxiv": "2405.16712",
+ "model": "zamba",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Zamba introduces a competitive 7B Transformer–SSM hybrid combining Mamba with global shared attention.",
+    "category": "ARCH",
+    "quote": "Zamba’s unique architecture combines a\nMamba backbone with a global shared self-attention layer",
+    "page": 3,
+    "ablation": "PARTIAL",
+    "ablation_quote": "architecture gave a consistent improvement over pure Mamba",
+    "ablation_page": 4
+   },
+   {
+    "claim": "The novel shared-attention optimization preserves independent attention blocks' modeling performance while saving memory.",
+    "category": "ARCH",
+    "quote": "is repeated every 6 Mamba blocks but has shared parameters, which enables",
+    "page": 3,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Zamba is the highest-performing SSM around 7B and the highest-performing available dense SSM.",
+    "category": "OTHER",
+    "quote": "is also the highest-performing SSM in the small 7B model\nrange and the highest-performing dense SSM model available.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Zamba's architecture enables faster inference and substantially lower generation memory.",
+    "category": "EFF",
+    "quote": "Due to its architectural innovations, it can be inferenced significantly faster and requires much less memory for generation.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Zamba successfully replicates two-phase training at scale, following general pretraining with high-quality-data annealing.",
+    "category": "TRAIN",
+    "quote": "We train Zamba in a two-phase approach utilizing a general",
+    "page": 3,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Zamba 7B (Phase 1)  79  70.74  43.9  77.5  70.8  77.14  44.2  50.82  0.95 T\n Zamba 7B (Annealed)  81.37  74.5  46.48  83.6  76.4  80.24  44.6  57.72  1T",
+    "ablation_page": 6
+   },
+   {
+    "claim": "Rewarming the learning rate before annealing performs better than starting at the final pretraining learning rate.",
+    "category": "TRAIN",
+    "quote": "and in contrast to Hu et al. (2024), we find it better to rewarm",
+    "page": 3,
+    "ablation": "PARTIAL",
+    "ablation_quote": "performed better than beginning the annealing phase at the",
+    "ablation_page": 5
+   },
+   {
+    "claim": "Exponential learning-rate decay during annealing outperforms linear decay.",
+    "category": "TRAIN",
+    "quote": "schedule outperformed the linear decay used in miniCPM.",
+    "page": 5,
+    "ablation": "PARTIAL",
+    "ablation_quote": "schedule outperformed the linear decay used in miniCPM.",
+    "ablation_page": 5
+   },
+   {
+    "claim": "The authors release checkpoints throughout pretraining and annealing for scientific study.",
+    "category": "OTHER",
+    "quote": "we release all checkpoints during training for both phase",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Llama 3 8B",
+   "Mistral 7B v0.1",
+   "Gemma 7B",
+   "Pythia 6.9B",
+   "Falcon 7B",
+   "Llama 2 7B",
+   "Llama 1 7B",
+   "OLMo 7B 1.0"
+  ],
+  "rerun": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "include large math (such as StackMathQA) and code datasets",
+   "page": 5
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "only 1T tokens of open web datasets, yet its performance",
+   "page": 3
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "trained on 128 H100 GPUs for approximately 30 days.",
+   "page": 4
+  },
+  "renames": [],
+  "note": "Architecture and learning-rate comparisons are qualitative and do not establish matched data/tokens; coded PARTIAL rather than YES. No comparison isolates shared attention versus independent attention. Phase-1 versus annealed results differ in data and token count. Phase-1 mixture proportions are disclosed, but the complete annealing mixture is not. The harness footnote suggests author-run evaluations but does not establish same-harness provenance for all main-table comparators; rerun and copied-score status remain NR."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "5a60f6e8e441a45247adc903759cd11b1dd0a05f96ae1243739ca5b3b2c19c5f",
+  "timestamp": "2026-12-04T13:26:29+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

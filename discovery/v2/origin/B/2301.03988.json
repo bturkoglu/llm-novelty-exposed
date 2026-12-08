@@ -1,0 +1,40 @@
+{
+ "arxiv": "2301.03988",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "Following Bavarian et al. (2022), we implement FIM as a random\ntransformation of the input sequence and split each training document into three parts uniformly\nat random: prefix, middle and suffix.",
+    "page": 7,
+    "source": "Bavarian et al., 2022",
+    "note": "The FIM objective follows prior work; the reported performance finding is from this report's ablation."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "Shazeer (2019) proposes Multi Query Attention (MQA), an architectural change to the\ntransformer neural network in which key and value embeddings are shared across attention heads,\nresulting in lower memory requirements and faster inference for large batch settings.",
+    "page": 3,
+    "source": "Shazeer, 2019",
+    "note": "MQA is attributed to Shazeer; the performance comparison is this report's experimental finding."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "Shazeer (2019) proposes Multi Query Attention (MQA), an architectural change to the\ntransformer neural network in which key and value embeddings are shared across attention heads,\nresulting in lower memory requirements and faster inference for large batch settings.",
+    "page": 3,
+    "source": "Shazeer, 2019",
+    "note": "The architectural part investigated, MQA, comes from Shazeer; the downstream performance finding is this report's own result."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "f74052474e65c3f9672edd9994fe887d8a57c19ac93b13804225d5ea7cbf879f",
+  "timestamp": "2026-12-07T23:00:26+00:00"
+ }
+}

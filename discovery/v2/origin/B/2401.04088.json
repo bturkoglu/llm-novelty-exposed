@@ -1,0 +1,32 @@
+{
+ "arxiv": "2401.04088",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Mixtral has the same architecture as Mistral 7B, with the difference\n  that each layer is composed of 8 feedforward blocks (i.e. experts).",
+    "page": 1,
+    "source": "Mistral 7B",
+    "note": "The claimed architecture modifies the named Mistral 7B base by replacing feedforward blocks with experts."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "This formulation is similar to the GShard architecture [21], with the exceptions that we replace all\nFFN sub-blocks by MoE layers while GShard replaces every other block,",
+    "page": 3,
+    "source": "GShard [21]",
+    "note": "The report relates the MoE formulation to GShard and specifies its own changes to layer replacement and second-expert gating."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "ecae5075e50a9585c5c06e29bc27293a7d0bea6d1bbf9b881c1e716f887030c6",
+  "timestamp": "2026-12-07T23:01:27+00:00"
+ }
+}

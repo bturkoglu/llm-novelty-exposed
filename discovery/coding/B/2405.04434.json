@@ -1,0 +1,165 @@
+{
+ "arxiv": "2405.04434",
+ "model": "deepseek_v2",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "DeepSeek-V2 is a released MoE model with 236B total parameters and 21B activated parameters.",
+    "category": "SCALE",
+    "quote": "It comprises 236B total parameters, of which 21B\n  are activated for each token",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Multi-head Latent Attention uses low-rank joint key-value compression to improve inference efficiency.",
+    "category": "ARCH",
+    "quote": "we introduce MLA, an\nattention mechanism equipped with low-rank key-value joint compression.",
+    "page": 4,
+    "ablation": "PARTIAL",
+    "ablation_quote": "In Table 9, we show the evaluation results for MoE models equipped with MLA and MHA,\nrespectively, on four hard benchmarks.",
+    "ablation_page": 31
+   },
+   {
+    "claim": "DeepSeekMoE provides economical sparse computation through fine-grained experts and shared expert isolation.",
+    "category": "ARCH",
+    "quote": "Networks (FFNs), we follow the DeepSeekMoE architecture (Dai et al., 2024), which adopts\nfine-grained expert segmentation and shared expert isolation for higher potential in expert\nspecialization.",
+    "page": 4,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Supplementary mechanisms control communication overhead and maintain load balance during expert-parallel training.",
+    "category": "EFF",
+    "quote": "As we employ expert parallelism during training, we also devise\nsupplementary mechanisms to control communication overheads and ensure load balance.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "The authors construct an expanded, higher-quality, multi-source pre-training corpus containing 8.1T tokens.",
+    "category": "DATA",
+    "quote": "We construct a high-quality and multi-source pre-training corpus consisting of 8.1T tokens.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "DeepSeek-V2 Chat (SFT) is trained using 1.5M conversational sessions covering multiple domains.",
+    "category": "POST",
+    "quote": "Then, we collect 1.5M conversational\nsessions, which encompass various domains such as math, code, writing, reasoning, safety, and\nmore, to perform Supervised Fine-Tuning (SFT) for DeepSeek-V2 Chat (SFT).",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "GRPO preference alignment produces DeepSeek-V2 Chat (RL).",
+    "category": "POST",
+    "quote": "Finally, we follow\nDeepSeekMath (Shao et al., 2024) to employ Group Relative Policy Optimization (GRPO) to\nfurther align the model with human preference and produce DeepSeek-V2 Chat (RL).",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "DeepSeek-V2 supports a context length of 128K tokens.",
+    "category": "CTX",
+    "quote": "activated for each token, and supports a context length of 128K tokens.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Compared with DeepSeek 67B, DeepSeek-V2 reduces training costs by 42.5%, KV cache by 93.3%, and increases maximum generation throughput 5.76-fold.",
+    "category": "EFF",
+    "quote": "DeepSeek-V2 saves 42.5% of training costs, reduces the KV cache by 93.3%, and boosts the\nmaximum generation throughput to 5.76 times.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "DeepSeek-V2 achieves top-tier open-source performance and is claimed to be the strongest open-source MoE language model.",
+    "category": "OTHER",
+    "quote": "21B activated parameters, DeepSeek-V2 still achieves top-tier performance among open-source\nmodels and becomes the strongest open-source MoE language model.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "The authors also release DeepSeek-V2-Lite to support research on MLA and DeepSeekMoE.",
+    "category": "OTHER",
+    "quote": "we also\nrelease DeepSeek-V2-Lite, a smaller model equipped with MLA and DeepSeekMoE, for the\nopen-source community.",
+    "page": 5,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "DeepSeek 67B",
+   "Qwen1.5 72B",
+   "Mixtral 8x22B",
+   "LLaMA 3 70B",
+   "DeepSeek 67B Chat",
+   "Qwen1.5 72B Chat",
+   "LLaMA3 70B Instruct",
+   "Mistral 8x22B Instruct v0.1"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "For comparison, we also\nevaluate Qwen1.5 72B Chat, LLaMA-3-70B Instruct, and Mistral-8x22B Instruct in our evaluation\nframework and settings. As for DeepSeek 67B Chat, we directly refer to the evaluation results\nreported in our previous release.",
+   "page": 16
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "For comparison, we also\nevaluate Qwen1.5 72B Chat, LLaMA-3-70B Instruct, and Mistral-8x22B Instruct in our evaluation\nframework and settings. As for DeepSeek 67B Chat, we directly refer to the evaluation results\nreported in our previous release.",
+   "page": 16
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Moreover, we incorporate more Chinese\ndata, aiming to better leverage the corpus available on the Chinese internet.",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We construct a high-quality and multi-source pre-training corpus consisting of 8.1T tokens.",
+   "page": 4
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "for training on each trillion tokens, DeepSeek 67B requires 300.6K\nGPU hours, while DeepSeek-V2 needs only 172.8K GPU hours",
+   "page": 16
+  },
+  "renames": [],
+  "note": "MLA is PARTIAL conservatively: Table 9 compares models with different total and activated parameter counts despite otherwise matched architectures and token budgets. DeepSeekMoE is acknowledged prior work; its adoption is nevertheless highlighted as an architectural contribution. No independent training repetitions are stated. Comparators cover primary base/chat Tables 2–4. External benchmark names and copied comparator scores do not establish an independent evaluation of DeepSeek-V2. Data sources and mixture proportions are insufficient for reconstruction."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "71a04735378280ccebf0aeffc6780926073cdec80e2c069b08aa023d5edcf864",
+  "timestamp": "2026-12-04T13:24:42+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

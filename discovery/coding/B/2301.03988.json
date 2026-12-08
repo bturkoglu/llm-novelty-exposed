@@ -1,0 +1,143 @@
+{
+ "arxiv": "2301.03988",
+ "model": "gpt_bigcode",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Develop and describe a PII redaction pipeline used for all model-training experiments.",
+    "category": "DATA",
+    "quote": "We describe the current state of the PII redaction pipeline.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Create a 400-file annotated benchmark for evaluating PII detection.",
+    "category": "EVAL",
+    "quote": "We detail how we create a PII\n  benchmark of 400 code files, describe the filters for detecting emails, ip addresses, and\n  secret keys, and analyze its performance on the annotation benchmark.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Investigate MQA and find only a small downstream performance decrease relative to MHA.",
+    "category": "ARCH",
+    "quote": "We run ablations for Multi Query Attention (MQA) (Shazeer, 2019; Chowdhery et al.,\n  2022; Li et al., 2022) and Fill-in-the-Middle (FIM) (Fried et al., 2022; Bavarian et al.,\n  2022).",
+    "page": 3,
+    "ablation": "PARTIAL",
+    "ablation_quote": "should be noted that the MHA model has more parameters (1.3B) than the MQA model (1.1B),\nand a head-to-head comparison might, therefore, not be entirely fair.",
+    "ablation_page": 10
+   },
+   {
+    "claim": "Investigate FIM training and find that enabling infilling slightly decreases left-to-right performance.",
+    "category": "TRAIN",
+    "quote": "We find that both changes only slightly deteriorate\n  downstream performance compared to baseline models.",
+    "page": 3,
+    "ablation": "YES",
+    "ablation_quote": "We observe a minor drop in performance of the FIM model compared to the\nNo-FIM model. Specifically, we see that the pass@100 performance of the FIM model is 2-4%\nlower on HumanEval and 1% lower on MBPP.",
+    "ablation_page": 10
+   },
+   {
+    "claim": "Find that filtering training repositories for at least five GitHub stars significantly deteriorates performance.",
+    "category": "DATA",
+    "quote": "We observe modest impact of the new filters except for the stars filter, which deterio-\n  rates performance on text2code benchmarks significantly.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Investigate comments-to-code filtering as a training-data preprocessing method.",
+    "category": "DATA",
+    "quote": "from repositories with 5+ GitHub stars, filtering files with a high comments-to-code ratio,",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Find that more aggressive near-duplicate filtering can improve performance.",
+    "category": "DATA",
+    "quote": "We find that more aggressive filtering of near-duplicates can\n  further boost performance",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Investigate filtering training files with a low character-to-token ratio.",
+    "category": "DATA",
+    "quote": "more aggressive filtering of near-duplicates, and filtering files with a low character-to-token\n  ratio.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Train and release SantaCoder, a 1.1B-parameter model competitive with larger multilingual code models on generation and infilling.",
+    "category": "OTHER",
+    "quote": "Using the findings from these experiments, we train a final 1.1B parameter model, dubbed\n  SantaCoder, on Python, JavaScript, and Java.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "InCoder 6.7B",
+   "CodeGen-multi 2.7B",
+   "CodeGen-mono 2.7B",
+   "Codex 2.5B"
+  ],
+  "rerun": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "scores_copied": {
+   "value": "YES",
+   "quote": "This is the performance of a Codex model reported by Chen et al. (2021).",
+   "page": 10
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "The base training dataset for the experiments in this paper contains 268 GB of Python,\nJava and JavaScript files from The Stack v1.1",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We train this model for 600K iterations (236B tokens)",
+   "page": 11
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "Each training run takes 3.1 days to complete on 96 Tesla V100 GPUs for a total",
+   "page": 6
+  },
+  "renames": [],
+  "note": "MQA is PARTIAL because model sizes differ; FIM has a controlled comparison and tabulated results. Independent repeated training seeds are not stated. Comparator reruns are not explicit, so rerun is NR; scores_copied YES records the explicitly sourced Codex score without assuming the provenance of other scores. Data disclosure is conservatively PARTIAL because the final combined-filter mixture is not specified sufficiently to reconstruct it. No independent evaluation of SantaCoder is reported. Reusing 'tokenizer fertility' with a modified definition and naming a deduplication variant do not establish renaming of an existing technique."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "cdf78f3c8e4aa48f13cfea4ed8fcfdc6bc2d9a1755a718534d27a8899301fc3a",
+  "timestamp": "2026-12-04T13:22:58+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

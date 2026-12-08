@@ -1,0 +1,20 @@
+\documentclass[journal]{IEEEtran}
+\input{preamble}
+\renewcommand{\topfraction}{0.92}\renewcommand{\dbltopfraction}{0.92}\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.8}\renewcommand{\dblfloatpagefraction}{0.8}\setcounter{dbltopnumber}{3}\setcounter{topnumber}{3}\setcounter{totalnumber}{4}
+\hyphenation{Qwen Deep-Seek Mistral Gemma Llama OLMo OLMoE Hugging}
+\newcommand{\papertitle}{LLMs Exposed: Innovation, Reproducibility, and Transparency in Technical Reports}
+\input{gen/examples_marks}
+\input{gen/draft}
+\DeclareRobustCommand{\draftmark}{\textcolor{cOrange}{\normalfont\sffamily\bfseries\scriptsize\draftnote}}
+\begin{document}
+\bstctlcite{IEEEexample:BSTcontrol}
+\title{\papertitle}
+\author{Bahaeddin~Türkoğlu~\orcidlink{0000-0003-0255-8422}%
+\thanks{B. Türkoğlu is with the Department of Artificial Intelligence and Data Engineering, Faculty of Engineering, Ankara University, Ankara, Türkiye (e-mail: turkoglub@ankara.edu.tr; ORCID: 0000-0003-0255-8422).}}
+\ifx\draftnote\empty\markboth{Preprint, December 2026}{Türkoğlu: \papertitle}\else\markboth{\draftmark}{\draftmark}\fi
+\maketitle
+\input{body}
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+\end{document}

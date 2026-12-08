@@ -1,0 +1,90 @@
+{
+ "arxiv": "2509.01322",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "PARTIAL",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 15,
+    "quote": "The introduction of a negligible-coefficient hidden z-loss stabilizes the norm curve without degrading training loss.",
+    "reason": "Two of the three components in this stability suite have empirical ablation evidence consisting only of loss/norm curves on small models without a numerical evaluation table: hidden z-loss (Figure 6, p.15) and Adam's epsilon (Figure 7, pp.15-16), while router-gradient balancing (p.15) has no ablation comparison. Under the protocol, loss-curve-only comparisons without a table (and partial coverage of the suite) map to PARTIAL."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "Kept as a distinct ARCH/TRAIN contribution stated by the authors in the introduction contribution list (p.4) and Section 2 (p.5): unlike zero-computation experts (cited to prior work on p.5), using a PID-controlled adaptive expert bias to maintain the average activated parameter budget (~27B) is presented as the authors' own MoE routing/load-control mechanism. No ablation comparing with vs without PID-controlled expert bias is reported, so ablation=NO."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "B_only1",
+    "keep": false,
+    "page": 15,
+    "quote": "The introduction of a negligible-coefficient hidden z-loss stabilizes the norm curve without degrading training loss.",
+    "reason": "Dropped (keep=false) as a duplicate sub-component already explicitly included in aligned claim pair0 ('Multi-pronged stability suite: router-gradient balancing, hidden z-loss, optimizer configuration', item (3) on p.4); keeping it would violate 'one entry per distinct claim'. Its standalone evidence on p.15 (Figure 6) is PARTIAL (loss and hidden-norm curves on a small model without a table)."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "B_only2",
+    "keep": false,
+    "page": 16,
+    "quote": "When epsilon approaches the range of the gradient RMS, a rapid deterioration in loss is observed.",
+    "reason": "Dropped (keep=false) as a duplicate sub-component already explicitly included in aligned claim pair0 ('Multi-pronged stability suite: router-gradient balancing, hidden z-loss, optimizer configuration', item (3) on p.4); keeping it would violate 'one entry per distinct claim' (and tuning Adam's epsilon builds on prior findings from OLMo et al., 2024 cited on p.15). Its standalone evidence on pp.15-16 (Figure 7) is PARTIAL (loss curves across small 390K-400M models without a table)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only3",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Dropped (keep=false) because deterministic computation and Silent Data Corruption (SDC) detection are training infrastructure/systems reliability engineering contributions (category EFF, detailed in Section 5 'Training Infrastructures', Sections 5.1-5.2 on operator precision, hardware fault detection, and deterministic FAG/ScatterAdd kernel optimizations), rather than an ARCH or TRAIN algorithmic claim (optimizer, schedule, stability objective). No model-quality ablation is reported (ablation=NO)."
+   }
+  ],
+  "fields": [
+   {
+    "field": "compute_disclosed",
+    "page": 0,
+    "quote": "",
+    "reason": "The report discloses neither GPU/TPU hours nor training FLOPs, nor sufficient hardware x duration to compute training compute: pp.4 and 24 only state vague 'tens of thousands of accelerators' (without naming the training accelerator type or exact count; H800 on p.4 is stated only for inference) and an upper-bound duration 'within 30 days'. Applying the protocol conservatively, compute_disclosed is N.",
+    "value": "N"
+   }
+  ]
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ],
+  [
+   "B_only1",
+   "B_only"
+  ],
+  [
+   "B_only2",
+   "B_only"
+  ],
+  [
+   "B_only3",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 24438,
+   "output_tokens": 34712,
+   "thinking_tokens": 33814,
+   "cache_read_tokens": 0,
+   "total_tokens": 59150
+  },
+  "status": "SUCCESS"
+ }
+}

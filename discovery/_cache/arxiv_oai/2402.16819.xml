@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-06T11:59:59Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2402.16819" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2402.16819</identifier>
+        <datestamp>2024-02-28</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2402.16819</id>
+        <created>2024-02-27</created>
+            <updated>2024-02-28</updated>
+        <authors>
+                <author>
+                    <keyname>Parmar</keyname>
+                        <forenames>Jupinder</forenames>
+                </author>
+                <author>
+                    <keyname>Prabhumoye</keyname>
+                        <forenames>Shrimai</forenames>
+                </author>
+                <author>
+                    <keyname>Jennings</keyname>
+                        <forenames>Joseph</forenames>
+                </author>
+                <author>
+                    <keyname>Patwary</keyname>
+                        <forenames>Mostofa</forenames>
+                </author>
+                <author>
+                    <keyname>Subramanian</keyname>
+                        <forenames>Sandeep</forenames>
+                </author>
+                <author>
+                    <keyname>Su</keyname>
+                        <forenames>Dan</forenames>
+                </author>
+                <author>
+                    <keyname>Zhu</keyname>
+                        <forenames>Chen</forenames>
+                </author>
+                <author>
+                    <keyname>Narayanan</keyname>
+                        <forenames>Deepak</forenames>
+                </author>
+                <author>
+                    <keyname>Jhunjhunwala</keyname>
+                        <forenames>Aastha</forenames>
+                </author>
+                <author>
+                    <keyname>Dattagupta</keyname>
+                        <forenames>Ayush</forenames>
+                </author>
+                <author>
+                    <keyname>Jawa</keyname>
+                        <forenames>Vibhu</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Jiwei</forenames>
+                </author>
+                <author>
+                    <keyname>Mahabaleshwarkar</keyname>
+                        <forenames>Ameya</forenames>
+                </author>
+                <author>
+                    <keyname>Nitski</keyname>
+                        <forenames>Osvald</forenames>
+                </author>
+                <author>
+                    <keyname>Brundyn</keyname>
+                        <forenames>Annika</forenames>
+                </author>
+                <author>
+                    <keyname>Maki</keyname>
+                        <forenames>James</forenames>
+                </author>
+                <author>
+                    <keyname>Martinez</keyname>
+                        <forenames>Miguel</forenames>
+                </author>
+                <author>
+                    <keyname>You</keyname>
+                        <forenames>Jiaxuan</forenames>
+                </author>
+                <author>
+                    <keyname>Kamalu</keyname>
+                        <forenames>John</forenames>
+                </author>
+                <author>
+                    <keyname>LeGresley</keyname>
+                        <forenames>Patrick</forenames>
+                </author>
+                <author>
+                    <keyname>Fridman</keyname>
+                        <forenames>Denys</forenames>
+                </author>
+                <author>
+                    <keyname>Casper</keyname>
+                        <forenames>Jared</forenames>
+                </author>
+                <author>
+                    <keyname>Aithal</keyname>
+                        <forenames>Ashwath</forenames>
+                </author>
+                <author>
+                    <keyname>Kuchaiev</keyname>
+                        <forenames>Oleksii</forenames>
+                </author>
+                <author>
+                    <keyname>Shoeybi</keyname>
+                        <forenames>Mohammad</forenames>
+                </author>
+                <author>
+                    <keyname>Cohen</keyname>
+                        <forenames>Jonathan</forenames>
+                </author>
+                <author>
+                    <keyname>Catanzaro</keyname>
+                        <forenames>Bryan</forenames>
+                </author>
+        </authors>
+        <title>Nemotron-4 15B Technical Report</title>
+            <categories>cs.CL cs.AI cs.LG</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We introduce Nemotron-4 15B, a 15-billion-parameter large multilingual language model trained on 8 trillion text tokens. Nemotron-4 15B demonstrates strong performance when assessed on English, multilingual, and coding tasks: it outperforms all existing similarly-sized open models on 4 out of 7 downstream evaluation areas and achieves competitive performance to the leading open models in the remaining ones. Specifically, Nemotron-4 15B exhibits the best multilingual capabilities of all similarly-sized models, even outperforming models over four times larger and those explicitly specialized for multilingual tasks.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

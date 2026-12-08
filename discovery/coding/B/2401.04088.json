@@ -1,0 +1,135 @@
+{
+ "arxiv": "2401.04088",
+ "model": "mixtral",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Mixtral introduces a sparse MoE language model with eight feedforward experts per layer and two experts selected per token.",
+    "category": "ARCH",
+    "quote": "that each layer is composed of 8 feedforward blocks (i.e. experts).",
+    "page": 1,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Sparse activation enables efficient inference: only 13B of 47B parameters are active per token, with faster inference and higher throughput.",
+    "category": "EFF",
+    "quote": "has access to 47B parameters, but only uses 13B active parameters during",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Mixtral matches or exceeds Llama 2 70B and GPT-3.5 on most benchmarks, with particular strengths in mathematics, code and multilingual tasks.",
+    "category": "OTHER",
+    "quote": "Mixtral outperforms Llama 2 70B and GPT-3.5 on most benchmarks.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Mixtral supports a 32k-token context and retrieves information across sequence lengths and positions.",
+    "category": "CTX",
+    "quote": "show that Mixtral is able to successfully retrieve information from its context window of 32k tokens,",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Mixtral Instruct uses supervised fine-tuning and DPO and surpasses the named competing chat models on human evaluation benchmarks.",
+    "category": "POST",
+    "quote": "We also present Mixtral 8x7B – Instruct, a chat model fine-tuned to follow instructions using",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Mixtral Instruct is presented as exhibiting reduced bias and a more balanced sentiment profile.",
+    "category": "OTHER",
+    "quote": "Mixtral – Instruct also demonstrates reduced biases, and a more balanced sentiment",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Both base and instruction-tuned models are released under Apache 2.0.",
+    "category": "OTHER",
+    "quote": "Both the base and instruct models are released under the Apache 2.0 license.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "The authors contribute vLLM integration using Megablocks CUDA kernels to enable efficient inference with an open-source stack.",
+    "category": "EFF",
+    "quote": "To enable the community to run Mixtral with a fully open-source stack, we submitted changes to",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "LLaMA 2 7B",
+   "LLaMA 2 13B",
+   "LLaMA 1 33B",
+   "LLaMA 2 70B",
+   "Mistral 7B"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We compare Mixtral to Llama, and re-run all benchmarks with our own evaluation pipeline",
+   "page": 3
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "Independent human evaluation conducted by LMSys is reported in Figure 63 and shows that",
+   "page": 6
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Mixtral is pretrained with multilingual data using a context size of 32k tokens.",
+   "page": 1
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "Comparators follow the main results table, Table 2, including its 33B label. Rerunning is explicit for the Llama comparisons; copied-score provenance is not explicitly stated, particularly for GPT-3.5 in Table 3. Conservatively, whole-model baseline comparisons are not counted as architecture ablations because they do not isolate the MoE element. BOLD standard deviations describe sentiment distributions, not independent training runs. The 32k context length is not a pretraining-token total. Data disclosure identifies multilingual data but gives no reconstructible mixture."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "ca3199aa1af2973d6b29af99b727fae911935d945583f29b30a26fc45ece9585",
+  "timestamp": "2026-12-04T13:26:00+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

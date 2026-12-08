@@ -1,0 +1,24 @@
+{
+ "arxiv": "2001.08210",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Our models follow the BART (Lewis et al., 2019)",
+    "page": 2,
+    "source": "BART (Lewis et al., 2019)",
+    "note": "The report presents multilingual full-text Seq2Seq pre-training as new, while explicitly naming BART as its base; it extends English-only BART to multiple languages."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "fe16f71e92fa9eec13d3fa5682c40955b5848fd9dc56ee13e8941eb0aab75559",
+  "timestamp": "2026-12-07T22:58:00+00:00"
+ }
+}

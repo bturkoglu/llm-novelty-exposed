@@ -1,0 +1,6169 @@
+[
+ {
+  "id": "K1",
+  "lister": "A",
+  "arxiv": "2001.04063",
+  "category": "TRAIN",
+  "claim": "Novel self-supervised objective: future n-gram prediction, i.e. predicting the next n tokens at once at each time step"
+ },
+ {
+  "id": "K2",
+  "lister": "A",
+  "arxiv": "2001.04063",
+  "category": "ARCH",
+  "claim": "Proposed n-stream self-attention in the decoder (extends XLNet two-stream attention), with main and predicting streams that can be switched off at inference"
+ },
+ {
+  "id": "K3",
+  "lister": "A",
+  "arxiv": "2001.04063",
+  "category": "TRAIN",
+  "claim": "Mask-based auto-encoder denoising (token span masking) for Seq2Seq pre-training"
+ },
+ {
+  "id": "K4",
+  "lister": "A",
+  "arxiv": "2001.04063",
+  "category": "DATA",
+  "claim": "Pre-trained on a base-scale 16GB dataset (BookCorpus + Wikipedia) and a large-scale 160GB corpus"
+ },
+ {
+  "id": "K5",
+  "lister": "A",
+  "arxiv": "2001.04063",
+  "category": "OTHER",
+  "claim": "New state-of-the-art results on CNN/DailyMail, Gigaword and SQuAD question generation, with less pre-training than BART, T5 and PEGASUS"
+ },
+ {
+  "id": "K6",
+  "lister": "A",
+  "arxiv": "2001.08210",
+  "category": "TRAIN",
+  "claim": "mBART is the first method to pre-train a complete sequence-to-sequence model by denoising full texts in multiple languages"
+ },
+ {
+  "id": "K7",
+  "lister": "A",
+  "arxiv": "2001.08210",
+  "category": "OTHER",
+  "claim": "mBART initialization yields significant gains (up to 12 BLEU) on low/medium-resource MT"
+ },
+ {
+  "id": "K8",
+  "lister": "A",
+  "arxiv": "2003.10555",
+  "category": "TRAIN",
+  "claim": "Replaced token detection: a new, more sample-efficient pre-training task in which a discriminator predicts, for every input token, whether a small generator replaced it"
+ },
+ {
+  "id": "K9",
+  "lister": "A",
+  "arxiv": "2003.10555",
+  "category": "TRAIN",
+  "claim": "Learning from all input tokens rather than the masked subset makes the task more compute-efficient than MLM"
+ },
+ {
+  "id": "K10",
+  "lister": "A",
+  "arxiv": "2003.10555",
+  "category": "EFF",
+  "claim": "ELECTRA-Small can be trained on one GPU in 4 days and outperforms GPT on GLUE"
+ },
+ {
+  "id": "K11",
+  "lister": "A",
+  "arxiv": "2003.10555",
+  "category": "SCALE",
+  "claim": "At large scale ELECTRA matches RoBERTa/XLNet with under 1/4 of their compute, beats them at equal compute, and sets a new SQuAD 2.0 state of the art"
+ },
+ {
+  "id": "K12",
+  "lister": "A",
+  "arxiv": "2003.10555",
+  "category": "ARCH",
+  "claim": "Sharing embeddings between the generator and discriminator (proposed model extension)"
+ },
+ {
+  "id": "K13",
+  "lister": "A",
+  "arxiv": "2003.10555",
+  "category": "ARCH",
+  "claim": "Using a smaller generator (1/4 to 1/2 the size of the discriminator) works best"
+ },
+ {
+  "id": "K14",
+  "lister": "A",
+  "arxiv": "2003.10555",
+  "category": "TRAIN",
+  "claim": "Joint maximum-likelihood training of the generator works better than two-stage or adversarial training"
+ },
+ {
+  "id": "K15",
+  "lister": "A",
+  "arxiv": "2007.14062",
+  "category": "ARCH",
+  "claim": "BigBird sparse attention mechanism (random + window + global tokens) whose complexity is linear in sequence length"
+ },
+ {
+  "id": "K16",
+  "lister": "A",
+  "arxiv": "2007.14062",
+  "category": "ARCH",
+  "claim": "Global tokens (ITC/ETC) attending to the entire sequence are critical for expressivity and performance"
+ },
+ {
+  "id": "K17",
+  "lister": "A",
+  "arxiv": "2007.14062",
+  "category": "OTHER",
+  "claim": "BigBird is a universal approximator of sequence functions and Turing complete"
+ },
+ {
+  "id": "K18",
+  "lister": "A",
+  "arxiv": "2007.14062",
+  "category": "CTX",
+  "claim": "Handles sequences up to 8x longer than previously possible on similar hardware"
+ },
+ {
+  "id": "K19",
+  "lister": "A",
+  "arxiv": "2007.14062",
+  "category": "OTHER",
+  "claim": "State-of-the-art results on question answering and document summarization"
+ },
+ {
+  "id": "K20",
+  "lister": "A",
+  "arxiv": "2007.14062",
+  "category": "OTHER",
+  "claim": "Novel application of attention models to genomics sequences (DNA) with long-context MLM pretraining"
+ },
+ {
+  "id": "K21",
+  "lister": "A",
+  "arxiv": "2103.06333",
+  "category": "TRAIN",
+  "claim": "PLBART is a sequence-to-sequence model pre-trained on Java/Python functions and NL text with denoising autoencoding (token masking, deletion, infilling)"
+ },
+ {
+  "id": "K22",
+  "lister": "A",
+  "arxiv": "2103.06333",
+  "category": "OTHER",
+  "claim": "PLBART outperforms or rivals state-of-the-art models on code summarization, generation and translation"
+ },
+ {
+  "id": "K23",
+  "lister": "A",
+  "arxiv": "2103.06333",
+  "category": "OTHER",
+  "claim": "PLBART is effective on discriminative program understanding tasks (clone detection, vulnerability detection)"
+ },
+ {
+  "id": "K24",
+  "lister": "A",
+  "arxiv": "2103.06333",
+  "category": "EVAL",
+  "claim": "Analysis shows PLBART learns program syntax and logical flow and does well even with limited annotations"
+ },
+ {
+  "id": "K25",
+  "lister": "A",
+  "arxiv": "2104.09864",
+  "category": "ARCH",
+  "claim": "Novel Rotary Position Embedding (RoPE) encoding absolute position with a rotation matrix while incorporating explicit relative position dependency in self-attention"
+ },
+ {
+  "id": "K26",
+  "lister": "A",
+  "arxiv": "2104.09864",
+  "category": "ARCH",
+  "claim": "RoPE has long-term decay with relative distance and is compatible with linear self-attention, unlike prior relative position encodings"
+ },
+ {
+  "id": "K27",
+  "lister": "A",
+  "arxiv": "2104.09864",
+  "category": "EVAL",
+  "claim": "RoFormer evaluated on various long text benchmarks consistently achieves better performance than alternatives"
+ },
+ {
+  "id": "K28",
+  "lister": "A",
+  "arxiv": "2109.10282",
+  "category": "ARCH",
+  "claim": "TrOCR is the first end-to-end Transformer OCR model to jointly use pre-trained image and text Transformers for text recognition"
+ },
+ {
+  "id": "K29",
+  "lister": "A",
+  "arxiv": "2109.10282",
+  "category": "ARCH",
+  "claim": "A standard convolution-free Transformer encoder-decoder that needs no complex pre/post-processing steps"
+ },
+ {
+  "id": "K30",
+  "lister": "A",
+  "arxiv": "2109.10282",
+  "category": "OTHER",
+  "claim": "Outperforms current state-of-the-art models on printed, handwritten and scene text recognition"
+ },
+ {
+  "id": "K31",
+  "lister": "A",
+  "arxiv": "2109.10282",
+  "category": "DATA",
+  "claim": "Pre-trained on large-scale synthetic data and fine-tuned on human-labeled datasets"
+ },
+ {
+  "id": "K32",
+  "lister": "A",
+  "arxiv": "2109.10282",
+  "category": "OTHER",
+  "claim": "Models and code are publicly released"
+ },
+ {
+  "id": "K33",
+  "lister": "A",
+  "arxiv": "2203.13474",
+  "category": "OTHER",
+  "claim": "Train and release a family of LLMs up to 16.1B parameters (CodeGen) on natural language and programming language data"
+ },
+ {
+  "id": "K34",
+  "lister": "A",
+  "arxiv": "2203.13474",
+  "category": "EFF",
+  "claim": "Open source the custom training library JAXFORMER for TPU-v4"
+ },
+ {
+  "id": "K35",
+  "lister": "A",
+  "arxiv": "2203.13474",
+  "category": "EVAL",
+  "claim": "Model is competitive with previous state of the art on zero-shot Python code generation on HumanEval"
+ },
+ {
+  "id": "K36",
+  "lister": "A",
+  "arxiv": "2203.13474",
+  "category": "SCALE",
+  "claim": "Study multi-turn program synthesis emerging in autoregressive models under scaling laws"
+ },
+ {
+  "id": "K37",
+  "lister": "A",
+  "arxiv": "2203.13474",
+  "category": "OTHER",
+  "claim": "Introduce a multi-turn program synthesis paradigm; multi-turn specification improves synthesis over single-turn"
+ },
+ {
+  "id": "K38",
+  "lister": "A",
+  "arxiv": "2203.13474",
+  "category": "EVAL",
+  "claim": "Novel open Multi-Turn Programming Benchmark (MTPB) with 115 problems, first multi-turn program synthesis benchmark"
+ },
+ {
+  "id": "K39",
+  "lister": "A",
+  "arxiv": "2204.06745",
+  "category": "OTHER",
+  "claim": "Introduces and openly releases GPT-NeoX-20B, a 20B dense autoregressive model with weights under a permissive license, claimed to be the largest publicly available dense model at the time"
+ },
+ {
+  "id": "K40",
+  "lister": "A",
+  "arxiv": "2204.06745",
+  "category": "OTHER",
+  "claim": "Releases intermediate checkpoints every 1000 steps to support research on training dynamics"
+ },
+ {
+  "id": "K41",
+  "lister": "A",
+  "arxiv": "2204.06745",
+  "category": "DATA",
+  "claim": "Training on duplicated data for more than one epoch shows no performance loss"
+ },
+ {
+  "id": "K42",
+  "lister": "A",
+  "arxiv": "2204.06745",
+  "category": "EVAL",
+  "claim": "GPT-NeoX-20B is a powerful few-shot learner and gains much more from five-shot prompting than GPT-3 and FairSeq models"
+ },
+ {
+  "id": "K43",
+  "lister": "A",
+  "arxiv": "2204.06745",
+  "category": "ARCH",
+  "claim": "Uses rotary positional embeddings, applied to 25% of dimensions, instead of learned positional embeddings"
+ },
+ {
+  "id": "K44",
+  "lister": "A",
+  "arxiv": "2204.06745",
+  "category": "ARCH",
+  "claim": "Computes attention and feed-forward layers in parallel"
+ },
+ {
+  "id": "K45",
+  "lister": "A",
+  "arxiv": "2204.06745",
+  "category": "TRAIN",
+  "claim": "Uses a different initialization scheme (Wang init for FF outputs, small init elsewhere)"
+ },
+ {
+  "id": "K46",
+  "lister": "A",
+  "arxiv": "2204.06745",
+  "category": "TOK",
+  "claim": "New BPE tokenizer trained on the Pile, with consistent space delimitation and tokens for repeated whitespace"
+ },
+ {
+  "id": "K47",
+  "lister": "A",
+  "arxiv": "2205.01068",
+  "category": "SCALE",
+  "claim": "Suite of decoder-only pre-trained transformers from 125M to 175B parameters (OPT), shared with researchers"
+ },
+ {
+  "id": "K48",
+  "lister": "A",
+  "arxiv": "2205.01068",
+  "category": "OTHER",
+  "claim": "OPT-175B is comparable to GPT-3 while requiring only 1/7th the carbon footprint"
+ },
+ {
+  "id": "K49",
+  "lister": "A",
+  "arxiv": "2205.01068",
+  "category": "EFF",
+  "claim": "metaseq codebase enabled training OPT-175B on 992 A100 GPUs at 147 TFLOP/s per GPU"
+ },
+ {
+  "id": "K50",
+  "lister": "A",
+  "arxiv": "2205.01068",
+  "category": "OTHER",
+  "claim": "Release of logbook of model creation and the codebase"
+ },
+ {
+  "id": "K51",
+  "lister": "A",
+  "arxiv": "2205.01068",
+  "category": "DATA",
+  "claim": "Applying latest best practices in data collection and efficient training"
+ },
+ {
+  "id": "K52",
+  "lister": "A",
+  "arxiv": "2205.06266",
+  "category": "ARCH",
+  "claim": "Language-specific modular components pre-trained from the start (X-MOD) mitigate negative interference between languages and achieve positive transfer"
+ },
+ {
+  "id": "K53",
+  "lister": "A",
+  "arxiv": "2205.06266",
+  "category": "OTHER",
+  "claim": "X-MOD can be extended to unseen languages post-hoc with no measurable drop in performance"
+ },
+ {
+  "id": "K54",
+  "lister": "A",
+  "arxiv": "2205.14100",
+  "category": "ARCH",
+  "claim": "Simplified architecture of only one image encoder and one text decoder, without object detectors, taggers or OCR"
+ },
+ {
+  "id": "K55",
+  "lister": "A",
+  "arxiv": "2205.14100",
+  "category": "TRAIN",
+  "claim": "Pre-training with a single language modeling task on image-text pairs"
+ },
+ {
+  "id": "K56",
+  "lister": "A",
+  "arxiv": "2205.14100",
+  "category": "SCALE",
+  "claim": "Scaling up pre-training data and model size to boost performance"
+ },
+ {
+  "id": "K57",
+  "lister": "A",
+  "arxiv": "2205.14100",
+  "category": "OTHER",
+  "claim": "New state of the art on numerous image/video captioning and QA benchmarks, surpassing human performance on TextCaps for the first time"
+ },
+ {
+  "id": "K58",
+  "lister": "A",
+  "arxiv": "2205.14100",
+  "category": "OTHER",
+  "claim": "State-of-the-art on video tasks without video-dedicated encoders"
+ },
+ {
+  "id": "K59",
+  "lister": "A",
+  "arxiv": "2205.14100",
+  "category": "OTHER",
+  "claim": "New generation-based scheme for image classification and scene text recognition"
+ },
+ {
+  "id": "K60",
+  "lister": "A",
+  "arxiv": "2206.12131",
+  "category": "DATA",
+  "claim": "Collect MVPCorpus, a large-scale labeled NLG corpus of 77 datasets over 11 NLG tasks (claimed largest NLG dataset collection)"
+ },
+ {
+  "id": "K61",
+  "lister": "A",
+  "arxiv": "2206.12131",
+  "category": "TRAIN",
+  "claim": "Supervised pre-training (with labeled data) for NLG-oriented PLMs, rather than unsupervised pre-training"
+ },
+ {
+  "id": "K62",
+  "lister": "A",
+  "arxiv": "2206.12131",
+  "category": "TRAIN",
+  "claim": "Multi-task pre-training combining labeled datasets across tasks improves over single-task pre-training"
+ },
+ {
+  "id": "K63",
+  "lister": "A",
+  "arxiv": "2206.12131",
+  "category": "TRAIN",
+  "claim": "Pre-train task-specific soft (prefix) prompts per task to stimulate task capacity and mitigate multi-task neutralization"
+ },
+ {
+  "id": "K64",
+  "lister": "A",
+  "arxiv": "2206.12131",
+  "category": "OTHER",
+  "claim": "MVP achieves state-of-the-art on 13 of 17 datasets, outperforming BART by 9.3% and Flan-T5 by 5.8%"
+ },
+ {
+  "id": "K65",
+  "lister": "A",
+  "arxiv": "2210.10341",
+  "category": "DATA",
+  "claim": "BioGPT, a domain-specific generative Transformer LM pre-trained from scratch on large-scale biomedical literature (15M PubMed abstracts)"
+ },
+ {
+  "id": "K66",
+  "lister": "A",
+  "arxiv": "2210.10341",
+  "category": "OTHER",
+  "claim": "State-of-the-art results on BC5CDR, KD-DTI, DDI relation extraction and PubMedQA"
+ },
+ {
+  "id": "K67",
+  "lister": "A",
+  "arxiv": "2210.10341",
+  "category": "OTHER",
+  "claim": "Demonstrates biomedical text generation capability compared to general-domain GPT"
+ },
+ {
+  "id": "K68",
+  "lister": "A",
+  "arxiv": "2210.10341",
+  "category": "POST",
+  "claim": "Study of prompt design and natural-language target sequence format for fine-tuning, finding natural-language targets beat structured formats"
+ },
+ {
+  "id": "K69",
+  "lister": "A",
+  "arxiv": "2211.05100",
+  "category": "SCALE",
+  "claim": "BLOOM, a 176B-parameter open-access language model built by a collaboration of hundreds of researchers"
+ },
+ {
+  "id": "K70",
+  "lister": "A",
+  "arxiv": "2211.05100",
+  "category": "DATA",
+  "claim": "Trained on the ROOTS corpus covering 46 natural and 13 programming languages"
+ },
+ {
+  "id": "K71",
+  "lister": "A",
+  "arxiv": "2211.05100",
+  "category": "POST",
+  "claim": "Competitive benchmark performance, stronger after multitask prompted finetuning (BLOOMZ)"
+ },
+ {
+  "id": "K72",
+  "lister": "A",
+  "arxiv": "2211.05100",
+  "category": "OTHER",
+  "claim": "Public release of models and code under the Responsible AI License"
+ },
+ {
+  "id": "K73",
+  "lister": "A",
+  "arxiv": "2211.05100",
+  "category": "ARCH",
+  "claim": "Thorough design process for model architecture and training objective (ALiBi, embedding LayerNorm, causal decoder)"
+ },
+ {
+  "id": "K74",
+  "lister": "A",
+  "arxiv": "2211.05100",
+  "category": "OTHER",
+  "claim": "Documenting the coordinated collaborative process behind the model's development"
+ },
+ {
+  "id": "K75",
+  "lister": "A",
+  "arxiv": "2301.03988",
+  "category": "DATA",
+  "claim": "PII redaction pipeline and a PII benchmark of 400 annotated code files"
+ },
+ {
+  "id": "K76",
+  "lister": "A",
+  "arxiv": "2301.03988",
+  "category": "ARCH",
+  "claim": "Ablation of Multi Query Attention vs Multi Head Attention; MQA only slightly deteriorates performance while speeding inference"
+ },
+ {
+  "id": "K77",
+  "lister": "A",
+  "arxiv": "2301.03988",
+  "category": "TRAIN",
+  "claim": "Ablation of Fill-in-the-Middle training objective; FIM only slightly deteriorates left-to-right performance"
+ },
+ {
+  "id": "K78",
+  "lister": "A",
+  "arxiv": "2301.03988",
+  "category": "DATA",
+  "claim": "More aggressive near-deduplication boosts performance and GitHub-stars filtering deteriorates performance"
+ },
+ {
+  "id": "K79",
+  "lister": "A",
+  "arxiv": "2301.03988",
+  "category": "OTHER",
+  "claim": "Final 1.1B SantaCoder model outperforms InCoder-6.7B and CodeGen-Multi-2.7B despite being smaller; released under OpenRAIL"
+ },
+ {
+  "id": "K80",
+  "lister": "A",
+  "arxiv": "2302.13971",
+  "category": "DATA",
+  "claim": "State-of-the-art models can be trained using only publicly available data, compatible with open-sourcing"
+ },
+ {
+  "id": "K81",
+  "lister": "A",
+  "arxiv": "2302.13971",
+  "category": "SCALE",
+  "claim": "Training smaller models on more tokens than typical (beyond Chinchilla-optimal) to optimise for inference budget; 7B keeps improving after 1T tokens"
+ },
+ {
+  "id": "K82",
+  "lister": "A",
+  "arxiv": "2302.13971",
+  "category": "OTHER",
+  "claim": "LLaMA-13B outperforms GPT-3 on most benchmarks despite being 10x smaller; LLaMA-65B competitive with Chinchilla-70B and PaLM-540B"
+ },
+ {
+  "id": "K83",
+  "lister": "A",
+  "arxiv": "2302.13971",
+  "category": "ARCH",
+  "claim": "Modifications to the transformer architecture (pre-norm RMSNorm, SwiGLU, RoPE)"
+ },
+ {
+  "id": "K84",
+  "lister": "A",
+  "arxiv": "2302.13971",
+  "category": "OTHER",
+  "claim": "Series of foundation models (7B-65B) released openly to the research community"
+ },
+ {
+  "id": "K85",
+  "lister": "A",
+  "arxiv": "2306.05284",
+  "category": "ARCH",
+  "claim": "Single-stage transformer LM over multiple EnCodec token streams using efficient codebook interleaving patterns (delay), a general framework generalizing prior work, removing need for cascaded models"
+ },
+ {
+  "id": "K86",
+  "lister": "A",
+  "arxiv": "2306.05284",
+  "category": "ARCH",
+  "claim": "Single model for text and unsupervised melody (chromagram) conditioning"
+ },
+ {
+  "id": "K87",
+  "lister": "A",
+  "arxiv": "2306.05284",
+  "category": "ARCH",
+  "claim": "Framework extends to stereo generation at no extra computational cost"
+ },
+ {
+  "id": "K88",
+  "lister": "A",
+  "arxiv": "2306.05284",
+  "category": "EVAL",
+  "claim": "Extensive objective and human evaluations of key design choices"
+ },
+ {
+  "id": "K89",
+  "lister": "A",
+  "arxiv": "2306.11644",
+  "category": "DATA",
+  "claim": "phi-1, a 1.3B code model trained on filtered web 'textbook quality' data plus GPT-3.5 synthetic textbooks and exercises"
+ },
+ {
+  "id": "K90",
+  "lister": "A",
+  "arxiv": "2306.11644",
+  "category": "SCALE",
+  "claim": "Despite small scale, phi-1 reaches 50.6% HumanEval and 55.5% MBPP pass@1"
+ },
+ {
+  "id": "K91",
+  "lister": "A",
+  "arxiv": "2306.11644",
+  "category": "POST",
+  "claim": "Finetuning on CodeExercises unlocks emergent capabilities absent in phi-1-base"
+ },
+ {
+  "id": "K92",
+  "lister": "A",
+  "arxiv": "2306.11644",
+  "category": "DATA",
+  "claim": "High-quality data breaks existing scaling laws; data selection is key to the result"
+ },
+ {
+  "id": "K93",
+  "lister": "A",
+  "arxiv": "2306.11644",
+  "category": "SCALE",
+  "claim": "Number of parameters plays a key role in emergence (phi-1 vs phi-1-small)"
+ },
+ {
+  "id": "K94",
+  "lister": "A",
+  "arxiv": "2306.11644",
+  "category": "EVAL",
+  "claim": "Alternative evaluation (LLM-graded unconventional problems) and contamination study via data pruning"
+ },
+ {
+  "id": "K95",
+  "lister": "A",
+  "arxiv": "2309.11419",
+  "category": "TRAIN",
+  "claim": "Two complementary pre-training tasks: document-level text recognition (spatially-aware text with bounding boxes) and image-to-markdown generation, unified via task prompts"
+ },
+ {
+  "id": "K96",
+  "lister": "A",
+  "arxiv": "2309.11419",
+  "category": "ARCH",
+  "claim": "Shared decoder-only Transformer architecture combining ViT-based vision encoder and language decoder via resampler, unified for both tasks"
+ },
+ {
+  "id": "K97",
+  "lister": "A",
+  "arxiv": "2309.11419",
+  "category": "DATA",
+  "claim": "Curated large diverse pre-training corpus of 357.4M document pages with automated curation pipeline"
+ },
+ {
+  "id": "K98",
+  "lister": "A",
+  "arxiv": "2309.11419",
+  "category": "EVAL",
+  "claim": "New benchmarks OCREval and MarkdownEval for document-level reading"
+ },
+ {
+  "id": "K99",
+  "lister": "A",
+  "arxiv": "2309.11419",
+  "category": "POST",
+  "claim": "KOSMOS-2.5-CHAT fine-tuned document understanding generalist competitive with 7B models at 1.3B"
+ },
+ {
+  "id": "K100",
+  "lister": "A",
+  "arxiv": "2310.06825",
+  "category": "OTHER",
+  "claim": "Mistral 7B outperforms the best open 13B model (Llama 2) on all evaluated benchmarks, and Llama 1 34B in reasoning, mathematics and code"
+ },
+ {
+  "id": "K101",
+  "lister": "A",
+  "arxiv": "2310.06825",
+  "category": "ARCH",
+  "claim": "Uses grouped-query attention (GQA) for faster inference and lower decoding memory"
+ },
+ {
+  "id": "K102",
+  "lister": "A",
+  "arxiv": "2310.06825",
+  "category": "ARCH",
+  "claim": "Uses sliding window attention (SWA) to handle sequences of arbitrary length at reduced inference cost"
+ },
+ {
+  "id": "K103",
+  "lister": "A",
+  "arxiv": "2310.06825",
+  "category": "POST",
+  "claim": "Instruction-tuned model Mistral 7B – Instruct surpasses Llama 2 13B – Chat on human and automated benchmarks"
+ },
+ {
+  "id": "K104",
+  "lister": "A",
+  "arxiv": "2310.06825",
+  "category": "OTHER",
+  "claim": "Models released under Apache 2.0 with reference implementation for easy deployment"
+ },
+ {
+  "id": "K105",
+  "lister": "A",
+  "arxiv": "2311.16867",
+  "category": "SCALE",
+  "claim": "Falcon-180B trained on over 3.5T tokens, the largest openly documented pretraining run"
+ },
+ {
+  "id": "K106",
+  "lister": "A",
+  "arxiv": "2311.16867",
+  "category": "OTHER",
+  "claim": "Falcon-180B nears PaLM-2-Large performance at reduced cost, one of the three best LMs"
+ },
+ {
+  "id": "K107",
+  "lister": "A",
+  "arxiv": "2311.16867",
+  "category": "EFF",
+  "claim": "Custom distributed training codebase enabling efficient pretraining on up to 4,096 A100s on AWS with limited interconnect"
+ },
+ {
+  "id": "K108",
+  "lister": "A",
+  "arxiv": "2311.16867",
+  "category": "DATA",
+  "claim": "Open release of 600B token RefinedWeb extract and Falcon-7/40/180B models"
+ },
+ {
+  "id": "K109",
+  "lister": "A",
+  "arxiv": "2311.16867",
+  "category": "SCALE",
+  "claim": "First publicly documented GPT-3-sized model following Chinchilla scaling recommendations"
+ },
+ {
+  "id": "K110",
+  "lister": "A",
+  "arxiv": "2311.16867",
+  "category": "DATA",
+  "claim": "RefinedWeb: 5T-token filtered and deduplicated web dataset, largest publicly documented"
+ },
+ {
+  "id": "K111",
+  "lister": "A",
+  "arxiv": "2311.16867",
+  "category": "ARCH",
+  "claim": "PaLM-based architecture with independently validated decisions resulting in minor tweaks (multigroup, no GLU, no biases, etc.)"
+ },
+ {
+  "id": "K112",
+  "lister": "A",
+  "arxiv": "2311.16867",
+  "category": "OTHER",
+  "claim": "Extensive public documentation of pretraining of a large-scale model"
+ },
+ {
+  "id": "K113",
+  "lister": "A",
+  "arxiv": "2312.00752",
+  "category": "ARCH",
+  "claim": "Selection mechanism: making SSM parameters (Δ, B, C) input-dependent (selective SSM / S6)"
+ },
+ {
+  "id": "K114",
+  "lister": "A",
+  "arxiv": "2312.00752",
+  "category": "EFF",
+  "claim": "Hardware-aware parallel scan algorithm (kernel fusion, recomputation) for selective SSMs"
+ },
+ {
+  "id": "K115",
+  "lister": "A",
+  "arxiv": "2312.00752",
+  "category": "ARCH",
+  "claim": "Simplified homogeneous Mamba block architecture without attention or MLP blocks"
+ },
+ {
+  "id": "K116",
+  "lister": "A",
+  "arxiv": "2312.00752",
+  "category": "EFF",
+  "claim": "Fast inference (5x throughput) and linear scaling in sequence length"
+ },
+ {
+  "id": "K117",
+  "lister": "A",
+  "arxiv": "2312.00752",
+  "category": "CTX",
+  "claim": "Performance improves with context up to million-length sequences"
+ },
+ {
+  "id": "K118",
+  "lister": "A",
+  "arxiv": "2312.00752",
+  "category": "OTHER",
+  "claim": "First linear-time sequence model achieving Transformer-quality language modeling performance"
+ },
+ {
+  "id": "K119",
+  "lister": "A",
+  "arxiv": "2312.00752",
+  "category": "OTHER",
+  "claim": "Mamba-3B outperforms same-size Transformers and matches Transformers twice its size"
+ },
+ {
+  "id": "K120",
+  "lister": "A",
+  "arxiv": "2312.00752",
+  "category": "OTHER",
+  "claim": "State of the art on audio and genomics modeling"
+ },
+ {
+  "id": "K121",
+  "lister": "A",
+  "arxiv": "2401.04088",
+  "category": "ARCH",
+  "claim": "Sparse Mixture-of-Experts architecture: Mistral 7B architecture with each layer's FFN replaced by 8 experts and top-2 routing (47B total / 13B active parameters)"
+ },
+ {
+  "id": "K122",
+  "lister": "A",
+  "arxiv": "2401.04088",
+  "category": "CTX",
+  "claim": "Trained with a 32k-token context and retrieves information anywhere in the 32k window"
+ },
+ {
+  "id": "K123",
+  "lister": "A",
+  "arxiv": "2401.04088",
+  "category": "DATA",
+  "claim": "Pretrained with multilingual data, giving strong multilingual performance"
+ },
+ {
+  "id": "K124",
+  "lister": "A",
+  "arxiv": "2401.04088",
+  "category": "POST",
+  "claim": "Instruction-tuned model Mixtral 8x7B Instruct trained with SFT and DPO, surpassing GPT-3.5 Turbo, Claude-2.1, Gemini Pro and Llama 2 70B chat in human evaluations"
+ },
+ {
+  "id": "K125",
+  "lister": "A",
+  "arxiv": "2401.04088",
+  "category": "EFF",
+  "claim": "Changes submitted to vLLM with Megablocks CUDA kernels for efficient inference on a fully open-source stack"
+ },
+ {
+  "id": "K126",
+  "lister": "A",
+  "arxiv": "2401.04088",
+  "category": "OTHER",
+  "claim": "Open-weights release of both base and instruct models under Apache 2.0"
+ },
+ {
+  "id": "K127",
+  "lister": "A",
+  "arxiv": "2401.04088",
+  "category": "EVAL",
+  "claim": "Instruct model shows reduced biases and more balanced sentiment on BBQ and BOLD"
+ },
+ {
+  "id": "K128",
+  "lister": "A",
+  "arxiv": "2402.00838",
+  "category": "OTHER",
+  "claim": "OLMo is a truly open LM released with open training data and training and evaluation code, unlike prior efforts that released only weights and inference code"
+ },
+ {
+  "id": "K129",
+  "lister": "A",
+  "arxiv": "2402.00838",
+  "category": "DATA",
+  "claim": "Full pretraining data (Dolma) is openly released, along with the code that produces it and tools for analysing it"
+ },
+ {
+  "id": "K130",
+  "lister": "A",
+  "arxiv": "2402.00838",
+  "category": "SCALE",
+  "claim": "The release includes four 7B variants and one 1B model, all trained on at least 2T tokens"
+ },
+ {
+  "id": "K131",
+  "lister": "A",
+  "arxiv": "2402.00838",
+  "category": "OTHER",
+  "claim": "Release of hundreds of intermediate checkpoints, training logs and the whole framework under Apache 2.0"
+ },
+ {
+  "id": "K132",
+  "lister": "A",
+  "arxiv": "2402.16819",
+  "category": "SCALE",
+  "claim": "Nemotron-4 15B, a 15B-parameter multilingual LLM trained on 8 trillion text tokens"
+ },
+ {
+  "id": "K133",
+  "lister": "A",
+  "arxiv": "2402.16819",
+  "category": "OTHER",
+  "claim": "Outperforms all similarly-sized open models on 4 of 7 evaluation areas and is competitive on the rest"
+ },
+ {
+  "id": "K134",
+  "lister": "A",
+  "arxiv": "2402.16819",
+  "category": "DATA",
+  "claim": "Best multilingual capabilities among similarly-sized models, attributed to significant multilingual training data"
+ },
+ {
+  "id": "K135",
+  "lister": "A",
+  "arxiv": "2402.16819",
+  "category": "EFF",
+  "claim": "Designed to be the best general-purpose LLM that fits on a single A100 or H100 GPU"
+ },
+ {
+  "id": "K136",
+  "lister": "A",
+  "arxiv": "2402.16819",
+  "category": "OTHER",
+  "claim": "Better average accuracy across programming languages than Starcoder and Mistral 7B, especially on low-resource languages"
+ },
+ {
+  "id": "K137",
+  "lister": "A",
+  "arxiv": "2402.19173",
+  "category": "DATA",
+  "claim": "Build The Stack v2 with Software Heritage, spanning 619 programming languages plus other curated sources; training set 4x larger than the first StarCoder dataset"
+ },
+ {
+  "id": "K138",
+  "lister": "A",
+  "arxiv": "2402.19173",
+  "category": "SCALE",
+  "claim": "Train StarCoder2 models of 3B, 7B and 15B parameters on 3.3 to 4.3 trillion tokens"
+ },
+ {
+  "id": "K139",
+  "lister": "A",
+  "arxiv": "2402.19173",
+  "category": "OTHER",
+  "claim": "StarCoder2-3B outperforms similar-size Code LLMs and StarCoderBase-15B; StarCoder2-15B outperforms comparable models and matches or beats CodeLlama-34B"
+ },
+ {
+  "id": "K140",
+  "lister": "A",
+  "arxiv": "2402.19173",
+  "category": "OTHER",
+  "claim": "Release model weights under OpenRAIL and provide full training-data transparency via SWHIDs"
+ },
+ {
+  "id": "K141",
+  "lister": "A",
+  "arxiv": "2402.19173",
+  "category": "CTX",
+  "claim": "Two-stage training: base training with 4k context, then fine-tuning with 16k context"
+ },
+ {
+  "id": "K142",
+  "lister": "A",
+  "arxiv": "2402.19173",
+  "category": "SCALE",
+  "claim": "Train well beyond the Chinchilla compute-optimal token count while keeping at most about 5 epochs over the data"
+ },
+ {
+  "id": "K143",
+  "lister": "A",
+  "arxiv": "2403.08295",
+  "category": "OTHER",
+  "claim": "Release of a family of open models in two sizes (2B and 7B), with both pretrained and fine-tuned checkpoints"
+ },
+ {
+  "id": "K144",
+  "lister": "A",
+  "arxiv": "2403.08295",
+  "category": "EVAL",
+  "claim": "Gemma outperforms similarly sized open models on 11 of 18 text-based tasks"
+ },
+ {
+  "id": "K145",
+  "lister": "A",
+  "arxiv": "2403.08295",
+  "category": "EVAL",
+  "claim": "Comprehensive safety and responsibility evaluations of the models"
+ },
+ {
+  "id": "K146",
+  "lister": "A",
+  "arxiv": "2403.08295",
+  "category": "SCALE",
+  "claim": "Models trained on up to 6T tokens of text"
+ },
+ {
+  "id": "K147",
+  "lister": "A",
+  "arxiv": "2403.19887",
+  "category": "ARCH",
+  "claim": "Novel hybrid architecture interleaving Transformer and Mamba layers; first production-grade Attention-SSM hybrid"
+ },
+ {
+  "id": "K148",
+  "lister": "A",
+  "arxiv": "2403.19887",
+  "category": "ARCH",
+  "claim": "MoE added to some layers (every other layer, 16 experts, top-2) to increase capacity while keeping active parameters manageable"
+ },
+ {
+  "id": "K149",
+  "lister": "A",
+  "arxiv": "2403.19887",
+  "category": "EFF",
+  "claim": "High throughput and small memory footprint; fits in a single 80GB GPU, 3x Mixtral throughput on long contexts"
+ },
+ {
+  "id": "K150",
+  "lister": "A",
+  "arxiv": "2403.19887",
+  "category": "CTX",
+  "claim": "Supports 256K-token context, the longest for production-grade publicly available models"
+ },
+ {
+  "id": "K151",
+  "lister": "A",
+  "arxiv": "2403.19887",
+  "category": "OTHER",
+  "claim": "State-of-the-art performance on standard benchmarks, comparable to Mixtral-8x7B and Llama-2 70B"
+ },
+ {
+  "id": "K152",
+  "lister": "A",
+  "arxiv": "2403.19887",
+  "category": "OTHER",
+  "claim": "Release of weights under Apache 2.0 and planned release of ablation checkpoints"
+ },
+ {
+  "id": "K153",
+  "lister": "A",
+  "arxiv": "2404.07839",
+  "category": "ARCH",
+  "claim": "RecurrentGemma uses the Griffin architecture, which combines linear recurrences with local attention and has a fixed-size state"
+ },
+ {
+  "id": "K154",
+  "lister": "A",
+  "arxiv": "2404.07839",
+  "category": "SCALE",
+  "claim": "Release of 2B and 9B models, each with pre-trained and instruction-tuned variants"
+ },
+ {
+  "id": "K155",
+  "lister": "A",
+  "arxiv": "2404.07839",
+  "category": "OTHER",
+  "claim": "Performance comparable to Gemma despite being trained on fewer tokens"
+ },
+ {
+  "id": "K156",
+  "lister": "A",
+  "arxiv": "2404.07839",
+  "category": "EFF",
+  "claim": "Faster inference than Gemma models because the state is compressed to a fixed size"
+ },
+ {
+  "id": "K157",
+  "lister": "A",
+  "arxiv": "2404.07839",
+  "category": "EFF",
+  "claim": "Release of efficient JAX code, including a specialized Pallas kernel for the linear recurrence on TPUs, plus a PyTorch reference implementation"
+ },
+ {
+  "id": "K158",
+  "lister": "A",
+  "arxiv": "2404.14219",
+  "category": "SCALE",
+  "claim": "phi-3-mini, a 3.8B model trained on 3.3T tokens, rivals Mixtral 8x7B and GPT-3.5"
+ },
+ {
+  "id": "K159",
+  "lister": "A",
+  "arxiv": "2404.14219",
+  "category": "DATA",
+  "claim": "Training data is a scaled-up phi-2 dataset of heavily filtered web data and synthetic data"
+ },
+ {
+  "id": "K160",
+  "lister": "A",
+  "arxiv": "2404.14219",
+  "category": "EFF",
+  "claim": "Small enough to be deployed on a phone"
+ },
+ {
+  "id": "K161",
+  "lister": "A",
+  "arxiv": "2404.14219",
+  "category": "POST",
+  "claim": "Model aligned for robustness, safety and chat format"
+ },
+ {
+  "id": "K162",
+  "lister": "A",
+  "arxiv": "2404.14219",
+  "category": "SCALE",
+  "claim": "Parameter-scaling results with 7B and 14B models trained on 4.8T tokens"
+ },
+ {
+  "id": "K163",
+  "lister": "A",
+  "arxiv": "2404.14219",
+  "category": "CTX",
+  "claim": "phi-3.5 series improves multilingual, multimodal and long-context capabilities"
+ },
+ {
+  "id": "K164",
+  "lister": "A",
+  "arxiv": "2404.14219",
+  "category": "ARCH",
+  "claim": "phi-3.5-MoE (16x3.8B, 6.6B active) outperforms similar-scale open models"
+ },
+ {
+  "id": "K165",
+  "lister": "A",
+  "arxiv": "2404.14219",
+  "category": "OTHER",
+  "claim": "phi-3.5-Vision 4.2B multimodal model handles single- and multi-image prompts"
+ },
+ {
+  "id": "K166",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "ARCH",
+  "claim": "Multi-head Latent Attention (MLA), a new attention mechanism that uses low-rank joint compression of keys and values. It shrinks the KV cache and performs better than MHA."
+ },
+ {
+  "id": "K167",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "ARCH",
+  "claim": "Uses the DeepSeekMoE architecture for the FFNs, with fine-grained expert segmentation and shared expert isolation, so strong models can be trained cheaply."
+ },
+ {
+  "id": "K168",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "TRAIN",
+  "claim": "Additional mechanisms to limit communication overhead and keep load balanced under expert parallelism: device-limited routing, balance losses at the expert, device and communication level, and token dropping."
+ },
+ {
+  "id": "K169",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "EFF",
+  "claim": "Compared with DeepSeek 67B, training costs 42.5% less, the KV cache is 93.3% smaller, and maximum generation throughput is 5.76 times higher."
+ },
+ {
+  "id": "K170",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "DATA",
+  "claim": "A high-quality, multi-source pre-training corpus of 8.1T tokens with more Chinese data."
+ },
+ {
+  "id": "K171",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "CTX",
+  "claim": "Supports a 128K-token context length."
+ },
+ {
+  "id": "K172",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "POST",
+  "claim": "Alignment uses SFT on 1.5M sessions followed by GRPO reinforcement learning."
+ },
+ {
+  "id": "K173",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "OTHER",
+  "claim": "Top-tier performance among open-source models and the strongest open-source MoE language model."
+ },
+ {
+  "id": "K174",
+  "lister": "A",
+  "arxiv": "2405.04434",
+  "category": "OTHER",
+  "claim": "Release of DeepSeek-V2-Lite, a 15.7B-parameter model with MLA and DeepSeekMoE."
+ },
+ {
+  "id": "K175",
+  "lister": "A",
+  "arxiv": "2405.04517",
+  "category": "ARCH",
+  "claim": "Exponential gating with appropriate normalization and stabilization techniques"
+ },
+ {
+  "id": "K176",
+  "lister": "A",
+  "arxiv": "2405.04517",
+  "category": "ARCH",
+  "claim": "sLSTM with scalar memory, scalar update and new memory mixing (heads + exponential gating)"
+ },
+ {
+  "id": "K177",
+  "lister": "A",
+  "arxiv": "2405.04517",
+  "category": "ARCH",
+  "claim": "mLSTM: fully parallelizable LSTM with matrix memory and covariance update rule"
+ },
+ {
+  "id": "K178",
+  "lister": "A",
+  "arxiv": "2405.04517",
+  "category": "ARCH",
+  "claim": "xLSTM blocks (pre/post up-projection residual blocks) residually stacked into xLSTM architectures"
+ },
+ {
+  "id": "K179",
+  "lister": "A",
+  "arxiv": "2405.04517",
+  "category": "OTHER",
+  "claim": "xLSTM performs favorably vs state-of-the-art Transformers and SSMs in performance and scaling"
+ },
+ {
+  "id": "K180",
+  "lister": "A",
+  "arxiv": "2405.16712",
+  "category": "ARCH",
+  "claim": "Novel SSM-transformer hybrid architecture: Mamba backbone with a single global shared attention (and MLP) block, giving the benefits of attention at minimal parameter cost"
+ },
+ {
+  "id": "K181",
+  "lister": "A",
+  "arxiv": "2405.16712",
+  "category": "ARCH",
+  "claim": "Neuroscience-inspired shared-attention optimization that preserves the performance of independent attention blocks while saving memory"
+ },
+ {
+  "id": "K182",
+  "lister": "A",
+  "arxiv": "2405.16712",
+  "category": "ARCH",
+  "claim": "Concatenating the initial input embeddings with the residual stream as input to the shared attention block gives a consistent improvement"
+ },
+ {
+  "id": "K183",
+  "lister": "A",
+  "arxiv": "2405.16712",
+  "category": "TRAIN",
+  "claim": "Successful replication of two-phase training (pretraining then annealing on high-quality data with rapid LR decay) in a large-scale model"
+ },
+ {
+  "id": "K184",
+  "lister": "A",
+  "arxiv": "2405.16712",
+  "category": "TRAIN",
+  "claim": "Rewarming the learning rate followed by rapid exponential (instead of linear) decay in annealing works better"
+ },
+ {
+  "id": "K185",
+  "lister": "A",
+  "arxiv": "2405.16712",
+  "category": "OTHER",
+  "claim": "Trained on only 1T tokens of open datasets and the best non-transformer / highest-performing SSM at 7B scale"
+ },
+ {
+  "id": "K186",
+  "lister": "A",
+  "arxiv": "2405.16712",
+  "category": "EFF",
+  "claim": "Significantly faster inference and substantially less memory for long-sequence generation than comparable transformers"
+ },
+ {
+  "id": "K187",
+  "lister": "A",
+  "arxiv": "2405.16712",
+  "category": "OTHER",
+  "claim": "Open-source release of weights and all checkpoints for phase 1 and annealing"
+ },
+ {
+  "id": "K188",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Theoretical state space duality (SSD) framework connecting SSMs and attention variants via semiseparable matrices"
+ },
+ {
+  "id": "K189",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Generalization of linear attention to structured masked attention (SMA)"
+ },
+ {
+  "id": "K190",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Proof that any kernel attention with a fast recurrent form must be an SSM"
+ },
+ {
+  "id": "K191",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "EFF",
+  "claim": "New hardware-efficient SSD algorithm, faster than Mamba scan and competitive with FlashAttention-2"
+ },
+ {
+  "id": "K192",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "ARCH",
+  "claim": "Introduce heads from multi-head attention to SSMs (head structure design, MVA/MIS pattern)"
+ },
+ {
+  "id": "K193",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "ARCH",
+  "claim": "Modified Mamba block with grouped-value head structure and parallel data-dependent projections at block start"
+ },
+ {
+  "id": "K194",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "ARCH",
+  "claim": "Mamba-2 architecture combining parallel block with SSD as inner SSM layer"
+ },
+ {
+  "id": "K195",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "SCALE",
+  "claim": "Mamba-2 Pareto dominates Mamba and Transformer++ in Chinchilla scaling laws"
+ },
+ {
+  "id": "K196",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Mamba-2 2.7B outperforms Mamba-2.8B, Pythia-2.8B and Pythia-6.9B on downstream evaluations"
+ },
+ {
+  "id": "K197",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "EFF",
+  "claim": "Tensor-parallel-friendly design halving synchronization points per block"
+ },
+ {
+  "id": "K198",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "EFF",
+  "claim": "Sequence parallelism for SSMs by passing recurrent states between devices"
+ },
+ {
+  "id": "K199",
+  "lister": "A",
+  "arxiv": "2405.21060",
+  "category": "EFF",
+  "claim": "Efficient variable-length training without padding tokens"
+ },
+ {
+  "id": "K200",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "DATA",
+  "claim": "GLM-4 models are pre-trained on ten trillion tokens, mostly Chinese and English plus a small corpus covering 24 languages"
+ },
+ {
+  "id": "K201",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "POST",
+  "claim": "Alignment is achieved through a multi-stage post-training process using SFT and learning from human feedback"
+ },
+ {
+  "id": "K202",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "OTHER",
+  "claim": "GLM-4 closely rivals or outperforms GPT-4 on general benchmarks"
+ },
+ {
+  "id": "K203",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "CTX",
+  "claim": "GLM-4 matches GPT-4 Turbo (128K) and Claude 3 on long-context tasks"
+ },
+ {
+  "id": "K204",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "POST",
+  "claim": "GLM-4 All Tools is aligned to decide on its own when to use tools and which ones to use"
+ },
+ {
+  "id": "K205",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "OTHER",
+  "claim": "Open-sourced a series of models (ChatGLM-6B, GLM-4-9B, GLM-4V-9B, etc.)"
+ },
+ {
+  "id": "K206",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "SCALE",
+  "claim": "Developed models at multiple sizes to establish their own scaling laws"
+ },
+ {
+  "id": "K207",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "EFF",
+  "claim": "GLM-4-Air matches GLM-4 (0116) with lower latency and inference cost"
+ },
+ {
+  "id": "K208",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "CTX",
+  "claim": "Experimental GLM-4-9B-Chat-1M model with a 1M-token context length"
+ },
+ {
+  "id": "K209",
+  "lister": "A",
+  "arxiv": "2406.12793",
+  "category": "OTHER",
+  "claim": "GLM-4-9B outperforms Llama-3-8B while using less training compute"
+ },
+ {
+  "id": "K210",
+  "lister": "A",
+  "arxiv": "2407.10671",
+  "category": "SCALE",
+  "claim": "Release of a suite of base and instruction-tuned models from 0.5B to 72B parameters, both dense and MoE"
+ },
+ {
+  "id": "K211",
+  "lister": "A",
+  "arxiv": "2407.10671",
+  "category": "ARCH",
+  "claim": "A Mixture-of-Experts model with 57B total parameters and 14B activated per token"
+ },
+ {
+  "id": "K212",
+  "lister": "A",
+  "arxiv": "2407.10671",
+  "category": "DATA",
+  "claim": "Pre-training on a high-quality dataset of over 7 trillion tokens with more and better code and mathematics data"
+ },
+ {
+  "id": "K213",
+  "lister": "A",
+  "arxiv": "2407.10671",
+  "category": "POST",
+  "claim": "Post-training with supervised fine-tuning and DPO for alignment with human preferences"
+ },
+ {
+  "id": "K214",
+  "lister": "A",
+  "arxiv": "2407.10671",
+  "category": "OTHER",
+  "claim": "Strong multilingual ability in about 30 languages"
+ },
+ {
+  "id": "K215",
+  "lister": "A",
+  "arxiv": "2407.10671",
+  "category": "OTHER",
+  "claim": "Outperforms most prior open-weight models, including Qwen1.5, and is competitive with proprietary models"
+ },
+ {
+  "id": "K216",
+  "lister": "A",
+  "arxiv": "2407.10671",
+  "category": "EFF",
+  "claim": "Small models designed for deployment on portable devices"
+ },
+ {
+  "id": "K217",
+  "lister": "A",
+  "arxiv": "2408.00118",
+  "category": "ARCH",
+  "claim": "Interleaving local sliding-window and global attention layers (known technique applied)"
+ },
+ {
+  "id": "K218",
+  "lister": "A",
+  "arxiv": "2408.00118",
+  "category": "ARCH",
+  "claim": "Grouped-query attention (known technique applied)"
+ },
+ {
+  "id": "K219",
+  "lister": "A",
+  "arxiv": "2408.00118",
+  "category": "TRAIN",
+  "claim": "Training 2B and 9B models with knowledge distillation instead of next-token prediction"
+ },
+ {
+  "id": "K220",
+  "lister": "A",
+  "arxiv": "2408.00118",
+  "category": "OTHER",
+  "claim": "Models deliver best performance for their size, competitive with models 2-3x bigger"
+ },
+ {
+  "id": "K221",
+  "lister": "A",
+  "arxiv": "2408.00118",
+  "category": "OTHER",
+  "claim": "Release of all models to the community"
+ },
+ {
+  "id": "K222",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "OLMoE: a fully open, state-of-the-art sparse MoE language model (1B active / 7B total)"
+ },
+ {
+  "id": "K223",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "SCALE",
+  "claim": "Pretrained on 5 trillion tokens"
+ },
+ {
+  "id": "K224",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "POST",
+  "claim": "Instruction/preference-tuned OLMoE-1B-7B-Instruct exceeds larger instruct models"
+ },
+ {
+  "id": "K225",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "ARCH",
+  "claim": "MoEs train ~2x faster than dense LMs with equivalent active parameters"
+ },
+ {
+  "id": "K226",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "ARCH",
+  "claim": "Fine-grained routing with 64 small experts, 8 active, is critical"
+ },
+ {
+  "id": "K227",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "ARCH",
+  "claim": "Dropless token-choice routing outperforms expert-choice routing"
+ },
+ {
+  "id": "K228",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "ARCH",
+  "claim": "Shared experts are ineffective"
+ },
+ {
+  "id": "K229",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "TRAIN",
+  "claim": "Sparse upcycling from a dense model has limited benefits except at small compute budgets"
+ },
+ {
+  "id": "K230",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "Routing analysis: early router saturation, rare co-activation, domain and vocabulary specialization"
+ },
+ {
+  "id": "K231",
+  "lister": "A",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "Open release of code, intermediate checkpoints, logs and training data"
+ },
+ {
+  "id": "K232",
+  "lister": "A",
+  "arxiv": "2409.18869",
+  "category": "ARCH",
+  "claim": "Emu3: multimodal models trained solely with next-token prediction; a single transformer trained from scratch on mixed image/text/video token sequences, without diffusion or compositional architectures"
+ },
+ {
+  "id": "K233",
+  "lister": "A",
+  "arxiv": "2409.18869",
+  "category": "OTHER",
+  "claim": "Emu3 outperforms well-established task-specific models such as SDXL and LLaVA-1.6 in generation and perception"
+ },
+ {
+  "id": "K234",
+  "lister": "A",
+  "arxiv": "2409.18869",
+  "category": "OTHER",
+  "claim": "Emu3 generates high-fidelity video and extends videos by predicting the next token"
+ },
+ {
+  "id": "K235",
+  "lister": "A",
+  "arxiv": "2409.18869",
+  "category": "TOK",
+  "claim": "Open-source robust vision tokenizer converting videos and images into discrete tokens"
+ },
+ {
+  "id": "K236",
+  "lister": "A",
+  "arxiv": "2409.18869",
+  "category": "POST",
+  "claim": "DPO can be seamlessly applied to autoregressive vision generation to align with human preferences"
+ },
+ {
+  "id": "K237",
+  "lister": "A",
+  "arxiv": "2410.00037",
+  "category": "SCALE",
+  "claim": "Helium, a 7B text LLM pretrained on 2.1T tokens of public English data"
+ },
+ {
+  "id": "K238",
+  "lister": "A",
+  "arxiv": "2410.00037",
+  "category": "TOK",
+  "claim": "Mimi neural audio codec distilling semantic information into first level of acoustic tokens with improved training tricks"
+ },
+ {
+  "id": "K239",
+  "lister": "A",
+  "arxiv": "2410.00037",
+  "category": "ARCH",
+  "claim": "New hierarchical streaming architecture (Helium + small Depth Transformer, RQ-Transformer) for audio tokens"
+ },
+ {
+  "id": "K240",
+  "lister": "A",
+  "arxiv": "2410.00037",
+  "category": "ARCH",
+  "claim": "First multi-stream audio language model for full-duplex dialogue"
+ },
+ {
+  "id": "K241",
+  "lister": "A",
+  "arxiv": "2410.00037",
+  "category": "TRAIN",
+  "claim": "Inner Monologue: predicting time-aligned text tokens as prefix to audio tokens"
+ },
+ {
+  "id": "K242",
+  "lister": "A",
+  "arxiv": "2410.00037",
+  "category": "OTHER",
+  "claim": "Delay between text and audio tokens yields streaming ASR and TTS"
+ },
+ {
+  "id": "K243",
+  "lister": "A",
+  "arxiv": "2410.00037",
+  "category": "EFF",
+  "claim": "First real-time full-duplex spoken LLM with 160ms theoretical latency"
+ },
+ {
+  "id": "K244",
+  "lister": "A",
+  "arxiv": "2410.00037",
+  "category": "OTHER",
+  "claim": "State of the art among speech-text models for speech modeling and spoken QA"
+ },
+ {
+  "id": "K245",
+  "lister": "A",
+  "arxiv": "2410.05355",
+  "category": "ARCH",
+  "claim": "Falcon Mamba 7B is a new base LLM with a pure Mamba (attention-free) architecture and the first SSLM in the Falcon series, presented as the first competitive attention-free 7B model"
+ },
+ {
+  "id": "K246",
+  "lister": "A",
+  "arxiv": "2410.05355",
+  "category": "ARCH",
+  "claim": "A pure Mamba design can match or beat Transformer and hybrid designs"
+ },
+ {
+  "id": "K247",
+  "lister": "A",
+  "arxiv": "2410.05355",
+  "category": "DATA",
+  "claim": "Trained on 5.8T tokens with carefully selected data mixtures"
+ },
+ {
+  "id": "K248",
+  "lister": "A",
+  "arxiv": "2410.05355",
+  "category": "OTHER",
+  "claim": "Outperforms leading open-weight Transformer models of similar scale"
+ },
+ {
+  "id": "K249",
+  "lister": "A",
+  "arxiv": "2410.05355",
+  "category": "EFF",
+  "claim": "Significantly faster inference and less memory for long sequence generation; constant memory regardless of context length"
+ },
+ {
+  "id": "K250",
+  "lister": "A",
+  "arxiv": "2410.05355",
+  "category": "OTHER",
+  "claim": "Weights released publicly under a permissive license"
+ },
+ {
+  "id": "K251",
+  "lister": "A",
+  "arxiv": "2410.05993",
+  "category": "ARCH",
+  "claim": "First open mixture-of-experts model that is multimodal native"
+ },
+ {
+  "id": "K252",
+  "lister": "A",
+  "arxiv": "2410.05993",
+  "category": "ARCH",
+  "claim": "Fine-grained MoE decoder gives faster training and inference than dense decoders through expert specialization"
+ },
+ {
+  "id": "K253",
+  "lister": "A",
+  "arxiv": "2410.05993",
+  "category": "ARCH",
+  "claim": "Lightweight 438M visual encoder handles variable-length, variable-size and variable-aspect visual input"
+ },
+ {
+  "id": "K254",
+  "lister": "A",
+  "arxiv": "2410.05993",
+  "category": "CTX",
+  "claim": "Long multimodal context window of 64k tokens"
+ },
+ {
+  "id": "K255",
+  "lister": "A",
+  "arxiv": "2410.05993",
+  "category": "DATA",
+  "claim": "Pre-trained on 6.4T language tokens and 400B multimodal tokens using a rigorous curation procedure"
+ },
+ {
+  "id": "K256",
+  "lister": "A",
+  "arxiv": "2410.05993",
+  "category": "TRAIN",
+  "claim": "4-stage training pipeline that progressively adds capabilities"
+ },
+ {
+  "id": "K257",
+  "lister": "A",
+  "arxiv": "2410.05993",
+  "category": "OTHER",
+  "claim": "Best-in-class performance; outperforms Pixtral-12B and Llama3.2-11B and is competitive with proprietary models"
+ },
+ {
+  "id": "K258",
+  "lister": "A",
+  "arxiv": "2410.05993",
+  "category": "OTHER",
+  "claim": "Open-source weights under Apache 2.0 plus a fine-tuning codebase"
+ },
+ {
+  "id": "K259",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "ARCH",
+  "claim": "Switched from a Mamba1 to a Mamba2 backbone, which allows a larger state size at the same throughput"
+ },
+ {
+  "id": "K260",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "ARCH",
+  "claim": "Two alternating shared attention blocks instead of a single shared block, which improves performance against parameter-matched baselines"
+ },
+ {
+  "id": "K261",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "ARCH",
+  "claim": "Non-shared LoRAs applied to the shared transformer blocks"
+ },
+ {
+  "id": "K262",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "ARCH",
+  "claim": "Rotary position embeddings in the shared attention blocks improve performance"
+ },
+ {
+  "id": "K263",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "OTHER",
+  "claim": "Hybrid Mamba2-transformer suite with state-of-the-art performance among open-weight models of its class"
+ },
+ {
+  "id": "K264",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "EFF",
+  "claim": "30-50% reduction in time-to-first-token and 6x reduction in KV cache memory compared with transformers"
+ },
+ {
+  "id": "K265",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "SCALE",
+  "claim": "Training for up to three trillion tokens"
+ },
+ {
+  "id": "K266",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "POST",
+  "claim": "Release of instruction-tuned variants that are competitive with comparable instruct models"
+ },
+ {
+  "id": "K267",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "DATA",
+  "claim": "Open-source release of the Zyda-2 pretraining dataset, unlike prior leading open-weight models"
+ },
+ {
+  "id": "K268",
+  "lister": "A",
+  "arxiv": "2411.15242",
+  "category": "OTHER",
+  "claim": "Weights released under the Apache 2.0 license"
+ },
+ {
+  "id": "K269",
+  "lister": "A",
+  "arxiv": "2412.09871",
+  "category": "ARCH",
+  "claim": "BLT, a new byte-level latent LLM architecture (local encoder/decoder plus latent global transformer with cross-attention) that dynamically allocates compute"
+ },
+ {
+  "id": "K270",
+  "lister": "A",
+  "arxiv": "2412.09871",
+  "category": "ARCH",
+  "claim": "Dynamic, learnable entropy-based patching of bytes into patches"
+ },
+ {
+  "id": "K271",
+  "lister": "A",
+  "arxiv": "2412.09871",
+  "category": "SCALE",
+  "claim": "First flop-controlled scaling study of byte-level models up to 8B parameters and 4T training bytes"
+ },
+ {
+  "id": "K272",
+  "lister": "A",
+  "arxiv": "2412.09871",
+  "category": "EFF",
+  "claim": "First byte-level model matching tokenization-based LLM performance at scale; training-flop parity with Llama 3 up to 8B with up to 50% inference flop savings"
+ },
+ {
+  "id": "K273",
+  "lister": "A",
+  "arxiv": "2412.09871",
+  "category": "SCALE",
+  "claim": "BLT unlocks a new scaling dimension: model size grows with patch size at fixed inference budget"
+ },
+ {
+  "id": "K274",
+  "lister": "A",
+  "arxiv": "2412.09871",
+  "category": "OTHER",
+  "claim": "Improved robustness to input noise and awareness of sub-word aspects"
+ },
+ {
+  "id": "K275",
+  "lister": "A",
+  "arxiv": "2412.09871",
+  "category": "OTHER",
+  "claim": "Release of training and inference code"
+ },
+ {
+  "id": "K276",
+  "lister": "A",
+  "arxiv": "2412.19437",
+  "category": "ARCH",
+  "claim": "Pioneers an auxiliary-loss-free load balancing strategy for MoE that minimizes performance degradation from load balancing"
+ },
+ {
+  "id": "K277",
+  "lister": "A",
+  "arxiv": "2412.19437",
+  "category": "TRAIN",
+  "claim": "Multi-Token Prediction training objective improves model performance and enables speculative decoding"
+ },
+ {
+  "id": "K278",
+  "lister": "A",
+  "arxiv": "2412.19437",
+  "category": "EFF",
+  "claim": "FP8 mixed precision training framework validated for the first time on an extremely large-scale model"
+ },
+ {
+  "id": "K279",
+  "lister": "A",
+  "arxiv": "2412.19437",
+  "category": "EFF",
+  "claim": "Co-design of algorithms, frameworks and hardware (DualPipe, all-to-all kernels) achieving near-full computation-communication overlap in cross-node MoE training"
+ },
+ {
+  "id": "K280",
+  "lister": "A",
+  "arxiv": "2412.19437",
+  "category": "SCALE",
+  "claim": "Economical pre-training on 14.8T tokens at 2.664M H800 GPU hours producing the strongest open-source base model"
+ },
+ {
+  "id": "K281",
+  "lister": "A",
+  "arxiv": "2412.19437",
+  "category": "POST",
+  "claim": "Innovative methodology to distill reasoning capability from long-CoT DeepSeek-R1 models into standard LLMs"
+ },
+ {
+  "id": "K282",
+  "lister": "A",
+  "arxiv": "2412.19437",
+  "category": "TRAIN",
+  "claim": "Remarkably stable training with no irrecoverable loss spikes or rollbacks"
+ },
+ {
+  "id": "K283",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "ARCH",
+  "claim": "Modified model architecture (RMSNorm, reordered norm, QK-norm, etc.) for better training stability and per-token efficiency"
+ },
+ {
+  "id": "K284",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "TRAIN",
+  "claim": "Training-stability techniques (initialization, z-loss, AdamW epsilon, no weight decay on embeddings, n-gram filtering)"
+ },
+ {
+  "id": "K285",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "DATA",
+  "claim": "New specialized mid-training data mix Dolmino Mix 1124"
+ },
+ {
+  "id": "K286",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "TRAIN",
+  "claim": "Two-stage pretraining with a mid-training stage (late-stage curriculum)"
+ },
+ {
+  "id": "K287",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "DATA",
+  "claim": "Micro-annealing technique to assess mid-training data sources cheaply"
+ },
+ {
+  "id": "K288",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "POST",
+  "claim": "OLMo 2-Instruct via Tulu 3 recipe with permissive data and multi-stage RLVR"
+ },
+ {
+  "id": "K289",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "EFF",
+  "claim": "Infrastructure investments reduce failure rates and increase cluster utilization"
+ },
+ {
+  "id": "K290",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "OTHER",
+  "claim": "Base models on Pareto frontier of performance vs training compute"
+ },
+ {
+  "id": "K291",
+  "lister": "A",
+  "arxiv": "2501.00656",
+  "category": "OTHER",
+  "claim": "Fully open release of weights, data, code, logs and checkpoints"
+ },
+ {
+  "id": "K292",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "ARCH",
+  "claim": "Hybrid architecture: one softmax-attention block after every seven lightning-attention (transnormer) blocks"
+ },
+ {
+  "id": "K293",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "ARCH",
+  "claim": "MoE with 32 experts, 456B total / 45.9B activated parameters"
+ },
+ {
+  "id": "K294",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "TRAIN",
+  "claim": "Novel global router load-balancing strategy for MoE training stability"
+ },
+ {
+  "id": "K295",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "SCALE",
+  "claim": "First successful large-scale implementation of linear attention"
+ },
+ {
+  "id": "K296",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "CTX",
+  "claim": "Context window of 1M tokens in training, extrapolating to 4M at inference"
+ },
+ {
+  "id": "K297",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "EFF",
+  "claim": "Distributed training framework: EP/ETP, varlen ring attention, improved LASP (LASP+)"
+ },
+ {
+  "id": "K298",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "EFF",
+  "claim": "CUDA kernels for lightning attention inference reaching over 75% MFU on H20"
+ },
+ {
+  "id": "K299",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "DATA",
+  "claim": "Pre-training corpus curation with reward-based quality enhancement and mixture balancing"
+ },
+ {
+  "id": "K300",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "OTHER",
+  "claim": "Practical experimental methodology for exploring models, datasets, evaluations, algorithms"
+ },
+ {
+  "id": "K301",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "OTHER",
+  "claim": "Vision-language model MiniMax-VL-01 via continued training on 512B VL tokens"
+ },
+ {
+  "id": "K302",
+  "lister": "A",
+  "arxiv": "2501.08313",
+  "category": "OTHER",
+  "claim": "Public release of weights and cost-effective API"
+ },
+ {
+  "id": "K303",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "ARCH",
+  "claim": "Novel mixture-of-LoRAs modality extension with modality-specific LoRAs and routers on a frozen base LM, unifying text, vision and speech in one model"
+ },
+ {
+  "id": "K304",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "TOK",
+  "claim": "Expanded 200K-token vocabulary to better support multilingual applications"
+ },
+ {
+  "id": "K305",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "ARCH",
+  "claim": "Group query attention for more efficient long-sequence generation"
+ },
+ {
+  "id": "K306",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "DATA",
+  "claim": "Carefully curated synthetic data recipe emphasizing high-quality math and coding data drives performance"
+ },
+ {
+  "id": "K307",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "OTHER",
+  "claim": "State-of-the-art language performance for its size, matching models twice its size on math and coding"
+ },
+ {
+  "id": "K308",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "OTHER",
+  "claim": "State-of-the-art code understanding and generation for its size"
+ },
+ {
+  "id": "K309",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "OTHER",
+  "claim": "State-of-the-art multimodal performance for its size"
+ },
+ {
+  "id": "K310",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "OTHER",
+  "claim": "Strong speech performance: ranks first on OpenASR leaderboard and is the first open-sourced model with speech summarization"
+ },
+ {
+  "id": "K311",
+  "lister": "A",
+  "arxiv": "2503.01743",
+  "category": "POST",
+  "claim": "Reasoning-enhanced Phi-4-Mini (distillation pretraining, fine-tuning, roll-out DPO) matches or surpasses larger 7B/8B reasoning models"
+ },
+ {
+  "id": "K312",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "OTHER",
+  "claim": "Introduces vision understanding (multimodality) to the Gemma family via a SigLIP encoder"
+ },
+ {
+  "id": "K313",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "DATA",
+  "claim": "Wider multilingual coverage via revised data mixture"
+ },
+ {
+  "id": "K314",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "CTX",
+  "claim": "Longer context of at least 128K tokens"
+ },
+ {
+  "id": "K315",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "ARCH",
+  "claim": "Architecture change reducing KV-cache memory: higher local:global attention ratio (5:1) with short local span (1024)"
+ },
+ {
+  "id": "K316",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "TRAIN",
+  "claim": "All models trained with knowledge distillation, outperforming Gemma 2"
+ },
+ {
+  "id": "K317",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "POST",
+  "claim": "Novel post-training recipe improving math, chat, instruction following and multilingual abilities"
+ },
+ {
+  "id": "K318",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "EFF",
+  "claim": "Reduced image-processing inference cost by condensing vision embeddings to 256 vectors"
+ },
+ {
+  "id": "K319",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "OTHER",
+  "claim": "Pan and Scan method for flexible image resolutions"
+ },
+ {
+  "id": "K320",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "TOK",
+  "claim": "Uses Gemini 2.0 tokenizer (262k vocab), more balanced for non-English"
+ },
+ {
+  "id": "K321",
+  "lister": "A",
+  "arxiv": "2503.19786",
+  "category": "OTHER",
+  "claim": "Release of all models to the community"
+ },
+ {
+  "id": "K322",
+  "lister": "A",
+  "arxiv": "2504.03624",
+  "category": "ARCH",
+  "claim": "Hybrid Mamba-Transformer architecture replacing most self-attention layers with Mamba-2 layers"
+ },
+ {
+  "id": "K323",
+  "lister": "A",
+  "arxiv": "2504.03624",
+  "category": "EFF",
+  "claim": "Up to 3x faster inference with better or on-par accuracy vs similarly sized Transformers"
+ },
+ {
+  "id": "K324",
+  "lister": "A",
+  "arxiv": "2504.03624",
+  "category": "POST",
+  "claim": "MiniPuzzle, a new compression via pruning and distillation technique producing Nemotron-H-47B-Base"
+ },
+ {
+  "id": "K325",
+  "lister": "A",
+  "arxiv": "2504.03624",
+  "category": "TRAIN",
+  "claim": "FP8-based (per-tensor current scaling) training recipe achieving on-par results with BF16"
+ },
+ {
+  "id": "K326",
+  "lister": "A",
+  "arxiv": "2504.03624",
+  "category": "TRAIN",
+  "claim": "Keeping first and last 4 GEMMs in BF16 is important for stability and convergence"
+ },
+ {
+  "id": "K327",
+  "lister": "A",
+  "arxiv": "2504.03624",
+  "category": "DATA",
+  "claim": "Pre-training on up to 20T tokens of high-quality curated and synthetic data"
+ },
+ {
+  "id": "K328",
+  "lister": "A",
+  "arxiv": "2504.03624",
+  "category": "POST",
+  "claim": "Base models can be post-trained into VLM, instruct and long-context models"
+ },
+ {
+  "id": "K329",
+  "lister": "A",
+  "arxiv": "2504.12285",
+  "category": "SCALE",
+  "claim": "First open-source, native 1-bit LLM at the 2-billion parameter scale, trained on 4T tokens"
+ },
+ {
+  "id": "K330",
+  "lister": "A",
+  "arxiv": "2504.12285",
+  "category": "OTHER",
+  "claim": "Native 1-bit LLM trained at scale achieves performance comparable to leading full-precision open-weight models of similar size"
+ },
+ {
+  "id": "K331",
+  "lister": "A",
+  "arxiv": "2504.12285",
+  "category": "EFF",
+  "claim": "Significant efficiency advantages: reduced memory footprint, energy consumption and decoding latency"
+ },
+ {
+  "id": "K332",
+  "lister": "A",
+  "arxiv": "2504.12285",
+  "category": "EFF",
+  "claim": "Release of weights plus open-source inference implementations for GPU and CPU (custom CUDA kernel, bitnet.cpp)"
+ },
+ {
+  "id": "K333",
+  "lister": "A",
+  "arxiv": "2504.12285",
+  "category": "ARCH",
+  "claim": "Architectural innovations specific to the 1-bit paradigm (BitLinear layers with ternary absmean weights, 8-bit activations, subln, ReLU2)"
+ },
+ {
+  "id": "K334",
+  "lister": "A",
+  "arxiv": "2504.12285",
+  "category": "TRAIN",
+  "claim": "Training innovations specific to 1-bit training (two-stage high-LR/cooldown schedule, two-stage weight decay, summed SFT loss)"
+ },
+ {
+  "id": "K335",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "POST",
+  "claim": "Integration of thinking and non-thinking modes into a single unified model with dynamic mode switching"
+ },
+ {
+  "id": "K336",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "POST",
+  "claim": "Thinking budget mechanism letting users allocate inference compute adaptively"
+ },
+ {
+  "id": "K337",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "POST",
+  "claim": "Strong-to-weak distillation from flagship models reduces the compute needed to build smaller models"
+ },
+ {
+  "id": "K338",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "DATA",
+  "claim": "Multilingual support expanded from 29 to 119 languages and dialects"
+ },
+ {
+  "id": "K339",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "SCALE",
+  "claim": "Pre-trained on 36 trillion tokens"
+ },
+ {
+  "id": "K340",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "DATA",
+  "claim": "Training data expanded by using Qwen2.5-VL to extract text from PDFs, plus synthetic data from domain-specific models"
+ },
+ {
+  "id": "K341",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "TRAIN",
+  "claim": "Three-stage pre-training strategy (general, reasoning/knowledge-intensive, long-context)"
+ },
+ {
+  "id": "K342",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "CTX",
+  "claim": "Long-context stage extends the maximum context length from 4,096 to 32,768 tokens"
+ },
+ {
+  "id": "K343",
+  "lister": "A",
+  "arxiv": "2505.09388",
+  "category": "POST",
+  "claim": "Multi-stage post-training pipeline that supports both thinking and non-thinking modes"
+ },
+ {
+  "id": "K344",
+  "lister": "A",
+  "arxiv": "2506.05767",
+  "category": "DATA",
+  "claim": "Scalable, fine-grained three-stage data processing framework (document preparation, rule-based, model-based) for high-quality, diverse pretraining data"
+ },
+ {
+  "id": "K345",
+  "lister": "A",
+  "arxiv": "2506.05767",
+  "category": "DATA",
+  "claim": "No synthetic data is used during pretraining"
+ },
+ {
+  "id": "K346",
+  "lister": "A",
+  "arxiv": "2506.05767",
+  "category": "OTHER",
+  "claim": "142B-total/14B-active MoE model achieving performance comparable to Qwen2.5-72B at reduced training and inference cost"
+ },
+ {
+  "id": "K347",
+  "lister": "A",
+  "arxiv": "2506.05767",
+  "category": "EFF",
+  "claim": "Innovative MoE all-to-all communication/computation overlap based on interleaved 1F1B pipeline scheduling and an efficient grouped GEMM implementation"
+ },
+ {
+  "id": "K348",
+  "lister": "A",
+  "arxiv": "2506.05767",
+  "category": "OTHER",
+  "claim": "Open-sourcing intermediate training checkpoints every one trillion tokens"
+ },
+ {
+  "id": "K349",
+  "lister": "A",
+  "arxiv": "2506.21734",
+  "category": "ARCH",
+  "claim": "Hierarchical Reasoning Model: a new recurrent architecture with two coupled modules, a slow high-level module and a fast low-level module"
+ },
+ {
+  "id": "K350",
+  "lister": "A",
+  "arxiv": "2506.21734",
+  "category": "ARCH",
+  "claim": "Hierarchical convergence avoids the premature convergence of standard recurrent models"
+ },
+ {
+  "id": "K351",
+  "lister": "A",
+  "arxiv": "2506.21734",
+  "category": "TRAIN",
+  "claim": "One-step gradient approximation removes the need for BPTT and uses O(1) memory"
+ },
+ {
+  "id": "K352",
+  "lister": "A",
+  "arxiv": "2506.21734",
+  "category": "TRAIN",
+  "claim": "Deep supervision across segments, with the hidden state detached between segments"
+ },
+ {
+  "id": "K353",
+  "lister": "A",
+  "arxiv": "2506.21734",
+  "category": "TRAIN",
+  "claim": "Adaptive computation time (halting learned with Q-learning), which also gives inference-time scaling"
+ },
+ {
+  "id": "K354",
+  "lister": "A",
+  "arxiv": "2506.21734",
+  "category": "OTHER",
+  "claim": "With 27M parameters and about 1000 training samples, and no pre-training, HRM achieves strong results on Sudoku, Maze and ARC"
+ },
+ {
+  "id": "K355",
+  "lister": "A",
+  "arxiv": "2506.21734",
+  "category": "EVAL",
+  "claim": "Introduces the Sudoku-Extreme benchmark dataset"
+ },
+ {
+  "id": "K356",
+  "lister": "A",
+  "arxiv": "2507.07024",
+  "category": "ARCH",
+  "claim": "FlexOlmo: a new class of LMs (MoE) supporting distributed training without data sharing and data-flexible inference with opt-in/opt-out of experts"
+ },
+ {
+  "id": "K357",
+  "lister": "A",
+  "arxiv": "2507.07024",
+  "category": "ARCH",
+  "claim": "New domain-informed routing: router embeddings initialized from domain embeddings of an off-the-shelf embedder, concatenated at merge time without joint training"
+ },
+ {
+  "id": "K358",
+  "lister": "A",
+  "arxiv": "2507.07024",
+  "category": "TRAIN",
+  "claim": "Training algorithm where each expert is trained independently with the frozen public model as a shared anchor (training to coordinate)"
+ },
+ {
+  "id": "K359",
+  "lister": "A",
+  "arxiv": "2507.07024",
+  "category": "DATA",
+  "claim": "FlexMix corpus: public mix plus seven domain-specific simulated closed sets"
+ },
+ {
+  "id": "K360",
+  "lister": "A",
+  "arxiv": "2507.07024",
+  "category": "OTHER",
+  "claim": "41% relative improvement over public model and 10.1% over prior merging methods; surpasses standard MoE at same training FLOPs"
+ },
+ {
+  "id": "K361",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "POST",
+  "claim": "Unifies non-reasoning and reasoning modes in a single model"
+ },
+ {
+  "id": "K362",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "POST",
+  "claim": "Introduces agentic tool use capability"
+ },
+ {
+  "id": "K363",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "DATA",
+  "claim": "Adds Spanish language support alongside English and Korean"
+ },
+ {
+  "id": "K364",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "SCALE",
+  "claim": "Significantly more pretraining tokens to bolster world knowledge"
+ },
+ {
+  "id": "K365",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "DATA",
+  "claim": "Curation of specialized STEM-domain training data"
+ },
+ {
+  "id": "K366",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "CTX",
+  "claim": "Context length extended to 128K tokens"
+ },
+ {
+  "id": "K367",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "ARCH",
+  "claim": "Hybrid global/local (sliding window) attention to reduce compute with minimal degradation"
+ },
+ {
+  "id": "K368",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "SCALE",
+  "claim": "Two model sizes: 32B and on-device 1.2B"
+ },
+ {
+  "id": "K369",
+  "lister": "A",
+  "arxiv": "2507.11407",
+  "category": "OTHER",
+  "claim": "Superior performance vs open-weight models in class, competitive with frontier models"
+ },
+ {
+  "id": "K370",
+  "lister": "A",
+  "arxiv": "2508.06471",
+  "category": "ARCH",
+  "claim": "GLM-4.5 is an open-source MoE LLM with 355B total parameters and 32B activated parameters"
+ },
+ {
+  "id": "K371",
+  "lister": "A",
+  "arxiv": "2508.06471",
+  "category": "POST",
+  "claim": "Hybrid reasoning method supporting both thinking and direct response modes"
+ },
+ {
+  "id": "K372",
+  "lister": "A",
+  "arxiv": "2508.06471",
+  "category": "TRAIN",
+  "claim": "Multi-stage pre-/mid-training on 23T tokens"
+ },
+ {
+  "id": "K373",
+  "lister": "A",
+  "arxiv": "2508.06471",
+  "category": "POST",
+  "claim": "Comprehensive post-training with expert model iteration and reinforcement learning"
+ },
+ {
+  "id": "K374",
+  "lister": "A",
+  "arxiv": "2508.06471",
+  "category": "OTHER",
+  "claim": "Strong ARC performance; ranks 3rd overall and 2nd on agentic benchmarks with fewer parameters than competitors"
+ },
+ {
+  "id": "K375",
+  "lister": "A",
+  "arxiv": "2508.06471",
+  "category": "OTHER",
+  "claim": "Release of a compact GLM-4.5-Air (106B) model"
+ },
+ {
+  "id": "K376",
+  "lister": "A",
+  "arxiv": "2508.06471",
+  "category": "OTHER",
+  "claim": "Parameter efficiency: lies on Pareto frontier of SWE-bench Verified vs parameters"
+ },
+ {
+  "id": "K377",
+  "lister": "A",
+  "arxiv": "2508.06471",
+  "category": "EVAL",
+  "claim": "Open-sourced evaluation toolkit for reproducibility"
+ },
+ {
+  "id": "K378",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "ARCH",
+  "claim": "Zero-computation experts for dynamic per-token computation budget (18.6B-31.3B active)"
+ },
+ {
+  "id": "K379",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "ARCH",
+  "claim": "Shortcut-connected MoE (ScMoE) to expand computation-communication overlap"
+ },
+ {
+  "id": "K380",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Hyperparameter transfer from smaller proxy models"
+ },
+ {
+  "id": "K381",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Model-growth initialization from half-scale checkpoint"
+ },
+ {
+  "id": "K382",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Multi-pronged stability suite: router-gradient balancing, hidden z-loss, optimizer configuration"
+ },
+ {
+  "id": "K383",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "EFF",
+  "claim": "Deterministic computation for reproducibility and SDC detection"
+ },
+ {
+  "id": "K384",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "EFF",
+  "claim": "Pre-training 560B model on 20T tokens in 30 days with 98.48% availability"
+ },
+ {
+  "id": "K385",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "EFF",
+  "claim": "Inference over 100 TPS at $0.7 per million output tokens"
+ },
+ {
+  "id": "K386",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "DATA",
+  "claim": "Two-stage pretraining data fusion strategy concentrating reasoning-intensive data"
+ },
+ {
+  "id": "K387",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "CTX",
+  "claim": "Mid-training extending context to 128k"
+ },
+ {
+  "id": "K388",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "POST",
+  "claim": "Multi-agent synthesis framework for agentic training tasks"
+ },
+ {
+  "id": "K389",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "EVAL",
+  "claim": "New benchmarks Meeseeks and VitaBench"
+ },
+ {
+  "id": "K390",
+  "lister": "A",
+  "arxiv": "2509.01322",
+  "category": "OTHER",
+  "claim": "Competitive performance as non-thinking model with strengths in agentic tasks"
+ },
+ {
+  "id": "K391",
+  "lister": "A",
+  "arxiv": "2510.26692",
+  "category": "ARCH",
+  "claim": "Kimi Delta Attention (KDA): linear attention refining gated delta rule with fine-grained channel-wise gating"
+ },
+ {
+  "id": "K392",
+  "lister": "A",
+  "arxiv": "2510.26692",
+  "category": "ARCH",
+  "claim": "Kimi Linear hybrid architecture with 3:1 KDA-to-global attention ratio"
+ },
+ {
+  "id": "K393",
+  "lister": "A",
+  "arxiv": "2510.26692",
+  "category": "EFF",
+  "claim": "Bespoke chunkwise-parallel algorithm via constrained DPLR variant reducing computation"
+ },
+ {
+  "id": "K394",
+  "lister": "A",
+  "arxiv": "2510.26692",
+  "category": "EFF",
+  "claim": "Up to 6x higher decoding throughput at 1M context and 75% KV cache reduction"
+ },
+ {
+  "id": "K395",
+  "lister": "A",
+  "arxiv": "2510.26692",
+  "category": "EVAL",
+  "claim": "Fair empirical validation at 1.4T tokens showing Kimi Linear outperforms full attention in short/long context and RL"
+ },
+ {
+  "id": "K396",
+  "lister": "A",
+  "arxiv": "2510.26692",
+  "category": "OTHER",
+  "claim": "Open-source KDA kernels, vLLM integration and checkpoints"
+ },
+ {
+  "id": "K397",
+  "lister": "A",
+  "arxiv": "2512.02556",
+  "category": "ARCH",
+  "claim": "DeepSeek Sparse Attention (DSA): lightning indexer plus fine-grained top-k token selection that reduces attention complexity while preserving long-context performance"
+ },
+ {
+  "id": "K398",
+  "lister": "A",
+  "arxiv": "2512.02556",
+  "category": "POST",
+  "claim": "Stable and scalable RL protocol with post-training compute exceeding 10% of pre-training cost"
+ },
+ {
+  "id": "K399",
+  "lister": "A",
+  "arxiv": "2512.02556",
+  "category": "DATA",
+  "claim": "Novel large-scale agentic task synthesis pipeline generating over 1,800 environments and 85,000 prompts"
+ },
+ {
+  "id": "K400",
+  "lister": "A",
+  "arxiv": "2512.02556",
+  "category": "OTHER",
+  "claim": "High-compute variant DeepSeek-V3.2-Speciale achieves gold-medal performance in IMO and IOI 2025"
+ },
+ {
+  "id": "K401",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "ARCH",
+  "claim": "Dense Multi-Latent Attention (MLA) architecture for a lightweight 1.96B model"
+ },
+ {
+  "id": "K402",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "TOK",
+  "claim": "Novel STEM-oriented vocabulary / multi-stage tokenizer"
+ },
+ {
+  "id": "K403",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "CTX",
+  "claim": "128k context window support for long-horizon agent tasks"
+ },
+ {
+  "id": "K404",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "TRAIN",
+  "claim": "Commonsense-STEM-Agent multi-stage curriculum progressively shifting data distribution"
+ },
+ {
+  "id": "K405",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "TRAIN",
+  "claim": "Pre-trained from scratch rather than relying on distillation"
+ },
+ {
+  "id": "K406",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "DATA",
+  "claim": "Curated ~11T token pre-training corpus"
+ },
+ {
+  "id": "K407",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "TRAIN",
+  "claim": "Principled agent-centric training paradigm (agentic mid-training) inducing native agentic capabilities"
+ },
+ {
+  "id": "K408",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "DATA",
+  "claim": "Scalable frameworks for constructing agentic trajectory data (200B tokens) across math, code, deep research, tool use"
+ },
+ {
+  "id": "K409",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "OTHER",
+  "claim": "Lightweight open-source agentic LLM outperforming SOTA models of similar or larger size on agent benchmarks"
+ },
+ {
+  "id": "K410",
+  "lister": "A",
+  "arxiv": "2512.24618",
+  "category": "OTHER",
+  "claim": "First systematic analysis of agentic pre-training in lightweight LLMs, revealing scalable growth"
+ },
+ {
+  "id": "K411",
+  "lister": "A",
+  "arxiv": "2601.07022",
+  "category": "DATA",
+  "claim": "Synthesize 4.5T tokens of high-quality, domain-specific, RL-oriented synthetic data to address data scarcity for underserved languages"
+ },
+ {
+  "id": "K412",
+  "lister": "A",
+  "arxiv": "2601.07022",
+  "category": "DATA",
+  "claim": "Progressive bilingual curriculum jointly optimizing composition, quality thresholds and domain coverage across 20T tokens"
+ },
+ {
+  "id": "K413",
+  "lister": "A",
+  "arxiv": "2601.07022",
+  "category": "POST",
+  "claim": "SnapPO, a cyclic off-policy RL framework decoupling generation, reward computation and training for scalable multi-domain RL"
+ },
+ {
+  "id": "K414",
+  "lister": "A",
+  "arxiv": "2601.07022",
+  "category": "ARCH",
+  "claim": "Solar Open: 102B total / 12B active MoE model trained on 20T tokens"
+ },
+ {
+  "id": "K415",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "ARCH",
+  "claim": "Hybrid attention architecture combining Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA) for long-context efficiency"
+ },
+ {
+  "id": "K416",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "ARCH",
+  "claim": "Manifold-Constrained Hyper-Connections (mHC) replacing/upgrading conventional residual connections"
+ },
+ {
+  "id": "K417",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "TRAIN",
+  "claim": "Muon optimizer for faster convergence and training stability"
+ },
+ {
+  "id": "K418",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "CTX",
+  "claim": "Efficient native support for one-million-token context"
+ },
+ {
+  "id": "K419",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "DATA",
+  "claim": "Pre-training on more than 32T diverse, high-quality tokens"
+ },
+ {
+  "id": "K420",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "POST",
+  "claim": "Two-stage post-training: specialist SFT+RL experts consolidated via on-policy distillation"
+ },
+ {
+  "id": "K421",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Large reduction in inference FLOPs and KV cache vs DeepSeek-V3.2 at 1M context"
+ },
+ {
+  "id": "K422",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Single fused MoE kernel overlapping computation, communication and memory access"
+ },
+ {
+  "id": "K423",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Use of TileLang DSL for kernel development"
+ },
+ {
+  "id": "K424",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Batch-invariant and deterministic kernel libraries for bitwise reproducibility"
+ },
+ {
+  "id": "K425",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Training framework extensions: tensor-level checkpointing, hybrid ZeRO for Muon, mHC implementations, two-stage contextual parallelism"
+ },
+ {
+  "id": "K426",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Heterogeneous KV cache structure with on-disk storage for shared-prefix reuse"
+ },
+ {
+  "id": "K427",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "FP4 quantization-aware training for MoE expert weights and indexer QK path in post-training"
+ },
+ {
+  "id": "K428",
+  "lister": "A",
+  "arxiv": "2606.19348",
+  "category": "OTHER",
+  "claim": "DeepSeek-V4-Pro-Max redefines state of the art for open models"
+ },
+ {
+  "id": "K429",
+  "lister": "B",
+  "arxiv": "2001.04063",
+  "category": "TRAIN",
+  "claim": "Novel future n-gram prediction objective predicts multiple future tokens simultaneously to encourage future planning and reduce local-correlation overfitting."
+ },
+ {
+  "id": "K430",
+  "lister": "B",
+  "arxiv": "2001.04063",
+  "category": "OTHER",
+  "claim": "ProphetNet achieves new state-of-the-art summarization and question-generation results against models using the same scale of pre-training corpus."
+ },
+ {
+  "id": "K431",
+  "lister": "B",
+  "arxiv": "2001.04063",
+  "category": "EFF",
+  "claim": "Large-scale ProphetNet obtains state-of-the-art summarization results using about one-third of BART's pre-training epochs and one-fifth of T5/PEGASUS pre-training corpus."
+ },
+ {
+  "id": "K432",
+  "lister": "B",
+  "arxiv": "2001.08210",
+  "category": "TRAIN",
+  "claim": "First complete sequence-to-sequence pre-training by denoising full texts in multiple languages."
+ },
+ {
+  "id": "K433",
+  "lister": "B",
+  "arxiv": "2001.08210",
+  "category": "POST",
+  "claim": "A single pre-trained model can be directly fine-tuned for supervised sentence/document translation and unsupervised translation without task-specific modifications."
+ },
+ {
+  "id": "K434",
+  "lister": "B",
+  "arxiv": "2001.08210",
+  "category": "OTHER",
+  "claim": "Multilingual denoising initialization improves sentence-level, document-level and unsupervised MT, including low-resource gains, state-of-the-art results with back-translation and non-degenerate dissimilar-language unsupervised results."
+ },
+ {
+  "id": "K435",
+  "lister": "B",
+  "arxiv": "2001.08210",
+  "category": "OTHER",
+  "claim": "Fine-tuning on one language pair enables translation for other pre-trained languages without their bi-text or further training."
+ },
+ {
+  "id": "K436",
+  "lister": "B",
+  "arxiv": "2001.08210",
+  "category": "OTHER",
+  "claim": "Pre-training transfers to languages absent from the pre-training corpus, suggesting partially language-universal initialization."
+ },
+ {
+  "id": "K437",
+  "lister": "B",
+  "arxiv": "2001.08210",
+  "category": "OTHER",
+  "claim": "Extensive analysis identifies factors influencing effective multilingual pre-training, including language count and similarity."
+ },
+ {
+  "id": "K438",
+  "lister": "B",
+  "arxiv": "2003.10555",
+  "category": "TRAIN",
+  "claim": "Introduce replaced token detection: discriminate original tokens from generator replacements, learning over all input positions."
+ },
+ {
+  "id": "K439",
+  "lister": "B",
+  "arxiv": "2003.10555",
+  "category": "EFF",
+  "claim": "Learning from all positions improves compute efficiency over masked language modeling."
+ },
+ {
+  "id": "K440",
+  "lister": "B",
+  "arxiv": "2003.10555",
+  "category": "EFF",
+  "claim": "Develop a small, accessible model trainable on one GPU in four days that outperforms comparable BERT and larger GPT."
+ },
+ {
+  "id": "K441",
+  "lister": "B",
+  "arxiv": "2003.10555",
+  "category": "SCALE",
+  "claim": "Scale ELECTRA to large models, matching RoBERTa/XLNet with fewer parameters and one-quarter the compute, and surpassing them with comparable compute."
+ },
+ {
+  "id": "K442",
+  "lister": "B",
+  "arxiv": "2003.10555",
+  "category": "OTHER",
+  "claim": "Further-trained ELECTRA-Large surpasses ALBERT on GLUE and establishes a new SQuAD 2.0 state of the art."
+ },
+ {
+  "id": "K443",
+  "lister": "B",
+  "arxiv": "2007.14062",
+  "category": "ARCH",
+  "claim": "A linear-complexity sparse attention architecture combining random, local-window, and global attention."
+ },
+ {
+  "id": "K444",
+  "lister": "B",
+  "arxiv": "2007.14062",
+  "category": "OTHER",
+  "claim": "Proves universal approximation of continuous sequence-to-sequence functions with linear attention connections."
+ },
+ {
+  "id": "K445",
+  "lister": "B",
+  "arxiv": "2007.14062",
+  "category": "OTHER",
+  "claim": "Proves Turing completeness of sparse-attention transformers under precision assumptions."
+ },
+ {
+  "id": "K446",
+  "lister": "B",
+  "arxiv": "2007.14062",
+  "category": "ARCH",
+  "claim": "Identifies globally attending tokens, including additional global tokens, as important for sparse attention's expressivity and performance."
+ },
+ {
+  "id": "K447",
+  "lister": "B",
+  "arxiv": "2007.14062",
+  "category": "CTX",
+  "claim": "Supports sequences up to eight times longer on similar hardware."
+ },
+ {
+  "id": "K448",
+  "lister": "B",
+  "arxiv": "2007.14062",
+  "category": "OTHER",
+  "claim": "Extended context improves NLP performance, achieving state-of-the-art question answering and document summarization results."
+ },
+ {
+  "id": "K449",
+  "lister": "B",
+  "arxiv": "2007.14062",
+  "category": "OTHER",
+  "claim": "Introduces long-context attention-based contextual DNA representations and pretraining for improved promoter-region and chromatin-profile prediction."
+ },
+ {
+  "id": "K450",
+  "lister": "B",
+  "arxiv": "2103.06333",
+  "category": "OTHER",
+  "claim": "PLBART outperforms or rivals state-of-the-art models on code summarization, generation, and translation."
+ },
+ {
+  "id": "K451",
+  "lister": "B",
+  "arxiv": "2103.06333",
+  "category": "OTHER",
+  "claim": "Discriminative task results demonstrate PLBART's effectiveness in program understanding."
+ },
+ {
+  "id": "K452",
+  "lister": "B",
+  "arxiv": "2103.06333",
+  "category": "OTHER",
+  "claim": "Analysis shows that PLBART learns program syntax, identifier naming style, and logical flow."
+ },
+ {
+  "id": "K453",
+  "lister": "B",
+  "arxiv": "2104.09864",
+  "category": "OTHER",
+  "claim": "Investigates existing relative position encoding approaches."
+ },
+ {
+  "id": "K454",
+  "lister": "B",
+  "arxiv": "2104.09864",
+  "category": "ARCH",
+  "claim": "Introduces Rotary Position Embedding, encoding positional information through rotations of context representations."
+ },
+ {
+  "id": "K455",
+  "lister": "B",
+  "arxiv": "2104.09864",
+  "category": "CTX",
+  "claim": "RoPE provides flexibility in sequence length."
+ },
+ {
+  "id": "K456",
+  "lister": "B",
+  "arxiv": "2104.09864",
+  "category": "ARCH",
+  "claim": "RoPE provides inter-token dependency that decays with relative distance."
+ },
+ {
+  "id": "K457",
+  "lister": "B",
+  "arxiv": "2104.09864",
+  "category": "ARCH",
+  "claim": "RoPE equips linear self-attention with relative position encoding."
+ },
+ {
+  "id": "K458",
+  "lister": "B",
+  "arxiv": "2104.09864",
+  "category": "EVAL",
+  "claim": "Evaluates RoFormer on long-text benchmarks and reports better performance than alternatives."
+ },
+ {
+  "id": "K459",
+  "lister": "B",
+  "arxiv": "2104.09864",
+  "category": "OTHER",
+  "claim": "Provides theoretical analysis to explain experimental results."
+ },
+ {
+  "id": "K460",
+  "lister": "B",
+  "arxiv": "2109.10282",
+  "category": "ARCH",
+  "claim": "TrOCR jointly uses pretrained image and text Transformers in an end-to-end, convolution-free encoder-decoder OCR model."
+ },
+ {
+  "id": "K461",
+  "lister": "B",
+  "arxiv": "2109.10282",
+  "category": "TOK",
+  "claim": "TrOCR generates wordpiece-level text rather than character-level text."
+ },
+ {
+  "id": "K462",
+  "lister": "B",
+  "arxiv": "2109.10282",
+  "category": "OTHER",
+  "claim": "TrOCR achieves state-of-the-art results on printed, handwritten and scene text recognition without complex preprocessing or postprocessing."
+ },
+ {
+  "id": "K463",
+  "lister": "B",
+  "arxiv": "2109.10282",
+  "category": "OTHER",
+  "claim": "The authors publicly release TrOCR models and code."
+ },
+ {
+  "id": "K464",
+  "lister": "B",
+  "arxiv": "2203.13474",
+  "category": "OTHER",
+  "claim": "Train and openly release the CodeGen family, up to 16.1B parameters, for program synthesis."
+ },
+ {
+  "id": "K465",
+  "lister": "B",
+  "arxiv": "2203.13474",
+  "category": "SCALE",
+  "claim": "Study the emergence of multi-turn program synthesis as model and data scale."
+ },
+ {
+  "id": "K466",
+  "lister": "B",
+  "arxiv": "2203.13474",
+  "category": "OTHER",
+  "claim": "Introduce multi-turn program synthesis by progressively specifying subproblems in natural language; demonstrate improved synthesis over single-turn specifications."
+ },
+ {
+  "id": "K467",
+  "lister": "B",
+  "arxiv": "2203.13474",
+  "category": "EVAL",
+  "claim": "Introduce MTPB, a novel benchmark of 115 problems for quantitative multi-turn program synthesis evaluation."
+ },
+ {
+  "id": "K468",
+  "lister": "B",
+  "arxiv": "2203.13474",
+  "category": "EFF",
+  "claim": "Develop and open-source the custom JAXFORMER training library for scaling models on TPU-v4."
+ },
+ {
+  "id": "K469",
+  "lister": "B",
+  "arxiv": "2203.13474",
+  "category": "EVAL",
+  "claim": "Demonstrate competitive zero-shot Python code generation against the previous state of the art on HumanEval."
+ },
+ {
+  "id": "K470",
+  "lister": "B",
+  "arxiv": "2204.06745",
+  "category": "SCALE",
+  "claim": "Introduce and publicly release GPT-NeoX-20B, claimed to be the largest dense autoregressive model with publicly available weights at submission."
+ },
+ {
+  "id": "K471",
+  "lister": "B",
+  "arxiv": "2204.06745",
+  "category": "OTHER",
+  "claim": "Open-source the training and evaluation code alongside model weights."
+ },
+ {
+  "id": "K472",
+  "lister": "B",
+  "arxiv": "2204.06745",
+  "category": "OTHER",
+  "claim": "Make intermediate checkpoints available throughout training at 1000-step intervals to facilitate training-dynamics research."
+ },
+ {
+  "id": "K473",
+  "lister": "B",
+  "arxiv": "2204.06745",
+  "category": "DATA",
+  "claim": "Find no evidence of performance loss despite duplicated training data and training for more than one epoch."
+ },
+ {
+  "id": "K474",
+  "lister": "B",
+  "arxiv": "2204.06745",
+  "category": "EVAL",
+  "claim": "Find that the previously reported lack of few-shot improvement on advanced knowledge tasks is specific to GPT-3 and does not apply to GPT-NeoX-20B or FairSeq."
+ },
+ {
+  "id": "K475",
+  "lister": "B",
+  "arxiv": "2205.01068",
+  "category": "OTHER",
+  "claim": "Release of the OPT model suite, spanning 125M–175B parameters, for research access."
+ },
+ {
+  "id": "K476",
+  "lister": "B",
+  "arxiv": "2205.01068",
+  "category": "EFF",
+  "claim": "OPT-175B achieves performance comparable to GPT-3 with one-seventh of its development carbon footprint."
+ },
+ {
+  "id": "K477",
+  "lister": "B",
+  "arxiv": "2205.01068",
+  "category": "OTHER",
+  "claim": "Release of the model-creation logbook and training/experimentation codebase."
+ },
+ {
+  "id": "K478",
+  "lister": "B",
+  "arxiv": "2205.06266",
+  "category": "ARCH",
+  "claim": "Introduce language-specific modular capacity, maintaining constant trainable parameters per language, to mitigate interference and enable positive transfer."
+ },
+ {
+  "id": "K479",
+  "lister": "B",
+  "arxiv": "2205.06266",
+  "category": "TRAIN",
+  "claim": "Pre-train language-specific modules from the start rather than adding them post-hoc."
+ },
+ {
+  "id": "K480",
+  "lister": "B",
+  "arxiv": "2205.06266",
+  "category": "POST",
+  "claim": "Enable adding unseen languages after pre-training without degrading existing-language performance."
+ },
+ {
+  "id": "K481",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "ARCH",
+  "claim": "GIT simplifies the architecture to one image encoder and one text decoder."
+ },
+ {
+  "id": "K482",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "TRAIN",
+  "claim": "GIT trains the entire network with a single language-modeling task."
+ },
+ {
+  "id": "K483",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "SCALE",
+  "claim": "Scaling pre-training data and model size improves performance."
+ },
+ {
+  "id": "K484",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "OTHER",
+  "claim": "GIT achieves new state-of-the-art results across image/video captioning and question answering."
+ },
+ {
+  "id": "K485",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "OTHER",
+  "claim": "GIT surpasses human performance on TextCaps for the first time."
+ },
+ {
+  "id": "K486",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "OTHER",
+  "claim": "Image-text pre-training enables state-of-the-art video performance without video-dedicated encoders."
+ },
+ {
+  "id": "K487",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "OTHER",
+  "claim": "The authors introduce a generation-based image-classification scheme."
+ },
+ {
+  "id": "K488",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "OTHER",
+  "claim": "The authors introduce generation-based scene text recognition."
+ },
+ {
+  "id": "K489",
+  "lister": "B",
+  "arxiv": "2205.14100",
+  "category": "SCALE",
+  "claim": "The authors present a scaling study across nine benchmarks, three model sizes and three pre-training data scales."
+ },
+ {
+  "id": "K490",
+  "lister": "B",
+  "arxiv": "2206.12131",
+  "category": "DATA",
+  "claim": "Collect MVPCorpus, a claimed largest NLG dataset collection, comprising 77 datasets over 11 tasks."
+ },
+ {
+  "id": "K491",
+  "lister": "B",
+  "arxiv": "2206.12131",
+  "category": "TRAIN",
+  "claim": "Develop NLG-oriented multi-task supervised pre-training by unifying labeled tasks in an instruction-based text-to-text format."
+ },
+ {
+  "id": "K492",
+  "lister": "B",
+  "arxiv": "2206.12131",
+  "category": "TRAIN",
+  "claim": "Pre-train task-specific soft prompts to retain specialized knowledge and stimulate task-specific generation capacity."
+ },
+ {
+  "id": "K493",
+  "lister": "B",
+  "arxiv": "2206.12131",
+  "category": "OTHER",
+  "claim": "Demonstrate effectiveness and generality across NLG and unseen tasks, including state-of-the-art results on 13 of 17 datasets."
+ },
+ {
+  "id": "K494",
+  "lister": "B",
+  "arxiv": "2210.10341",
+  "category": "DATA",
+  "claim": "BioGPT is a domain-specific generative language model pre-trained on biomedical literature."
+ },
+ {
+  "id": "K495",
+  "lister": "B",
+  "arxiv": "2210.10341",
+  "category": "EVAL",
+  "claim": "BioGPT achieves state-of-the-art results on biomedical relation extraction and PubMedQA."
+ },
+ {
+  "id": "K496",
+  "lister": "B",
+  "arxiv": "2210.10341",
+  "category": "EVAL",
+  "claim": "BioGPT demonstrates improved biomedical text generation."
+ },
+ {
+  "id": "K497",
+  "lister": "B",
+  "arxiv": "2210.10341",
+  "category": "POST",
+  "claim": "The authors design and analyze downstream prompts and target sequence formats, finding natural-language targets preferable to structured formats."
+ },
+ {
+  "id": "K498",
+  "lister": "B",
+  "arxiv": "2211.05100",
+  "category": "SCALE",
+  "claim": "Release of BLOOM, a 176B-parameter open-access language model built through a collaboration of hundreds of researchers."
+ },
+ {
+  "id": "K499",
+  "lister": "B",
+  "arxiv": "2211.05100",
+  "category": "POST",
+  "claim": "BLOOM achieves competitive benchmark performance, with stronger results after multitask prompted finetuning."
+ },
+ {
+  "id": "K500",
+  "lister": "B",
+  "arxiv": "2211.05100",
+  "category": "OTHER",
+  "claim": "Documentation of the coordinated process used to develop the model."
+ },
+ {
+  "id": "K501",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "DATA",
+  "claim": "Develop and describe a PII redaction pipeline used for all model-training experiments."
+ },
+ {
+  "id": "K502",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "EVAL",
+  "claim": "Create a 400-file annotated benchmark for evaluating PII detection."
+ },
+ {
+  "id": "K503",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "ARCH",
+  "claim": "Investigate MQA and find only a small downstream performance decrease relative to MHA."
+ },
+ {
+  "id": "K504",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "TRAIN",
+  "claim": "Investigate FIM training and find that enabling infilling slightly decreases left-to-right performance."
+ },
+ {
+  "id": "K505",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "DATA",
+  "claim": "Find that filtering training repositories for at least five GitHub stars significantly deteriorates performance."
+ },
+ {
+  "id": "K506",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "DATA",
+  "claim": "Investigate comments-to-code filtering as a training-data preprocessing method."
+ },
+ {
+  "id": "K507",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "DATA",
+  "claim": "Find that more aggressive near-duplicate filtering can improve performance."
+ },
+ {
+  "id": "K508",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "DATA",
+  "claim": "Investigate filtering training files with a low character-to-token ratio."
+ },
+ {
+  "id": "K509",
+  "lister": "B",
+  "arxiv": "2301.03988",
+  "category": "OTHER",
+  "claim": "Train and release SantaCoder, a 1.1B-parameter model competitive with larger multilingual code models on generation and infilling."
+ },
+ {
+  "id": "K510",
+  "lister": "B",
+  "arxiv": "2302.13971",
+  "category": "OTHER",
+  "claim": "Introduce and release LLaMA, a family of foundation language models ranging from 7B to 65B parameters."
+ },
+ {
+  "id": "K511",
+  "lister": "B",
+  "arxiv": "2302.13971",
+  "category": "DATA",
+  "claim": "Demonstrate state-of-the-art models trained exclusively on publicly available datasets."
+ },
+ {
+  "id": "K512",
+  "lister": "B",
+  "arxiv": "2302.13971",
+  "category": "SCALE",
+  "claim": "Train on more tokens than typically used to target performance at different inference budgets."
+ },
+ {
+  "id": "K513",
+  "lister": "B",
+  "arxiv": "2302.13971",
+  "category": "SCALE",
+  "claim": "Find that a 7B model continues improving beyond one trillion training tokens."
+ },
+ {
+  "id": "K514",
+  "lister": "B",
+  "arxiv": "2302.13971",
+  "category": "OTHER",
+  "claim": "LLaMA-13B outperforms GPT-3 on most benchmarks despite being approximately ten times smaller."
+ },
+ {
+  "id": "K515",
+  "lister": "B",
+  "arxiv": "2302.13971",
+  "category": "OTHER",
+  "claim": "LLaMA-65B is competitive with Chinchilla-70B and PaLM-540B."
+ },
+ {
+  "id": "K516",
+  "lister": "B",
+  "arxiv": "2306.05284",
+  "category": "ARCH",
+  "claim": "MusicGen uses a single-stage language model with an efficient framework for codebook interleaving to generate consistent music."
+ },
+ {
+  "id": "K517",
+  "lister": "B",
+  "arxiv": "2306.05284",
+  "category": "ARCH",
+  "claim": "Unsupervised melody conditioning enables a single model to follow both textual descriptions and melodic structure."
+ },
+ {
+  "id": "K518",
+  "lister": "B",
+  "arxiv": "2306.05284",
+  "category": "EFF",
+  "claim": "The codebook framework extends generation to stereo audio without additional computational cost."
+ },
+ {
+  "id": "K519",
+  "lister": "B",
+  "arxiv": "2306.05284",
+  "category": "EVAL",
+  "claim": "Extensive objective and human evaluations examine key design choices and demonstrate superiority over evaluated baselines."
+ },
+ {
+  "id": "K520",
+  "lister": "B",
+  "arxiv": "2306.11644",
+  "category": "SCALE",
+  "claim": "Introduce phi-1, a substantially smaller code language model with competitive benchmark performance."
+ },
+ {
+  "id": "K521",
+  "lister": "B",
+  "arxiv": "2306.11644",
+  "category": "DATA",
+  "claim": "Use high-quality filtered and synthetic textbook-style data to achieve strong code-model performance with substantially less data and compute."
+ },
+ {
+  "id": "K522",
+  "lister": "B",
+  "arxiv": "2306.11644",
+  "category": "POST",
+  "claim": "Finetuning on coding exercises yields surprising emergent capabilities relative to the pretrained base model."
+ },
+ {
+  "id": "K523",
+  "lister": "B",
+  "arxiv": "2306.11644",
+  "category": "SCALE",
+  "claim": "Compare phi-1 with the same-pipeline 350M-parameter phi-1-small to support the role of parameter count in capability emergence."
+ },
+ {
+  "id": "K524",
+  "lister": "B",
+  "arxiv": "2309.11419",
+  "category": "TRAIN",
+  "claim": "Two complementary document-reading pre-training tasks learn document order and structure: document-level text recognition and image-to-markdown generation."
+ },
+ {
+  "id": "K525",
+  "lister": "B",
+  "arxiv": "2309.11419",
+  "category": "ARCH",
+  "claim": "A shared decoder-only autoregressive Transformer with task-specific prompts unifies spatially-aware and markdown transcription."
+ },
+ {
+  "id": "K526",
+  "lister": "B",
+  "arxiv": "2309.11419",
+  "category": "POST",
+  "claim": "Fine-tuning the pre-trained model yields the document-understanding generalist KOSMOS-2.5-CHAT with competitive performance at 1.3B parameters."
+ },
+ {
+  "id": "K527",
+  "lister": "B",
+  "arxiv": "2309.11419",
+  "category": "DATA",
+  "claim": "A large, diverse corpus of 357.4 million document images annotated with bounding boxes or markdown is curated for pre-training."
+ },
+ {
+  "id": "K528",
+  "lister": "B",
+  "arxiv": "2309.11419",
+  "category": "DATA",
+  "claim": "An automated data collection, filtering, and quality-control pipeline provides insights for future document-reading research."
+ },
+ {
+  "id": "K529",
+  "lister": "B",
+  "arxiv": "2309.11419",
+  "category": "EVAL",
+  "claim": "Two comprehensive benchmarks, OCREval and MarkdownEval, evaluate document-level text recognition and image-to-markdown generation across diverse domains."
+ },
+ {
+  "id": "K530",
+  "lister": "B",
+  "arxiv": "2310.06825",
+  "category": "OTHER",
+  "claim": "Introduce Mistral 7B, a high-performance, efficient 7B model outperforming larger released models."
+ },
+ {
+  "id": "K531",
+  "lister": "B",
+  "arxiv": "2310.06825",
+  "category": "ARCH",
+  "claim": "Use grouped-query attention to accelerate inference and reduce decoding memory requirements."
+ },
+ {
+  "id": "K532",
+  "lister": "B",
+  "arxiv": "2310.06825",
+  "category": "ARCH",
+  "claim": "Use sliding-window attention to handle longer sequences at reduced computational cost."
+ },
+ {
+  "id": "K533",
+  "lister": "B",
+  "arxiv": "2310.06825",
+  "category": "POST",
+  "claim": "Provide Mistral 7B Instruct, outperforming Llama 2 13B Chat on human and automated benchmarks."
+ },
+ {
+  "id": "K534",
+  "lister": "B",
+  "arxiv": "2310.06825",
+  "category": "EFF",
+  "claim": "Provide a reference implementation enabling local and cloud deployment."
+ },
+ {
+  "id": "K535",
+  "lister": "B",
+  "arxiv": "2311.16867",
+  "category": "OTHER",
+  "claim": "Introduce and openly release the Falcon-7B, Falcon-40B, and Falcon-180B model family."
+ },
+ {
+  "id": "K536",
+  "lister": "B",
+  "arxiv": "2311.16867",
+  "category": "SCALE",
+  "claim": "First publicly documented GPT-3-sized model following updated Chinchilla scaling recommendations; largest openly documented pretraining run, at 3.5 trillion tokens."
+ },
+ {
+  "id": "K537",
+  "lister": "B",
+  "arxiv": "2311.16867",
+  "category": "DATA",
+  "claim": "Develop RefinedWeb, claimed to be the largest publicly documented high-quality filtered and deduplicated web dataset."
+ },
+ {
+  "id": "K538",
+  "lister": "B",
+  "arxiv": "2311.16867",
+  "category": "DATA",
+  "claim": "Release a 600-billion-token extract of the web dataset to support open research."
+ },
+ {
+  "id": "K539",
+  "lister": "B",
+  "arxiv": "2311.16867",
+  "category": "EFF",
+  "claim": "Custom distributed training tooling enables efficient pretraining on up to 4,096 A100 GPUs on cost-efficient AWS infrastructure with limited interconnect."
+ },
+ {
+  "id": "K540",
+  "lister": "B",
+  "arxiv": "2311.16867",
+  "category": "OTHER",
+  "claim": "Provide extensive public documentation of large-scale Falcon pretraining and its methods."
+ },
+ {
+  "id": "K541",
+  "lister": "B",
+  "arxiv": "2311.16867",
+  "category": "OTHER",
+  "claim": "Falcon-180B nearly matches PaLM-2 Large, claimed to be the best open model and among the top three language models."
+ },
+ {
+  "id": "K542",
+  "lister": "B",
+  "arxiv": "2312.00752",
+  "category": "ARCH",
+  "claim": "Input-dependent SSM parameters provide a selection mechanism for content-dependent propagation and forgetting."
+ },
+ {
+  "id": "K543",
+  "lister": "B",
+  "arxiv": "2312.00752",
+  "category": "EFF",
+  "claim": "A hardware-aware recurrent parallel-scan algorithm avoids materializing expanded states and improves computational efficiency."
+ },
+ {
+  "id": "K544",
+  "lister": "B",
+  "arxiv": "2312.00752",
+  "category": "ARCH",
+  "claim": "Mamba simplifies the end-to-end architecture by combining prior SSM and Transformer MLP components into a homogeneous block."
+ },
+ {
+  "id": "K545",
+  "lister": "B",
+  "arxiv": "2312.00752",
+  "category": "EFF",
+  "claim": "Mamba provides substantially higher generation throughput than similarly sized Transformers."
+ },
+ {
+  "id": "K546",
+  "lister": "B",
+  "arxiv": "2312.00752",
+  "category": "CTX",
+  "claim": "Model quality improves with context length on real audio and genomics data up to million-length sequences."
+ },
+ {
+  "id": "K547",
+  "lister": "B",
+  "arxiv": "2312.00752",
+  "category": "CTX",
+  "claim": "Mamba solves synthetic copying and induction tasks and extrapolates beyond one million tokens."
+ },
+ {
+  "id": "K548",
+  "lister": "B",
+  "arxiv": "2312.00752",
+  "category": "OTHER",
+  "claim": "Mamba achieves state-of-the-art audio and genomics modeling and downstream performance."
+ },
+ {
+  "id": "K549",
+  "lister": "B",
+  "arxiv": "2312.00752",
+  "category": "OTHER",
+  "claim": "Mamba is the first linear-time sequence model to achieve Transformer-quality language modeling, matching models twice its size."
+ },
+ {
+  "id": "K550",
+  "lister": "B",
+  "arxiv": "2401.04088",
+  "category": "ARCH",
+  "claim": "Mixtral introduces a sparse MoE language model with eight feedforward experts per layer and two experts selected per token."
+ },
+ {
+  "id": "K551",
+  "lister": "B",
+  "arxiv": "2401.04088",
+  "category": "EFF",
+  "claim": "Sparse activation enables efficient inference: only 13B of 47B parameters are active per token, with faster inference and higher throughput."
+ },
+ {
+  "id": "K552",
+  "lister": "B",
+  "arxiv": "2401.04088",
+  "category": "OTHER",
+  "claim": "Mixtral matches or exceeds Llama 2 70B and GPT-3.5 on most benchmarks, with particular strengths in mathematics, code and multilingual tasks."
+ },
+ {
+  "id": "K553",
+  "lister": "B",
+  "arxiv": "2401.04088",
+  "category": "CTX",
+  "claim": "Mixtral supports a 32k-token context and retrieves information across sequence lengths and positions."
+ },
+ {
+  "id": "K554",
+  "lister": "B",
+  "arxiv": "2401.04088",
+  "category": "POST",
+  "claim": "Mixtral Instruct uses supervised fine-tuning and DPO and surpasses the named competing chat models on human evaluation benchmarks."
+ },
+ {
+  "id": "K555",
+  "lister": "B",
+  "arxiv": "2401.04088",
+  "category": "OTHER",
+  "claim": "Mixtral Instruct is presented as exhibiting reduced bias and a more balanced sentiment profile."
+ },
+ {
+  "id": "K556",
+  "lister": "B",
+  "arxiv": "2401.04088",
+  "category": "OTHER",
+  "claim": "Both base and instruction-tuned models are released under Apache 2.0."
+ },
+ {
+  "id": "K557",
+  "lister": "B",
+  "arxiv": "2401.04088",
+  "category": "EFF",
+  "claim": "The authors contribute vLLM integration using Megablocks CUDA kernels to enable efficient inference with an open-source stack."
+ },
+ {
+  "id": "K558",
+  "lister": "B",
+  "arxiv": "2402.00838",
+  "category": "OTHER",
+  "claim": "Introduce OLMo as a competitive, truly open language model and release its full training-to-evaluation framework."
+ },
+ {
+  "id": "K559",
+  "lister": "B",
+  "arxiv": "2402.00838",
+  "category": "OTHER",
+  "claim": "Release multiple model variants and hundreds of intermediate training checkpoints for research."
+ },
+ {
+  "id": "K560",
+  "lister": "B",
+  "arxiv": "2402.00838",
+  "category": "DATA",
+  "claim": "Release the full Dolma pretraining data, data-production code, and analysis tools."
+ },
+ {
+  "id": "K561",
+  "lister": "B",
+  "arxiv": "2402.00838",
+  "category": "EVAL",
+  "claim": "Provide downstream and perplexity evaluation resources based on Catwalk and Paloma."
+ },
+ {
+  "id": "K562",
+  "lister": "B",
+  "arxiv": "2402.00838",
+  "category": "POST",
+  "claim": "Include instruction- and feedback-based model adaptation in the open framework."
+ },
+ {
+  "id": "K563",
+  "lister": "B",
+  "arxiv": "2402.16819",
+  "category": "SCALE",
+  "claim": "Introduces Nemotron-4 15B, a multilingual 15-billion-parameter model trained on 8 trillion tokens."
+ },
+ {
+  "id": "K564",
+  "lister": "B",
+  "arxiv": "2402.16819",
+  "category": "OTHER",
+  "claim": "Outperforms similarly sized open models in four of seven evaluation areas and is competitive in the others."
+ },
+ {
+  "id": "K565",
+  "lister": "B",
+  "arxiv": "2402.16819",
+  "category": "OTHER",
+  "claim": "Achieves leading multilingual capability at its size, outperforming much larger and multilingual-specialized models."
+ },
+ {
+  "id": "K566",
+  "lister": "B",
+  "arxiv": "2402.16819",
+  "category": "EFF",
+  "claim": "Developed as a strong general-purpose model that fits on a single A100 or H100 GPU."
+ },
+ {
+  "id": "K567",
+  "lister": "B",
+  "arxiv": "2402.16819",
+  "category": "OTHER",
+  "claim": "Achieves better average and low-resource programming-language accuracy than Starcoder and Mistral 7B."
+ },
+ {
+  "id": "K568",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "DATA",
+  "claim": "Introduces The Stack v2, combining Software Heritage code across 619 programming languages with additional high-quality code-related sources."
+ },
+ {
+  "id": "K569",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "DATA",
+  "claim": "Constructs a training dataset exceeding 900B unique tokens, four times larger than the first StarCoder training dataset."
+ },
+ {
+  "id": "K570",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "SCALE",
+  "claim": "Introduces StarCoder2 models with 3B, 7B, and 15B parameters trained on 3.3–4.3 trillion tokens."
+ },
+ {
+  "id": "K571",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "CTX",
+  "claim": "Uses two-stage training to extend context from 4k to 16k."
+ },
+ {
+  "id": "K572",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "EVAL",
+  "claim": "Provides comprehensive evaluation across Code LLM benchmarks."
+ },
+ {
+  "id": "K573",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "OTHER",
+  "claim": "StarCoder2-3B outperforms similarly sized models on most benchmarks and matches or surpasses StarCoderBase-15B."
+ },
+ {
+  "id": "K574",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "OTHER",
+  "claim": "StarCoder2-15B outperforms comparable-size models and matches or outperforms CodeLlama-34B."
+ },
+ {
+  "id": "K575",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "OTHER",
+  "claim": "StarCoder2-15B outperforms DeepSeekCoder-33B on math and code reasoning benchmarks and several low-resource languages."
+ },
+ {
+  "id": "K576",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "OTHER",
+  "claim": "StarCoder2-7B outperforms CodeLlama-7B but trails DeepSeekCoder-6.7B."
+ },
+ {
+  "id": "K577",
+  "lister": "B",
+  "arxiv": "2402.19173",
+  "category": "OTHER",
+  "claim": "Releases model weights under an OpenRAIL license and source-code SWHIDs for training-data transparency."
+ },
+ {
+  "id": "K578",
+  "lister": "B",
+  "arxiv": "2403.08295",
+  "category": "OTHER",
+  "claim": "Introduces and releases Gemma, an open lightweight language-model family with 2B and 7B pretrained and fine-tuned checkpoints."
+ },
+ {
+  "id": "K579",
+  "lister": "B",
+  "arxiv": "2403.08295",
+  "category": "EVAL",
+  "claim": "Gemma advances comparable-scale open-model performance, outperforming similarly sized models on 11 of 18 text tasks."
+ },
+ {
+  "id": "K580",
+  "lister": "B",
+  "arxiv": "2403.08295",
+  "category": "EVAL",
+  "claim": "Provides comprehensive safety and responsibility evaluations and a detailed account of model development."
+ },
+ {
+  "id": "K581",
+  "lister": "B",
+  "arxiv": "2403.19887",
+  "category": "ARCH",
+  "claim": "A novel hybrid Transformer–Mamba architecture, presented as the first production-grade Attention–SSM hybrid model."
+ },
+ {
+  "id": "K582",
+  "lister": "B",
+  "arxiv": "2403.19887",
+  "category": "ARCH",
+  "claim": "Adding MoE to selected hybrid layers increases capacity while keeping active parameter usage manageable."
+ },
+ {
+  "id": "K583",
+  "lister": "B",
+  "arxiv": "2403.19887",
+  "category": "EFF",
+  "claim": "A small memory footprint permits single-GPU inference with contexts exceeding 128K tokens."
+ },
+ {
+  "id": "K584",
+  "lister": "B",
+  "arxiv": "2403.19887",
+  "category": "EFF",
+  "claim": "Long-context throughput is three times that of Mixtral-8x7B."
+ },
+ {
+  "id": "K585",
+  "lister": "B",
+  "arxiv": "2403.19887",
+  "category": "CTX",
+  "claim": "Support for 256K context, claimed as the longest supported context among production-grade publicly available models."
+ },
+ {
+  "id": "K586",
+  "lister": "B",
+  "arxiv": "2403.19887",
+  "category": "EVAL",
+  "claim": "State-of-the-art performance on standard language-model benchmarks and long-context evaluations."
+ },
+ {
+  "id": "K587",
+  "lister": "B",
+  "arxiv": "2403.19887",
+  "category": "OTHER",
+  "claim": "Architectural ablations and insights identify important choices for combining Transformer, Mamba, and expert layers at large scale."
+ },
+ {
+  "id": "K588",
+  "lister": "B",
+  "arxiv": "2403.19887",
+  "category": "OTHER",
+  "claim": "Public release of Jamba weights under a permissive license."
+ },
+ {
+  "id": "K589",
+  "lister": "B",
+  "arxiv": "2404.07839",
+  "category": "OTHER",
+  "claim": "Introduce an open RecurrentGemma language-model family, with pretrained and instruction-tuned releases."
+ },
+ {
+  "id": "K590",
+  "lister": "B",
+  "arxiv": "2404.07839",
+  "category": "ARCH",
+  "claim": "Use the novel Griffin architecture combining linear recurrence and local attention."
+ },
+ {
+  "id": "K591",
+  "lister": "B",
+  "arxiv": "2404.07839",
+  "category": "EFF",
+  "claim": "Fixed-size recurrent state reduces memory requirements and enables efficient long-sequence inference."
+ },
+ {
+  "id": "K592",
+  "lister": "B",
+  "arxiv": "2404.07839",
+  "category": "OTHER",
+  "claim": "Achieve comparable performance to similarly sized Gemma models despite using fewer training tokens."
+ },
+ {
+  "id": "K593",
+  "lister": "B",
+  "arxiv": "2404.07839",
+  "category": "EFF",
+  "claim": "Release efficient JAX evaluation and fine-tuning code with a specialized TPU recurrence kernel and a reference PyTorch implementation."
+ },
+ {
+  "id": "K594",
+  "lister": "B",
+  "arxiv": "2404.14219",
+  "category": "OTHER",
+  "claim": "Introduce phi-3-mini, a small language model with performance rivaling substantially larger models and suitable for local phone deployment."
+ },
+ {
+  "id": "K595",
+  "lister": "B",
+  "arxiv": "2404.14219",
+  "category": "DATA",
+  "claim": "Scale up the phi-2 training-data recipe using heavily filtered public web data and synthetic data."
+ },
+ {
+  "id": "K596",
+  "lister": "B",
+  "arxiv": "2404.14219",
+  "category": "POST",
+  "claim": "Further align the model for robustness, safety, and chat use."
+ },
+ {
+  "id": "K597",
+  "lister": "B",
+  "arxiv": "2404.14219",
+  "category": "SCALE",
+  "claim": "Provide parameter-scaling results for the more capable 7B phi-3-small and 14B phi-3-medium models."
+ },
+ {
+  "id": "K598",
+  "lister": "B",
+  "arxiv": "2404.14219",
+  "category": "CTX",
+  "claim": "Introduce the phi-3.5 series to enhance multilingual, multimodal, and long-context capabilities."
+ },
+ {
+  "id": "K599",
+  "lister": "B",
+  "arxiv": "2404.14219",
+  "category": "ARCH",
+  "claim": "Introduce phi-3.5-MoE with 16 experts and 6.6B active parameters, claiming superior reasoning, math, and code performance relative to similarly scaled open models."
+ },
+ {
+  "id": "K600",
+  "lister": "B",
+  "arxiv": "2404.14219",
+  "category": "ARCH",
+  "claim": "Introduce phi-3.5-Vision, derived from phi-3.5-mini, supporting reasoning over single-image and multi-image text prompts."
+ },
+ {
+  "id": "K601",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "SCALE",
+  "claim": "DeepSeek-V2 is a released MoE model with 236B total parameters and 21B activated parameters."
+ },
+ {
+  "id": "K602",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "ARCH",
+  "claim": "Multi-head Latent Attention uses low-rank joint key-value compression to improve inference efficiency."
+ },
+ {
+  "id": "K603",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "ARCH",
+  "claim": "DeepSeekMoE provides economical sparse computation through fine-grained experts and shared expert isolation."
+ },
+ {
+  "id": "K604",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "EFF",
+  "claim": "Supplementary mechanisms control communication overhead and maintain load balance during expert-parallel training."
+ },
+ {
+  "id": "K605",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "DATA",
+  "claim": "The authors construct an expanded, higher-quality, multi-source pre-training corpus containing 8.1T tokens."
+ },
+ {
+  "id": "K606",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "POST",
+  "claim": "DeepSeek-V2 Chat (SFT) is trained using 1.5M conversational sessions covering multiple domains."
+ },
+ {
+  "id": "K607",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "POST",
+  "claim": "GRPO preference alignment produces DeepSeek-V2 Chat (RL)."
+ },
+ {
+  "id": "K608",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "CTX",
+  "claim": "DeepSeek-V2 supports a context length of 128K tokens."
+ },
+ {
+  "id": "K609",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "EFF",
+  "claim": "Compared with DeepSeek 67B, DeepSeek-V2 reduces training costs by 42.5%, KV cache by 93.3%, and increases maximum generation throughput 5.76-fold."
+ },
+ {
+  "id": "K610",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "OTHER",
+  "claim": "DeepSeek-V2 achieves top-tier open-source performance and is claimed to be the strongest open-source MoE language model."
+ },
+ {
+  "id": "K611",
+  "lister": "B",
+  "arxiv": "2405.04434",
+  "category": "OTHER",
+  "claim": "The authors also release DeepSeek-V2-Lite to support research on MLA and DeepSeekMoE."
+ },
+ {
+  "id": "K612",
+  "lister": "B",
+  "arxiv": "2405.04517",
+  "category": "ARCH",
+  "claim": "Exponential gating with normalization and stabilization."
+ },
+ {
+  "id": "K613",
+  "lister": "B",
+  "arxiv": "2405.04517",
+  "category": "ARCH",
+  "claim": "sLSTM introduces new memory mixing with scalar memory and scalar updates."
+ },
+ {
+  "id": "K614",
+  "lister": "B",
+  "arxiv": "2405.04517",
+  "category": "ARCH",
+  "claim": "Fully parallelizable mLSTM with matrix memory and a covariance update rule."
+ },
+ {
+  "id": "K615",
+  "lister": "B",
+  "arxiv": "2405.04517",
+  "category": "ARCH",
+  "claim": "xLSTM blocks integrate the extended cells into residual backbones and stack them into architectures."
+ },
+ {
+  "id": "K616",
+  "lister": "B",
+  "arxiv": "2405.16712",
+  "category": "ARCH",
+  "claim": "Zamba introduces a competitive 7B Transformer–SSM hybrid combining Mamba with global shared attention."
+ },
+ {
+  "id": "K617",
+  "lister": "B",
+  "arxiv": "2405.16712",
+  "category": "ARCH",
+  "claim": "The novel shared-attention optimization preserves independent attention blocks' modeling performance while saving memory."
+ },
+ {
+  "id": "K618",
+  "lister": "B",
+  "arxiv": "2405.16712",
+  "category": "OTHER",
+  "claim": "Zamba is the highest-performing SSM around 7B and the highest-performing available dense SSM."
+ },
+ {
+  "id": "K619",
+  "lister": "B",
+  "arxiv": "2405.16712",
+  "category": "EFF",
+  "claim": "Zamba's architecture enables faster inference and substantially lower generation memory."
+ },
+ {
+  "id": "K620",
+  "lister": "B",
+  "arxiv": "2405.16712",
+  "category": "TRAIN",
+  "claim": "Zamba successfully replicates two-phase training at scale, following general pretraining with high-quality-data annealing."
+ },
+ {
+  "id": "K621",
+  "lister": "B",
+  "arxiv": "2405.16712",
+  "category": "TRAIN",
+  "claim": "Rewarming the learning rate before annealing performs better than starting at the final pretraining learning rate."
+ },
+ {
+  "id": "K622",
+  "lister": "B",
+  "arxiv": "2405.16712",
+  "category": "TRAIN",
+  "claim": "Exponential learning-rate decay during annealing outperforms linear decay."
+ },
+ {
+  "id": "K623",
+  "lister": "B",
+  "arxiv": "2405.16712",
+  "category": "OTHER",
+  "claim": "The authors release checkpoints throughout pretraining and annealing for scientific study."
+ },
+ {
+  "id": "K624",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Establish equivalence between state space models and semiseparable matrices."
+ },
+ {
+  "id": "K625",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Provide a tensor-contraction proof of the recurrent form of linear attention."
+ },
+ {
+  "id": "K626",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "ARCH",
+  "claim": "Generalize linear attention to structured masked attention."
+ },
+ {
+  "id": "K627",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Connect SSMs and structured masked attention through dual linear and quadratic forms."
+ },
+ {
+  "id": "K628",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Prove that kernel attention with a fast recurrent form must be an SSM."
+ },
+ {
+  "id": "K629",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "EFF",
+  "claim": "Introduce a hardware-efficient SSD algorithm using block decompositions, combining linear recurrence and quadratic computation."
+ },
+ {
+  "id": "K630",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "ARCH",
+  "claim": "Introduce Mamba-2, combining a modified parallel Mamba block with an SSD inner layer."
+ },
+ {
+  "id": "K631",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "ARCH",
+  "claim": "Introduce attention-like heads and a vocabulary of alternative head structures for SSMs."
+ },
+ {
+  "id": "K632",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "ARCH",
+  "claim": "Move data-dependent parameter projections to the beginning of the block in parallel."
+ },
+ {
+  "id": "K633",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "ARCH",
+  "claim": "Introduce grouped-value attention head structure."
+ },
+ {
+  "id": "K634",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "OTHER",
+  "claim": "Train a Mamba-2 model family competitive with Mamba and open-source Transformers."
+ },
+ {
+  "id": "K635",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "EFF",
+  "claim": "Design Mamba-2 to support tensor parallelism with half as many synchronization points per block."
+ },
+ {
+  "id": "K636",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "EFF",
+  "claim": "Describe sequence-parallel training for SSMs and Mamba-2 by passing recurrent states between devices."
+ },
+ {
+  "id": "K637",
+  "lister": "B",
+  "arxiv": "2405.21060",
+  "category": "EFF",
+  "claim": "Enable efficient variable-length Mamba-2 training without padding tokens."
+ },
+ {
+  "id": "K638",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "OTHER",
+  "claim": "Introduction of the ChatGLM language-model family."
+ },
+ {
+  "id": "K639",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "TRAIN",
+  "claim": "GLM architecture featuring an autoregressive blank-infilling objective."
+ },
+ {
+  "id": "K640",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "SCALE",
+  "claim": "GLM-4 pre-training at approximately ten trillion tokens, predominantly Chinese and English."
+ },
+ {
+  "id": "K641",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "POST",
+  "claim": "Multi-stage post-training combining SFT, RLHF, and safety alignment."
+ },
+ {
+  "id": "K642",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "EFF",
+  "claim": "GLM-4-Air offers comparable performance to GLM-4 (0116) with lower latency and inference cost."
+ },
+ {
+  "id": "K643",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "POST",
+  "claim": "GLM-4 All Tools is aligned to understand intent and autonomously select tools."
+ },
+ {
+  "id": "K644",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "OTHER",
+  "claim": "Open release of GLM-4-9B with 128K and 1M context variants."
+ },
+ {
+  "id": "K645",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "CTX",
+  "claim": "Experimental GLM-4-9B-Chat-1M supports a one-million-token context."
+ },
+ {
+  "id": "K646",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "SCALE",
+  "claim": "Models with the same pre-training loss exhibit the same downstream performance across different sizes and training-token counts."
+ },
+ {
+  "id": "K647",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "OTHER",
+  "claim": "A pre-training-loss threshold explains the emergence of above-chance performance on some tasks."
+ },
+ {
+  "id": "K648",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "CTX",
+  "claim": "LongAlign provides a comprehensive recipe for long-context alignment."
+ },
+ {
+  "id": "K649",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "POST",
+  "claim": "ChatGLM-Math uses self-critique for mathematical training-data selection."
+ },
+ {
+  "id": "K650",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "POST",
+  "claim": "ChatGLM-RLHF describes practices for applying PPO and DPO to language-model alignment."
+ },
+ {
+  "id": "K651",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "POST",
+  "claim": "Self-Contrast enables feedback-free alignment through self-generated negative samples."
+ },
+ {
+  "id": "K652",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "POST",
+  "claim": "AgentTuning and AgentInstruct improve agent capabilities using interaction trajectories."
+ },
+ {
+  "id": "K653",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "EFF",
+  "claim": "APAR trains models to plan and execute parallel autoregressive generation."
+ },
+ {
+  "id": "K654",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "EVAL",
+  "claim": "AgentBench evaluates language models as agents."
+ },
+ {
+  "id": "K655",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "EVAL",
+  "claim": "LongBench evaluates long-context handling."
+ },
+ {
+  "id": "K656",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "EVAL",
+  "claim": "AlignBench evaluates Chinese-language alignment."
+ },
+ {
+  "id": "K657",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "EVAL",
+  "claim": "HumanEval-X extends HumanEval evaluation to programming languages beyond Python."
+ },
+ {
+  "id": "K658",
+  "lister": "B",
+  "arxiv": "2406.12793",
+  "category": "EVAL",
+  "claim": "NaturalCodeBench evaluates practical programming tasks."
+ },
+ {
+  "id": "K659",
+  "lister": "B",
+  "arxiv": "2407.10671",
+  "category": "SCALE",
+  "claim": "Qwen2 introduces a family of dense and MoE models spanning multiple parameter scales."
+ },
+ {
+  "id": "K660",
+  "lister": "B",
+  "arxiv": "2407.10671",
+  "category": "DATA",
+  "claim": "Qwen2 expands linguistic coverage and improves the quantity and quality of code and mathematics pre-training data."
+ },
+ {
+  "id": "K661",
+  "lister": "B",
+  "arxiv": "2407.10671",
+  "category": "OTHER",
+  "claim": "Qwen2 surpasses most prior open-weight models and competes with proprietary models across diverse benchmarks."
+ },
+ {
+  "id": "K662",
+  "lister": "B",
+  "arxiv": "2407.10671",
+  "category": "OTHER",
+  "claim": "Qwen2 provides robust multilingual capabilities in approximately 30 languages."
+ },
+ {
+  "id": "K663",
+  "lister": "B",
+  "arxiv": "2408.00118",
+  "category": "OTHER",
+  "claim": "Introduce and release the Gemma 2 open model family at 2B–27B scale."
+ },
+ {
+  "id": "K664",
+  "lister": "B",
+  "arxiv": "2408.00118",
+  "category": "ARCH",
+  "claim": "Apply interleaved local and global attention in Gemma 2."
+ },
+ {
+  "id": "K665",
+  "lister": "B",
+  "arxiv": "2408.00118",
+  "category": "ARCH",
+  "claim": "Apply grouped-query attention in Gemma 2."
+ },
+ {
+  "id": "K666",
+  "lister": "B",
+  "arxiv": "2408.00118",
+  "category": "TRAIN",
+  "claim": "Train small models with knowledge distillation instead of next-token prediction, extending distillation to heavily overtrained models."
+ },
+ {
+  "id": "K667",
+  "lister": "B",
+  "arxiv": "2408.00118",
+  "category": "OTHER",
+  "claim": "Achieve best performance for model size and compete with models two to three times larger."
+ },
+ {
+  "id": "K668",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "Introduce a fully open, state-of-the-art MoE language model and release weights, data, code and logs."
+ },
+ {
+  "id": "K669",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "SCALE",
+  "claim": "Pretrain the sparse 1B-active/7B-total model on approximately five trillion tokens."
+ },
+ {
+  "id": "K670",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "POST",
+  "claim": "Create an instruction- and preference-tuned model that exceeds larger instruction models."
+ },
+ {
+  "id": "K671",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "EFF",
+  "claim": "MoEs train approximately twice as fast as dense language models with equivalent active parameters."
+ },
+ {
+  "id": "K672",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "Provide controlled experiments identifying key MoE and general language-model design choices."
+ },
+ {
+  "id": "K673",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "ARCH",
+  "claim": "Fine-grained routing with many small experts is a critical performant MoE design choice."
+ },
+ {
+  "id": "K674",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "ARCH",
+  "claim": "Dropless token-based routing outperforms expert-based routing."
+ },
+ {
+  "id": "K675",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "ARCH",
+  "claim": "Shared experts are ineffective in the tested MoE setup."
+ },
+ {
+  "id": "K676",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "TRAIN",
+  "claim": "Sparse upcycling has limited benefits except under small compute budgets."
+ },
+ {
+  "id": "K677",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "Analyze routing and find that routing saturates early in pretraining."
+ },
+ {
+  "id": "K678",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "Find that experts are rarely co-activated."
+ },
+ {
+  "id": "K679",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "Find expert specialization by data domain."
+ },
+ {
+  "id": "K680",
+  "lister": "B",
+  "arxiv": "2409.02060",
+  "category": "OTHER",
+  "claim": "Find expert specialization by vocabulary."
+ },
+ {
+  "id": "K681",
+  "lister": "B",
+  "arxiv": "2409.18869",
+  "category": "ARCH",
+  "claim": "A unified single transformer trained from scratch on discrete image, text, and video sequences eliminates diffusion and compositional architectures."
+ },
+ {
+  "id": "K682",
+  "lister": "B",
+  "arxiv": "2409.18869",
+  "category": "TRAIN",
+  "claim": "State-of-the-art multimodal models trained solely with next-token prediction."
+ },
+ {
+  "id": "K683",
+  "lister": "B",
+  "arxiv": "2409.18869",
+  "category": "OTHER",
+  "claim": "Emu3 surpasses established task-specific models in generation and perception, including SDXL and LLaVA-1.6."
+ },
+ {
+  "id": "K684",
+  "lister": "B",
+  "arxiv": "2409.18869",
+  "category": "OTHER",
+  "claim": "Causal next-token prediction enables high-fidelity video generation and future video extension."
+ },
+ {
+  "id": "K685",
+  "lister": "B",
+  "arxiv": "2409.18869",
+  "category": "TOK",
+  "claim": "Release of a robust image/video discrete vision tokenizer previously publicly unavailable."
+ },
+ {
+  "id": "K686",
+  "lister": "B",
+  "arxiv": "2409.18869",
+  "category": "POST",
+  "claim": "DPO can be applied directly to autoregressive vision generation to align outputs with human preferences."
+ },
+ {
+  "id": "K687",
+  "lister": "B",
+  "arxiv": "2409.18869",
+  "category": "EFF",
+  "claim": "Simplification to tokens unlocks scaling potential during both training and inference."
+ },
+ {
+  "id": "K688",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "OTHER",
+  "claim": "Present Helium, a 7B text language model pretrained on 2.1T public English tokens."
+ },
+ {
+  "id": "K689",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "TOK",
+  "claim": "Introduce Mimi, a neural audio tokenizer combining distilled semantic information with acoustic RVQ tokens."
+ },
+ {
+  "id": "K690",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "TRAIN",
+  "claim": "Introduce improved training tricks for Mimi's semantic-acoustic codec."
+ },
+ {
+  "id": "K691",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "ARCH",
+  "claim": "Introduce a hierarchical, streaming Moshi audio-language-model architecture supporting real-time generation."
+ },
+ {
+  "id": "K692",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "ARCH",
+  "claim": "Introduce joint multi-stream input/output audio modeling, removing explicit speaker turns and enabling full-duplex overlap and interruptions."
+ },
+ {
+  "id": "K693",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "ARCH",
+  "claim": "Introduce Inner Monologue: predict time-aligned text before audio to improve linguistic quality and factuality."
+ },
+ {
+  "id": "K694",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "OTHER",
+  "claim": "Derive streaming ASR and TTS by delaying aligned text relative to audio."
+ },
+ {
+  "id": "K695",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "EVAL",
+  "claim": "Evaluate Moshi components across text understanding, speech quality and spoken question answering, claiming state-of-the-art speech-text performance."
+ },
+ {
+  "id": "K696",
+  "lister": "B",
+  "arxiv": "2410.00037",
+  "category": "CTX",
+  "claim": "Support several minutes of conversational context, demonstrated with five minutes."
+ },
+ {
+  "id": "K697",
+  "lister": "B",
+  "arxiv": "2410.05355",
+  "category": "ARCH",
+  "claim": "Introduce the first competitive pure attention-free Mamba 7B model, matching or surpassing leading Transformer and hybrid models at this scale."
+ },
+ {
+  "id": "K698",
+  "lister": "B",
+  "arxiv": "2410.05355",
+  "category": "EFF",
+  "claim": "Achieve efficient long-sequence inference with constant memory cost and substantially faster generation."
+ },
+ {
+  "id": "K699",
+  "lister": "B",
+  "arxiv": "2410.05355",
+  "category": "OTHER",
+  "claim": "Publicly release Falcon Mamba 7B weights under a permissive license."
+ },
+ {
+  "id": "K700",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "ARCH",
+  "claim": "First open multimodal-native mixture-of-experts model, using a fine-grained MoE decoder for efficient parameter utilization."
+ },
+ {
+  "id": "K701",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "OTHER",
+  "claim": "Provides a quantifiable definition of multimodal-native models based on matching modality-specialized models across input modalities."
+ },
+ {
+  "id": "K702",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "ARCH",
+  "claim": "Uses a lightweight visual encoder supporting variable visual inputs."
+ },
+ {
+  "id": "K703",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "CTX",
+  "claim": "Provides a 64k-token multimodal context window."
+ },
+ {
+  "id": "K704",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "DATA",
+  "claim": "Develops rigorous high-quality data curation from diverse sources for language and multimodal pretraining."
+ },
+ {
+  "id": "K705",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "TRAIN",
+  "claim": "Designs a four-stage from-scratch training pipeline that progressively develops language, multimodal, long-context, and instruction-following capabilities."
+ },
+ {
+  "id": "K706",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "OTHER",
+  "claim": "Achieves best-in-class open multimodal-native performance across multimodal, language, and coding tasks, competitive with proprietary models."
+ },
+ {
+  "id": "K707",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "OTHER",
+  "claim": "Open-sources model weights and adoption/adaptation code under Apache 2.0."
+ },
+ {
+  "id": "K708",
+  "lister": "B",
+  "arxiv": "2410.05993",
+  "category": "EFF",
+  "claim": "Releases a training framework enabling finetuning across diverse data sources and formats with as few as one GPU."
+ },
+ {
+  "id": "K709",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "OTHER",
+  "claim": "Release a state-of-the-art small-model family at 1.2B, 2.7B and 7.4B scales."
+ },
+ {
+  "id": "K710",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "EFF",
+  "claim": "Achieve improved inference latency, throughput and memory efficiency relative to comparable transformers."
+ },
+ {
+  "id": "K711",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "SCALE",
+  "claim": "Train the family for up to three trillion tokens."
+ },
+ {
+  "id": "K712",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "POST",
+  "claim": "Release competitive instruction-tuned variants alongside the base models."
+ },
+ {
+  "id": "K713",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "DATA",
+  "claim": "Open-source the Zyda-2 pretraining dataset used for the model family."
+ },
+ {
+  "id": "K714",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "ARCH",
+  "claim": "Replace the Mamba1 backbone with Mamba2, exploiting higher throughput to increase state size and improve performance."
+ },
+ {
+  "id": "K715",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "ARCH",
+  "claim": "Use two alternating shared attention blocks instead of one, improving performance per parameter and reducing FLOPs."
+ },
+ {
+  "id": "K716",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "ARCH",
+  "claim": "Add non-shared low-rank adapters to shared transformer blocks to increase layer-specific expressivity."
+ },
+ {
+  "id": "K717",
+  "lister": "B",
+  "arxiv": "2411.15242",
+  "category": "ARCH",
+  "claim": "Apply rotary position embeddings to shared attention blocks to improve performance."
+ },
+ {
+  "id": "K718",
+  "lister": "B",
+  "arxiv": "2412.09871",
+  "category": "ARCH",
+  "claim": "BLT introduces a tokenizer-free architecture mixing byte-level and patch-level representations."
+ },
+ {
+  "id": "K719",
+  "lister": "B",
+  "arxiv": "2412.09871",
+  "category": "ARCH",
+  "claim": "Dynamic entropy-based patching groups bytes to allocate compute according to prediction complexity."
+ },
+ {
+  "id": "K720",
+  "lister": "B",
+  "arxiv": "2412.09871",
+  "category": "SCALE",
+  "claim": "The authors present the first FLOP-controlled scaling study of byte-level models up to 8B parameters and 4T training bytes."
+ },
+ {
+  "id": "K721",
+  "lister": "B",
+  "arxiv": "2412.09871",
+  "category": "EFF",
+  "claim": "BLT matches training-FLOP-controlled Llama 3 performance while permitting inference FLOP savings up to 50%."
+ },
+ {
+  "id": "K722",
+  "lister": "B",
+  "arxiv": "2412.09871",
+  "category": "SCALE",
+  "claim": "BLT introduces a scaling axis that increases model and patch sizes together within a fixed inference budget."
+ },
+ {
+  "id": "K723",
+  "lister": "B",
+  "arxiv": "2412.09871",
+  "category": "OTHER",
+  "claim": "BLT improves robustness to input noise and awareness of sub-word information, including long-tail generalization."
+ },
+ {
+  "id": "K724",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "ARCH",
+  "claim": "Pioneer auxiliary-loss-free expert load balancing to reduce performance degradation."
+ },
+ {
+  "id": "K725",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "TRAIN",
+  "claim": "Multi-token prediction improves model performance and supports speculative decoding acceleration."
+ },
+ {
+  "id": "K726",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "TRAIN",
+  "claim": "FP8 mixed-precision framework, with first validation on an extremely large-scale model."
+ },
+ {
+  "id": "K727",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "EFF",
+  "claim": "DualPipe pipeline parallelism reduces bubbles and overlaps computation with communication."
+ },
+ {
+  "id": "K728",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "EFF",
+  "claim": "Efficient cross-node all-to-all kernels exploit IB and NVLink bandwidth to overcome communication bottlenecks."
+ },
+ {
+  "id": "K729",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "EFF",
+  "claim": "Memory-footprint optimizations enable training without costly tensor parallelism."
+ },
+ {
+  "id": "K730",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "SCALE",
+  "claim": "Scale to a 671B-parameter MoE with 37B activated parameters."
+ },
+ {
+  "id": "K731",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "EFF",
+  "claim": "Economical 14.8T-token pretraining produces the strongest open-source base model."
+ },
+ {
+  "id": "K732",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "POST",
+  "claim": "Innovative distillation of long-CoT DeepSeek-R1 reasoning into standard LLMs, preserving output style and length."
+ },
+ {
+  "id": "K733",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "OTHER",
+  "claim": "Educational knowledge performance surpasses other open-source models and approaches leading closed-source models."
+ },
+ {
+  "id": "K734",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "OTHER",
+  "claim": "Superior open-source factuality, including stronger Chinese factual knowledge than the named closed-source models."
+ },
+ {
+  "id": "K735",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "OTHER",
+  "claim": "State-of-the-art mathematical benchmark performance among non-long-CoT models."
+ },
+ {
+  "id": "K736",
+  "lister": "B",
+  "arxiv": "2412.19437",
+  "category": "OTHER",
+  "claim": "Leading coding competition performance and competitive engineering-task performance."
+ },
+ {
+  "id": "K737",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "OTHER",
+  "claim": "Release the fully open OLMo 2 family at 7B, 13B and 32B scales with complete training artifacts."
+ },
+ {
+  "id": "K738",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "ARCH",
+  "claim": "Modify the model architecture to improve training stability and per-token efficiency."
+ },
+ {
+  "id": "K739",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "TRAIN",
+  "claim": "Develop training interventions that improve pretraining stability."
+ },
+ {
+  "id": "K740",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "DATA",
+  "claim": "Introduce Dolmino Mix 1124, a specialized mixture that improves downstream capabilities during late-stage curriculum training."
+ },
+ {
+  "id": "K741",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "TRAIN",
+  "claim": "Split pretraining into two stages, using mid-training to add knowledge and address capability deficiencies."
+ },
+ {
+  "id": "K742",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "EFF",
+  "claim": "Introduce micro-annealing to assess individual mid-training data sources at reduced experimentation cost."
+ },
+ {
+  "id": "K743",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "POST",
+  "claim": "Introduce OLMo 2-Instruct using the Tülu 3 recipe and demonstrate that base-model improvements transfer to chat models."
+ },
+ {
+  "id": "K744",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "POST",
+  "claim": "Emphasize permissive post-training data and extend RLVR to multiple stages."
+ },
+ {
+  "id": "K745",
+  "lister": "B",
+  "arxiv": "2501.00656",
+  "category": "EFF",
+  "claim": "Improve infrastructure monitoring and orchestration to reduce failures and increase cluster utilization."
+ },
+ {
+  "id": "K746",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "OTHER",
+  "claim": "Introduce MiniMax-Text-01 and MiniMax-VL-01 with top-tier benchmark performance."
+ },
+ {
+  "id": "K747",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "CTX",
+  "claim": "Support one-million-token training contexts and extrapolate to four million tokens during inference."
+ },
+ {
+  "id": "K748",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "ARCH",
+  "claim": "Use a novel hybrid lightning/softmax attention architecture."
+ },
+ {
+  "id": "K749",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "ARCH",
+  "claim": "Integrate lightning attention with MoE to maximize parameter and computational capacity."
+ },
+ {
+  "id": "K750",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "SCALE",
+  "claim": "First successful large-scale deployment of linear attention."
+ },
+ {
+  "id": "K751",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "EFF",
+  "claim": "Develop optimized parallel strategies and computation-communication overlap for MoE and lightning attention."
+ },
+ {
+  "id": "K752",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "EFF",
+  "claim": "Design variable-length ring attention to reduce redundant long-context computation."
+ },
+ {
+  "id": "K753",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "EFF",
+  "claim": "Improve Linear Attention Sequence Parallelism to exploit device parallelism."
+ },
+ {
+  "id": "K754",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "EFF",
+  "claim": "Implement lightning-attention inference CUDA kernels achieving over 75% end-to-end MFU on H20."
+ },
+ {
+  "id": "K755",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "OTHER",
+  "claim": "Provide a practical experimental methodology for exploring models, data, evaluations and algorithms."
+ },
+ {
+  "id": "K756",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "OTHER",
+  "claim": "Publicly release model weights and offer a cost-effective API."
+ },
+ {
+  "id": "K757",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "TRAIN",
+  "claim": "Build the vision-language model by continued training on 512 billion vision-language tokens."
+ },
+ {
+  "id": "K758",
+  "lister": "B",
+  "arxiv": "2501.08313",
+  "category": "CTX",
+  "claim": "Propose a three-stage pretraining procedure to extend the context window to one million tokens."
+ },
+ {
+  "id": "K759",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "ARCH",
+  "claim": "Unified multimodal model using modality-specific mixture-of-LoRAs and routers with a frozen language backbone, minimizing interference and preserving text capabilities."
+ },
+ {
+  "id": "K760",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "DATA",
+  "claim": "Curated synthetic data recipe emphasizing high-quality math and coding data enables strong compact-model reasoning performance."
+ },
+ {
+  "id": "K761",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "TOK",
+  "claim": "Expanded 200K-token vocabulary for multilingual support relative to Phi-3.5-Mini."
+ },
+ {
+  "id": "K762",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "ARCH",
+  "claim": "Group query attention enables more efficient long-sequence generation."
+ },
+ {
+  "id": "K763",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "OTHER",
+  "claim": "State-of-the-art language understanding and generation performance for the model's size, including reasoning and mathematics."
+ },
+ {
+  "id": "K764",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "OTHER",
+  "claim": "State-of-the-art code understanding and generation performance for the model's size."
+ },
+ {
+  "id": "K765",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "OTHER",
+  "claim": "State-of-the-art multimodal performance for the model's size, integrating images, text, and speech."
+ },
+ {
+  "id": "K766",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "OTHER",
+  "claim": "Strong multilingual speech recognition and translation performance and first open-source model with speech summarization capability."
+ },
+ {
+  "id": "K767",
+  "lister": "B",
+  "arxiv": "2503.01743",
+  "category": "POST",
+  "claim": "Further reasoning optimization of Phi-4-Mini yields superior reasoning performance for its size, comparable to larger reasoning models."
+ },
+ {
+  "id": "K768",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "SCALE",
+  "claim": "Add a 1B model to the Gemma family."
+ },
+ {
+  "id": "K769",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "ARCH",
+  "claim": "Introduce multimodal Gemma 3 models with image understanding through a vision encoder."
+ },
+ {
+  "id": "K770",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "DATA",
+  "claim": "Improve multilingual coverage through a revised data mixture."
+ },
+ {
+  "id": "K771",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "CTX",
+  "claim": "Extend context length to 128K tokens."
+ },
+ {
+  "id": "K772",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "ARCH",
+  "claim": "Increase the ratio of local to global attention layers to reduce KV-cache memory."
+ },
+ {
+  "id": "K773",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "ARCH",
+  "claim": "Use a short local attention window to reduce KV-cache memory."
+ },
+ {
+  "id": "K774",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "ARCH",
+  "claim": "Condense vision embeddings into 256 vectors to reduce image-processing inference cost."
+ },
+ {
+  "id": "K775",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "EFF",
+  "claim": "Introduce Pan and Scan adaptive windowing for flexible image resolutions."
+ },
+ {
+  "id": "K776",
+  "lister": "B",
+  "arxiv": "2503.19786",
+  "category": "POST",
+  "claim": "Introduce a novel post-training recipe that improves mathematics, chat, instruction following, and multilingual abilities."
+ },
+ {
+  "id": "K777",
+  "lister": "B",
+  "arxiv": "2504.03624",
+  "category": "ARCH",
+  "claim": "Nemotron-H introduces hybrid Mamba-Transformer models that replace most self-attention layers with Mamba layers."
+ },
+ {
+  "id": "K778",
+  "lister": "B",
+  "arxiv": "2504.03624",
+  "category": "EFF",
+  "claim": "Nemotron-H achieves comparable or better accuracy with up to threefold faster inference than similarly sized Transformer models."
+ },
+ {
+  "id": "K779",
+  "lister": "B",
+  "arxiv": "2504.03624",
+  "category": "POST",
+  "claim": "MiniPuzzle combines pruning and distillation to compress models for deployment constraints while largely preserving accuracy."
+ },
+ {
+  "id": "K780",
+  "lister": "B",
+  "arxiv": "2504.03624",
+  "category": "TRAIN",
+  "claim": "An FP8 training recipe achieves accuracy on par with BF16 training and is used to pretrain the 56B model."
+ },
+ {
+  "id": "K781",
+  "lister": "B",
+  "arxiv": "2504.03624",
+  "category": "POST",
+  "claim": "Nemotron-H base models support effective post-training for vision-language, instruction following, and long-context capabilities."
+ },
+ {
+  "id": "K782",
+  "lister": "B",
+  "arxiv": "2504.12285",
+  "category": "SCALE",
+  "claim": "First open-source native 1-bit LLM trained at scale, with 2 billion parameters and 4 trillion training tokens."
+ },
+ {
+  "id": "K783",
+  "lister": "B",
+  "arxiv": "2504.12285",
+  "category": "OTHER",
+  "claim": "Demonstrate broad task-performance parity between a scaled native 1-bit LLM and similarly sized full-precision models."
+ },
+ {
+  "id": "K784",
+  "lister": "B",
+  "arxiv": "2504.12285",
+  "category": "EFF",
+  "claim": "Achieve substantially reduced memory footprint, energy consumption, and decoding latency."
+ },
+ {
+  "id": "K785",
+  "lister": "B",
+  "arxiv": "2504.12285",
+  "category": "EFF",
+  "claim": "Release optimized open-source GPU and CPU inference implementations alongside the model weights."
+ },
+ {
+  "id": "K786",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "SCALE",
+  "claim": "Release of a dense and MoE model family spanning 0.6B to 235B parameters."
+ },
+ {
+  "id": "K787",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "POST",
+  "claim": "Integration of thinking and non-thinking modes into one model."
+ },
+ {
+  "id": "K788",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "EFF",
+  "claim": "Thinking budgets allow adaptive inference computation and latency-performance control."
+ },
+ {
+  "id": "K789",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "POST",
+  "claim": "Strong-to-weak distillation transfers capabilities from larger models to smaller models with improved performance and training efficiency."
+ },
+ {
+  "id": "K790",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "DATA",
+  "claim": "Expanded multilingual pre-training uses 36 trillion tokens covering 119 languages and dialects."
+ },
+ {
+  "id": "K791",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "DATA",
+  "claim": "A multimodal data expansion approach extracts text from PDF documents using a finetuned Qwen2.5-VL model."
+ },
+ {
+  "id": "K792",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "DATA",
+  "claim": "Domain-specific models generate synthetic mathematical and coding pre-training data."
+ },
+ {
+  "id": "K793",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "TRAIN",
+  "claim": "A three-stage pre-training strategy develops general knowledge, reasoning, and long-context capabilities."
+ },
+ {
+  "id": "K794",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "CTX",
+  "claim": "Long-context training extends the maximum training context from 4,096 to 32,768 tokens."
+ },
+ {
+  "id": "K795",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "POST",
+  "claim": "Multi-stage post-training develops reasoning through long-CoT cold-start finetuning and reasoning RL, then adds mode fusion and general-domain RL."
+ },
+ {
+  "id": "K796",
+  "lister": "B",
+  "arxiv": "2505.09388",
+  "category": "OTHER",
+  "claim": "Qwen3 achieves state-of-the-art benchmark performance across coding, mathematical reasoning, and agent tasks."
+ },
+ {
+  "id": "K797",
+  "lister": "B",
+  "arxiv": "2506.05767",
+  "category": "DATA",
+  "claim": "A scalable, fine-grained three-stage processing framework produces high-quality, diverse pretraining data, with the process openly documented."
+ },
+ {
+  "id": "K798",
+  "lister": "B",
+  "arxiv": "2506.05767",
+  "category": "EFF",
+  "claim": "Release dots.llm1, a 142B-total/14B-active MoE model delivering competitive performance at reduced training and inference cost, pretrained without synthetic data or model distillation."
+ },
+ {
+  "id": "K799",
+  "lister": "B",
+  "arxiv": "2506.05767",
+  "category": "EFF",
+  "claim": "An innovative MoE all-to-all communication/computation overlap recipe based on interleaved 1F1B pipeline scheduling."
+ },
+ {
+  "id": "K800",
+  "lister": "B",
+  "arxiv": "2506.05767",
+  "category": "EFF",
+  "claim": "An efficient grouped GEMM implementation boosts MoE computational efficiency."
+ },
+ {
+  "id": "K801",
+  "lister": "B",
+  "arxiv": "2506.05767",
+  "category": "OTHER",
+  "claim": "Open-source intermediate checkpoints at every trillion tokens to enable transparency and research into model learning dynamics."
+ },
+ {
+  "id": "K802",
+  "lister": "B",
+  "arxiv": "2506.21734",
+  "category": "ARCH",
+  "claim": "Introduces a two-module hierarchical recurrent architecture with distinct computational timescales for deep latent reasoning."
+ },
+ {
+  "id": "K803",
+  "lister": "B",
+  "arxiv": "2506.21734",
+  "category": "ARCH",
+  "claim": "Hierarchical convergence preserves computational activity by repeatedly restarting low-level convergence under high-level updates."
+ },
+ {
+  "id": "K804",
+  "lister": "B",
+  "arxiv": "2506.21734",
+  "category": "TRAIN",
+  "claim": "Proposes one-step gradient approximation for HRM training, eliminating BPTT and providing constant-memory backpropagation."
+ },
+ {
+  "id": "K805",
+  "lister": "B",
+  "arxiv": "2506.21734",
+  "category": "OTHER",
+  "claim": "Demonstrates small-model, small-sample reasoning without pretraining or intermediate CoT supervision, including Sudoku and optimal maze pathfinding."
+ },
+ {
+  "id": "K806",
+  "lister": "B",
+  "arxiv": "2506.21734",
+  "category": "OTHER",
+  "claim": "Demonstrates ARC performance exceeding substantially larger, longer-context models."
+ },
+ {
+  "id": "K807",
+  "lister": "B",
+  "arxiv": "2507.07024",
+  "category": "TRAIN",
+  "claim": "Independent expert training uses a frozen public model as a shared anchor to teach experts to coordinate without sharing their datasets."
+ },
+ {
+  "id": "K808",
+  "lister": "B",
+  "arxiv": "2507.07024",
+  "category": "ARCH",
+  "claim": "Domain-informed routing initializes expert-specific router embeddings from domain embeddings, tunes them independently, and concatenates them for merging without joint training."
+ },
+ {
+  "id": "K809",
+  "lister": "B",
+  "arxiv": "2507.07024",
+  "category": "ARCH",
+  "claim": "The modular MoE permits flexible inclusion and exclusion of experts during inference, with guarantees for opting out of their associated data."
+ },
+ {
+  "id": "K810",
+  "lister": "B",
+  "arxiv": "2507.07024",
+  "category": "DATA",
+  "claim": "FlexMix combines a public training set with seven domain-specific sets approximating closed-data settings."
+ },
+ {
+  "id": "K811",
+  "lister": "B",
+  "arxiv": "2507.07024",
+  "category": "OTHER",
+  "claim": "The model outperforms prior merging methods and a compute-matched unrestricted MoE while supporting data restrictions."
+ },
+ {
+  "id": "K812",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "POST",
+  "claim": "Unify non-reasoning and reasoning modes in one model."
+ },
+ {
+  "id": "K813",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "POST",
+  "claim": "Introduce agentic tool-use capabilities."
+ },
+ {
+  "id": "K814",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "SCALE",
+  "claim": "Increase pretraining token scale to strengthen world knowledge."
+ },
+ {
+  "id": "K815",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "DATA",
+  "claim": "Curate specialized-domain training data to enhance expert knowledge."
+ },
+ {
+  "id": "K816",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "CTX",
+  "claim": "Extend maximum context length to 128K tokens."
+ },
+ {
+  "id": "K817",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "ARCH",
+  "claim": "Adopt hybrid global/local attention to reduce training and inference computational costs while limiting performance degradation."
+ },
+ {
+  "id": "K818",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "OTHER",
+  "claim": "Add Spanish support while retaining the existing tokenizer and vocabulary."
+ },
+ {
+  "id": "K819",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "SCALE",
+  "claim": "Provide a high-performance 32B model and a small 1.2B model for on-device applications."
+ },
+ {
+  "id": "K820",
+  "lister": "B",
+  "arxiv": "2507.11407",
+  "category": "OTHER",
+  "claim": "Achieve superior performance against same-class open-weight models and competitive performance against frontier models."
+ },
+ {
+  "id": "K821",
+  "lister": "B",
+  "arxiv": "2508.06471",
+  "category": "OTHER",
+  "claim": "Introduce and release the GLM-4.5 and GLM-4.5-Air model family unifying agentic, reasoning, and coding capabilities."
+ },
+ {
+  "id": "K822",
+  "lister": "B",
+  "arxiv": "2508.06471",
+  "category": "ARCH",
+  "claim": "Introduce the team's first mixture-of-experts model, with 355B total and 32B activated parameters."
+ },
+ {
+  "id": "K823",
+  "lister": "B",
+  "arxiv": "2508.06471",
+  "category": "POST",
+  "claim": "Hybrid reasoning supports thinking and immediate/direct-response modes."
+ },
+ {
+  "id": "K824",
+  "lister": "B",
+  "arxiv": "2508.06471",
+  "category": "TRAIN",
+  "claim": "Multi-stage training recipe on 23T tokens develops unified ARC capabilities."
+ },
+ {
+  "id": "K825",
+  "lister": "B",
+  "arxiv": "2508.06471",
+  "category": "POST",
+  "claim": "Expert model iteration and reinforcement learning in post-training produce strong unified ARC performance."
+ },
+ {
+  "id": "K826",
+  "lister": "B",
+  "arxiv": "2508.06471",
+  "category": "EFF",
+  "claim": "Achieve competitive ARC performance with substantially fewer parameters, including a SWE-bench parameter-performance Pareto frontier."
+ },
+ {
+  "id": "K827",
+  "lister": "B",
+  "arxiv": "2508.06471",
+  "category": "EVAL",
+  "claim": "Release an open-source evaluation toolkit for benchmark reproducibility."
+ },
+ {
+  "id": "K828",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "ARCH",
+  "claim": "Zero-computation experts enable context-dependent dynamic computation budgets."
+ },
+ {
+  "id": "K829",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "PID-controlled expert bias maintains the average computation budget."
+ },
+ {
+  "id": "K830",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "ARCH",
+  "claim": "Shortcut-connected MoE expands computation-communication overlap for efficient training and inference."
+ },
+ {
+  "id": "K831",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Hyperparameter transfer predicts optimal large-model configurations from smaller proxies."
+ },
+ {
+  "id": "K832",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Model-growth initialization from a refined half-scale checkpoint improves performance."
+ },
+ {
+  "id": "K833",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Principled router-gradient balancing improves training stability."
+ },
+ {
+  "id": "K834",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Hidden z-loss suppresses massive activations for training stability."
+ },
+ {
+  "id": "K835",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Fine-tuned optimizer configurations improve large-scale training stability."
+ },
+ {
+  "id": "K836",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "TRAIN",
+  "claim": "Deterministic computation ensures exact reproducibility and enables silent-data-corruption detection."
+ },
+ {
+  "id": "K837",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "POST",
+  "claim": "A multi-stage training pipeline develops advanced agentic capabilities."
+ },
+ {
+  "id": "K838",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "DATA",
+  "claim": "Two-stage pretraining data fusion concentrates reasoning-intensive domains."
+ },
+ {
+  "id": "K839",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "CTX",
+  "claim": "Mid-training extends context to 128k for agentic post-training."
+ },
+ {
+  "id": "K840",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "DATA",
+  "claim": "Multi-agent synthesis generates difficult agentic tasks along three controlled complexity axes."
+ },
+ {
+  "id": "K841",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "EVAL",
+  "claim": "Meeseeks is a new iterative-feedback benchmark for multi-turn instruction following."
+ },
+ {
+  "id": "K842",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "EVAL",
+  "claim": "VitaBench is a new real-world-business benchmark for complex task proficiency."
+ },
+ {
+  "id": "K843",
+  "lister": "B",
+  "arxiv": "2509.01322",
+  "category": "EFF",
+  "claim": "Architecture-infrastructure co-design achieves rapid training and high-speed low-cost inference."
+ },
+ {
+  "id": "K844",
+  "lister": "B",
+  "arxiv": "2510.26692",
+  "category": "ARCH",
+  "claim": "Kimi Delta Attention extends the gated delta rule with fine-grained channel-wise forgetting for improved recurrent memory control."
+ },
+ {
+  "id": "K845",
+  "lister": "B",
+  "arxiv": "2510.26692",
+  "category": "ARCH",
+  "claim": "Kimi Linear interleaves KDA and global attention at a 3:1 ratio to improve quality while reducing memory and KV-cache usage."
+ },
+ {
+  "id": "K846",
+  "lister": "B",
+  "arxiv": "2510.26692",
+  "category": "EFF",
+  "claim": "A specialized constrained DPLR transition enables a hardware-efficient chunkwise-parallel algorithm with less computation than general DPLR."
+ },
+ {
+  "id": "K847",
+  "lister": "B",
+  "arxiv": "2510.26692",
+  "category": "EVAL",
+  "claim": "Matched-scale empirical validation demonstrates superior performance to full attention across short-context, long-context, and RL-style settings."
+ },
+ {
+  "id": "K848",
+  "lister": "B",
+  "arxiv": "2510.26692",
+  "category": "OTHER",
+  "claim": "Release of KDA kernels, vLLM integration, and pretrained and instruction-tuned model checkpoints compatible with existing attention pipelines."
+ },
+ {
+  "id": "K849",
+  "lister": "B",
+  "arxiv": "2512.02556",
+  "category": "ARCH",
+  "claim": "DeepSeek Sparse Attention reduces attention computation while preserving long-context performance."
+ },
+ {
+  "id": "K850",
+  "lister": "B",
+  "arxiv": "2512.02556",
+  "category": "POST",
+  "claim": "A stable, scalable reinforcement learning framework enables increased post-training compute and improved reasoning."
+ },
+ {
+  "id": "K851",
+  "lister": "B",
+  "arxiv": "2512.02556",
+  "category": "DATA",
+  "claim": "A novel large-scale agentic task synthesis pipeline generates training data to improve tool-use generalization and instruction following."
+ },
+ {
+  "id": "K852",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "OTHER",
+  "claim": "Release of a lightweight open-source agentic language model with leading performance at similar or larger scales."
+ },
+ {
+  "id": "K853",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "ARCH",
+  "claim": "Compact dense MLA architecture for a lightweight agentic model."
+ },
+ {
+  "id": "K854",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "TOK",
+  "claim": "Novel STEM-oriented tokenizer vocabulary."
+ },
+ {
+  "id": "K855",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "CTX",
+  "claim": "128k context support enabling long-horizon reasoning and state tracking with a small memory footprint."
+ },
+ {
+  "id": "K856",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "DATA",
+  "claim": "Curation of an approximately 11T-token pre-training corpus."
+ },
+ {
+  "id": "K857",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "TRAIN",
+  "claim": "Principled Commonsense-STEM-Agent multi-stage curriculum shifting the data distribution toward STEM and agentic tasks."
+ },
+ {
+  "id": "K858",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "TRAIN",
+  "claim": "Induction of native agentic capabilities by systematically injecting agent-oriented signals during pre-training."
+ },
+ {
+  "id": "K859",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "DATA",
+  "claim": "Scalable frameworks synthesizing diverse high-quality agentic trajectories across mathematics, coding, deep research and tool use."
+ },
+ {
+  "id": "K860",
+  "lister": "B",
+  "arxiv": "2512.24618",
+  "category": "OTHER",
+  "claim": "First systematic analysis of agentic pre-training in lightweight models, including scalable growth of agent capabilities."
+ },
+ {
+  "id": "K861",
+  "lister": "B",
+  "arxiv": "2601.07022",
+  "category": "OTHER",
+  "claim": "Introduce Solar Open, a bilingual Korean/English open-weight 102B-parameter MoE language model."
+ },
+ {
+  "id": "K862",
+  "lister": "B",
+  "arxiv": "2601.07022",
+  "category": "DATA",
+  "claim": "Generate 4.5T tokens of synthetic data to address Korean data scarcity and support RL-oriented reasoning development across training stages."
+ },
+ {
+  "id": "K863",
+  "lister": "B",
+  "arxiv": "2601.07022",
+  "category": "TRAIN",
+  "claim": "Progressive bilingual and reasoning-targeted curriculum jointly coordinates data composition, language-aware quality thresholds and domain coverage."
+ },
+ {
+  "id": "K864",
+  "lister": "B",
+  "arxiv": "2601.07022",
+  "category": "POST",
+  "claim": "Propose SnapPO, a cyclic off-policy RL framework decoupling generation, reward computation and training for scalable multi-domain optimization."
+ },
+ {
+  "id": "K865",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "SCALE",
+  "claim": "Introduce the DeepSeek-V4-Pro and DeepSeek-V4-Flash model family at trillion/hundred-billion parameter scales."
+ },
+ {
+  "id": "K866",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "CTX",
+  "claim": "Efficient native support for million-token contexts."
+ },
+ {
+  "id": "K867",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "ARCH",
+  "claim": "Hybrid attention combining Compressed Sparse Attention and Heavily Compressed Attention."
+ },
+ {
+  "id": "K868",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "ARCH",
+  "claim": "Incorporate manifold-constrained hyper-connections to strengthen residual connections."
+ },
+ {
+  "id": "K869",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "TRAIN",
+  "claim": "Introduce Muon optimization for faster convergence and training stability."
+ },
+ {
+  "id": "K870",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Single fused MoE kernel overlapping computation, communication, and memory access."
+ },
+ {
+  "id": "K871",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Employ TileLang to balance kernel-development productivity and runtime efficiency."
+ },
+ {
+  "id": "K872",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Provide efficient batch-invariant deterministic kernel libraries for bitwise reproducibility."
+ },
+ {
+  "id": "K873",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Extend autograd with tensor-level activation checkpointing for fine-grained recomputation control."
+ },
+ {
+  "id": "K874",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Hybrid ZeRO strategy to implement Muon efficiently."
+ },
+ {
+  "id": "K875",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Cost-effective mHC implementation using recomputation and fused kernels."
+ },
+ {
+  "id": "K876",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Two-stage contextual parallelism for compressed attention."
+ },
+ {
+  "id": "K877",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Heterogeneous KV-cache structure and on-disk storage for efficient shared-prefix reuse."
+ },
+ {
+  "id": "K878",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "POST",
+  "claim": "FP4 quantization-aware post-training of expert weights and indexer QK path to reduce computation and memory."
+ },
+ {
+  "id": "K879",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "EFF",
+  "claim": "Substantially reduced inference FLOPs and KV-cache requirements versus DeepSeek-V3.2 at million-token context."
+ },
+ {
+  "id": "K880",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "POST",
+  "claim": "Two-stage post-training paradigm: train domain specialists and consolidate by on-policy distillation."
+ },
+ {
+  "id": "K881",
+  "lister": "B",
+  "arxiv": "2606.19348",
+  "category": "OTHER",
+  "claim": "DeepSeek-V4-Pro-Max sets a new state of the art for open models."
+ }
+]

@@ -1,0 +1,154 @@
+{
+ "arxiv": "2501.00656",
+ "model": "olmo2",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Modified model architecture (RMSNorm, reordered norm, QK-norm, etc.) for better training stability and per-token efficiency",
+    "category": "ARCH",
+    "quote": "we describe our modified model architecture and training recipe, focusing on techniques for achieving better training stability and improved per-token efficiency",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "These changes reduce the spike score of the gradients from 0.108 to 0.069 when applied together.",
+    "ablation_page": 16
+   },
+   {
+    "claim": "Training-stability techniques (initialization, z-loss, AdamW epsilon, no weight decay on embeddings, n-gram filtering)",
+    "category": "TRAIN",
+    "quote": "We discuss techniques we used to improve training stability, which was critical to ensuring performance of the final trained model",
+    "page": 4,
+    "ablation": "PARTIAL",
+    "ablation_quote": "In our ablation, the new initialization had no loss spikes, and the spike score for the L2 norm of the gradient went from 0.40 to 0.03.",
+    "ablation_page": 14
+   },
+   {
+    "claim": "New specialized mid-training data mix Dolmino Mix 1124",
+    "category": "DATA",
+    "quote": "Our updated pretraining data mixture introduces a new, specialized data mix called Dolmino Mix 1124, which significantly improves model capabilities across many downstream task benchmarks",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Two-stage pretraining with a mid-training stage (late-stage curriculum)",
+    "category": "TRAIN",
+    "quote": "We discuss the advantages of splitting pretraining into two stages, with the latter mid-training stage being used to infuse new knowledge and patch deficiencies in capabilities.",
+    "page": 4,
+    "ablation": "PARTIAL",
+    "ablation_quote": "OLMo 2 7B model improves, on average by 10.6 points, surpassing the larger 13B model after the pretraining stage.",
+    "ablation_page": 20
+   },
+   {
+    "claim": "Micro-annealing technique to assess mid-training data sources cheaply",
+    "category": "DATA",
+    "quote": "we show how data sources for mid-training can be independently assessed to reduce experimentation cost through a technique we call micro-annealing",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "OLMo 2-Instruct via Tulu 3 recipe with permissive data and multi-stage RLVR",
+    "category": "POST",
+    "quote": "we incorporate best practices from Tülu 3 to develop OLMo 2-Instruct, focusing on permissive data and extending our final-stage reinforcement learning with verifiable rewards (RLVR)",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Infrastructure investments reduce failure rates and increase cluster utilization",
+    "category": "EFF",
+    "quote": "how investing in solutions that let us monitor and orchestrate infrastructure helped us reduce failure rates and increase cluster utilization",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Base models on Pareto frontier of performance vs training compute",
+    "category": "OTHER",
+    "quote": "Our OLMo 2 base models sit at the Pareto frontier of performance to training compute, often matching or outperforming open-weight only models like Llama 3.1, Qwen 2.5, and",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Fully open release of weights, data, code, logs and checkpoints",
+    "category": "OTHER",
+    "quote": "with fully released artifacts—model weights, full training data, training code and recipes, training logs and thousands of intermediate checkpoints",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "MULTI",
+   "quote": "At each stage we experiment with 1 random seed initially to arrive on a configuration and up to 4 with final hyperparameters.",
+   "page": 28
+  },
+  "comparators": [
+   "Mistral 7B",
+   "Llama 3.1 8B",
+   "Qwen 2.5 7B",
+   "Qwen 3 8B",
+   "Gemma 2 9B",
+   "Llama 2 13B",
+   "Mistral Nemo 12B",
+   "Qwen 2.5 14B",
+   "Gemma 2 27B",
+   "Qwen 2.5 32B",
+   "Mistral Small 24B",
+   "Gemma 3 27B",
+   "Llama 3.1 70B",
+   "StableLM 2 12B",
+   "DCLM 7B"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We evaluated OLMo 2 and other baseline models using the OLMES evaluation suite",
+   "page": 9
+  },
+  "scores_copied": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "FULL",
+   "quote": "The Mix % column describes the proportion of the Dolmino mix that is composed of this source, i.e., this column should sum to 100%.",
+   "page": 25
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "In total, OLMo 2 7B is trained on 4.05 trillion tokens (3.90 trillion for pretraining stage)",
+   "page": 7
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "We estimate consumption at about 391 MWh of energy by pretraining OLMo 2 7B and 13B.",
+   "page": 35
+  },
+  "renames": [],
+  "note": "All ARCH and TRAIN ablations are coded PARTIAL. Reordered norm plus QK-norm, the initialization change, AdamW epsilon and weight decay are each supported only by gradient-norm or loss curves and spike scores, with no downstream table. The mid-training before/after comparison (Table 9) is confounded by the extra training tokens. RMSNorm is said to show 'no difference' in ablations, but no numbers are given. Seeds are coded MULTI: post-training ran up to 4 seeds, and the soups average runs with different data orders, but no variance is reported. The mid-training 'Table 9' ablation could arguably count as YES against the PT Mix control in Table 11; I chose the lower level. No renames: 'mid-training' is credited to Abdin et al./OpenAI, and the paper does not call micro-annealing an existing technique."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "3b25994896857bd7cf86cd9c310a81a2b7782920a907a9dd8477fc59b0cd063b",
+  "session_id": "6808f74a-be56-4463-9706-380fc03a33d7",
+  "cost_usd": 0.8067102,
+  "timestamp": "2026-12-04T13:22:26+00:00"
+ }
+}

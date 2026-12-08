@@ -1,0 +1,5389 @@
+{
+ "source": "final",
+ "all": {
+  "reports": 64,
+  "claims": 107,
+  "controlled": {
+   "n": 33,
+   "d": 107,
+   "pct": 31
+  },
+  "confounded": {
+   "n": 37,
+   "d": 107,
+   "pct": 35
+  },
+  "none": {
+   "n": 37,
+   "d": 107,
+   "pct": 35
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 72,
+    "controlled": 21
+   },
+   "TRAIN": {
+    "claims": 35,
+    "controlled": 12
+   }
+  },
+  "reports_no_claim": {
+   "n": 19,
+   "d": 64,
+   "pct": 30
+  },
+  "reports_with_claim": 45,
+  "reports_any_controlled": {
+   "n": 20,
+   "d": 45,
+   "pct": 44
+  },
+  "reports_all_controlled": {
+   "n": 5,
+   "d": 45,
+   "pct": 11
+  },
+  "reports_none_controlled": {
+   "n": 25,
+   "d": 45,
+   "pct": 56
+  },
+  "multi_run": {
+   "n": 8,
+   "d": 64,
+   "pct": 13
+  },
+  "one_run": {
+   "n": 1,
+   "d": 64,
+   "pct": 2
+  },
+  "rerun": {
+   "n": 16,
+   "d": 64,
+   "pct": 25
+  },
+  "rerun_some": {
+   "n": 48,
+   "d": 64,
+   "pct": 75
+  },
+  "copied": {
+   "n": 34,
+   "d": 64,
+   "pct": 53
+  },
+  "third_party": {
+   "n": 12,
+   "d": 64,
+   "pct": 19
+  },
+  "data_full": {
+   "n": 10,
+   "d": 64,
+   "pct": 16
+  },
+  "data_partial": {
+   "n": 51,
+   "d": 64,
+   "pct": 80
+  },
+  "data_none": {
+   "n": 3,
+   "d": 64,
+   "pct": 5
+  },
+  "tokens": {
+   "n": 48,
+   "d": 64,
+   "pct": 75
+  },
+  "compute": {
+   "n": 21,
+   "d": 64,
+   "pct": 33
+  },
+  "all_three": {
+   "n": 5,
+   "d": 64,
+   "pct": 8
+  },
+  "score_dist": {
+   "0": 33,
+   "1": 20,
+   "2": 8,
+   "3": 3,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 71,
+   "not_new": 23,
+   "disputed": 13,
+   "new_pct": {
+    "n": 71,
+    "d": 107,
+    "pct": 66
+   },
+   "not_new_pct": {
+    "n": 23,
+    "d": 107,
+    "pct": 21
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 23,
+     "d": 71,
+     "pct": 32
+    },
+    "confounded": {
+     "n": 29,
+     "d": 71,
+     "pct": 41
+    },
+    "none": {
+     "n": 19,
+     "d": 71,
+     "pct": 27
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 8,
+     "d": 23,
+     "pct": 35
+    },
+    "confounded": {
+     "n": 5,
+     "d": 23,
+     "pct": 22
+    },
+    "none": {
+     "n": 10,
+     "d": 23,
+     "pct": 43
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 2,
+     "d": 13,
+     "pct": 15
+    },
+    "confounded": {
+     "n": 3,
+     "d": 13,
+     "pct": 23
+    },
+    "none": {
+     "n": 8,
+     "d": 13,
+     "pct": 62
+    }
+   },
+   "reports_with_new": 37,
+   "reports_new_all": {
+    "n": 5,
+    "d": 37,
+    "pct": 14
+   },
+   "reports_new_any": {
+    "n": 15,
+    "d": 37,
+    "pct": 41
+   },
+   "reports_new_none": {
+    "n": 22,
+    "d": 37,
+    "pct": 59
+   },
+   "reports_no_new": 27,
+   "reports_rule1_met": 4,
+   "fig_c": {
+    "every": 4,
+    "some": 11,
+    "none": 22,
+    "disputed_only": 3,
+    "no_part": 24
+   },
+   "reports_disputed_only": 3
+  },
+  "rule1_all": {
+   "n": 5,
+   "d": 45,
+   "pct": 11
+  }
+ },
+ "first40": {
+  "reports": 40,
+  "claims": 68,
+  "controlled": {
+   "n": 23,
+   "d": 68,
+   "pct": 34
+  },
+  "confounded": {
+   "n": 16,
+   "d": 68,
+   "pct": 24
+  },
+  "none": {
+   "n": 29,
+   "d": 68,
+   "pct": 43
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 43,
+    "controlled": 14
+   },
+   "TRAIN": {
+    "claims": 25,
+    "controlled": 9
+   }
+  },
+  "reports_no_claim": {
+   "n": 12,
+   "d": 40,
+   "pct": 30
+  },
+  "reports_with_claim": 28,
+  "reports_any_controlled": {
+   "n": 13,
+   "d": 28,
+   "pct": 46
+  },
+  "reports_all_controlled": {
+   "n": 4,
+   "d": 28,
+   "pct": 14
+  },
+  "reports_none_controlled": {
+   "n": 15,
+   "d": 28,
+   "pct": 54
+  },
+  "multi_run": {
+   "n": 5,
+   "d": 40,
+   "pct": 13
+  },
+  "one_run": {
+   "n": 1,
+   "d": 40,
+   "pct": 3
+  },
+  "rerun": {
+   "n": 9,
+   "d": 40,
+   "pct": 23
+  },
+  "rerun_some": {
+   "n": 30,
+   "d": 40,
+   "pct": 75
+  },
+  "copied": {
+   "n": 21,
+   "d": 40,
+   "pct": 53
+  },
+  "third_party": {
+   "n": 7,
+   "d": 40,
+   "pct": 18
+  },
+  "data_full": {
+   "n": 5,
+   "d": 40,
+   "pct": 13
+  },
+  "data_partial": {
+   "n": 33,
+   "d": 40,
+   "pct": 83
+  },
+  "data_none": {
+   "n": 2,
+   "d": 40,
+   "pct": 5
+  },
+  "tokens": {
+   "n": 31,
+   "d": 40,
+   "pct": 78
+  },
+  "compute": {
+   "n": 11,
+   "d": 40,
+   "pct": 28
+  },
+  "all_three": {
+   "n": 1,
+   "d": 40,
+   "pct": 3
+  },
+  "score_dist": {
+   "0": 23,
+   "1": 10,
+   "2": 6,
+   "3": 1,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 41,
+   "not_new": 16,
+   "disputed": 11,
+   "new_pct": {
+    "n": 41,
+    "d": 68,
+    "pct": 60
+   },
+   "not_new_pct": {
+    "n": 16,
+    "d": 68,
+    "pct": 24
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 14,
+     "d": 41,
+     "pct": 34
+    },
+    "confounded": {
+     "n": 13,
+     "d": 41,
+     "pct": 32
+    },
+    "none": {
+     "n": 14,
+     "d": 41,
+     "pct": 34
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 7,
+     "d": 16,
+     "pct": 44
+    },
+    "confounded": {
+     "n": 1,
+     "d": 16,
+     "pct": 6
+    },
+    "none": {
+     "n": 8,
+     "d": 16,
+     "pct": 50
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 2,
+     "d": 11,
+     "pct": 18
+    },
+    "confounded": {
+     "n": 2,
+     "d": 11,
+     "pct": 18
+    },
+    "none": {
+     "n": 7,
+     "d": 11,
+     "pct": 64
+    }
+   },
+   "reports_with_new": 22,
+   "reports_new_all": {
+    "n": 4,
+    "d": 22,
+    "pct": 18
+   },
+   "reports_new_any": {
+    "n": 9,
+    "d": 22,
+    "pct": 41
+   },
+   "reports_new_none": {
+    "n": 13,
+    "d": 22,
+    "pct": 59
+   },
+   "reports_no_new": 18,
+   "reports_rule1_met": 3,
+   "fig_c": {
+    "every": 3,
+    "some": 6,
+    "none": 13,
+    "disputed_only": 3,
+    "no_part": 15
+   },
+   "reports_disputed_only": 3
+  },
+  "rule1_all": {
+   "n": 4,
+   "d": 28,
+   "pct": 14
+  }
+ },
+ "added24": {
+  "reports": 24,
+  "claims": 39,
+  "controlled": {
+   "n": 10,
+   "d": 39,
+   "pct": 26
+  },
+  "confounded": {
+   "n": 21,
+   "d": 39,
+   "pct": 54
+  },
+  "none": {
+   "n": 8,
+   "d": 39,
+   "pct": 21
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 29,
+    "controlled": 7
+   },
+   "TRAIN": {
+    "claims": 10,
+    "controlled": 3
+   }
+  },
+  "reports_no_claim": {
+   "n": 7,
+   "d": 24,
+   "pct": 29
+  },
+  "reports_with_claim": 17,
+  "reports_any_controlled": {
+   "n": 7,
+   "d": 17,
+   "pct": 41
+  },
+  "reports_all_controlled": {
+   "n": 1,
+   "d": 17,
+   "pct": 6
+  },
+  "reports_none_controlled": {
+   "n": 10,
+   "d": 17,
+   "pct": 59
+  },
+  "multi_run": {
+   "n": 3,
+   "d": 24,
+   "pct": 13
+  },
+  "one_run": {
+   "n": 0,
+   "d": 24,
+   "pct": 0
+  },
+  "rerun": {
+   "n": 7,
+   "d": 24,
+   "pct": 29
+  },
+  "rerun_some": {
+   "n": 18,
+   "d": 24,
+   "pct": 75
+  },
+  "copied": {
+   "n": 13,
+   "d": 24,
+   "pct": 54
+  },
+  "third_party": {
+   "n": 5,
+   "d": 24,
+   "pct": 21
+  },
+  "data_full": {
+   "n": 5,
+   "d": 24,
+   "pct": 21
+  },
+  "data_partial": {
+   "n": 18,
+   "d": 24,
+   "pct": 75
+  },
+  "data_none": {
+   "n": 1,
+   "d": 24,
+   "pct": 4
+  },
+  "tokens": {
+   "n": 17,
+   "d": 24,
+   "pct": 71
+  },
+  "compute": {
+   "n": 10,
+   "d": 24,
+   "pct": 42
+  },
+  "all_three": {
+   "n": 4,
+   "d": 24,
+   "pct": 17
+  },
+  "score_dist": {
+   "0": 10,
+   "1": 10,
+   "2": 2,
+   "3": 2,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 30,
+   "not_new": 7,
+   "disputed": 2,
+   "new_pct": {
+    "n": 30,
+    "d": 39,
+    "pct": 77
+   },
+   "not_new_pct": {
+    "n": 7,
+    "d": 39,
+    "pct": 18
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 9,
+     "d": 30,
+     "pct": 30
+    },
+    "confounded": {
+     "n": 16,
+     "d": 30,
+     "pct": 53
+    },
+    "none": {
+     "n": 5,
+     "d": 30,
+     "pct": 17
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 1,
+     "d": 7,
+     "pct": 14
+    },
+    "confounded": {
+     "n": 4,
+     "d": 7,
+     "pct": 57
+    },
+    "none": {
+     "n": 2,
+     "d": 7,
+     "pct": 29
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 0,
+     "d": 2,
+     "pct": 0
+    },
+    "confounded": {
+     "n": 1,
+     "d": 2,
+     "pct": 50
+    },
+    "none": {
+     "n": 1,
+     "d": 2,
+     "pct": 50
+    }
+   },
+   "reports_with_new": 15,
+   "reports_new_all": {
+    "n": 1,
+    "d": 15,
+    "pct": 7
+   },
+   "reports_new_any": {
+    "n": 6,
+    "d": 15,
+    "pct": 40
+   },
+   "reports_new_none": {
+    "n": 9,
+    "d": 15,
+    "pct": 60
+   },
+   "reports_no_new": 9,
+   "reports_rule1_met": 1,
+   "fig_c": {
+    "every": 1,
+    "some": 5,
+    "none": 9,
+    "disputed_only": 0,
+    "no_part": 9
+   },
+   "reports_disputed_only": 0
+  },
+  "rule1_all": {
+   "n": 1,
+   "d": 17,
+   "pct": 6
+  }
+ },
+ "no_google": {
+  "reports": 58,
+  "claims": 98,
+  "controlled": {
+   "n": 30,
+   "d": 98,
+   "pct": 31
+  },
+  "confounded": {
+   "n": 33,
+   "d": 98,
+   "pct": 34
+  },
+  "none": {
+   "n": 35,
+   "d": 98,
+   "pct": 36
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 65,
+    "controlled": 20
+   },
+   "TRAIN": {
+    "claims": 33,
+    "controlled": 10
+   }
+  },
+  "reports_no_claim": {
+   "n": 18,
+   "d": 58,
+   "pct": 31
+  },
+  "reports_with_claim": 40,
+  "reports_any_controlled": {
+   "n": 18,
+   "d": 40,
+   "pct": 45
+  },
+  "reports_all_controlled": {
+   "n": 4,
+   "d": 40,
+   "pct": 10
+  },
+  "reports_none_controlled": {
+   "n": 22,
+   "d": 40,
+   "pct": 55
+  },
+  "multi_run": {
+   "n": 6,
+   "d": 58,
+   "pct": 10
+  },
+  "one_run": {
+   "n": 1,
+   "d": 58,
+   "pct": 2
+  },
+  "rerun": {
+   "n": 16,
+   "d": 58,
+   "pct": 28
+  },
+  "rerun_some": {
+   "n": 44,
+   "d": 58,
+   "pct": 76
+  },
+  "copied": {
+   "n": 30,
+   "d": 58,
+   "pct": 52
+  },
+  "third_party": {
+   "n": 7,
+   "d": 58,
+   "pct": 12
+  },
+  "data_full": {
+   "n": 10,
+   "d": 58,
+   "pct": 17
+  },
+  "data_partial": {
+   "n": 45,
+   "d": 58,
+   "pct": 78
+  },
+  "data_none": {
+   "n": 3,
+   "d": 58,
+   "pct": 5
+  },
+  "tokens": {
+   "n": 43,
+   "d": 58,
+   "pct": 74
+  },
+  "compute": {
+   "n": 20,
+   "d": 58,
+   "pct": 34
+  },
+  "all_three": {
+   "n": 5,
+   "d": 58,
+   "pct": 9
+  },
+  "score_dist": {
+   "0": 32,
+   "1": 17,
+   "2": 7,
+   "3": 2,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 68,
+   "not_new": 20,
+   "disputed": 10,
+   "new_pct": {
+    "n": 68,
+    "d": 98,
+    "pct": 69
+   },
+   "not_new_pct": {
+    "n": 20,
+    "d": 98,
+    "pct": 20
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 22,
+     "d": 68,
+     "pct": 32
+    },
+    "confounded": {
+     "n": 27,
+     "d": 68,
+     "pct": 40
+    },
+    "none": {
+     "n": 19,
+     "d": 68,
+     "pct": 28
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 6,
+     "d": 20,
+     "pct": 30
+    },
+    "confounded": {
+     "n": 5,
+     "d": 20,
+     "pct": 25
+    },
+    "none": {
+     "n": 9,
+     "d": 20,
+     "pct": 45
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 2,
+     "d": 10,
+     "pct": 20
+    },
+    "confounded": {
+     "n": 1,
+     "d": 10,
+     "pct": 10
+    },
+    "none": {
+     "n": 7,
+     "d": 10,
+     "pct": 70
+    }
+   },
+   "reports_with_new": 34,
+   "reports_new_all": {
+    "n": 4,
+    "d": 34,
+    "pct": 12
+   },
+   "reports_new_any": {
+    "n": 14,
+    "d": 34,
+    "pct": 41
+   },
+   "reports_new_none": {
+    "n": 20,
+    "d": 34,
+    "pct": 59
+   },
+   "reports_no_new": 24,
+   "reports_rule1_met": 3,
+   "fig_c": {
+    "every": 3,
+    "some": 11,
+    "none": 20,
+    "disputed_only": 2,
+    "no_part": 22
+   },
+   "reports_disputed_only": 2
+  },
+  "rule1_all": {
+   "n": 4,
+   "d": 40,
+   "pct": 10
+  }
+ },
+ "from2023": {
+  "reports": 49,
+  "claims": 90,
+  "controlled": {
+   "n": 27,
+   "d": 90,
+   "pct": 30
+  },
+  "confounded": {
+   "n": 29,
+   "d": 90,
+   "pct": 32
+  },
+  "none": {
+   "n": 34,
+   "d": 90,
+   "pct": 38
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 63,
+    "controlled": 19
+   },
+   "TRAIN": {
+    "claims": 27,
+    "controlled": 8
+   }
+  },
+  "reports_no_claim": {
+   "n": 13,
+   "d": 49,
+   "pct": 27
+  },
+  "reports_with_claim": 36,
+  "reports_any_controlled": {
+   "n": 15,
+   "d": 36,
+   "pct": 42
+  },
+  "reports_all_controlled": {
+   "n": 4,
+   "d": 36,
+   "pct": 11
+  },
+  "reports_none_controlled": {
+   "n": 21,
+   "d": 36,
+   "pct": 58
+  },
+  "multi_run": {
+   "n": 4,
+   "d": 49,
+   "pct": 8
+  },
+  "one_run": {
+   "n": 1,
+   "d": 49,
+   "pct": 2
+  },
+  "rerun": {
+   "n": 14,
+   "d": 49,
+   "pct": 29
+  },
+  "rerun_some": {
+   "n": 37,
+   "d": 49,
+   "pct": 76
+  },
+  "copied": {
+   "n": 23,
+   "d": 49,
+   "pct": 47
+  },
+  "third_party": {
+   "n": 9,
+   "d": 49,
+   "pct": 18
+  },
+  "data_full": {
+   "n": 8,
+   "d": 49,
+   "pct": 16
+  },
+  "data_partial": {
+   "n": 38,
+   "d": 49,
+   "pct": 78
+  },
+  "data_none": {
+   "n": 3,
+   "d": 49,
+   "pct": 6
+  },
+  "tokens": {
+   "n": 43,
+   "d": 49,
+   "pct": 88
+  },
+  "compute": {
+   "n": 16,
+   "d": 49,
+   "pct": 33
+  },
+  "all_three": {
+   "n": 5,
+   "d": 49,
+   "pct": 10
+  },
+  "score_dist": {
+   "0": 23,
+   "1": 19,
+   "2": 5,
+   "3": 2,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 59,
+   "not_new": 22,
+   "disputed": 9,
+   "new_pct": {
+    "n": 59,
+    "d": 90,
+    "pct": 66
+   },
+   "not_new_pct": {
+    "n": 22,
+    "d": 90,
+    "pct": 24
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 19,
+     "d": 59,
+     "pct": 32
+    },
+    "confounded": {
+     "n": 22,
+     "d": 59,
+     "pct": 37
+    },
+    "none": {
+     "n": 18,
+     "d": 59,
+     "pct": 31
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 8,
+     "d": 22,
+     "pct": 36
+    },
+    "confounded": {
+     "n": 4,
+     "d": 22,
+     "pct": 18
+    },
+    "none": {
+     "n": 10,
+     "d": 22,
+     "pct": 45
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 0,
+     "d": 9,
+     "pct": 0
+    },
+    "confounded": {
+     "n": 3,
+     "d": 9,
+     "pct": 33
+    },
+    "none": {
+     "n": 6,
+     "d": 9,
+     "pct": 67
+    }
+   },
+   "reports_with_new": 28,
+   "reports_new_all": {
+    "n": 3,
+    "d": 28,
+    "pct": 11
+   },
+   "reports_new_any": {
+    "n": 11,
+    "d": 28,
+    "pct": 39
+   },
+   "reports_new_none": {
+    "n": 17,
+    "d": 28,
+    "pct": 61
+   },
+   "reports_no_new": 21,
+   "reports_rule1_met": 3,
+   "fig_c": {
+    "every": 3,
+    "some": 8,
+    "none": 17,
+    "disputed_only": 3,
+    "no_part": 18
+   },
+   "reports_disputed_only": 3
+  },
+  "rule1_all": {
+   "n": 4,
+   "d": 36,
+   "pct": 11
+  }
+ },
+ "text2023": {
+  "reports": 44,
+  "claims": 77,
+  "controlled": {
+   "n": 22,
+   "d": 77,
+   "pct": 29
+  },
+  "confounded": {
+   "n": 28,
+   "d": 77,
+   "pct": 36
+  },
+  "none": {
+   "n": 27,
+   "d": 77,
+   "pct": 35
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 55,
+    "controlled": 16
+   },
+   "TRAIN": {
+    "claims": 22,
+    "controlled": 6
+   }
+  },
+  "reports_no_claim": {
+   "n": 13,
+   "d": 44,
+   "pct": 30
+  },
+  "reports_with_claim": 31,
+  "reports_any_controlled": {
+   "n": 13,
+   "d": 31,
+   "pct": 42
+  },
+  "reports_all_controlled": {
+   "n": 4,
+   "d": 31,
+   "pct": 13
+  },
+  "reports_none_controlled": {
+   "n": 18,
+   "d": 31,
+   "pct": 58
+  },
+  "multi_run": {
+   "n": 4,
+   "d": 44,
+   "pct": 9
+  },
+  "one_run": {
+   "n": 1,
+   "d": 44,
+   "pct": 2
+  },
+  "rerun": {
+   "n": 14,
+   "d": 44,
+   "pct": 32
+  },
+  "rerun_some": {
+   "n": 33,
+   "d": 44,
+   "pct": 75
+  },
+  "copied": {
+   "n": 19,
+   "d": 44,
+   "pct": 43
+  },
+  "third_party": {
+   "n": 9,
+   "d": 44,
+   "pct": 20
+  },
+  "data_full": {
+   "n": 8,
+   "d": 44,
+   "pct": 18
+  },
+  "data_partial": {
+   "n": 33,
+   "d": 44,
+   "pct": 75
+  },
+  "data_none": {
+   "n": 3,
+   "d": 44,
+   "pct": 7
+  },
+  "tokens": {
+   "n": 40,
+   "d": 44,
+   "pct": 91
+  },
+  "compute": {
+   "n": 16,
+   "d": 44,
+   "pct": 36
+  },
+  "all_three": {
+   "n": 5,
+   "d": 44,
+   "pct": 11
+  },
+  "score_dist": {
+   "0": 18,
+   "1": 19,
+   "2": 5,
+   "3": 2,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 46,
+   "not_new": 22,
+   "disputed": 9,
+   "new_pct": {
+    "n": 46,
+    "d": 77,
+    "pct": 60
+   },
+   "not_new_pct": {
+    "n": 22,
+    "d": 77,
+    "pct": 29
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 14,
+     "d": 46,
+     "pct": 30
+    },
+    "confounded": {
+     "n": 21,
+     "d": 46,
+     "pct": 46
+    },
+    "none": {
+     "n": 11,
+     "d": 46,
+     "pct": 24
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 8,
+     "d": 22,
+     "pct": 36
+    },
+    "confounded": {
+     "n": 4,
+     "d": 22,
+     "pct": 18
+    },
+    "none": {
+     "n": 10,
+     "d": 22,
+     "pct": 45
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 0,
+     "d": 9,
+     "pct": 0
+    },
+    "confounded": {
+     "n": 3,
+     "d": 9,
+     "pct": 33
+    },
+    "none": {
+     "n": 6,
+     "d": 9,
+     "pct": 67
+    }
+   },
+   "reports_with_new": 23,
+   "reports_new_all": {
+    "n": 3,
+    "d": 23,
+    "pct": 13
+   },
+   "reports_new_any": {
+    "n": 9,
+    "d": 23,
+    "pct": 39
+   },
+   "reports_new_none": {
+    "n": 14,
+    "d": 23,
+    "pct": 61
+   },
+   "reports_no_new": 21,
+   "reports_rule1_met": 3,
+   "fig_c": {
+    "every": 3,
+    "some": 6,
+    "none": 14,
+    "disputed_only": 3,
+    "no_part": 18
+   },
+   "reports_disputed_only": 3
+  },
+  "rule1_all": {
+   "n": 4,
+   "d": 31,
+   "pct": 13
+  }
+ },
+ "by_year": {
+  "2020-2022": {
+   "reports": 15,
+   "claims": 17,
+   "controlled": {
+    "n": 6,
+    "d": 17,
+    "pct": 35
+   },
+   "confounded": {
+    "n": 8,
+    "d": 17,
+    "pct": 47
+   },
+   "none": {
+    "n": 3,
+    "d": 17,
+    "pct": 18
+   },
+   "by_category": {
+    "ARCH": {
+     "claims": 9,
+     "controlled": 2
+    },
+    "TRAIN": {
+     "claims": 8,
+     "controlled": 4
+    }
+   },
+   "reports_no_claim": {
+    "n": 6,
+    "d": 15,
+    "pct": 40
+   },
+   "reports_with_claim": 9,
+   "reports_any_controlled": {
+    "n": 5,
+    "d": 9,
+    "pct": 56
+   },
+   "reports_all_controlled": {
+    "n": 1,
+    "d": 9,
+    "pct": 11
+   },
+   "reports_none_controlled": {
+    "n": 4,
+    "d": 9,
+    "pct": 44
+   },
+   "multi_run": {
+    "n": 4,
+    "d": 15,
+    "pct": 27
+   },
+   "one_run": {
+    "n": 0,
+    "d": 15,
+    "pct": 0
+   },
+   "rerun": {
+    "n": 2,
+    "d": 15,
+    "pct": 13
+   },
+   "rerun_some": {
+    "n": 11,
+    "d": 15,
+    "pct": 73
+   },
+   "copied": {
+    "n": 11,
+    "d": 15,
+    "pct": 73
+   },
+   "third_party": {
+    "n": 3,
+    "d": 15,
+    "pct": 20
+   },
+   "data_full": {
+    "n": 2,
+    "d": 15,
+    "pct": 13
+   },
+   "data_partial": {
+    "n": 13,
+    "d": 15,
+    "pct": 87
+   },
+   "data_none": {
+    "n": 0,
+    "d": 15,
+    "pct": 0
+   },
+   "tokens": {
+    "n": 5,
+    "d": 15,
+    "pct": 33
+   },
+   "compute": {
+    "n": 5,
+    "d": 15,
+    "pct": 33
+   },
+   "all_three": {
+    "n": 0,
+    "d": 15,
+    "pct": 0
+   },
+   "score_dist": {
+    "0": 10,
+    "1": 1,
+    "2": 3,
+    "3": 1,
+    "4": 0,
+    "5": 0
+   },
+   "max_score": 3,
+   "origin": {
+    "new": 12,
+    "not_new": 1,
+    "disputed": 4,
+    "new_pct": {
+     "n": 12,
+     "d": 17,
+     "pct": 71
+    },
+    "not_new_pct": {
+     "n": 1,
+     "d": 17,
+     "pct": 6
+    },
+    "new_ev": {
+     "controlled": {
+      "n": 4,
+      "d": 12,
+      "pct": 33
+     },
+     "confounded": {
+      "n": 7,
+      "d": 12,
+      "pct": 58
+     },
+     "none": {
+      "n": 1,
+      "d": 12,
+      "pct": 8
+     }
+    },
+    "not_new_ev": {
+     "controlled": {
+      "n": 0,
+      "d": 1,
+      "pct": 0
+     },
+     "confounded": {
+      "n": 1,
+      "d": 1,
+      "pct": 100
+     },
+     "none": {
+      "n": 0,
+      "d": 1,
+      "pct": 0
+     }
+    },
+    "disputed_ev": {
+     "controlled": {
+      "n": 2,
+      "d": 4,
+      "pct": 50
+     },
+     "confounded": {
+      "n": 0,
+      "d": 4,
+      "pct": 0
+     },
+     "none": {
+      "n": 2,
+      "d": 4,
+      "pct": 50
+     }
+    },
+    "reports_with_new": 9,
+    "reports_new_all": {
+     "n": 2,
+     "d": 9,
+     "pct": 22
+    },
+    "reports_new_any": {
+     "n": 4,
+     "d": 9,
+     "pct": 44
+    },
+    "reports_new_none": {
+     "n": 5,
+     "d": 9,
+     "pct": 56
+    },
+    "reports_no_new": 6,
+    "reports_rule1_met": 1,
+    "fig_c": {
+     "every": 1,
+     "some": 3,
+     "none": 5,
+     "disputed_only": 0,
+     "no_part": 6
+    },
+    "reports_disputed_only": 0
+   },
+   "rule1_all": {
+    "n": 1,
+    "d": 9,
+    "pct": 11
+   }
+  },
+  "2023": {
+   "reports": 8,
+   "claims": 10,
+   "controlled": {
+    "n": 5,
+    "d": 10,
+    "pct": 50
+   },
+   "confounded": {
+    "n": 2,
+    "d": 10,
+    "pct": 20
+   },
+   "none": {
+    "n": 3,
+    "d": 10,
+    "pct": 30
+   },
+   "by_category": {
+    "ARCH": {
+     "claims": 8,
+     "controlled": 4
+    },
+    "TRAIN": {
+     "claims": 2,
+     "controlled": 1
+    }
+   },
+   "reports_no_claim": {
+    "n": 3,
+    "d": 8,
+    "pct": 38
+   },
+   "reports_with_claim": 5,
+   "reports_any_controlled": {
+    "n": 3,
+    "d": 5,
+    "pct": 60
+   },
+   "reports_all_controlled": {
+    "n": 1,
+    "d": 5,
+    "pct": 20
+   },
+   "reports_none_controlled": {
+    "n": 2,
+    "d": 5,
+    "pct": 40
+   },
+   "multi_run": {
+    "n": 1,
+    "d": 8,
+    "pct": 13
+   },
+   "one_run": {
+    "n": 1,
+    "d": 8,
+    "pct": 13
+   },
+   "rerun": {
+    "n": 1,
+    "d": 8,
+    "pct": 13
+   },
+   "rerun_some": {
+    "n": 4,
+    "d": 8,
+    "pct": 50
+   },
+   "copied": {
+    "n": 5,
+    "d": 8,
+    "pct": 63
+   },
+   "third_party": {
+    "n": 1,
+    "d": 8,
+    "pct": 13
+   },
+   "data_full": {
+    "n": 2,
+    "d": 8,
+    "pct": 25
+   },
+   "data_partial": {
+    "n": 5,
+    "d": 8,
+    "pct": 63
+   },
+   "data_none": {
+    "n": 1,
+    "d": 8,
+    "pct": 13
+   },
+   "tokens": {
+    "n": 6,
+    "d": 8,
+    "pct": 75
+   },
+   "compute": {
+    "n": 4,
+    "d": 8,
+    "pct": 50
+   },
+   "all_three": {
+    "n": 1,
+    "d": 8,
+    "pct": 13
+   },
+   "score_dist": {
+    "0": 4,
+    "1": 3,
+    "2": 1,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "max_score": 2,
+   "origin": {
+    "new": 6,
+    "not_new": 4,
+    "disputed": 0,
+    "new_pct": {
+     "n": 6,
+     "d": 10,
+     "pct": 60
+    },
+    "not_new_pct": {
+     "n": 4,
+     "d": 10,
+     "pct": 40
+    },
+    "new_ev": {
+     "controlled": {
+      "n": 4,
+      "d": 6,
+      "pct": 67
+     },
+     "confounded": {
+      "n": 1,
+      "d": 6,
+      "pct": 17
+     },
+     "none": {
+      "n": 1,
+      "d": 6,
+      "pct": 17
+     }
+    },
+    "not_new_ev": {
+     "controlled": {
+      "n": 1,
+      "d": 4,
+      "pct": 25
+     },
+     "confounded": {
+      "n": 1,
+      "d": 4,
+      "pct": 25
+     },
+     "none": {
+      "n": 2,
+      "d": 4,
+      "pct": 50
+     }
+    },
+    "disputed_ev": {
+     "controlled": {
+      "n": 0,
+      "d": 0,
+      "pct": null
+     },
+     "confounded": {
+      "n": 0,
+      "d": 0,
+      "pct": null
+     },
+     "none": {
+      "n": 0,
+      "d": 0,
+      "pct": null
+     }
+    },
+    "reports_with_new": 3,
+    "reports_new_all": {
+     "n": 1,
+     "d": 3,
+     "pct": 33
+    },
+    "reports_new_any": {
+     "n": 2,
+     "d": 3,
+     "pct": 67
+    },
+    "reports_new_none": {
+     "n": 1,
+     "d": 3,
+     "pct": 33
+    },
+    "reports_no_new": 5,
+    "reports_rule1_met": 1,
+    "fig_c": {
+     "every": 1,
+     "some": 1,
+     "none": 1,
+     "disputed_only": 0,
+     "no_part": 5
+    },
+    "reports_disputed_only": 0
+   },
+   "rule1_all": {
+    "n": 1,
+    "d": 5,
+    "pct": 20
+   }
+  },
+  "2024": {
+   "reports": 23,
+   "claims": 44,
+   "controlled": {
+    "n": 14,
+    "d": 44,
+    "pct": 32
+   },
+   "confounded": {
+    "n": 12,
+    "d": 44,
+    "pct": 27
+   },
+   "none": {
+    "n": 18,
+    "d": 44,
+    "pct": 41
+   },
+   "by_category": {
+    "ARCH": {
+     "claims": 33,
+     "controlled": 9
+    },
+    "TRAIN": {
+     "claims": 11,
+     "controlled": 5
+    }
+   },
+   "reports_no_claim": {
+    "n": 7,
+    "d": 23,
+    "pct": 30
+   },
+   "reports_with_claim": 16,
+   "reports_any_controlled": {
+    "n": 7,
+    "d": 16,
+    "pct": 44
+   },
+   "reports_all_controlled": {
+    "n": 1,
+    "d": 16,
+    "pct": 6
+   },
+   "reports_none_controlled": {
+    "n": 9,
+    "d": 16,
+    "pct": 56
+   },
+   "multi_run": {
+    "n": 2,
+    "d": 23,
+    "pct": 9
+   },
+   "one_run": {
+    "n": 0,
+    "d": 23,
+    "pct": 0
+   },
+   "rerun": {
+    "n": 7,
+    "d": 23,
+    "pct": 30
+   },
+   "rerun_some": {
+    "n": 18,
+    "d": 23,
+    "pct": 78
+   },
+   "copied": {
+    "n": 11,
+    "d": 23,
+    "pct": 48
+   },
+   "third_party": {
+    "n": 5,
+    "d": 23,
+    "pct": 22
+   },
+   "data_full": {
+    "n": 5,
+    "d": 23,
+    "pct": 22
+   },
+   "data_partial": {
+    "n": 17,
+    "d": 23,
+    "pct": 74
+   },
+   "data_none": {
+    "n": 1,
+    "d": 23,
+    "pct": 4
+   },
+   "tokens": {
+    "n": 20,
+    "d": 23,
+    "pct": 87
+   },
+   "compute": {
+    "n": 8,
+    "d": 23,
+    "pct": 35
+   },
+   "all_three": {
+    "n": 3,
+    "d": 23,
+    "pct": 13
+   },
+   "score_dist": {
+    "0": 11,
+    "1": 8,
+    "2": 3,
+    "3": 1,
+    "4": 0,
+    "5": 0
+   },
+   "max_score": 3,
+   "origin": {
+    "new": 29,
+    "not_new": 11,
+    "disputed": 4,
+    "new_pct": {
+     "n": 29,
+     "d": 44,
+     "pct": 66
+    },
+    "not_new_pct": {
+     "n": 11,
+     "d": 44,
+     "pct": 25
+    },
+    "new_ev": {
+     "controlled": {
+      "n": 8,
+      "d": 29,
+      "pct": 28
+     },
+     "confounded": {
+      "n": 10,
+      "d": 29,
+      "pct": 34
+     },
+     "none": {
+      "n": 11,
+      "d": 29,
+      "pct": 38
+     }
+    },
+    "not_new_ev": {
+     "controlled": {
+      "n": 6,
+      "d": 11,
+      "pct": 55
+     },
+     "confounded": {
+      "n": 1,
+      "d": 11,
+      "pct": 9
+     },
+     "none": {
+      "n": 4,
+      "d": 11,
+      "pct": 36
+     }
+    },
+    "disputed_ev": {
+     "controlled": {
+      "n": 0,
+      "d": 4,
+      "pct": 0
+     },
+     "confounded": {
+      "n": 1,
+      "d": 4,
+      "pct": 25
+     },
+     "none": {
+      "n": 3,
+      "d": 4,
+      "pct": 75
+     }
+    },
+    "reports_with_new": 12,
+    "reports_new_all": {
+     "n": 0,
+     "d": 12,
+     "pct": 0
+    },
+    "reports_new_any": {
+     "n": 5,
+     "d": 12,
+     "pct": 42
+    },
+    "reports_new_none": {
+     "n": 7,
+     "d": 12,
+     "pct": 58
+    },
+    "reports_no_new": 11,
+    "reports_rule1_met": 0,
+    "fig_c": {
+     "every": 0,
+     "some": 5,
+     "none": 7,
+     "disputed_only": 2,
+     "no_part": 9
+    },
+    "reports_disputed_only": 2
+   },
+   "rule1_all": {
+    "n": 1,
+    "d": 16,
+    "pct": 6
+   }
+  },
+  "2025": {
+   "reports": 16,
+   "claims": 33,
+   "controlled": {
+    "n": 8,
+    "d": 33,
+    "pct": 24
+   },
+   "confounded": {
+    "n": 15,
+    "d": 33,
+    "pct": 45
+   },
+   "none": {
+    "n": 10,
+    "d": 33,
+    "pct": 30
+   },
+   "by_category": {
+    "ARCH": {
+     "claims": 20,
+     "controlled": 6
+    },
+    "TRAIN": {
+     "claims": 13,
+     "controlled": 2
+    }
+   },
+   "reports_no_claim": {
+    "n": 2,
+    "d": 16,
+    "pct": 13
+   },
+   "reports_with_claim": 14,
+   "reports_any_controlled": {
+    "n": 5,
+    "d": 14,
+    "pct": 36
+   },
+   "reports_all_controlled": {
+    "n": 2,
+    "d": 14,
+    "pct": 14
+   },
+   "reports_none_controlled": {
+    "n": 9,
+    "d": 14,
+    "pct": 64
+   },
+   "multi_run": {
+    "n": 1,
+    "d": 16,
+    "pct": 6
+   },
+   "one_run": {
+    "n": 0,
+    "d": 16,
+    "pct": 0
+   },
+   "rerun": {
+    "n": 6,
+    "d": 16,
+    "pct": 38
+   },
+   "rerun_some": {
+    "n": 14,
+    "d": 16,
+    "pct": 88
+   },
+   "copied": {
+    "n": 7,
+    "d": 16,
+    "pct": 44
+   },
+   "third_party": {
+    "n": 3,
+    "d": 16,
+    "pct": 19
+   },
+   "data_full": {
+    "n": 1,
+    "d": 16,
+    "pct": 6
+   },
+   "data_partial": {
+    "n": 14,
+    "d": 16,
+    "pct": 88
+   },
+   "data_none": {
+    "n": 1,
+    "d": 16,
+    "pct": 6
+   },
+   "tokens": {
+    "n": 15,
+    "d": 16,
+    "pct": 94
+   },
+   "compute": {
+    "n": 4,
+    "d": 16,
+    "pct": 25
+   },
+   "all_three": {
+    "n": 1,
+    "d": 16,
+    "pct": 6
+   },
+   "score_dist": {
+    "0": 6,
+    "1": 8,
+    "2": 1,
+    "3": 1,
+    "4": 0,
+    "5": 0
+   },
+   "max_score": 3,
+   "origin": {
+    "new": 23,
+    "not_new": 6,
+    "disputed": 4,
+    "new_pct": {
+     "n": 23,
+     "d": 33,
+     "pct": 70
+    },
+    "not_new_pct": {
+     "n": 6,
+     "d": 33,
+     "pct": 18
+    },
+    "new_ev": {
+     "controlled": {
+      "n": 7,
+      "d": 23,
+      "pct": 30
+     },
+     "confounded": {
+      "n": 11,
+      "d": 23,
+      "pct": 48
+     },
+     "none": {
+      "n": 5,
+      "d": 23,
+      "pct": 22
+     }
+    },
+    "not_new_ev": {
+     "controlled": {
+      "n": 1,
+      "d": 6,
+      "pct": 17
+     },
+     "confounded": {
+      "n": 2,
+      "d": 6,
+      "pct": 33
+     },
+     "none": {
+      "n": 3,
+      "d": 6,
+      "pct": 50
+     }
+    },
+    "disputed_ev": {
+     "controlled": {
+      "n": 0,
+      "d": 4,
+      "pct": 0
+     },
+     "confounded": {
+      "n": 2,
+      "d": 4,
+      "pct": 50
+     },
+     "none": {
+      "n": 2,
+      "d": 4,
+      "pct": 50
+     }
+    },
+    "reports_with_new": 12,
+    "reports_new_all": {
+     "n": 2,
+     "d": 12,
+     "pct": 17
+    },
+    "reports_new_any": {
+     "n": 4,
+     "d": 12,
+     "pct": 33
+    },
+    "reports_new_none": {
+     "n": 8,
+     "d": 12,
+     "pct": 67
+    },
+    "reports_no_new": 4,
+    "reports_rule1_met": 2,
+    "fig_c": {
+     "every": 2,
+     "some": 2,
+     "none": 8,
+     "disputed_only": 1,
+     "no_part": 3
+    },
+    "reports_disputed_only": 1
+   },
+   "rule1_all": {
+    "n": 2,
+    "d": 14,
+    "pct": 14
+   }
+  },
+  "2026": {
+   "reports": 2,
+   "claims": 3,
+   "controlled": {
+    "n": 0,
+    "d": 3,
+    "pct": 0
+   },
+   "confounded": {
+    "n": 0,
+    "d": 3,
+    "pct": 0
+   },
+   "none": {
+    "n": 3,
+    "d": 3,
+    "pct": 100
+   },
+   "by_category": {
+    "ARCH": {
+     "claims": 2,
+     "controlled": 0
+    },
+    "TRAIN": {
+     "claims": 1,
+     "controlled": 0
+    }
+   },
+   "reports_no_claim": {
+    "n": 1,
+    "d": 2,
+    "pct": 50
+   },
+   "reports_with_claim": 1,
+   "reports_any_controlled": {
+    "n": 0,
+    "d": 1,
+    "pct": 0
+   },
+   "reports_all_controlled": {
+    "n": 0,
+    "d": 1,
+    "pct": 0
+   },
+   "reports_none_controlled": {
+    "n": 1,
+    "d": 1,
+    "pct": 100
+   },
+   "multi_run": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "one_run": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "rerun": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "rerun_some": {
+    "n": 1,
+    "d": 2,
+    "pct": 50
+   },
+   "copied": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "third_party": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "data_full": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "data_partial": {
+    "n": 2,
+    "d": 2,
+    "pct": 100
+   },
+   "data_none": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "tokens": {
+    "n": 2,
+    "d": 2,
+    "pct": 100
+   },
+   "compute": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "all_three": {
+    "n": 0,
+    "d": 2,
+    "pct": 0
+   },
+   "score_dist": {
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "max_score": 0,
+   "origin": {
+    "new": 1,
+    "not_new": 1,
+    "disputed": 1,
+    "new_pct": {
+     "n": 1,
+     "d": 3,
+     "pct": 33
+    },
+    "not_new_pct": {
+     "n": 1,
+     "d": 3,
+     "pct": 33
+    },
+    "new_ev": {
+     "controlled": {
+      "n": 0,
+      "d": 1,
+      "pct": 0
+     },
+     "confounded": {
+      "n": 0,
+      "d": 1,
+      "pct": 0
+     },
+     "none": {
+      "n": 1,
+      "d": 1,
+      "pct": 100
+     }
+    },
+    "not_new_ev": {
+     "controlled": {
+      "n": 0,
+      "d": 1,
+      "pct": 0
+     },
+     "confounded": {
+      "n": 0,
+      "d": 1,
+      "pct": 0
+     },
+     "none": {
+      "n": 1,
+      "d": 1,
+      "pct": 100
+     }
+    },
+    "disputed_ev": {
+     "controlled": {
+      "n": 0,
+      "d": 1,
+      "pct": 0
+     },
+     "confounded": {
+      "n": 0,
+      "d": 1,
+      "pct": 0
+     },
+     "none": {
+      "n": 1,
+      "d": 1,
+      "pct": 100
+     }
+    },
+    "reports_with_new": 1,
+    "reports_new_all": {
+     "n": 0,
+     "d": 1,
+     "pct": 0
+    },
+    "reports_new_any": {
+     "n": 0,
+     "d": 1,
+     "pct": 0
+    },
+    "reports_new_none": {
+     "n": 1,
+     "d": 1,
+     "pct": 100
+    },
+    "reports_no_new": 1,
+    "reports_rule1_met": 0,
+    "fig_c": {
+     "every": 0,
+     "some": 0,
+     "none": 1,
+     "disputed_only": 0,
+     "no_part": 1
+    },
+    "reports_disputed_only": 0
+   },
+   "rule1_all": {
+    "n": 0,
+    "d": 1,
+    "pct": 0
+   }
+  }
+ },
+ "coder_A": {
+  "reports": 64,
+  "claims": 130,
+  "controlled": {
+   "n": 39,
+   "d": 130,
+   "pct": 30
+  },
+  "confounded": {
+   "n": 40,
+   "d": 130,
+   "pct": 31
+  },
+  "none": {
+   "n": 51,
+   "d": 130,
+   "pct": 39
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 87,
+    "controlled": 28
+   },
+   "TRAIN": {
+    "claims": 43,
+    "controlled": 11
+   }
+  },
+  "reports_no_claim": {
+   "n": 10,
+   "d": 64,
+   "pct": 16
+  },
+  "reports_with_claim": 54,
+  "reports_any_controlled": {
+   "n": 22,
+   "d": 54,
+   "pct": 41
+  },
+  "reports_all_controlled": {
+   "n": 6,
+   "d": 54,
+   "pct": 11
+  },
+  "reports_none_controlled": {
+   "n": 32,
+   "d": 54,
+   "pct": 59
+  },
+  "multi_run": {
+   "n": 8,
+   "d": 64,
+   "pct": 13
+  },
+  "one_run": {
+   "n": 0,
+   "d": 64,
+   "pct": 0
+  },
+  "rerun": {
+   "n": 18,
+   "d": 64,
+   "pct": 28
+  },
+  "rerun_some": {
+   "n": 49,
+   "d": 64,
+   "pct": 77
+  },
+  "copied": {
+   "n": 35,
+   "d": 64,
+   "pct": 55
+  },
+  "third_party": {
+   "n": 12,
+   "d": 64,
+   "pct": 19
+  },
+  "data_full": {
+   "n": 9,
+   "d": 64,
+   "pct": 14
+  },
+  "data_partial": {
+   "n": 51,
+   "d": 64,
+   "pct": 80
+  },
+  "data_none": {
+   "n": 4,
+   "d": 64,
+   "pct": 6
+  },
+  "tokens": {
+   "n": 48,
+   "d": 64,
+   "pct": 75
+  },
+  "compute": {
+   "n": 22,
+   "d": 64,
+   "pct": 34
+  },
+  "all_three": {
+   "n": 5,
+   "d": 64,
+   "pct": 8
+  },
+  "score_dist": {
+   "0": 30,
+   "1": 21,
+   "2": 10,
+   "3": 3,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 86,
+   "not_new": 44,
+   "disputed": 0,
+   "new_pct": {
+    "n": 86,
+    "d": 130,
+    "pct": 66
+   },
+   "not_new_pct": {
+    "n": 44,
+    "d": 130,
+    "pct": 34
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 30,
+     "d": 86,
+     "pct": 35
+    },
+    "confounded": {
+     "n": 30,
+     "d": 86,
+     "pct": 35
+    },
+    "none": {
+     "n": 26,
+     "d": 86,
+     "pct": 30
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 9,
+     "d": 44,
+     "pct": 20
+    },
+    "confounded": {
+     "n": 10,
+     "d": 44,
+     "pct": 23
+    },
+    "none": {
+     "n": 25,
+     "d": 44,
+     "pct": 57
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 0,
+     "d": 0,
+     "pct": null
+    },
+    "confounded": {
+     "n": 0,
+     "d": 0,
+     "pct": null
+    },
+    "none": {
+     "n": 0,
+     "d": 0,
+     "pct": null
+    }
+   },
+   "reports_with_new": 42,
+   "reports_new_all": {
+    "n": 7,
+    "d": 42,
+    "pct": 17
+   },
+   "reports_new_any": {
+    "n": 18,
+    "d": 42,
+    "pct": 43
+   },
+   "reports_new_none": {
+    "n": 24,
+    "d": 42,
+    "pct": 57
+   },
+   "reports_no_new": 22,
+   "reports_rule1_met": 7,
+   "fig_c": {
+    "every": 7,
+    "some": 11,
+    "none": 24,
+    "disputed_only": 0,
+    "no_part": 22
+   },
+   "reports_disputed_only": 0
+  },
+  "rule1_all": {
+   "n": 6,
+   "d": 54,
+   "pct": 11
+  }
+ },
+ "coder_B": {
+  "reports": 64,
+  "claims": 117,
+  "controlled": {
+   "n": 24,
+   "d": 117,
+   "pct": 21
+  },
+  "confounded": {
+   "n": 46,
+   "d": 117,
+   "pct": 39
+  },
+  "none": {
+   "n": 47,
+   "d": 117,
+   "pct": 40
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 78,
+    "controlled": 17
+   },
+   "TRAIN": {
+    "claims": 39,
+    "controlled": 7
+   }
+  },
+  "reports_no_claim": {
+   "n": 16,
+   "d": 64,
+   "pct": 25
+  },
+  "reports_with_claim": 48,
+  "reports_any_controlled": {
+   "n": 16,
+   "d": 48,
+   "pct": 33
+  },
+  "reports_all_controlled": {
+   "n": 4,
+   "d": 48,
+   "pct": 8
+  },
+  "reports_none_controlled": {
+   "n": 32,
+   "d": 48,
+   "pct": 67
+  },
+  "multi_run": {
+   "n": 9,
+   "d": 64,
+   "pct": 14
+  },
+  "one_run": {
+   "n": 3,
+   "d": 64,
+   "pct": 5
+  },
+  "rerun": {
+   "n": 16,
+   "d": 64,
+   "pct": 25
+  },
+  "rerun_some": {
+   "n": 45,
+   "d": 64,
+   "pct": 70
+  },
+  "copied": {
+   "n": 33,
+   "d": 64,
+   "pct": 52
+  },
+  "third_party": {
+   "n": 18,
+   "d": 64,
+   "pct": 28
+  },
+  "data_full": {
+   "n": 7,
+   "d": 64,
+   "pct": 11
+  },
+  "data_partial": {
+   "n": 56,
+   "d": 64,
+   "pct": 88
+  },
+  "data_none": {
+   "n": 1,
+   "d": 64,
+   "pct": 2
+  },
+  "tokens": {
+   "n": 48,
+   "d": 64,
+   "pct": 75
+  },
+  "compute": {
+   "n": 24,
+   "d": 64,
+   "pct": 38
+  },
+  "all_three": {
+   "n": 4,
+   "d": 64,
+   "pct": 6
+  },
+  "score_dist": {
+   "0": 27,
+   "1": 25,
+   "2": 10,
+   "3": 2,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 82,
+   "not_new": 35,
+   "disputed": 0,
+   "new_pct": {
+    "n": 82,
+    "d": 117,
+    "pct": 70
+   },
+   "not_new_pct": {
+    "n": 35,
+    "d": 117,
+    "pct": 30
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 18,
+     "d": 82,
+     "pct": 22
+    },
+    "confounded": {
+     "n": 33,
+     "d": 82,
+     "pct": 40
+    },
+    "none": {
+     "n": 31,
+     "d": 82,
+     "pct": 38
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 6,
+     "d": 35,
+     "pct": 17
+    },
+    "confounded": {
+     "n": 13,
+     "d": 35,
+     "pct": 37
+    },
+    "none": {
+     "n": 16,
+     "d": 35,
+     "pct": 46
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 0,
+     "d": 0,
+     "pct": null
+    },
+    "confounded": {
+     "n": 0,
+     "d": 0,
+     "pct": null
+    },
+    "none": {
+     "n": 0,
+     "d": 0,
+     "pct": null
+    }
+   },
+   "reports_with_new": 42,
+   "reports_new_all": {
+    "n": 4,
+    "d": 42,
+    "pct": 10
+   },
+   "reports_new_any": {
+    "n": 12,
+    "d": 42,
+    "pct": 29
+   },
+   "reports_new_none": {
+    "n": 30,
+    "d": 42,
+    "pct": 71
+   },
+   "reports_no_new": 22,
+   "reports_rule1_met": 4,
+   "fig_c": {
+    "every": 4,
+    "some": 8,
+    "none": 30,
+    "disputed_only": 0,
+    "no_part": 22
+   },
+   "reports_disputed_only": 0
+  },
+  "rule1_all": {
+   "n": 4,
+   "d": 48,
+   "pct": 8
+  }
+ },
+ "claim_categories": {
+  "OTHER": 104,
+  "ARCH": 72,
+  "DATA": 46,
+  "EFF": 46,
+  "TRAIN": 35,
+  "SCALE": 32,
+  "POST": 32,
+  "CTX": 17,
+  "EVAL": 15,
+  "TOK": 6
+ },
+ "claim_source": {
+  "resolved": 42,
+  "agreed": 65
+ },
+ "controlled_source": {
+  "resolved": 15,
+  "agreed": 18
+ },
+ "resolver_stats": {
+  "fields_resolved": 43,
+  "field_quote_fail": 0,
+  "claims_resolved": 42,
+  "claim_quote_fail": 0,
+  "claims_not_kept": 59,
+  "fields_pending": 0,
+  "claims_pending_pair": 0,
+  "claims_pending_single": 0
+ },
+ "pending": {
+  "n": 0,
+  "ids": []
+ },
+ "renames": {
+  "cases": 11,
+  "reports": 7,
+  "list": [
+   "Falcon Mamba: parallel prefill",
+   "Falcon: monolayer",
+   "Falcon: multigroup",
+   "Mamba-2: cumprodsum",
+   "Mamba-2: multi-contract ssm (mcs)",
+   "Mamba-2: state-passing mode",
+   "Mamba: selection",
+   "Mamba: selective copying task",
+   "MusicGen: text-normalization",
+   "X-MOD: modules",
+   "xLSTM: mlstm (covariance update in lstm framework)"
+  ]
+ },
+ "flow": {
+  "A_listed": 130,
+  "B_listed": 117,
+  "distinct": 166,
+  "matched": 81,
+  "matched_same_level": 65,
+  "matched_differ": 16,
+  "A_only": 49,
+  "B_only": 36,
+  "single": 85,
+  "single_kept": 26,
+  "single_dropped": 59,
+  "single_pending": 0,
+  "near_duplicates": 0
+ },
+ "both_listed": {
+  "reports": 64,
+  "claims": 81,
+  "controlled": {
+   "n": 26,
+   "d": 81,
+   "pct": 32
+  },
+  "confounded": {
+   "n": 25,
+   "d": 81,
+   "pct": 31
+  },
+  "none": {
+   "n": 30,
+   "d": 81,
+   "pct": 37
+  },
+  "by_category": {
+   "ARCH": {
+    "claims": 57,
+    "controlled": 17
+   },
+   "TRAIN": {
+    "claims": 24,
+    "controlled": 9
+   }
+  },
+  "reports_no_claim": {
+   "n": 22,
+   "d": 64,
+   "pct": 34
+  },
+  "reports_with_claim": 42,
+  "reports_any_controlled": {
+   "n": 16,
+   "d": 42,
+   "pct": 38
+  },
+  "reports_all_controlled": {
+   "n": 11,
+   "d": 42,
+   "pct": 26
+  },
+  "reports_none_controlled": {
+   "n": 26,
+   "d": 42,
+   "pct": 62
+  },
+  "multi_run": {
+   "n": 8,
+   "d": 64,
+   "pct": 13
+  },
+  "one_run": {
+   "n": 1,
+   "d": 64,
+   "pct": 2
+  },
+  "rerun": {
+   "n": 16,
+   "d": 64,
+   "pct": 25
+  },
+  "rerun_some": {
+   "n": 48,
+   "d": 64,
+   "pct": 75
+  },
+  "copied": {
+   "n": 34,
+   "d": 64,
+   "pct": 53
+  },
+  "third_party": {
+   "n": 12,
+   "d": 64,
+   "pct": 19
+  },
+  "data_full": {
+   "n": 10,
+   "d": 64,
+   "pct": 16
+  },
+  "data_partial": {
+   "n": 51,
+   "d": 64,
+   "pct": 80
+  },
+  "data_none": {
+   "n": 3,
+   "d": 64,
+   "pct": 5
+  },
+  "tokens": {
+   "n": 48,
+   "d": 64,
+   "pct": 75
+  },
+  "compute": {
+   "n": 21,
+   "d": 64,
+   "pct": 33
+  },
+  "all_three": {
+   "n": 5,
+   "d": 64,
+   "pct": 8
+  },
+  "score_dist": {
+   "0": 29,
+   "1": 23,
+   "2": 10,
+   "3": 2,
+   "4": 0,
+   "5": 0
+  },
+  "max_score": 3,
+  "origin": {
+   "new": 50,
+   "not_new": 20,
+   "disputed": 11,
+   "new_pct": {
+    "n": 50,
+    "d": 81,
+    "pct": 62
+   },
+   "not_new_pct": {
+    "n": 20,
+    "d": 81,
+    "pct": 25
+   },
+   "new_ev": {
+    "controlled": {
+     "n": 16,
+     "d": 50,
+     "pct": 32
+    },
+    "confounded": {
+     "n": 21,
+     "d": 50,
+     "pct": 42
+    },
+    "none": {
+     "n": 13,
+     "d": 50,
+     "pct": 26
+    }
+   },
+   "not_new_ev": {
+    "controlled": {
+     "n": 8,
+     "d": 20,
+     "pct": 40
+    },
+    "confounded": {
+     "n": 2,
+     "d": 20,
+     "pct": 10
+    },
+    "none": {
+     "n": 10,
+     "d": 20,
+     "pct": 50
+    }
+   },
+   "disputed_ev": {
+    "controlled": {
+     "n": 2,
+     "d": 11,
+     "pct": 18
+    },
+    "confounded": {
+     "n": 2,
+     "d": 11,
+     "pct": 18
+    },
+    "none": {
+     "n": 7,
+     "d": 11,
+     "pct": 64
+    }
+   },
+   "reports_with_new": 31,
+   "reports_new_all": {
+    "n": 8,
+    "d": 31,
+    "pct": 26
+   },
+   "reports_new_any": {
+    "n": 11,
+    "d": 31,
+    "pct": 35
+   },
+   "reports_new_none": {
+    "n": 20,
+    "d": 31,
+    "pct": 65
+   },
+   "reports_no_new": 33,
+   "reports_rule1_met": 8,
+   "fig_c": {
+    "every": 8,
+    "some": 3,
+    "none": 20,
+    "disputed_only": 5,
+    "no_part": 28
+   },
+   "reports_disputed_only": 5
+  },
+  "rule1_all": {
+   "n": 11,
+   "d": 42,
+   "pct": 26
+  }
+ },
+ "subset_none": {
+  "A": {
+   "first": 46,
+   "other": 27
+  },
+  "B": {
+   "first": 49,
+   "other": 24
+  }
+ },
+ "nontext": {
+  "n": 7,
+  "from2023": 5
+ },
+ "quote_check": {
+  "A": {
+   "checked": 766,
+   "failed": 7,
+   "found_only_in_reading_order": 38
+  },
+  "B": {
+   "checked": 798,
+   "failed": 10,
+   "found_only_in_reading_order": 30
+  }
+ },
+ "coder_A_all_claims": {
+  "total": 428,
+  "arch_train": 130,
+  "other": 298,
+  "by_category": {
+   "OTHER": 104,
+   "ARCH": 87,
+   "DATA": 46,
+   "EFF": 46,
+   "TRAIN": 43,
+   "SCALE": 32,
+   "POST": 32,
+   "CTX": 17,
+   "EVAL": 15,
+   "TOK": 6
+  }
+ },
+ "reuse_x_claims": {
+  "reuse2": {
+   "reports": 33,
+   "with_arch_claim": 22,
+   "arch_claims": 39,
+   "controlled": 13,
+   "confounded": 11,
+   "none": 15,
+   "controlled_pct": 33
+  },
+  "own": {
+   "reports": 31,
+   "with_arch_claim": 18,
+   "arch_claims": 33,
+   "controlled": 8,
+   "confounded": 16,
+   "none": 9,
+   "controlled_pct": 24
+  }
+ },
+ "reuse_x_origin": {
+  "reuse2": {
+   "reports": 33,
+   "own_arch": 17,
+   "disputed_arch_only": 1,
+   "pct": 52,
+   "from2024": 30
+  },
+  "other": {
+   "reports": 31,
+   "own_arch": 13,
+   "disputed_arch_only": 4,
+   "pct": 42,
+   "from2024": 11
+  }
+ },
+ "rows": [
+  {
+   "arxiv": "2001.04063",
+   "model": "prophetnet",
+   "name": "ProphetNet",
+   "year": 2020,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 2,
+   "controlled": 1,
+   "confounded": 0,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": "?",
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 1,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2001.08210",
+   "model": "mbart",
+   "name": "mBART",
+   "year": 2020,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 1,
+   "controlled": 0,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2003.10555",
+   "model": "electra",
+   "name": "ELECTRA",
+   "year": 2020,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 1,
+   "controlled": 1,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "MULTI",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": true,
+    "N3_runs": true,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": true
+   },
+   "met": 3,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 1,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2007.14062",
+   "model": "big_bird",
+   "name": "BigBird",
+   "year": 2020,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 1,
+   "none": 1,
+   "seeds": "VAR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": true,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 2,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2103.06333",
+   "model": "plbart",
+   "name": "PLBART",
+   "year": 2021,
+   "stratum": "2020-2022",
+   "first40": false,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NO",
+   "scores_copied": "YES",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2104.09864",
+   "model": "roformer",
+   "name": "RoFormer",
+   "year": 2021,
+   "stratum": "2020-2022",
+   "first40": false,
+   "claims": 2,
+   "controlled": 1,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 1,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2109.10282",
+   "model": "trocr",
+   "name": "TrOCR",
+   "year": 2021,
+   "stratum": "2020-2022",
+   "first40": false,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 2,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2203.13474",
+   "model": "codegen",
+   "name": "CodeGen",
+   "year": 2022,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2204.06745",
+   "model": "gpt_neox",
+   "name": "GPT-NeoX-20B",
+   "year": 2022,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2205.01068",
+   "model": "opt",
+   "name": "OPT",
+   "year": 2022,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "YES",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2205.06266",
+   "model": "xmod",
+   "name": "X-MOD",
+   "year": 2022,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 2,
+   "controlled": 1,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "MULTI",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": true,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 2,
+   "renames": 1,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2205.14100",
+   "model": "git",
+   "name": "GIT",
+   "year": 2022,
+   "stratum": "2020-2022",
+   "first40": false,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 1,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "NO",
+   "scores_copied": "YES",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2206.12131",
+   "model": "mvp",
+   "name": "MVP",
+   "year": 2022,
+   "stratum": "2020-2022",
+   "first40": true,
+   "claims": 3,
+   "controlled": 2,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 1,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2210.10341",
+   "model": "biogpt",
+   "name": "BioGPT",
+   "year": 2022,
+   "stratum": "2020-2022",
+   "first40": false,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2211.05100",
+   "model": "bloom",
+   "name": "BLOOM",
+   "year": 2022,
+   "stratum": "2020-2022",
+   "first40": false,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "MULTI",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": true,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 2,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2301.03988",
+   "model": "gpt_bigcode",
+   "name": "SantaCoder",
+   "year": 2023,
+   "stratum": "2023",
+   "first40": false,
+   "claims": 2,
+   "controlled": 1,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2302.13971",
+   "model": "llama",
+   "name": "LLaMA",
+   "year": 2023,
+   "stratum": "2023",
+   "first40": false,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NO",
+   "scores_copied": "YES",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": true,
+    "N2_all": null
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2306.05284",
+   "model": "musicgen",
+   "name": "MusicGen",
+   "year": 2023,
+   "stratum": "2023",
+   "first40": false,
+   "claims": 3,
+   "controlled": 2,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 1,
+   "new": 3,
+   "new_controlled": 2,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2306.11644",
+   "model": "phi",
+   "name": "phi-1",
+   "year": 2023,
+   "stratum": "2023",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "YES",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2309.11419",
+   "model": "kosmos2_5",
+   "name": "KOSMOS-2.5",
+   "year": 2023,
+   "stratum": "2023",
+   "first40": true,
+   "claims": 1,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2310.06825",
+   "model": "mistral",
+   "name": "Mistral 7B",
+   "year": 2023,
+   "stratum": "2023",
+   "first40": true,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 2,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "YES",
+   "data": "NONE",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 2,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2311.16867",
+   "model": "falcon",
+   "name": "Falcon",
+   "year": 2023,
+   "stratum": "2023",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "VAR",
+   "rerun": "NO",
+   "scores_copied": "YES",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": true,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 1,
+   "renames": 2,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2312.00752",
+   "model": "mamba",
+   "name": "Mamba",
+   "year": 2023,
+   "stratum": "2023",
+   "first40": true,
+   "claims": 2,
+   "controlled": 2,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "ONE",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": true,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": true
+   },
+   "met": 1,
+   "renames": 1,
+   "new": 2,
+   "new_controlled": 2,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2401.04088",
+   "model": "mixtral",
+   "name": "Mixtral",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 1,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NR",
+   "third_party": "YES",
+   "data": "NONE",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 2,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2402.00838",
+   "model": "olmo",
+   "name": "OLMo",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "MULTI",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": true,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 2,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2402.16819",
+   "model": "nemotron",
+   "name": "Nemotron-4 15B",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "YES",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2402.19173",
+   "model": "starcoder2",
+   "name": "StarCoder2",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": true,
+    "N2_all": null
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2403.08295",
+   "model": "gemma",
+   "name": "Gemma",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2403.19887",
+   "model": "jamba",
+   "name": "Jamba",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 2,
+   "controlled": 1,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 1,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2404.07839",
+   "model": "recurrent_gemma",
+   "name": "RecurrentGemma",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 1,
+   "controlled": 0,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": "?",
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2404.14219",
+   "model": "phi3",
+   "name": "Phi-3",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2405.04434",
+   "model": "deepseek_v2",
+   "name": "DeepSeek-V2",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 3,
+   "controlled": 1,
+   "confounded": 0,
+   "none": 2,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 1,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2405.04517",
+   "model": "xlstm",
+   "name": "xLSTM",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 4,
+   "controlled": 0,
+   "confounded": 3,
+   "none": 1,
+   "seeds": "VAR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": true,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": true,
+    "N2_all": false
+   },
+   "met": 3,
+   "renames": 1,
+   "new": 4,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2405.16712",
+   "model": "zamba",
+   "name": "Zamba",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 4,
+   "controlled": 0,
+   "confounded": 2,
+   "none": 2,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 0,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2405.21060",
+   "model": "mamba2",
+   "name": "Mamba-2",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 3,
+   "controlled": 1,
+   "confounded": 2,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 1,
+   "new": 3,
+   "new_controlled": 1,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2406.12793",
+   "model": "glm",
+   "name": "ChatGLM",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2407.10671",
+   "model": "qwen2",
+   "name": "Qwen2",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2408.00118",
+   "model": "gemma2",
+   "name": "Gemma 2",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 3,
+   "controlled": 2,
+   "confounded": 0,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2409.02060",
+   "model": "olmoe",
+   "name": "OLMoE",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 4,
+   "controlled": 4,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": true,
+    "N2_all": true
+   },
+   "met": 2,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2409.18869",
+   "model": "emu3",
+   "name": "Emu3",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 2,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2410.00037",
+   "model": "moshi",
+   "name": "Moshi",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 4,
+   "controlled": 3,
+   "confounded": 0,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 4,
+   "new_controlled": 3,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2410.05355",
+   "model": "falcon_mamba",
+   "name": "Falcon Mamba",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 1,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": "?",
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 1,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2410.05993",
+   "model": "aria",
+   "name": "Aria",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 3,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 3,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 3,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2411.15242",
+   "model": "zamba2",
+   "name": "Zamba2",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 4,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 4,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2412.09871",
+   "model": "blt",
+   "name": "BLT",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": false,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 2,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2412.19437",
+   "model": "deepseek_v3",
+   "name": "DeepSeek-V3",
+   "year": 2024,
+   "stratum": "2024",
+   "first40": true,
+   "claims": 3,
+   "controlled": 2,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 3,
+   "new_controlled": 2,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2501.00656",
+   "model": "olmo2",
+   "name": "OLMo 2",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": false,
+   "claims": 3,
+   "controlled": 0,
+   "confounded": 3,
+   "none": 0,
+   "seeds": "MULTI",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "FULL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": true,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": true,
+    "N2_all": false
+   },
+   "met": 3,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2501.08313",
+   "model": "minimax",
+   "name": "MiniMax-01",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 2,
+   "controlled": 1,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 1,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2503.01743",
+   "model": "phi4_multimodal",
+   "name": "Phi-4-Mini",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 2,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2503.19786",
+   "model": "gemma3",
+   "name": "Gemma 3",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": false,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 2,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2504.03624",
+   "model": "nemotron_h",
+   "name": "Nemotron-H",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": false,
+   "claims": 2,
+   "controlled": 2,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": true,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": true
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 2,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2504.12285",
+   "model": "bitnet",
+   "name": "BitNet b1.58",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2505.09388",
+   "model": "qwen3",
+   "name": "Qwen3",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": false,
+   "claims": 1,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2506.05767",
+   "model": "dots1",
+   "name": "dots.llm1",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2506.21734",
+   "model": "hrm_text",
+   "name": "HRM",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 3,
+   "controlled": 0,
+   "confounded": 2,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "N",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 3,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2507.07024",
+   "model": "flex_olmo",
+   "name": "FlexOlmo",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": false,
+   "claims": 3,
+   "controlled": 2,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 3,
+   "new_controlled": 2,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2507.11407",
+   "model": "exaone4",
+   "name": "EXAONE 4.0",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 1,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "NONE",
+   "tokens": "Y",
+   "compute": "Y",
+   "items": {
+    "N2_ablation": "?",
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 1
+  },
+  {
+   "arxiv": "2508.06471",
+   "model": "glm4_moe",
+   "name": "GLM-4.5",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 2,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 2,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2509.01322",
+   "model": "longcat_flash",
+   "name": "LongCat-Flash",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 6,
+   "controlled": 0,
+   "confounded": 4,
+   "none": 2,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "MIXED",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 3,
+   "new_controlled": 0,
+   "disputed": 2
+  },
+  {
+   "arxiv": "2510.26692",
+   "model": "kimi_linear",
+   "name": "Kimi Linear",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 2,
+   "controlled": 2,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": true,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": true
+   },
+   "met": 2,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 2,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2512.02556",
+   "model": "deepseek_v32",
+   "name": "DeepSeek-V3.2",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": false,
+   "claims": 1,
+   "controlled": 0,
+   "confounded": 1,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "NR",
+   "third_party": "YES",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": true,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2512.24618",
+   "model": "youtu",
+   "name": "Youtu-LLM",
+   "year": 2025,
+   "stratum": "2025",
+   "first40": true,
+   "claims": 3,
+   "controlled": 1,
+   "confounded": 1,
+   "none": 1,
+   "seeds": "NR",
+   "rerun": "YES",
+   "scores_copied": "NO",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": true,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 1,
+   "renames": 0,
+   "new": 2,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2601.07022",
+   "model": "solar_open",
+   "name": "Solar Open",
+   "year": 2026,
+   "stratum": "2026",
+   "first40": true,
+   "claims": 0,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 0,
+   "seeds": "NR",
+   "rerun": "NR",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": null,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": null
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 0,
+   "new_controlled": 0,
+   "disputed": 0
+  },
+  {
+   "arxiv": "2606.19348",
+   "model": "deepseek_v4",
+   "name": "DeepSeek-V4",
+   "year": 2026,
+   "stratum": "2026",
+   "first40": true,
+   "claims": 3,
+   "controlled": 0,
+   "confounded": 0,
+   "none": 3,
+   "seeds": "NR",
+   "rerun": "MIXED",
+   "scores_copied": "NR",
+   "third_party": "NO",
+   "data": "PARTIAL",
+   "tokens": "Y",
+   "compute": "N",
+   "items": {
+    "N2_ablation": false,
+    "N3_runs": false,
+    "N4_rerun": false,
+    "N5_third": false,
+    "N6_disclosure": false,
+    "N2_all": false
+   },
+   "met": 0,
+   "renames": 0,
+   "new": 1,
+   "new_controlled": 0,
+   "disputed": 1
+  }
+ ],
+ "top": [
+  "ELECTRA",
+  "xLSTM",
+  "OLMo 2"
+ ],
+ "top_list": "ELECTRA, xLSTM and OLMo 2",
+ "top_n": 3,
+ "all_tested_list": "ELECTRA, Mamba, Nemotron-H and Kimi Linear",
+ "all_tested_n": 4,
+ "origin_coding": {
+  "items": 166,
+  "reports": 55,
+  "kappa4": 0.695,
+  "agree4": 80,
+  "n4": 166,
+  "kappa2": 0.711,
+  "agree2": 87,
+  "quote_check": {
+   "A": {
+    "checked": 166,
+    "not_found": 0
+   },
+   "B": {
+    "checked": 166,
+    "not_found": 2
+   }
+  },
+  "provisional": false,
+  "pending": 0,
+  "not_new_both_adopted": 21,
+  "not_new_both_unstated": 2
+ },
+ "evidence_stats": {
+  "new_ci": {
+   "lo": 20,
+   "hi": 45
+  },
+  "not_new_ci": {
+   "lo": 6,
+   "hi": 60
+  },
+  "new_if_disputed_own": {
+   "n": 25,
+   "d": 84,
+   "pct": 30
+  },
+  "not_new_if_disputed_not_own": {
+   "n": 10,
+   "d": 36,
+   "pct": 28
+  },
+  "controlled_reports": 20,
+  "controlled_reports_multi": 2,
+  "multi_reports": 8,
+  "multi_reports_with_controlled": 2,
+  "new_min": {
+   "n": 23,
+   "d": 82,
+   "pct": 28
+  },
+  "new_max": {
+   "n": 25,
+   "d": 73,
+   "pct": 34
+  }
+ },
+ "curves": {
+  "n": 7,
+  "d": 37,
+  "pct_if": 37,
+  "own_n": 5,
+  "own_d": 29,
+  "own_pct_if": 39
+ },
+ "subset_test": {
+  "diff": 22.1,
+  "p": 0.076,
+  "permutations": 5000,
+  "within_strata": {
+   "2020-2022": 9,
+   "2023": 5,
+   "2024": 14,
+   "2025": 10,
+   "2026": 2
+  },
+  "others": {
+   "controlled": {
+    "diff": 8.2,
+    "p": 0.501
+   },
+   "own": {
+    "diff": 4.1,
+    "p": 0.762
+   },
+   "multi_run": {
+    "diff": 0.0,
+    "p": 1.0
+   },
+   "rerun": {
+    "diff": -6.7,
+    "p": 0.747
+   },
+   "all_three": {
+    "diff": -14.2,
+    "p": 0.064
+   }
+  },
+  "others_min": 0.064
+ },
+ "kind": {
+  "n": 881,
+  "pct": {
+   "DESIGN": 34,
+   "DATA_SCALE": 15,
+   "EFFICIENCY": 9,
+   "EVALUATION": 2,
+   "RESULT": 22,
+   "ACCESS": 9,
+   "OTHER": 2,
+   "DISPUTED": 8,
+   "PENDING": 0
+  },
+  "count": {
+   "DESIGN": 296,
+   "DATA_SCALE": 135,
+   "EFFICIENCY": 75,
+   "EVALUATION": 21,
+   "RESULT": 191,
+   "ACCESS": 82,
+   "OTHER": 14,
+   "DISPUTED": 67,
+   "PENDING": 0
+  },
+  "kappa": 0.901,
+  "agree": 92,
+  "six_of_agreed": 98,
+  "listed_A": 428,
+  "listed_B": 453,
+  "provisional": false,
+  "by_lister": {
+   "A": {
+    "DESIGN": 35,
+    "DATA_SCALE": 18,
+    "EFFICIENCY": 8,
+    "EVALUATION": 2,
+    "RESULT": 21,
+    "ACCESS": 9
+   },
+   "B": {
+    "DESIGN": 32,
+    "DATA_SCALE": 13,
+    "EFFICIENCY": 9,
+    "EVALUATION": 3,
+    "RESULT": 22,
+    "ACCESS": 10
+   }
+  },
+  "lister_maxdiff": 5,
+  "lister_maxdiff_pooled": 3,
+  "archtrain_design": {
+   "n": 211,
+   "d": 226,
+   "pct": 93
+  }
+ }
+}

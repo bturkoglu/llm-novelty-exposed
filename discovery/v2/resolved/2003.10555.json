@@ -1,0 +1,94 @@
+{
+ "arxiv": "2003.10555",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Duplicate of B_only0: both represent the paper's single core TRAIN contribution of replaced token detection over all input tokens (p.1). Kept B_only0 as the canonical unified entry to satisfy one entry per distinct claim."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only1",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not a distinct novelty claim separate from replaced token detection (B_only0): the p.1 sentence explains a key advantage of the discriminative task already captured by B_only0 (learning over all input positions), rather than proposing a separate training method."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only2",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not stated as a new/novel/first/key contribution in the abstract, contribution list, or introduction (p.1-2); weight/embedding sharing is only introduced as a model extension in Section 3.2 (p.4)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only3",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not stated as a new/novel/first/key contribution in the abstract, contribution list, or introduction (p.1-2), which only mention a small generator in passing when describing replaced token detection; the 1/4-1/2 generator size finding is an experimental model-extension result in Section 3.2 (p.5) and is not a distinct ARCH novelty claim."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only4",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not stated as a new/novel/first/key contribution in the abstract, contribution list, or introduction (p.1-2), where p.2 merely clarifies that the generator uses standard maximum likelihood rather than adversarial GAN training; comparisons against two-stage and adversarial training appear only as alternative explorations in Section 3.2 (p.5)."
+   },
+   {
+    "ablation": "YES",
+    "item_id": "B_only0",
+    "keep": true,
+    "page": 8,
+    "quote": "Results are shown in Table 5. First, we find that ELECTRA is greatly benefiting from having a loss defined over all input tokens rather than just a subset: ELECTRA 15% performs much worse than ELECTRA.",
+    "reason": "Core TRAIN novelty claim explicitly proposed in the abstract and introduction (p.1): replaced token detection discriminating original tokens from generator replacements over all input positions. Controlled ablations with tables are reported in Table 5 (p.8-9: ELECTRA 85.0 vs ELECTRA 15% 82.4, All-Tokens MLM 84.3, Replace MLM 82.4, and BERT 82.2 at matched BERT-Base size and data) as well as Tables 1, 2, and 4 (p.6-8) against matched BERT baselines."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ],
+  [
+   "A_only2",
+   "A_only"
+  ],
+  [
+   "A_only3",
+   "A_only"
+  ],
+  [
+   "A_only4",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 14092,
+   "output_tokens": 31113,
+   "thinking_tokens": 30406,
+   "cache_read_tokens": 11653,
+   "total_tokens": 45205
+  },
+  "status": "SUCCESS"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "arxiv": "2509.01322",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "we adopt the layer stacking technique [Du et al., 2024, Kim\net al., 2023] to expand parameters and enhance performance.",
+    "page": 12,
+    "source": "Du et al., 2024; Kim et al., 2023",
+    "note": "Page 11 presents model growth as introduced here, while this passage names its earlier basis; coded ADAPTED under the new-plus-source rule."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "MoE (ScMoE) [Cai et al., 2024] design to expand the computation-communication overlap window.",
+    "page": 4,
+    "source": "Cai et al., 2024",
+    "note": "The report explicitly incorporates the cited ScMoE design."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "LongCat-Flash employs a hyperparameter transfer strategy based on width scaling [Everett et al., 2024] to efficiently\ntrain large-scale models.",
+    "page": 11,
+    "source": "Everett et al., 2024",
+    "note": "The same page says the authors introduce hyperparameter transfer strategies, but names earlier scaling rules as their basis; coded ADAPTED under the new-plus-source rule."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "LongCat-Flash adopts a novel MoE architecture with two key innovations (Figure 2): (1) The MoE block incorporates\nzero-computation experts [Jin et al., 2024] to enable dynamic computation",
+    "page": 5,
+    "source": "Jin et al., 2024; Zeng et al., 2024",
+    "note": "Page 4 says the mechanism is introduced here, while page 5 attributes zero-computation experts to earlier work."
+   },
+   {
+    "id": "C5",
+    "origin": "ADAPTED",
+    "quote": "Inspired by the router z-loss [Zoph et al., 2022], we design hidden z-loss",
+    "page": 15,
+    "source": "Zoph et al., 2022",
+    "note": "The bundled suite includes adapted hidden z-loss and a proposed router-monitoring framework. The hidden z-loss component directly supports ADAPTED."
+   },
+   {
+    "id": "C6",
+    "origin": "ADAPTED",
+    "quote": "We accomplish this by refining the expert bias mechanism from the aux-loss-free strategy [Wang et al., 2024a],",
+    "page": 7,
+    "source": "Wang et al., 2024a; Bennett, 1993",
+    "note": "The budget-control mechanism refines earlier expert bias; its proposed update rule employs PID control attributed to Bennett."
+   },
+   {
+    "id": "C7",
+    "origin": "ADAPTED",
+    "quote": "Inspired by the router z-loss [Zoph et al., 2022], we design hidden z-loss",
+    "page": 15,
+    "source": "Zoph et al., 2022",
+    "note": "Explicitly designs hidden z-loss from the earlier router z-loss. Sun et al. supports the activation phenomenon, not the method’s origin."
+   },
+   {
+    "id": "C8",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "The report specifies its chosen Adam epsilon but does not explicitly claim that configuration as new or attribute it to earlier work. OLMo is cited for a comparison using a different epsilon."
+   },
+   {
+    "id": "C9",
+    "origin": "OWN",
+    "quote": "To enhance the reliability of large-scale cluster training, we introduce deterministic computation.",
+    "page": 4,
+    "source": "",
+    "note": "Explicitly introduced here, with no earlier work named as the source of this part."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "4aa67001a03234b543722d8e47c57dc18a44b7a488f83a1b9c0b906d776f6563",
+  "timestamp": "2026-12-08T04:06:58+00:00"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "arxiv": "2506.21734",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "The one-step gradient approximation is theoretically grounded in the mathematics of Deep Equilibrium Models (DEQ) 36 which employs the Implicit Function Theorem (IFT) to bypass BPTT, as detailed next.",
+    "page": 6,
+    "source": "Bai et al., 2019 (DEQ); Geng et al., 2021 (1-step gradient)",
+    "note": "On p.3 the authors say 'we propose a one-step gradient approximation for training HRM', but they base it on DEQ and on 'the so-called 1-step gradient 37'. Because the report calls it both their own proposal and derived from named work, it is ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "we propose the Hierarchical Reasoning Model (HRM), a novel recurrent architecture that attains significant computational depth while maintaining both train- ing stability and efficiency.",
+    "page": 1,
+    "source": "",
+    "note": "The report says the model is inspired by the brain, which is not an earlier ML work. Related work mentions Clockwork RNN and similar models, but not as the source of HRM. If the hyphenated line break makes the quote fail the check, the p.2 sentence 'we propose the Hierarchical Reasoning Model (HRM)' would also support OWN."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "avoids the rapid convergence of standard recurrent models through a process we term “hierarchi- cal convergence.”",
+    "page": 3,
+    "source": "",
+    "note": "The authors name the mechanism themselves ('a process we term') and cite no earlier work for it."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "Consequently, gradients from segment m + 1 do not propagate back through segment m, effectively creating a 1-step approximation of the gradient of the recursive deep supervision process 39,40 .",
+    "page": 7,
+    "source": "Bai et al., 2022; Ramzi et al., 2021",
+    "note": "The authors call deep supervision one of 'two key elements of our proposed method' and say 'we incorporate' it. They cite deep equilibrium work (39, 40, 41) for the detached, recursive deep supervision. Citation 38 (brain oscillations) only supports the motivation. This could also be read as ADOPTED; I chose ADAPTED because the report presents the part as its own while naming sources."
+   },
+   {
+    "id": "C5",
+    "origin": "ADAPTED",
+    "quote": "Inspired by the above mechanism, we incorporate an adaptive halting strategy into HRM that enables “thinking, fast and slow”. This integration leverages deep supervision and uses the Q-learning",
+    "page": 7,
+    "source": "Sutton & Barto, 2018 (Q-learning); Graves, 2016 (ACT)",
+    "note": "The authors combine their own halting strategy with Q-learning (citation 47, p.8) and deep supervision. Related work names ACT (Graves) as an earlier halting method. Inference-time scaling (p.8) is a result of raising Mmax and has no separate source."
+   },
+   {
+    "id": "C6",
+    "origin": "OWN",
+    "quote": "HRM is explicitly designed to counteract this premature convergence through a process we term hierarchical convergence.",
+    "page": 5,
+    "source": "",
+    "note": "The report presents the mechanism as its own term and design and cites no source for it."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "a6de45ed3fbb96f9be150dd7f356d74869a9b56da439698336a0e83d47f44972",
+  "session_id": "a09380a5-c7c5-4a83-90fc-72fa61fe192f",
+  "cost_usd": 0.302505,
+  "timestamp": "2026-12-07T23:02:50+00:00"
+ }
+}

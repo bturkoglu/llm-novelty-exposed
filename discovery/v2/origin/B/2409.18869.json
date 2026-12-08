@@ -1,0 +1,32 @@
+{
+ "arxiv": "2409.18869",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "retains the architectural framework of estab-  Layers  32\nlished large language models (LLMs) such as Llama-2 [85],  Hidden Size  4096\nwith the primary modification being the expansion of the em-  Intermediate Size  14336\nbedding layer to accommodate discrete vision tokens.",
+    "page": 5,
+    "source": "Llama-2",
+    "note": "The bundled architecture adapts the Llama-2 framework by expanding its embedding layer for vision tokens. Quote preserves interleaved table text."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "In this paper, we introduce Emu3,\n  a new suite of state-of-the-art multimodal models trained solely with next-token\n  prediction.",
+    "page": 1,
+    "source": "",
+    "note": "The claimed multimodal training contribution is explicitly introduced as new; related-work comparisons do not identify a source for this contribution."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "c3c14ed6a968ff07739edad40d37ecb2f47f92e071a169232467e8b12bde4df3",
+  "timestamp": "2026-12-07T23:05:11+00:00"
+ }
+}

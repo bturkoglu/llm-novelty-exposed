@@ -1,0 +1,138 @@
+{
+ "arxiv": "2405.16712",
+ "model": "zamba",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Novel SSM-transformer hybrid architecture: Mamba backbone with a single global shared attention (and MLP) block, giving the benefits of attention at minimal parameter cost",
+    "category": "ARCH",
+    "quote": "Zamba pioneers a unique architecture combining a Mamba backbone with a single shared attention module, thus obtaining the benefits of attention at minimal parameter cost.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "In early ablation studies on small models, we found that this architecture gave a consistent improvement over pure Mamba and also significantly beat parameter-matched Mambaformer",
+    "ablation_page": 4
+   },
+   {
+    "claim": "Neuroscience-inspired shared-attention optimization that preserves the performance of independent attention blocks while saving memory",
+    "category": "ARCH",
+    "quote": "Novel neuroscience-inspired shared-attention optimiza- tion that preserves the modeling performance of inde- pendent attention blocks, while saving memory",
+    "page": 3,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Concatenating the initial input embeddings with the residual stream as input to the shared attention block gives a consistent improvement",
+    "category": "ARCH",
+    "quote": "This was done to ensure that information from the start of the network is always available to the self- attention. We find that this gives a consistent improvement in performance",
+    "page": 4,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Successful replication of two-phase training (pretraining then annealing on high-quality data with rapid LR decay) in a large-scale model",
+    "category": "TRAIN",
+    "quote": "Successful replication of two-phase training methods in a large-scale model",
+    "page": 3,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Zamba 7B (Phase 1)  79  70.74  43.9  77.5  70.8  77.14  44.2  50.82  0.95 T",
+    "ablation_page": 6
+   },
+   {
+    "claim": "Rewarming the learning rate followed by rapid exponential (instead of linear) decay in annealing works better",
+    "category": "TRAIN",
+    "quote": "we find it better to rewarm the learning rate followed by a rapid exponential (instead of linear) decay. We find that this significantly improves the performance of our model upon some downstream evaluations,",
+    "page": 3,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Trained on only 1T tokens of open datasets and the best non-transformer / highest-performing SSM at 7B scale",
+    "category": "OTHER",
+    "quote": "Zamba is trained on 1T tokens from openly available datasets and is the best non-transformer model at this scale.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Significantly faster inference and substantially less memory for long-sequence generation than comparable transformers",
+    "category": "EFF",
+    "quote": "Due to its architecture, Zamba is significantly faster at inference than comparable transformer models and requires substantially less memory for generation of long sequences.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Open-source release of weights and all checkpoints for phase 1 and annealing",
+    "category": "OTHER",
+    "quote": "We open-source the weights and all checkpoints for Zamba, through both phase 1 and annealing phases.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Llama 3 8B",
+   "Mistral 7B v0.1",
+   "Gemma 7B",
+   "Pythia 6.9B",
+   "Falcon 7B",
+   "Llama 2 7B",
+   "Llama 1 7B",
+   "OLMo 7B 1.0"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We were unable to collect evaluation results for OLMo 1.0 MMLU, nor any results for OLMo 1.7 (AI2, 2024), due to incompatibilities with the language model evaluation harness",
+   "page": 6
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Our annealing dataset comprised a large collection (over 100) of existing high-quality datasets from various sources.",
+   "page": 5
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "Our total dataset consisted of just over 1 trillion tokens, of which the pretraining phase utilized 950 billion tokens.",
+   "page": 5
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "Zamba-v1 was trained on 128 H100 GPUs for approximately 30 days.",
+   "page": 4
+  },
+  "renames": [],
+  "note": "Architecture ablation coded PARTIAL: the paper describes small-model ablations against pure Mamba and a parameter-matched Mambaformer, but gives no numbers or table. The input-concatenation and LR rewarm/exponential-decay claims are stated in the text without any comparison data, so they are coded NO. Annealing coded PARTIAL: Phase 1 vs annealed in Table III is confounded by different token counts (0.95T vs 1T). Data disclosure is PARTIAL: Table I gives full phase-1 proportions, but the annealing mix (over 100 datasets) is not specified. rerun=YES is inferred from the footnote saying they could not evaluate OLMo with the eval harness; whether the other comparator scores were copied is not stated, so scores_copied=NR."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "c41023b3fceeaf7da790b8c08d9d476c00ceadc22ea00432b5e8b94e0177fe49",
+  "session_id": "86dd5ad2-30e0-4090-8a94-4c63b713d691",
+  "cost_usd": 0.2549582,
+  "timestamp": "2026-12-04T13:20:39+00:00"
+ }
+}

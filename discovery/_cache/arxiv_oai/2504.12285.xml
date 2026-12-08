@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T05:23:48Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2504.12285" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2504.12285</identifier>
+        <datestamp>2025-04-28</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2504.12285</id>
+        <created>2025-04-25</created>
+            <updated>2025-04-28</updated>
+        <authors>
+                <author>
+                    <keyname>Ma</keyname>
+                        <forenames>Shuming</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Hongyu</forenames>
+                </author>
+                <author>
+                    <keyname>Huang</keyname>
+                        <forenames>Shaohan</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Xingxing</forenames>
+                </author>
+                <author>
+                    <keyname>Hu</keyname>
+                        <forenames>Ying</forenames>
+                </author>
+                <author>
+                    <keyname>Song</keyname>
+                        <forenames>Ting</forenames>
+                </author>
+                <author>
+                    <keyname>Xia</keyname>
+                        <forenames>Yan</forenames>
+                </author>
+                <author>
+                    <keyname>Wei</keyname>
+                        <forenames>Furu</forenames>
+                </author>
+        </authors>
+        <title>BitNet b1.58 2B4T Technical Report</title>
+            <categories>cs.CL cs.LG</categories>
+            <comments>Work in progress</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We introduce BitNet b1.58 2B4T, the first open-source, native 1-bit Large Language Model (LLM) at the 2-billion parameter scale. Trained on a corpus of 4 trillion tokens, the model has been rigorously evaluated across benchmarks covering language understanding, mathematical reasoning, coding proficiency, and conversational ability. Our results demonstrate that BitNet b1.58 2B4T achieves performance on par with leading open-weight, full-precision LLMs of similar size, while offering significant advantages in computational efficiency, including substantially reduced memory footprint, energy consumption, and decoding latency. To facilitate further research and adoption, the model weights are released via Hugging Face along with open-source inference implementations for both GPU and CPU architectures.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,32 @@
+{
+ "arxiv": "2601.07022",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "we present Solar Open, Upstage’s flagship open-weight LLM\ntrained on 20 trillion tokens. Solar Open is built on a Mixture-of-Experts (MoE) architecture\nwith 102 billion total parameters and 12 billion active parameters per token (Shazeer et al.,\n2017).",
+    "page": 2,
+    "source": "Shazeer et al., 2017",
+    "note": "The bundled claim introduces Solar Open as the authors’ model while explicitly sourcing its underlying MoE architecture to earlier work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Educational Quality Scoring: Following FineWeb-Edu (Penedo et al., 2025), we train a\n  regression-based model on human-annotated educational content to score each document’s\n  suitability for primary and grade school education (0–5 points).",
+    "page": 10,
+    "source": "FineWeb-Edu (Penedo et al., 2025); CLIMB (Diao et al., 2025)",
+    "note": "The authors present the coordinated multi-phase curriculum as their design (p. 9), combining educational scoring following FineWeb-Edu and topic filtering following CLIMB (p. 10)."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "454f808e409ba4be9c9099802a5aabcbf38a82d53f4ba35e48d8f4ab42633f41",
+  "timestamp": "2026-12-08T04:07:24+00:00"
+ }
+}

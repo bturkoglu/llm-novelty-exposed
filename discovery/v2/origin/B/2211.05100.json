@@ -1,0 +1,24 @@
+{
+ "arxiv": "2211.05100",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "ALiBi directly attenuates the attention scores based on how far away the keys\nand queries are (Press et al., 2021).",
+    "page": 16,
+    "source": "Press et al., 2021; Dettmers et al., 2022; Radford et al., 2018",
+    "note": "ALiBi is explicitly sourced; embedding LayerNorm follows bitsandbytes recommendations (p. 16), and decoder-only architecture is attributed to GPT (p. 15). The design experiments select existing parts without presenting them as new or modified."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "7e1b183645610ec43fa04934bfb0c464a285eb2b8f423d33510049740dd355cd",
+  "timestamp": "2026-12-07T22:59:58+00:00"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "arxiv": "2601.07022",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not an ARCH novelty claim: introducing Solar Open as a 102B-total / 12B-active MoE model trained on 20T tokens simply states the released model specification and scale, explicitly citing standard MoE (Shazeer et al., 2017) on p.2. The authors' stated contributions in the abstract and Section 1.2 are synthetic data, curriculum, and SnapPO, and Section 2.2 (p.6-7) explicitly states they minimize risk through proven architectural patterns close to gpt-oss-120b and GLM-4.5."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Belongs to DATA rather than TRAIN: although stated as a key contribution in the abstract and Section 1.2, the authors explicitly describe it as a 'data curriculum' (p.3, p.13) coordinating bilingual data composition, general quality classification, educational quality scoring with language-aware thresholds, and embedding-based topic clustering for domain coverage (p.3; raising synthetic data ratio from 10% to 64% and quality filtering thresholds across phases, p.13), rather than a TRAIN innovation (optimizer, LR/batch schedule, stability, or objective; p.13-14 uses standard AdamW and next-token prediction). Moreover, even if categorized as TRAIN, the p.13/Figure 5 comparison against an external model (GLM-4.5-Base) has no with-vs-without control for the curriculum, so ablation would be NO."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 22146,
+   "output_tokens": 39343,
+   "thinking_tokens": 38937,
+   "cache_read_tokens": 0,
+   "total_tokens": 61489
+  },
+  "status": "SUCCESS"
+ }
+}

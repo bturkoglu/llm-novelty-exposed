@@ -1,0 +1,46 @@
+{
+ "arxiv": "2007.14062",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "PARTIAL",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 4,
+    "quote": "We found that random blocks and local window were insufficient in capturing all the context necessary to compete with the performance of BERT.",
+    "reason": "Table 1 on p. 4 (Building block comparison @512) explicitly compares sparse attention building blocks (Random, Window, and R+W) against full-attention BERT-base on MLM, SQuAD, and MNLI, showing a partial ablation of BigBird's sparse attention components, though it omits the complete R+W+G BigBird row and does not establish matched training data/tokens. In addition, full BigBird comparisons against full-attention RoBERTa/Pegasus and Longformer on p. 7 (MLM and Table 2 QA Dev) and p. 8 (Table 4 Summarization) are confounded by sequence length (4096 vs 512) and continued pretraining (warm-starting from RoBERTa on four datasets). Because comparisons exist but are incomplete or confounded rather than controlled at matched settings, PARTIAL is supported."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "pair1",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "No experiment compares BigBird with global tokens (R+W+G) against BigBird without global tokens (R+W): Table 1 (p. 4) reports BERT-base, Random (R), Window (W), and R+W at 512 tokens with no global-token row, while Table 2 (p. 7) reports RoBERTa, Longformer, BIGBIRD-ITC, and BIGBIRD-ETC with no R+W (no-global-tokens) baseline. Coder 2's cited comparison between BIGBIRD-ITC and BIGBIRD-ETC (p. 7) only contrasts two ways of implementing global tokens (making existing tokens global vs adding extra global tokens), both of which include global tokens attending to the entire sequence. Strictly applying the with-vs-without ablation criterion and the conservative rule, the supported value is NO."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "pair1",
+   "pair"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 24100,
+   "output_tokens": 37534,
+   "thinking_tokens": 37056,
+   "cache_read_tokens": 0,
+   "total_tokens": 61634
+  },
+  "status": "SUCCESS"
+ }
+}

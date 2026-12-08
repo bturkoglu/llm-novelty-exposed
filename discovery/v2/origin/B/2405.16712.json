@@ -1,0 +1,64 @@
+{
+ "arxiv": "2405.16712",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Our novel architecture was inspired by the relation between\nthe cortex and hippocampus in the brain (Whittington et al.,\n2020, 2021)",
+    "page": 3,
+    "source": "Whittington et al., 2020, 2021",
+    "note": "The shared-memory architecture is called novel and explicitly attributed to earlier neuroscience-inspired work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "Similarly to miniCPM (Hu et al., 2024) and",
+    "page": 5,
+    "source": "miniCPM (Hu et al., 2024); Nemotron (Parmar et al., 2024a)",
+    "note": "The claimed two-phase method is presented as a replication of earlier training methods."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "Like Ibrahim et al. (2024)  maps the output back to the residual stream.\nand in contrast to Hu et al. (2024), we find it better to rewarm\nthe learning rate followed by a rapid exponential (instead\nof linear) decay.",
+    "page": 3,
+    "source": "Ibrahim et al., 2024",
+    "note": "The report explicitly aligns rewarming followed by exponential decay with Ibrahim et al. The contiguous extracted span includes intervening figure-caption text."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "Zamba’s unique architecture combines a\nMamba backbone with a global shared self-attention layer (see\nFigure 2), merging the benefits of transformers for retrieval and\nin-context learning with the inference efficiency of Mamba.",
+    "page": 3,
+    "source": "Mamba",
+    "note": "The claimed innovation is the authors' combination of the earlier Mamba backbone with global shared attention."
+   },
+   {
+    "id": "C5",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "The report describes concatenation and its improvement but neither explicitly presents this particular part as new nor names its source."
+   },
+   {
+    "id": "C6",
+    "origin": "ADOPTED",
+    "quote": "Like Ibrahim et al. (2024)  maps the output back to the residual stream.\nand in contrast to Hu et al. (2024), we find it better to rewarm\nthe learning rate followed by a rapid exponential (instead\nof linear) decay.",
+    "page": 3,
+    "source": "Ibrahim et al., 2024",
+    "note": "Rewarming is explicitly aligned with Ibrahim et al.; page 5 reiterates this attribution for the comparison with starting at the final pretraining rate. The quote includes intervening figure-caption text."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "318d0a60049bcda5425ecec28f1e717ed66ed67ee8cd179bdda6b6c89d459fff",
+  "timestamp": "2026-12-07T23:03:31+00:00"
+ }
+}

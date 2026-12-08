@@ -1,0 +1,33 @@
+{
+ "arxiv": "2504.12285",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "The architecture of BitNet b1.58 2B4T is derived from the standard Transformer model (Vaswani et al., 2017), incorporating significant modifications based on the BitNet framework (Wang et al.,",
+    "page": 2,
+    "source": "Wang et al., 2023a; Ma et al., 2024 (BitNet / BitNet b1.58)",
+    "note": "The introduction calls these 'innovations', but the Architecture section says the BitLinear layers, absmean ternary weights and 8-bit absmax activations come from the authors' earlier BitNet framework (Wang et al., 2023a; Ma et al., 2024). The report describes no change to that framework, so its own earlier work is reused (ADOPTED). Subln is also cited to earlier work (Wang et al., 2022). ReLU2 is called one of 'several established LLM techniques', and the choice is motivated by Wang et al., 2024b,a. All bundled parts are therefore presented as taken from earlier work. I chose ADOPTED over ADAPTED because 'significant modifications' describes changes made to the Transformer by using BitNet, not changes the authors made to BitNet."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "We adapted general training strategies from established LLM practices (Dubey et al., 2024), with specific adjustments tailored for the 1-bit architecture.",
+    "page": 3,
+    "source": "Dubey et al., 2024 (LLaMA 3)",
+    "note": "The pre-training recipe is presented as an established practice (Dubey et al., 2024) that the authors adjusted for 1-bit training. The adjustments are the high-learning-rate-then-cooldown schedule and the two-stage weight decay; Stage 1 uses a 'standard cosine decay schedule'. The summed SFT loss is the authors' own empirical choice, and the report names no source for it. Together these support ADAPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "033449b607376653a0e189ae3038493505b51f70b6c86f1825273231d71626bb",
+  "session_id": "d3725487-d7e1-4e52-b01c-976f1370dfd3",
+  "cost_usd": 0.198077,
+  "timestamp": "2026-12-07T23:02:23+00:00"
+ }
+}

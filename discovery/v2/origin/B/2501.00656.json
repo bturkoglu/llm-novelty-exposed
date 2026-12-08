@@ -1,0 +1,56 @@
+{
+ "arxiv": "2501.00656",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Our architecture is very similar to the first iteration of OLMo\n(Groeneveld et al., 2024), with several changes to improve training stability (see Section §3) and performance.",
+    "page": 4,
+    "source": "OLMo (Groeneveld et al., 2024)",
+    "note": "The overall modified architecture changes earlier OLMo; individual components such as RMSNorm, reordered norm, and QK-norm are attributed to earlier work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "We switch from scaled initialization (Zhang et al., 2019) to initializing all parameters with a\n  mean of 0 and a standard deviation of 0.02 (§3.2).",
+    "page": 10,
+    "source": "Zhang et al., 2019",
+    "note": "The bundle includes the authors' change to the earlier initialization scheme. Z-loss is separately adopted from cited work."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "Following previous OLMo models, as well as recent advances in curriculum learning (Blakeney et al., 2024;\nIbrahim et al., 2024), base OLMo 2 models are trained in two stages each with its corresponding data mix.",
+    "page": 6,
+    "source": "Previous OLMo models; Blakeney et al., 2024; Ibrahim et al., 2024",
+    "note": "The two-stage training structure explicitly follows earlier models and curriculum work."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "We switch from scaled initialization (Zhang et al., 2019) to initializing all parameters with a\n  mean of 0 and a standard deviation of 0.02 (§3.2).",
+    "page": 10,
+    "source": "Zhang et al., 2019",
+    "note": "The stability interventions include the authors' change to an earlier initialization scheme, supporting ADAPTED for the broad claim."
+   },
+   {
+    "id": "C5",
+    "origin": "ADOPTED",
+    "quote": "Following previous OLMo models, as well as recent advances in curriculum learning (Blakeney et al., 2024;\nIbrahim et al., 2024), base OLMo 2 models are trained in two stages each with its corresponding data mix.",
+    "page": 6,
+    "source": "Previous OLMo models; Blakeney et al., 2024; Ibrahim et al., 2024",
+    "note": "The claimed two-stage structure follows earlier work; adding knowledge and patching capabilities describes the purpose of its mid-training stage."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "87a4b2e54885e5ddb61e8988fadefaddc5d27c9834cce03ab1463170d160b2f0",
+  "timestamp": "2026-12-08T04:04:00+00:00"
+ }
+}

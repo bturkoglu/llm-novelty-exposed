@@ -1,0 +1,32 @@
+{
+ "arxiv": "2504.12285",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "The architecture of BitNet b1.58 2B4T is derived from the standard Transformer model (Vaswani\net al., 2017), incorporating significant modifications based on the BitNet framework (Wang et al.,\n2023a; Ma et al., 2024).",
+    "page": 2,
+    "source": "Vaswani et al., 2017; Wang et al., 2023a; Ma et al., 2024",
+    "note": "The bundled architecture is presented as modifications to Transformer based on BitNet. BitLinear supplies the core modification; subln is separately attributed to Wang et al., 2022, and ReLU2 is described among established techniques."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "We adapted general training strategies from established LLM practices (Dubey\net al., 2024), with specific adjustments tailored for the 1-bit architecture.",
+    "page": 3,
+    "source": "Dubey et al., 2024",
+    "note": "The pre-training schedules fall under this explicit adaptation statement. Summed SFT loss is an empirical optimization choice without a separately stated source or explicit novelty claim."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "b563ebc3032858f265e8d857b5e15aebf1fca573ecf6a50d3829ad92d309182a",
+  "timestamp": "2026-12-08T04:04:49+00:00"
+ }
+}

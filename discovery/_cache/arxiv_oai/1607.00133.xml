@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T02:57:52Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1607.00133" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1607.00133</identifier>
+        <datestamp>2018-12-21</datestamp>
+            <setSpec>stat:stat:ML</setSpec>
+            <setSpec>cs:cs:CR</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1607.00133</id>
+        <created>2016-10-24</created>
+            <updated>2018-12-21</updated>
+        <authors>
+                <author>
+                    <keyname>Abadi</keyname>
+                        <forenames>Martín</forenames>
+                </author>
+                <author>
+                    <keyname>Chu</keyname>
+                        <forenames>Andy</forenames>
+                </author>
+                <author>
+                    <keyname>Goodfellow</keyname>
+                        <forenames>Ian</forenames>
+                </author>
+                <author>
+                    <keyname>McMahan</keyname>
+                        <forenames>H. Brendan</forenames>
+                </author>
+                <author>
+                    <keyname>Mironov</keyname>
+                        <forenames>Ilya</forenames>
+                </author>
+                <author>
+                    <keyname>Talwar</keyname>
+                        <forenames>Kunal</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Li</forenames>
+                </author>
+        </authors>
+        <title>Deep Learning with Differential Privacy</title>
+            <categories>stat.ML cs.CR cs.LG</categories>
+            <journal-ref>Proceedings of the 2016 ACM SIGSAC Conference on Computer and Communications Security (ACM CCS), pp. 308-318, 2016</journal-ref>
+            <doi>10.1145/2976749.2978318</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Machine learning techniques based on neural networks are achieving remarkable results in a wide variety of domains. Often, the training of models requires large, representative datasets, which may be crowdsourced and contain sensitive information. The models should not expose private information in these datasets. Addressing this goal, we develop new algorithmic techniques for learning and a refined analysis of privacy costs within the framework of differential privacy. Our implementation and experiments demonstrate that we can train deep neural networks with non-convex objectives, under a modest privacy budget, and at a manageable cost in software complexity, training efficiency, and model quality.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

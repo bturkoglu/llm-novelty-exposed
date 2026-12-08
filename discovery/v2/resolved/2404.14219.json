@@ -1,0 +1,66 @@
+{
+ "arxiv": "2404.14219",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "This is a model-release and benchmark-performance claim rather than an ARCH or TRAIN novelty claim. The abstract (p.1) introduces phi-3.5-MoE as one of three phi-3.5 series models and states its size (16x3.8B, 6.6B active) and benchmark results, while Section 2 (p.2) explicitly states that phi-3.5-MoE 'adopts an Mixture-of-Experts (MoE) architecture' with standard top-2 routing over 16 GLU experts rather than claiming a novel MoE design (unlike phi-3-small's novel blocksparse attention module). It also refers to the same sentence as B_only0."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "This refers to the same p.1 abstract sentence as A_only0 and is a model-release and benchmark-performance claim, not an ARCH or TRAIN novelty claim. Neither the abstract (p.1) nor Section 2 (p.2, which states phi-3.5-MoE 'adopts an Mixture-of-Experts (MoE) architecture' with standard top-2 routing among 16 GLU experts) claims any novel MoE architectural design as the authors' contribution."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only1",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Introducing phi-3.5-Vision as a 4.2B multimodal model derived from phi-3.5-mini that handles single-image and multi-image text prompts is a multimodal model-release/capability claim (OTHER), not an ARCH or TRAIN novelty claim; the abstract and introduction describe no novel architectural or training design for phi-3.5-Vision."
+   }
+  ],
+  "fields": [
+   {
+    "field": "rerun",
+    "page": 12,
+    "quote": "Our performance quality assessment setup used the same evaluation pipeline for all the baselines to ensure a fair comparison, with the exception of MM1-3B-Chat. We just copied and pasted their published numbers",
+    "reason": "While Section 3 (p.5) and Section 7.2.2 (p.13) state that all reported numbers in those tables were produced with the same evaluation pipeline, Section 7.2.1 (p.12) explicitly states that in Table 5 (Phi-3.5-Vision single-image benchmarks) all baselines used the same evaluation pipeline except MM1-3B-Chat, whose published numbers were copied and pasted because the model is not publicly available. Therefore rerun across the report's benchmark comparisons is MIXED rather than YES.",
+    "value": "MIXED"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ],
+  [
+   "B_only1",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 30149,
+   "output_tokens": 52751,
+   "thinking_tokens": 52105,
+   "cache_read_tokens": 11655,
+   "total_tokens": 82900
+  },
+  "status": "SUCCESS"
+ }
+}

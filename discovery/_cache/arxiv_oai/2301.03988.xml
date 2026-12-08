@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:14:07Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2301.03988" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2301.03988</identifier>
+        <datestamp>2023-02-27</datestamp>
+            <setSpec>cs:cs:SE</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2301.03988</id>
+        <created>2023-02-24</created>
+            <updated>2023-02-27</updated>
+        <authors>
+                <author>
+                    <keyname>Allal</keyname>
+                        <forenames>Loubna Ben</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Raymond</forenames>
+                </author>
+                <author>
+                    <keyname>Kocetkov</keyname>
+                        <forenames>Denis</forenames>
+                </author>
+                <author>
+                    <keyname>Mou</keyname>
+                        <forenames>Chenghao</forenames>
+                </author>
+                <author>
+                    <keyname>Akiki</keyname>
+                        <forenames>Christopher</forenames>
+                </author>
+                <author>
+                    <keyname>Ferrandis</keyname>
+                        <forenames>Carlos Munoz</forenames>
+                </author>
+                <author>
+                    <keyname>Muennighoff</keyname>
+                        <forenames>Niklas</forenames>
+                </author>
+                <author>
+                    <keyname>Mishra</keyname>
+                        <forenames>Mayank</forenames>
+                </author>
+                <author>
+                    <keyname>Gu</keyname>
+                        <forenames>Alex</forenames>
+                </author>
+                <author>
+                    <keyname>Dey</keyname>
+                        <forenames>Manan</forenames>
+                </author>
+                <author>
+                    <keyname>Umapathi</keyname>
+                        <forenames>Logesh Kumar</forenames>
+                </author>
+                <author>
+                    <keyname>Anderson</keyname>
+                        <forenames>Carolyn Jane</forenames>
+                </author>
+                <author>
+                    <keyname>Zi</keyname>
+                        <forenames>Yangtian</forenames>
+                </author>
+                <author>
+                    <keyname>Poirier</keyname>
+                        <forenames>Joel Lamy</forenames>
+                </author>
+                <author>
+                    <keyname>Schoelkopf</keyname>
+                        <forenames>Hailey</forenames>
+                </author>
+                <author>
+                    <keyname>Troshin</keyname>
+                        <forenames>Sergey</forenames>
+                </author>
+                <author>
+                    <keyname>Abulkhanov</keyname>
+                        <forenames>Dmitry</forenames>
+                </author>
+                <author>
+                    <keyname>Romero</keyname>
+                        <forenames>Manuel</forenames>
+                </author>
+                <author>
+                    <keyname>Lappert</keyname>
+                        <forenames>Michael</forenames>
+                </author>
+                <author>
+                    <keyname>De Toni</keyname>
+                        <forenames>Francesco</forenames>
+                </author>
+                <author>
+                    <keyname>del Río</keyname>
+                        <forenames>Bernardo García</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Qian</forenames>
+                </author>
+                <author>
+                    <keyname>Bose</keyname>
+                        <forenames>Shamik</forenames>
+                </author>
+                <author>
+                    <keyname>Bhattacharyya</keyname>
+                        <forenames>Urvashi</forenames>
+                </author>
+                <author>
+                    <keyname>Zhuo</keyname>
+                        <forenames>Terry Yue</forenames>
+                </author>
+                <author>
+                    <keyname>Yu</keyname>
+                        <forenames>Ian</forenames>
+                </author>
+                <author>
+                    <keyname>Villegas</keyname>
+                        <forenames>Paulo</forenames>
+                </author>
+                <author>
+                    <keyname>Zocca</keyname>
+                        <forenames>Marco</forenames>
+                </author>
+                <author>
+                    <keyname>Mangrulkar</keyname>
+                        <forenames>Sourab</forenames>
+                </author>
+                <author>
+                    <keyname>Lansky</keyname>
+                        <forenames>David</forenames>
+                </author>
+                <author>
+                    <keyname>Nguyen</keyname>
+                        <forenames>Huu</forenames>
+                </author>
+                <author>
+                    <keyname>Contractor</keyname>
+                        <forenames>Danish</forenames>
+                </author>
+                <author>
+                    <keyname>Villa</keyname>
+                        <forenames>Luis</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Jia</forenames>
+                </author>
+                <author>
+                    <keyname>Bahdanau</keyname>
+                        <forenames>Dzmitry</forenames>
+                </author>
+                <author>
+                    <keyname>Jernite</keyname>
+                        <forenames>Yacine</forenames>
+                </author>
+                <author>
+                    <keyname>Hughes</keyname>
+                        <forenames>Sean</forenames>
+                </author>
+                <author>
+                    <keyname>Fried</keyname>
+                        <forenames>Daniel</forenames>
+                </author>
+                <author>
+                    <keyname>Guha</keyname>
+                        <forenames>Arjun</forenames>
+                </author>
+                <author>
+                    <keyname>de Vries</keyname>
+                        <forenames>Harm</forenames>
+                </author>
+                <author>
+                    <keyname>von Werra</keyname>
+                        <forenames>Leandro</forenames>
+                </author>
+        </authors>
+        <title>SantaCoder: don&#39;t reach for the stars!</title>
+            <categories>cs.SE cs.AI cs.LG</categories>
+            <license>http://creativecommons.org/licenses/by-sa/4.0/</license>
+            <abstract>The BigCode project is an open-scientific collaboration working on the responsible development of large language models for code. This tech report describes the progress of the collaboration until December 2022, outlining the current state of the Personally Identifiable Information (PII) redaction pipeline, the experiments conducted to de-risk the model architecture, and the experiments investigating better preprocessing methods for the training data. We train 1.1B parameter models on the Java, JavaScript, and Python subsets of The Stack and evaluate them on the MultiPL-E text-to-code benchmark. We find that more aggressive filtering of near-duplicates can further boost performance and, surprisingly, that selecting files from repositories with 5+ GitHub stars deteriorates performance significantly. Our best model outperforms previous open-source multilingual code generation models (InCoder-6.7B and CodeGen-Multi-2.7B) in both left-to-right generation and infilling on the Java, JavaScript, and Python portions of MultiPL-E, despite being a substantially smaller model. All models are released under an OpenRAIL license at https://hf.co/bigcode.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

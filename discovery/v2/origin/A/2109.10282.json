@@ -1,0 +1,33 @@
+{
+ "arxiv": "2109.10282",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "an encoder-decoder model is designed with a pre-trained image Transformer as the encoder and a pre-trained text Transformer as the decoder",
+    "page": 2,
+    "source": "",
+    "note": "The report presents TrOCR as its own model: 'we propose TrOCR' and 'the first work that jointly leverages pre-trained image and text Transformers'. The pre-trained parts it initializes from are cited (ViT/DeiT/BEiT for the encoder, BERT/RoBERTa/MiniLM for the decoder). That could support ADAPTED as an own combination of named earlier parts. I chose OWN because the claim is about the joint framework itself, which is presented as new, and the cleanest quotable sentence (the Figure 1 caption) supports OWN directly."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "We adopt the vanilla Transformer encoder-decoder structure in TrOCR.",
+    "page": 2,
+    "source": "Vaswani et al. 2017 (vanilla Transformer)",
+    "note": "The report calls the encoder-decoder 'standard' and 'vanilla' and says it is adopted. It also says 'We use the original Transformer decoder for TrOCR'. The Transformer is cited elsewhere as Vaswani et al. 2017. On the extracted page the sentence is split across two lines with the other column's text in between, so the verbatim match may fail."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "f80f687bd619d5b583b7dce7f6d927ad586fa4abaf495df02598588d8a6396a2",
+  "session_id": "95dc65b6-0ead-4d1e-a31b-9a921b6f7c08",
+  "cost_usd": 0.231721,
+  "timestamp": "2026-12-07T22:58:27+00:00"
+ }
+}

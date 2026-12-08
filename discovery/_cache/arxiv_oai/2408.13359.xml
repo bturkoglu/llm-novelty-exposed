@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:15:49Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2408.13359" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2408.13359</identifier>
+        <datestamp>2024-09-13</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2408.13359</id>
+        <created>2024-09-11</created>
+            <updated>2024-09-13</updated>
+        <authors>
+                <author>
+                    <keyname>Shen</keyname>
+                        <forenames>Yikang</forenames>
+                </author>
+                <author>
+                    <keyname>Stallone</keyname>
+                        <forenames>Matthew</forenames>
+                </author>
+                <author>
+                    <keyname>Mishra</keyname>
+                        <forenames>Mayank</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Gaoyuan</forenames>
+                </author>
+                <author>
+                    <keyname>Tan</keyname>
+                        <forenames>Shawn</forenames>
+                </author>
+                <author>
+                    <keyname>Prasad</keyname>
+                        <forenames>Aditya</forenames>
+                </author>
+                <author>
+                    <keyname>Soria</keyname>
+                        <forenames>Adriana Meza</forenames>
+                </author>
+                <author>
+                    <keyname>Cox</keyname>
+                        <forenames>David D.</forenames>
+                </author>
+                <author>
+                    <keyname>Panda</keyname>
+                        <forenames>Rameswar</forenames>
+                </author>
+        </authors>
+        <title>Power Scheduler: A Batch Size and Token Number Agnostic Learning Rate Scheduler</title>
+            <categories>cs.CL cs.AI cs.LG</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Finding the optimal learning rate for language model pretraining is a challenging task. This is not only because there is a complicated correlation between learning rate, batch size, number of training tokens, model size, and other hyperparameters but also because it is prohibitively expensive to perform a hyperparameter search for large language models with Billions or Trillions of parameters. Recent studies propose using small proxy models and small corpus to perform hyperparameter searches and transposing the optimal parameters to large models and large corpus. While the zero-shot transferability is theoretically and empirically proven for model size related hyperparameters, like depth and width, the zero-shot transfer from small corpus to large corpus is underexplored. In this paper, we study the correlation between optimal learning rate, batch size, and number of training tokens for the recently proposed WSD scheduler. After thousands of small experiments, we found a power-law relationship between variables and demonstrated its transferability across model sizes. Based on the observation, we propose a new learning rate scheduler, Power scheduler, that is agnostic about the number of training tokens and batch size. The experiment shows that combining the Power scheduler with Maximum Update Parameterization (muP) can consistently achieve impressive performance with one set of hyperparameters regardless of the number of training tokens, batch size, model size, and even model architecture. Our 3B dense and MoE models trained with the Power scheduler achieve comparable performance as state-of-the-art small language models. We open-source these pretrained models at https://ibm.biz/BdKhLa.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

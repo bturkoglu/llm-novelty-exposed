@@ -1,0 +1,413 @@
+{
+ "batch": 2,
+ "coding": {
+  "items": [
+   {
+    "id": "K201",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K202",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K203",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K204",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K205",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K206",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K207",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K208",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K209",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K210",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K211",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K212",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K213",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K214",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K215",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K216",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K217",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K218",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K219",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K220",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K221",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K222",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K223",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K224",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K225",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K226",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K227",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K228",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K229",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K230",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K231",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K232",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K233",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K234",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K235",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K236",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K237",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K238",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K239",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K240",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K241",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K242",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K243",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K244",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K245",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K246",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K247",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K248",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K249",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K250",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K251",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K252",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K253",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K254",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K255",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K256",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K257",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K258",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K259",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K260",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K261",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K262",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K263",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K264",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K265",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K266",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K267",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K268",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K269",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K270",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K271",
+    "kind": "EVALUATION"
+   },
+   {
+    "id": "K272",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K273",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K274",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K275",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K276",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K277",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K278",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K279",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K280",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K281",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K282",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K283",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K284",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K285",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K286",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K287",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K288",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K289",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K290",
+    "kind": "RESULT"
+   },
+   {
+    "id": "K291",
+    "kind": "ACCESS"
+   },
+   {
+    "id": "K292",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K293",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K294",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K295",
+    "kind": "DESIGN"
+   },
+   {
+    "id": "K296",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K297",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K298",
+    "kind": "EFFICIENCY"
+   },
+   {
+    "id": "K299",
+    "kind": "DATA_SCALE"
+   },
+   {
+    "id": "K300",
+    "kind": "OTHER"
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "agent": "kind-coder",
+  "agent_version": "0fdb33ab7a37"
+ }
+}

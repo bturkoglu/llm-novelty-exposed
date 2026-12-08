@@ -1,0 +1,57 @@
+{
+ "arxiv": "2503.19786",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "ratios of local to global attention layers. 1:1 is used in Gemma 2 models, and 5:1 is used in Gemma 3.",
+    "page": 6,
+    "source": "Gemma 2",
+    "note": "Presented as an architecture change from Gemma 2 (1:1, sw=4096) to 5:1 with sw=1024. The local sliding-window attention itself is cited to Beltagy et al., 2020 (p.2)."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "All Gemma 3 models are trained with knowledge",
+    "page": 1,
+    "source": "Hinton et al., 2015",
+    "note": "The full sentence goes on to cite Hinton et al. (2015), but the PDF columns split it in the page text, so only this 8-word piece is quotable. p.3 also says pre-training follows 'a similar recipe as in Gemma 2' with knowledge distillation."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "We use a 400M variant of the SigLIP encoder (Zhai et al., 2023)",
+    "page": 2,
+    "source": "SigLIP (Zhai et al., 2023)",
+    "note": "The vision encoder is a 'tailored version'/variant of SigLIP, fine-tuned on visual assistant data. So it is an adaptation of a cited base."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "We also change the architecture of the model to reduce the KV-cache memory that tends to explode with long context.",
+    "page": 1,
+    "source": "Gemma 2; Beltagy et al., 2020",
+    "note": "Presented as the authors' change. The sliding window shrinks from 4096 (Gemma 2, p.7) to 1024. Sliding-window attention is cited to Beltagy et al., 2020 (p.2)."
+   },
+   {
+    "id": "C5",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "p.1 says 'We reduce the inference cost of image processing by condensing the vision embeddings into a fixed size of 256 vectors' (average pooling, p.8). This is neither called new nor credited to a source, so I coded UNSTATED rather than OWN. The sentence is also split across columns in the page text."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "59df42d83b61189a1a160d4a18272fff680fb70a7f054c34bcf44f891a66305a",
+  "session_id": "17b3ee42-c0ea-4173-8acc-c30f2d541def",
+  "cost_usd": 0.382829,
+  "timestamp": "2026-12-07T23:02:44+00:00"
+ }
+}

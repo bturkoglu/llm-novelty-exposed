@@ -1,0 +1,32 @@
+{
+ "arxiv": "2503.01743",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "Each Transformer block includes an attention mechanism based on Group Query\nAttention (GQA) [ALTdJ+ 23], which optimizes key and value memory (KV cache) usage for long-context\ngeneration.",
+    "page": 3,
+    "source": "Ainslie et al., 2023",
+    "note": "The architecture description explicitly cites the source of GQA."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "By leveraging the Mixture of\n  LoRAs [HSW+ 22], Phi-4-Multimodal extends multimodal capabilities while minimizing inter-\n  ference between modalities.",
+    "page": 2,
+    "source": "Hu et al., 2022 (LoRA)",
+    "note": "Page 1 presents the modality-specific mixture extension on a frozen language model as novel; page 2 names cited LoRA as its basis. The novel extension of the earlier part supports ADAPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "102ec641eaf9fced80098e84ef1b6e32c7be05b94ac5b22d14cbecf03eabe9d4",
+  "timestamp": "2026-12-08T04:03:55+00:00"
+ }
+}

@@ -1,0 +1,47 @@
+% Fig.: five open models as edits of the Llama decoder layer in the library code. Designed for \textwidth = 18.2 cm.
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily]
+\newcommand{\bdg}[2]{\tikz[baseline=(n.base)]\node[circle,fill=#1,text=white,font=\tiny\sffamily\bfseries,inner sep=0.9pt,minimum size=9.5pt] (n) {#2};}
+\newcommand{\bA}{\bdg{cBlue}{1}}\newcommand{\bB}{\bdg{cViolet}{2}}\newcommand{\bC}{\bdg{cOrange}{3}}\newcommand{\bD}{\bdg{cAqua!85!black}{4}}\newcommand{\bE}{\bdg{cYellow!90!black}{5}}
+\tikzset{blk/.style={draw=cMuted!70,fill=white,rounded corners=2pt,line width=0.5pt,minimum width=2.3cm,minimum height=0.56cm,font=\scriptsize\sffamily,text=cInk,inner sep=0pt},
+  flow/.style={->,line width=0.6pt,draw=cMuted,>={Stealth[length=1.6mm,width=1.3mm]}},
+  add/.style={circle,draw=cMuted,fill=white,line width=0.5pt,inner sep=0pt,minimum size=0.3cm,font=\tiny}}
+% ---------- left: the Llama decoder layer
+\node[anchor=north west,font=\scriptsize\sffamily\bfseries,text=cInk,inner sep=0pt] at (0,0) {Llama in the library code};
+\node[draw=cMuted!45,fill=cPaper,rounded corners=3pt,line width=0.5pt,minimum width=5.0cm,minimum height=5.05cm,anchor=north west] (frame) at (0,-0.38) {};
+\def\cx{2.15}
+\node[blk] (emb) at (\cx,-5.02) {Token embedding};
+\node[blk] (n1) at (\cx,-4.18) {RMSNorm};
+\node[blk,fill=cBlue!10,draw=cBlue!75!black,minimum height=0.72cm] (att) at (\cx,-3.36) {Attention};
+\node[add] (a1) at (\cx,-2.7) {+};
+\node[blk] (n2) at (\cx,-2.1) {RMSNorm};
+\node[blk,fill=cBlue!10,draw=cBlue!75!black,minimum height=0.72cm] (ffn) at (\cx,-1.28) {Feed-forward};
+\node[add] (a2) at (\cx,-0.66) {+};
+\draw[flow] (emb)--(n1);\draw[flow] (n1)--(att);\draw[flow] (att)--(a1);\draw[flow] (a1)--(n2);\draw[flow] (n2)--(ffn);\draw[flow] (ffn)--(a2);
+\draw[flow] ($(emb.north)+(0,0.13)$) -| (0.42,-2.7) -- (a1.west);
+\draw[flow] ($(a1.north)+(0,0.1)$) -| (0.62,-0.66) -- (a2.west);
+\draw[flow] (a2.north)--++(0,0.2);
+% where each model differs
+\node[anchor=west,inner sep=0pt] at (3.5,-3.36) {\bA\,\bB\,\bC\,\bD};
+\node[anchor=west,inner sep=0pt] at (3.5,-4.18) {\bD\,\bE};\node[anchor=west,inner sep=0pt] at (3.5,-2.1) {\bD\,\bE};
+\node[anchor=west,inner sep=0pt] at (3.5,-1.28) {\bE};\node[anchor=west,inner sep=0pt] at (3.5,-5.02) {\bE};
+% ---------- right: the five models
+\def\xa{5.4}\def\xb{7.75}\def\xc{14.0}
+\fill[cInk!88,rounded corners=2pt] (\xa,0.02) rectangle (18.12,-0.5);
+\node[anchor=west,font=\scriptsize\sffamily\bfseries,text=white,inner sep=0pt] at (\xa+0.15,-0.24) {Model};
+\node[anchor=west,font=\scriptsize\sffamily\bfseries,text=white,inner sep=0pt] at (\xb,-0.24) {What differs from Llama in the code};
+\node[anchor=west,font=\scriptsize\sffamily\bfseries,text=white,inner sep=0pt] at (\xc,-0.24) {Earlier source of the part};
+% row: #1 index, #2 badge, #3 model, #4 year, #5 difference, #6 earlier source
+\newcommand{\row}[6]{\pgfmathsetmacro{\yy}{-0.5-#1*0.986}
+  \ifodd#1\else\fill[cPaper] (\xa,\yy) rectangle (18.12,\yy-0.986);\fi
+  \node[anchor=west,inner sep=0pt] at (\xa+0.15,\yy-0.493) {#2};
+  \node[anchor=west,font=\scriptsize\sffamily\bfseries,text=cInk,inner sep=0pt] at (\xa+0.62,\yy-0.36) {#3};
+  \node[anchor=west,font=\tiny\sffamily,text=cMuted,inner sep=0pt] at (\xa+0.62,\yy-0.68) {report of #4};
+  \node[anchor=west,font=\scriptsize\sffamily,text=cInk,inner sep=0pt,text width=5.95cm,align=left] at (\xb,\yy-0.493) {\raggedright #5};
+  \node[anchor=west,font=\scriptsize\sffamily,text=cInk,inner sep=0pt,text width=4.1cm,align=left] at (\xc,\yy-0.493) {\raggedright #6};}
+\row{0}{\bA}{Qwen2}{2024}{Bias switched on in the query, key and value projections.}{A 2023 blog post on bias with rotary position embeddings, cited in the report~\cite{qwen2_2024}}
+\row{1}{\bB}{Qwen3}{2025}{Normalisation added to queries and keys (QK-norm): two lines added, two changed.}{QK-norm, 2020 and 2023~\cite{henry2020,dehghani2023}}
+\row{2}{\bC}{Mistral 7B}{2023}{Attention limited to a sliding window of earlier tokens.}{Sparse and sliding-window attention, 2019--2020~\cite{child2019,beltagy2020}}
+\row{3}{\bD}{OLMo 2}{2025}{Normalisation moved from the input to the output of each sub-layer, and QK-norm added.}{Moved normalisation, 2022~\cite{liu2022swin}, and QK-norm, 2020~\cite{henry2020}}
+\row{4}{\bE}{Gemma}{2024}{GeGLU gate in the feed-forward block, scaled embeddings, RMSNorm weight written as $1+w$.}{GLU variants, 2020~\cite{shazeer2020}, and scaled embeddings, 2017~\cite{vaswani2017}. The report does not mention $1+w$}
+\draw[cMuted!60,line width=0.5pt] (\xa,-5.43)--(18.12,-5.43);
+\end{tikzpicture}

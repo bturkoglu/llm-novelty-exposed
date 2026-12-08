@@ -1,0 +1,105 @@
+{
+ "arxiv": "2306.05284",
+ "model": "musicgen",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Single-stage transformer LM over multiple EnCodec token streams using efficient codebook interleaving patterns (delay), a general framework generalizing prior work, removing need for cascaded models",
+    "category": "ARCH",
+    "quote": "We show that M USIC G EN can generate consistent music with a single-stage language model through an efficient codebook interleaving strategy.",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "While flattening improves generation, it comes at a high computational cost and similar performance can be reached for a fraction of this cost using a simple delay approach.",
+    "ablation_page": 9
+   },
+   {
+    "claim": "Single model for text and unsupervised melody (chromagram) conditioning",
+    "category": "ARCH",
+    "quote": "To improve controllability of the generated samples, we additionally introduce unsupervised melody conditioning, which allows the model to generate music that matches a given harmonic and melodic structure.",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "Results suggest that M USIC G EN trained with chromagram conditioning successfully generates music that follows a given melody.",
+    "ablation_page": 7
+   },
+   {
+    "claim": "Framework extends to stereo generation at no extra computational cost",
+    "category": "ARCH",
+    "quote": "We show how this framework allows to extend generation to stereo audio at no extra computational cost.",
+    "page": 2,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Stereo audio was overall rated higher than the mono counterpart, and the “stereo partial delay” benefits from a small boost both in overall quality and text relevance compared with the “stereo delay” pattern.",
+    "ablation_page": 8
+   },
+   {
+    "claim": "Extensive objective and human evaluations of key design choices",
+    "category": "EVAL",
+    "quote": "We provide extensive objective and human evaluations on the key design choices behind our method.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Riffusion",
+   "Mousai",
+   "MusicLM",
+   "Noise2Music"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "The Mousai model is retrained on the same dataset, while for MusicLM we use the public API for human studies. We report the original FAD on MusicCaps for Noise2Music and MusicLM.",
+   "page": 6
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "We report the original FAD on MusicCaps for Noise2Music and MusicLM.",
+   "page": 6
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "we rely on an internal dataset of 10K high-quality music tracks, and on the ShutterStock and Pond5 music data collections2 with respectively 25K and 365K instrument-only music tracks.",
+   "page": 5
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [
+   {
+    "new_name": "text-normalization",
+    "existing_technique": "Kreuk et al. [2022] text normalization scheme (stop-word removal + lemmatization)",
+    "quote": "Kreuk et al. [2022] proposed a text normalization scheme, in which stop words are omitted and the remaining text is lemmatized. We denote this method by text-normalization.",
+    "page": 5
+   }
+  ],
+  "note": "Confidence intervals are across human raters, not training runs, so seeds is NR. Stereo is coded PARTIAL rather than YES (conservative choice): Table 3 compares at matched 1.5B size, but only with human ratings, and stereo is a fine-tune. Melody conditioning is coded ARCH (a conditioning-input design); OTHER was the alternative. Tokens are N: only 20K hours of audio and 1M steps x batch 192 are given, with no token count stated. Compute is N: GPU counts (32/64/96) are given, but no training duration. Chroma cosine-similarity is introduced as a new metric only in the Results section, not in the abstract or introduction, so it is not coded as a claim. The text-normalization rename is borderline: it names a cited prior method rather than rebranding it. The fourth claim is a contribution-list item coded EVAL. The second sentence of the abstract (single-stage LM with efficient token interleaving patterns) was folded into claim 1, which is supported by the contribution-list quote."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "af55733226c2546640b7323fbda174a0b8e1c7b98775f51c01b6e61eef9fa5b5",
+  "session_id": "22630987-47ad-47cc-a1d2-2c86504b3afd",
+  "cost_usd": 0.2809182,
+  "timestamp": "2026-12-04T13:19:23+00:00"
+ }
+}

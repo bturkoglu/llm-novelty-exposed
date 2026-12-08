@@ -1,0 +1,65 @@
+{
+ "arxiv": "2410.00037",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "This can be seen as an extension of the hierarchical semantic-to-acoustic generation introduced by Borsos et al. (2022).",
+    "page": 16,
+    "source": "Borsos et al., 2022 (AudioLM)",
+    "note": "Inner Monologue is called 'new' (p.3, p.41) but explicitly presented as extending the semantic-to-acoustic hierarchy of AudioLM; p.1 also says 'We moreover extend the hierarchical semantic-to-acoustic token generation of previous work'."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Note that using RQ-Transformers to model audio was successfully used by Yang et al. (2023) and Zhu et al. (2024). We introduce here the use of per-codebook parameters in the Depth Transformer, and the use of the acoustic delay.",
+    "page": 15,
+    "source": "Lee et al., 2022 (RQ-Transformer); Yang et al., 2023; Zhu et al., 2024",
+    "note": "Called 'a new architecture' (p.3), but the RQ-Transformer is credited to Lee et al. (2022) and its use for audio to Yang/Zhu; the authors' own changes are per-codebook Depth Transformer parameters and the acoustic delay."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "We furthermore introduce the first multi-stream audio language model, i.e. a model that explicitly processes the input and output audio streams jointly into two autoregressive token streams.",
+    "page": 2,
+    "source": "",
+    "note": "Presented as a first, with no source named. dGSLM (Nguyen et al., 2023) appears in related work only as a comparison."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "We rather extend the approach of Zhang et al. (2024b) by distilling semantic information into the first level of acoustic tokens and introduce improved training tricks.",
+    "page": 3,
+    "source": "Zhang et al., 2024b (SpeechTokenizer)",
+    "note": "Extends the SpeechTokenizer distillation and adds the authors' own training tricks (split RVQ, quantization rate, adversarial-only training)."
+   },
+   {
+    "id": "C5",
+    "origin": "ADAPTED",
+    "quote": "In this work, we extend these previous works to push the limits of autoregressive speech generation by proposing a scalable hierarchical modeling of audio tokens which can handle several minutes of context while generating audio in real time.",
+    "page": 4,
+    "source": "Lee et al., 2022 (RQ-Transformer); Yang et al., 2023; Zhu et al., 2024",
+    "note": "'These previous works' refers to the RQ-Transformer, MegaByte and the nested-transformer audio models cited just before; the hierarchical streaming design is presented as an extension of them."
+   },
+   {
+    "id": "C6",
+    "origin": "OWN",
+    "quote": "Moshi benefits from a novel multi-stream architectures which removes the concept of speaker turns and allows for modeling any type of overlap, interruptions and interjections.",
+    "page": 5,
+    "source": "",
+    "note": "Called novel with no source named; dGSLM is mentioned only as a comparison."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "6fd6e436b0ee8cfc64fb47448d2f710bf214a1adf4a2e41365ae6e163e3da6f4",
+  "session_id": "b3abda1b-ff7c-4cbe-aa66-1ff99265f5a7",
+  "cost_usd": 0.7138610000000001,
+  "timestamp": "2026-12-07T23:01:25+00:00"
+ }
+}

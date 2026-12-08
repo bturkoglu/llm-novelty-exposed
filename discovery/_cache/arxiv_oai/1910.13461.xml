@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-09T00:55:19Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1910.13461" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1910.13461</identifier>
+        <datestamp>2019-10-31</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1910.13461</id>
+        <created>2019-10-29</created>
+            <updated>2019-10-31</updated>
+        <authors>
+                <author>
+                    <keyname>Lewis</keyname>
+                        <forenames>Mike</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Yinhan</forenames>
+                </author>
+                <author>
+                    <keyname>Goyal</keyname>
+                        <forenames>Naman</forenames>
+                </author>
+                <author>
+                    <keyname>Ghazvininejad</keyname>
+                        <forenames>Marjan</forenames>
+                </author>
+                <author>
+                    <keyname>Mohamed</keyname>
+                        <forenames>Abdelrahman</forenames>
+                </author>
+                <author>
+                    <keyname>Levy</keyname>
+                        <forenames>Omer</forenames>
+                </author>
+                <author>
+                    <keyname>Stoyanov</keyname>
+                        <forenames>Ves</forenames>
+                </author>
+                <author>
+                    <keyname>Zettlemoyer</keyname>
+                        <forenames>Luke</forenames>
+                </author>
+        </authors>
+        <title>BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension</title>
+            <categories>cs.CL cs.LG stat.ML</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We present BART, a denoising autoencoder for pretraining sequence-to-sequence models. BART is trained by (1) corrupting text with an arbitrary noising function, and (2) learning a model to reconstruct the original text. It uses a standard Tranformer-based neural machine translation architecture which, despite its simplicity, can be seen as generalizing BERT (due to the bidirectional encoder), GPT (with the left-to-right decoder), and many other more recent pretraining schemes. We evaluate a number of noising approaches, finding the best performance by both randomly shuffling the order of the original sentences and using a novel in-filling scheme, where spans of text are replaced with a single mask token. BART is particularly effective when fine tuned for text generation but also works well for comprehension tasks. It matches the performance of RoBERTa with comparable training resources on GLUE and SQuAD, achieves new state-of-the-art results on a range of abstractive dialogue, question answering, and summarization tasks, with gains of up to 6 ROUGE. BART also provides a 1.1 BLEU increase over a back-translation system for machine translation, with only target language pretraining. We also report ablation experiments that replicate other pretraining schemes within the BART framework, to better measure which factors most influence end-task performance.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,33 @@
+{
+ "arxiv": "2601.07022",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Solar Open is built on a Mixture-of-Experts (MoE) architecture with 102 billion total parameters and 12 billion active parameters per token",
+    "page": 2,
+    "source": "Shazeer et al., 2017; gpt-oss-120b; GLM-4.5",
+    "note": "The report introduces Solar Open as its own model but cites Shazeer et al. (2017) for the MoE architecture. On p.7 it says it adopts expert configurations 'close to the proven designs of gpt-oss-120b and GLM-4.5'. It presents the model as new and names a source, so the code is ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "we prepare about 19.7 trillion tokens for the pre-training stage with two key innovations: (1) a low-to-high quality curriculum that progressively transitions from broad, noisy data to highly curated content",
+    "page": 9,
+    "source": "",
+    "note": "The report presents the progressive bilingual curriculum as its own innovation (p.9; p.23 calls it a 'methodological innovation'). Two parts follow earlier work: the educational quality scoring follows FineWeb-Edu (Penedo et al., 2025) and the topic filtering follows CLIMB (Diao et al., 2025), both on p.10. The curriculum as a whole cites no source. ADAPTED is defensible if the curriculum is read as a combination of those cited parts."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "661098ba7fec0cc20b5d48a124c77fd4a5c7f146e0dabf7a984cc928a4bbb2d4",
+  "session_id": "4753b9ca-706d-4f87-9aaa-668bd26cdc81",
+  "cost_usd": 0.376861,
+  "timestamp": "2026-12-07T23:03:24+00:00"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "arxiv": "2401.04088",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Mixtral has the same architecture as Mistral 7B, with the difference that each layer is composed of 8 feedforward blocks (i.e. experts).",
+    "page": 1,
+    "source": "Mistral 7B (Jiang et al., 2023)",
+    "note": "The report describes the part as the authors' change to Mistral 7B: each FFN is replaced by 8 experts. The base is named here and as [18] on page 2. The top-2 softmax gating is credited to Shazeer et al. [28], and the formulation is compared with GShard [21] on page 3. These are the authors' own changes to named earlier work, so ADAPTED, not OWN."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "This formulation is similar to the GShard architecture [21], with the exceptions that we replace all FFN sub-blocks by MoE layers while GShard replaces every other block,",
+    "page": 3,
+    "source": "GShard (Lepikhin et al., 2020); Shazeer et al., 2017",
+    "note": "'We introduce Mixtral' presents the model as new. However, the MoE layer with 8 experts and top-2 selection is credited to earlier work: TopK softmax gating to [28], and the overall design to GShard [21], which the authors modify. The report says it is both new and from a named source, so ADAPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "918e1a3f958b5188bf20a9b0ca48848f679d450528df3eb17d3bbb5048805366",
+  "session_id": "43428b1d-54fd-46ef-8bea-953aff486e41",
+  "cost_usd": 0.147849,
+  "timestamp": "2026-12-07T22:59:29+00:00"
+ }
+}

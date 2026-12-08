@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:17:19Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2507.11407" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2507.11407</identifier>
+        <datestamp>2026-01-05</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2507.11407</id>
+        <created>2026-01-02</created>
+            <updated>2026-01-05</updated>
+        <authors>
+                <author>
+                    <keyname>Bae</keyname>
+                        <forenames>Kyunghoon</forenames>
+                </author>
+                <author>
+                    <keyname>Choi</keyname>
+                        <forenames>Eunbi</forenames>
+                </author>
+                <author>
+                    <keyname>Choi</keyname>
+                        <forenames>Kibong</forenames>
+                </author>
+                <author>
+                    <keyname>Choi</keyname>
+                        <forenames>Stanley Jungkyu</forenames>
+                </author>
+                <author>
+                    <keyname>Choi</keyname>
+                        <forenames>Yemuk</forenames>
+                </author>
+                <author>
+                    <keyname>Han</keyname>
+                        <forenames>Kyubeen</forenames>
+                </author>
+                <author>
+                    <keyname>Hong</keyname>
+                        <forenames>Seokhee</forenames>
+                </author>
+                <author>
+                    <keyname>Hwang</keyname>
+                        <forenames>Junwon</forenames>
+                </author>
+                <author>
+                    <keyname>Hwang</keyname>
+                        <forenames>Taewan</forenames>
+                </author>
+                <author>
+                    <keyname>Jang</keyname>
+                        <forenames>Joonwon</forenames>
+                </author>
+                <author>
+                    <keyname>Jeon</keyname>
+                        <forenames>Hyojin</forenames>
+                </author>
+                <author>
+                    <keyname>Jeon</keyname>
+                        <forenames>Kijeong</forenames>
+                </author>
+                <author>
+                    <keyname>Jo</keyname>
+                        <forenames>Gerrard Jeongwon</forenames>
+                </author>
+                <author>
+                    <keyname>Jo</keyname>
+                        <forenames>Hyunjik</forenames>
+                </author>
+                <author>
+                    <keyname>Jung</keyname>
+                        <forenames>Jiyeon</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Euisoon</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Hyosang</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Jihoon</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Joonkee</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Seonghwan</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Soyeon</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Sunkyoung</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Yireun</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Yongil</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Youchul</forenames>
+                </author>
+                <author>
+                    <keyname>Lee</keyname>
+                        <forenames>Edward Hwayoung</forenames>
+                </author>
+                <author>
+                    <keyname>Lee</keyname>
+                        <forenames>Gwangho</forenames>
+                </author>
+                <author>
+                    <keyname>Lee</keyname>
+                        <forenames>Haeju</forenames>
+                </author>
+                <author>
+                    <keyname>Lee</keyname>
+                        <forenames>Honglak</forenames>
+                </author>
+                <author>
+                    <keyname>Lee</keyname>
+                        <forenames>Jinsik</forenames>
+                </author>
+                <author>
+                    <keyname>Lee</keyname>
+                        <forenames>Kyungmin</forenames>
+                </author>
+                <author>
+                    <keyname>Park</keyname>
+                        <forenames>Sangha</forenames>
+                </author>
+                <author>
+                    <keyname>Paik</keyname>
+                        <forenames>Young Min</forenames>
+                </author>
+                <author>
+                    <keyname>Park</keyname>
+                        <forenames>Yongmin</forenames>
+                </author>
+                <author>
+                    <keyname>Park</keyname>
+                        <forenames>Youngyong</forenames>
+                </author>
+                <author>
+                    <keyname>Seo</keyname>
+                        <forenames>Sanghyun</forenames>
+                </author>
+                <author>
+                    <keyname>Yang</keyname>
+                        <forenames>Sihoon</forenames>
+                </author>
+                <author>
+                    <keyname>Yeen</keyname>
+                        <forenames>Heuiyeen</forenames>
+                </author>
+                <author>
+                    <keyname>Yi</keyname>
+                        <forenames>Sihyuk</forenames>
+                </author>
+                <author>
+                    <keyname>Yun</keyname>
+                        <forenames>Hyeongu</forenames>
+                </author>
+        </authors>
+        <title>EXAONE 4.0: Unified Large Language Models Integrating Non-reasoning and Reasoning Modes</title>
+            <categories>cs.CL cs.AI</categories>
+            <comments>Technical Report, 30 Pages</comments>
+            <license>http://creativecommons.org/licenses/by-nc-nd/4.0/</license>
+            <abstract>This technical report introduces EXAONE 4.0, which integrates a Non-reasoning mode and a Reasoning mode to achieve both the excellent usability of EXAONE 3.5 and the advanced reasoning abilities of EXAONE Deep. To pave the way for the agentic AI era, EXAONE 4.0 incorporates essential features such as agentic tool use, and its multilingual capabilities are extended to support Spanish in addition to English and Korean. The EXAONE 4.0 model series consists of two sizes: a mid-size 32B model optimized for high performance, and a small-size 1.2B model designed for on-device applications. The EXAONE 4.0 demonstrates superior performance compared to open-weight models in its class and remains competitive even against frontier-class models. The models are publicly available for research purposes and can be easily downloaded via https://huggingface.co/LGAI-EXAONE.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

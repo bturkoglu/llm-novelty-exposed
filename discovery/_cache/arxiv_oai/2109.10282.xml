@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:13:22Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2109.10282" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2109.10282</identifier>
+        <datestamp>2022-09-07</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:CV</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2109.10282</id>
+        <created>2022-09-06</created>
+            <updated>2022-09-07</updated>
+        <authors>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Minghao</forenames>
+                </author>
+                <author>
+                    <keyname>Lv</keyname>
+                        <forenames>Tengchao</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Jingye</forenames>
+                </author>
+                <author>
+                    <keyname>Cui</keyname>
+                        <forenames>Lei</forenames>
+                </author>
+                <author>
+                    <keyname>Lu</keyname>
+                        <forenames>Yijuan</forenames>
+                </author>
+                <author>
+                    <keyname>Florencio</keyname>
+                        <forenames>Dinei</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Cha</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Zhoujun</forenames>
+                </author>
+                <author>
+                    <keyname>Wei</keyname>
+                        <forenames>Furu</forenames>
+                </author>
+        </authors>
+        <title>TrOCR: Transformer-based Optical Character Recognition with Pre-trained Models</title>
+            <categories>cs.CL cs.CV</categories>
+            <comments>Work in Progress</comments>
+            <license>http://creativecommons.org/licenses/by-nc-sa/4.0/</license>
+            <abstract>Text recognition is a long-standing research problem for document digitalization. Existing approaches are usually built based on CNN for image understanding and RNN for char-level text generation. In addition, another language model is usually needed to improve the overall accuracy as a post-processing step. In this paper, we propose an end-to-end text recognition approach with pre-trained image Transformer and text Transformer models, namely TrOCR, which leverages the Transformer architecture for both image understanding and wordpiece-level text generation. The TrOCR model is simple but effective, and can be pre-trained with large-scale synthetic data and fine-tuned with human-labeled datasets. Experiments show that the TrOCR model outperforms the current state-of-the-art models on the printed, handwritten and scene text recognition tasks. The TrOCR models and code are publicly available at \url{https://aka.ms/trocr}.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-12T21:53:55Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2306.11644" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2306.11644</identifier>
+        <datestamp>2023-10-03</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2306.11644</id>
+        <created>2023-10-02</created>
+            <updated>2023-10-03</updated>
+        <authors>
+                <author>
+                    <keyname>Gunasekar</keyname>
+                        <forenames>Suriya</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Yi</forenames>
+                </author>
+                <author>
+                    <keyname>Aneja</keyname>
+                        <forenames>Jyoti</forenames>
+                </author>
+                <author>
+                    <keyname>Mendes</keyname>
+                        <forenames>Caio César Teodoro</forenames>
+                </author>
+                <author>
+                    <keyname>Del Giorno</keyname>
+                        <forenames>Allie</forenames>
+                </author>
+                <author>
+                    <keyname>Gopi</keyname>
+                        <forenames>Sivakanth</forenames>
+                </author>
+                <author>
+                    <keyname>Javaheripi</keyname>
+                        <forenames>Mojan</forenames>
+                </author>
+                <author>
+                    <keyname>Kauffmann</keyname>
+                        <forenames>Piero</forenames>
+                </author>
+                <author>
+                    <keyname>de Rosa</keyname>
+                        <forenames>Gustavo</forenames>
+                </author>
+                <author>
+                    <keyname>Saarikivi</keyname>
+                        <forenames>Olli</forenames>
+                </author>
+                <author>
+                    <keyname>Salim</keyname>
+                        <forenames>Adil</forenames>
+                </author>
+                <author>
+                    <keyname>Shah</keyname>
+                        <forenames>Shital</forenames>
+                </author>
+                <author>
+                    <keyname>Behl</keyname>
+                        <forenames>Harkirat Singh</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Xin</forenames>
+                </author>
+                <author>
+                    <keyname>Bubeck</keyname>
+                        <forenames>Sébastien</forenames>
+                </author>
+                <author>
+                    <keyname>Eldan</keyname>
+                        <forenames>Ronen</forenames>
+                </author>
+                <author>
+                    <keyname>Kalai</keyname>
+                        <forenames>Adam Tauman</forenames>
+                </author>
+                <author>
+                    <keyname>Lee</keyname>
+                        <forenames>Yin Tat</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Yuanzhi</forenames>
+                </author>
+        </authors>
+        <title>Textbooks Are All You Need</title>
+            <categories>cs.CL cs.AI cs.LG</categories>
+            <comments>26 pages; changed color scheme of plot. fixed minor typos and added couple clarifications</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We introduce phi-1, a new large language model for code, with significantly smaller size than competing models: phi-1 is a Transformer-based model with 1.3B parameters, trained for 4 days on 8 A100s, using a selection of ``textbook quality&#34; data from the web (6B tokens) and synthetically generated textbooks and exercises with GPT-3.5 (1B tokens). Despite this small scale, phi-1 attains pass@1 accuracy 50.6% on HumanEval and 55.5% on MBPP. It also displays surprising emergent properties compared to phi-1-base, our model before our finetuning stage on a dataset of coding exercises, and phi-1-small, a smaller model with 350M parameters trained with the same pipeline as phi-1 that still achieves 45% on HumanEval.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,46 @@
+{
+ "arxiv": "2504.12285",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not an ARCH novelty claim of this report. The abstract makes no architectural novelty claim, and the introduction (p.2) only says the model was trained 'leveraging architectural and training innovations specific to the 1-bit paradigm' while explicitly stating that the core contribution of this work is demonstrating full-precision-comparable performance for a native 1-bit LLM trained at scale (2B/4T). Section 2 (p.2-3) explicitly attributes every listed architectural element to cited prior work: BitLinear with ternary absmean weights and 8-bit activations is 'based on the BitNet framework (Wang et al., 2023a; Ma et al., 2024)', subln is cited to Wang et al. (2022), and ReLU2 is listed under 'established LLM techniques' citing Wang et al. (2024b,a). Even on ablation, the cited p.6 comparison to INT4-quantized Qwen2.5-1.5B is an external model benchmark comparison across unrelated model families rather than an ablation of these architectural elements (ablation=NO)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only1",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not a TRAIN novelty claim stated as the authors' own contribution in this report. Neither the abstract (p.1) nor the introduction (p.2) mentions the two-stage LR schedule, two-stage weight decay, or summed SFT loss; the introduction only mentions in passing 'leveraging architectural and training innovations specific to the 1-bit paradigm' before explicitly stating that the core contribution is demonstrating comparable performance of a native 1-bit LLM at scale. Section 3.1 (p.3) frames pre-training descriptively as adapting 'general training strategies from established LLM practices (Dubey et al., 2024), with specific adjustments tailored for the 1-bit architecture' rather than claiming novel training contributions. There is also no ablation comparing with vs without these training choices (ablation=NO)."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 21117,
+   "output_tokens": 25358,
+   "thinking_tokens": 24860,
+   "cache_read_tokens": 0,
+   "total_tokens": 46475
+  },
+  "status": "SUCCESS"
+ }
+}

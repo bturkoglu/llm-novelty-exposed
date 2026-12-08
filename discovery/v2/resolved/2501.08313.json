@@ -1,0 +1,78 @@
+{
+ "arxiv": "2501.08313",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Duplicates B_only0 from the exact same sentence in the abstract (p. 1) and the same MoE vs. Dense comparison (p. 5). As stated in A_only0, MoE itself is cited prior work (Fedus et al., 2022; Lepikhin et al., 2021) and 32 experts / 456B / 45.9B are scale specifications rather than a distinct novel architectural claim beyond B_only0; keeping only B_only0 maintains one entry per distinct claim."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only1",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Although Section 2 (p. 4) describes the global router as a 'novel load balancing strategy' for training stability (with no ablation reported on pp. 4-6), C1 strictly covers contributions stated in the abstract, contribution list, or introduction. The global router / load-balancing strategy is never mentioned in the abstract (p. 1), introduction (pp. 2-3), or contribution list (pp. 3-4), so it is out of scope under C1."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "B_only0",
+    "keep": true,
+    "page": 5,
+    "quote": "To assess the effectiveness of the MoE architecture, we conduct a comparative study between a dense model with 7 billion parameters and an MoE model with 2 billion activation parameters out of a total of 24 billion parameters.",
+    "reason": "Valid ARCH novelty claim stated in the abstract (p. 1, integrating lightning attention with MoE) and explicitly called 'our novel architecture, which integrates lightning attention, softmax attention, and MoE' in the introduction (p. 2). Figure 4 on p. 5 provides an isoflop MoE vs. Dense comparison across five benchmarks, which is PARTIAL because model sizes are not matched (7B dense vs. 2B active / 24B total MoE, so tokens also differ at matched FLOPs) and results are given only as plots without a table."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only1",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not an ARCH or TRAIN novelty claim: the p. 1 statement ('built through continued training with 512 billion vision-language tokens') is a factual description of multimodal continued-training data scale for MiniMax-VL-01, not a novel optimizer, schedule, stability, or objective contribution."
+   }
+  ],
+  "fields": [
+   {
+    "field": "seeds",
+    "page": 0,
+    "quote": "",
+    "reason": "No number of independent training runs/seeds is stated for any ablation or main result, and no variance, std, or CI across runs is reported. Page 23 only mentions sigma_seed ('the standard deviation across different random seeds') and 'training variance' when describing how the log acc_norm2 evaluation metric was validated and how test sample size was chosen; the data ablation hypothesis tests compare distributions across test samples rather than multiple seeds, and no seed count is stated. Applying C3 strictly and conservatively yields NR.",
+    "value": "NR"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ],
+  [
+   "B_only1",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 11997,
+   "output_tokens": 33492,
+   "thinking_tokens": 32744,
+   "cache_read_tokens": 11648,
+   "total_tokens": 45489
+  },
+  "status": "SUCCESS"
+ }
+}

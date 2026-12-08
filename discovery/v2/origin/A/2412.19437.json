@@ -1,0 +1,49 @@
+{
+ "arxiv": "2412.19437",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Inspired by Gloeckle et al. (2024), we investigate and set a Multi-Token Prediction (MTP) objective for DeepSeek-V3, which extends the prediction scope to multiple future tokens at each position.",
+    "page": 10,
+    "source": "Gloeckle et al., 2024",
+    "note": "MTP is presented as inspired by Gloeckle et al. The authors change it: they predict tokens one after another and keep the full causal chain, instead of using parallel independent heads. Speculative-decoding use is likened to EAGLE."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "To achieve a better trade-off between load balance and model performance, we pioneer an auxiliary-loss-free load balancing strategy (Wang et al., 2024a) to ensure load balance.",
+    "page": 9,
+    "source": "Wang et al., 2024a",
+    "note": "The report calls the strategy new ('pioneer') and also cites the authors' own earlier paper (Wang et al., 2024a) for it. The rule for 'new plus a named source' gives ADAPTED. It could also be read as ADOPTED, because the strategy seems to be reused from the authors' earlier paper without changes."
+   },
+   {
+    "id": "C3",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "Stable training is an observed result, not a part of the model with a stated origin. The report does not present it as its own method and names no source for it."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "Building upon widely adopted techniques in low-precision training (Kalamkar et al., 2019; Narang et al., 2017), we propose a mixed precision framework for FP8 training.",
+    "page": 15,
+    "source": "Kalamkar et al., 2019; Narang et al., 2017",
+    "note": "The framework is presented as the authors' own ('we propose', 'we introduce') but built on earlier low-precision training techniques. Page 14 also says it is inspired by Dettmers et al., 2022; Noune et al., 2022; and Peng et al., 2023b."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "1b3f4c96c96583c8fbf3282730f194b973dedcf191f1d166a7805f52257cb737",
+  "session_id": "f034cc7d-700b-498d-ab28-5a0d63d43ca9",
+  "cost_usd": 0.622761,
+  "timestamp": "2026-12-07T23:01:58+00:00"
+ }
+}

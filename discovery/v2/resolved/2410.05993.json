@@ -1,0 +1,34 @@
+{
+ "arxiv": "2410.05993",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Although the Model Architecture bullet appears under 'key aspects' of Aria's training recipes on p.1, it describes the adopted model backbone ('The core of our model is a fine-grained mixture-of-experts decoder...') rather than claiming fine-grained MoE or its speed advantage over dense decoders as a novel architectural contribution invented by the authors. Section 2.1 on p.2 explicitly credits prior work ('MoE has emerged as a preferred architecture over dense models for building compute-efficient large language models [Fedus et al., 2022, Jiang et al., 2024, Dai et al., 2024,...]'). The authors' novelty claim on p.1 is presenting 'the first open mixture-of-experts (MoE) model that is multimodal native' (a model/release milestone) along with their data curation procedure and 4-stage training pipeline, not an ARCH novelty claim of fine-grained MoE itself. No MoE-vs-dense ablation is reported on pages 1-2."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 5181,
+   "output_tokens": 28072,
+   "thinking_tokens": 27801,
+   "cache_read_tokens": 11648,
+   "total_tokens": 33253
+  },
+  "status": "SUCCESS"
+ }
+}

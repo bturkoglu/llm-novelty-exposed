@@ -1,0 +1,34 @@
+{
+ "arxiv": "2406.12793",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Prior cited work from 2021, not a novelty claim of this 2024 report. On p. 2 the authors state as historical timeline background that they proposed the GLM architecture [11] with the autoregressive blank infilling objective and open-sourced GLM-10B in 2021, whereas this report focuses on the ChatGLM / GLM-4 language series (p. 1) and does not present the 2021 architecture/objective as a new contribution here. No ablation is reported on the cited pages."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 6358,
+   "output_tokens": 8005,
+   "thinking_tokens": 7836,
+   "cache_read_tokens": 11655,
+   "total_tokens": 14363
+  },
+  "status": "SUCCESS"
+ }
+}

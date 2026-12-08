@@ -1,0 +1,42 @@
+{
+ "arxiv": "2311.16867",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "The authors do not state an architectural novelty claim as a new/novel/first/key contribution in the abstract, introduction, or contributions list. On p.2 they explicitly state the architecture is 'based on PaLM (Chowdhery et al., 2022), although we independently validated each decision, ultimately resulting in some minor tweaks', without naming any specific architectural modifications (e.g., multigroup, no GLU, no biases) in the abstract, introduction, or contributions list. This describes validation of an existing architecture with minor tweaks rather than a claimed ARCH novelty contribution, so keep=false."
+   }
+  ],
+  "fields": [
+   {
+    "field": "third_party",
+    "page": 0,
+    "quote": "",
+    "reason": "The p.36 quote cited by coder2 ('We report results for GPT-3 evaluated through the API by the BigScience group,') refers only to a copied comparator score for GPT-3, not an independent third-party evaluation of the released Falcon models. In Section 6.5, the authors evaluate Falcon themselves using the open-source EleutherAI Evaluation Harness rather than reporting an external leaderboard or evaluation of Falcon run by another party, so third_party=NO.",
+    "value": "NO"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 23892,
+   "output_tokens": 16142,
+   "thinking_tokens": 15839,
+   "cache_read_tokens": 0,
+   "total_tokens": 40034
+  },
+  "status": "SUCCESS"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "arxiv": "2503.19786",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "is used in Gemma 2 models, and 5:1 is used in",
+    "page": 6,
+    "source": "Gemma 2",
+    "note": "The report presents 5:1 interleaving as its change from Gemma 2’s 1:1 pattern, combined with a shorter local window."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "We follow a similar recipe as in Gemma 2 for\npre-training with knowledge distillation.",
+    "page": 3,
+    "source": "Gemma 2",
+    "note": "The claimed distillation training follows Gemma 2; superior performance is a comparison, not an origin statement."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "We use a 400M variant of the\n  SigLIP encoder (Zhai et al., 2023),",
+    "page": 2,
+    "source": "SigLIP (Zhai et al., 2023)",
+    "note": "The image-understanding component is a tailored variant of the earlier SigLIP encoder."
+   },
+   {
+    "id": "C4",
+    "origin": "ADOPTED",
+    "quote": "attention (Beltagy et al., 2020) and global self-",
+    "page": 2,
+    "source": "Beltagy et al., 2020",
+    "note": "The local sliding-window attention mechanism is explicitly sourced to Beltagy et al.; the short window is its configuration here."
+   },
+   {
+    "id": "C5",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "The report describes pooling vision outputs to 256 tokens but neither explicitly introduces this condensation method as new nor names its source."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "8017d75ed53104e741c3e029e89ddd977775fc94967e6b0cdde89f984d69add2",
+  "timestamp": "2026-12-08T04:04:58+00:00"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "arxiv": "2407.10671",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "The p.3 passage merely enumerates the model lineup and parameter counts in the Qwen2 release (four dense models plus a 57B/14B MoE model) rather than claiming a novel architectural design contribution. Furthermore, Section 2.2.2 (p.4) explicitly states that the Qwen2 MoE architecture closely mirrors prior Qwen1.5-MoE-A2.7B and adopts prior methods (fine-grained experts from Dai et al., 2024; shared and routing-specific experts from Rajbhandari et al., 2022 and Dai et al., 2024). Because this is a release-lineup/scale description rather than an ARCH novelty claim stated as the authors' own contribution, it should not be kept."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 6334,
+   "output_tokens": 9369,
+   "thinking_tokens": 9147,
+   "cache_read_tokens": 11648,
+   "total_tokens": 15703
+  },
+  "status": "SUCCESS"
+ }
+}

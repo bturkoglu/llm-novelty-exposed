@@ -1,0 +1,41 @@
+{
+ "arxiv": "2404.14219",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "To enhance multilingual, multimodal, and long-context capabilities, we introduce three models in the phi-3.5 series: phi-3.5-mini, phi-3.5-MoE, and",
+    "page": 1,
+    "source": "",
+    "note": "The report says it introduces phi-3.5-MoE. It describes the model as adopting a Mixture-of-Experts architecture (p.2) but cites no source for MoE itself. The only citation is for the SparseMixer router training [LGC23, LDL+23], which covers one part of the model, not the model as a whole. ADAPTED would be the alternative reading."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "To enhance multilingual, multimodal, and long-context capabilities, we introduce three models in the phi-3.5 series: phi-3.5-mini, phi-3.5-MoE, and",
+    "page": 1,
+    "source": "",
+    "note": "The 16-expert setup with top-2 routing and 6.6B active parameters is presented as the authors' own model. The general MoE design is uncited. SparseMixer [LGC23] is cited only for training the router, so I did not treat it as the source of the whole design."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "This model is composed of two primary components: an image encoder, i.e., CLIP ViT-L/14 [RKH+ 21] and a transformer decoder, i.e., phi-3.5-mini.",
+    "page": 10,
+    "source": "CLIP ViT-L/14 (Radford et al., 2021); phi-3.5-mini",
+    "note": "The report introduces phi-3.5-Vision as a new model but builds it by combining earlier parts: a cited CLIP image encoder and the authors' own phi-3.5-mini. It also uses the dynamic cropping method of [DZZ+24b]. A coder treating these as reused parts might choose ADOPTED, but I coded ADAPTED because the combination is the authors' own."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "dbc4f36adf4b067abe620816dfc764a2abd30ebbd130fc02f4199bec22c22b9d",
+  "session_id": "57f024a2-049a-486e-9d50-1cc0c79e8829",
+  "cost_usd": 0.268029,
+  "timestamp": "2026-12-07T22:59:48+00:00"
+ }
+}

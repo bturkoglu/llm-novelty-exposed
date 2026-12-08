@@ -1,0 +1,33 @@
+{
+ "arxiv": "2205.14100",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "In GIT, we simplify the architecture as one image encoder and one text decoder under a single language modeling task.",
+    "page": 1,
+    "source": "",
+    "note": "The report presents the simplified encoder+decoder design as its own (\"we design\", \"we simplify\", \"we present a simple GIT\"). It mentions Flamingo only as concurrent work with a similar architecture, for comparison, not as the source."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "We present GIT, which consists of only one image encoder and one text decoder, pre-trained on 0.8 billion image-text pairs with the language modeling task.",
+    "page": 3,
+    "source": "",
+    "note": "The single-LM-task pre-training is presented as part of the authors' simplified design. Citations next to it are only motivation or comparison: Hu et al. 2021a for the LM-vs-MLM ablation, and Brown et al./Chowdhery et al. as LLMs that also use LM. None is named as the source. This was a close call between OWN and UNSTATED, because the LM loss is a known objective but the report never calls it standard or adopted."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "88671dc20f401c6c2f7a9dfc8680e4a7319cf00a66f865bef9a366f2d17acf45",
+  "session_id": "714f27de-9669-4093-a3c8-c213ae374100",
+  "cost_usd": 0.536273,
+  "timestamp": "2026-12-07T22:58:40+00:00"
+ }
+}

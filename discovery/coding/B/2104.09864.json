@@ -1,0 +1,124 @@
+{
+ "arxiv": "2104.09864",
+ "model": "roformer",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Investigates existing relative position encoding approaches.",
+    "category": "OTHER",
+    "quote": "We investigated the existing approaches to the relative position encoding and found that they are mostly",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Introduces Rotary Position Embedding, encoding positional information through rotations of context representations.",
+    "category": "ARCH",
+    "quote": "introduce a novel method, namely Rotary Position Embedding(RoPE), to leverage the positional information",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "We train the baseline model and our RoFormer under the same settings and report the results in Table (1).",
+    "ablation_page": 9
+   },
+   {
+    "claim": "RoPE provides flexibility in sequence length.",
+    "category": "CTX",
+    "quote": "valuable properties, including the flexibility of sequence length, decaying inter-token dependency",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "RoPE provides inter-token dependency that decays with relative distance.",
+    "category": "ARCH",
+    "quote": "We study the properties of RoPE and show that it decays with the relative distance increased",
+    "page": 2,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "RoPE equips linear self-attention with relative position encoding.",
+    "category": "ARCH",
+    "quote": "the capability of equipping the linear self-attention with\n  relative position encoding.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "To better illustrate the efficacy of RoPE, we report the loss\ncurves of the pre-training process with and without RoPE under the same settings",
+    "ablation_page": 11
+   },
+   {
+    "claim": "Evaluates RoFormer on long-text benchmarks and reports better performance than alternatives.",
+    "category": "EVAL",
+    "quote": "We evaluate the proposed RoFormer on various long text benchmark datasets. Our experiments show that it\n  consistently achieves better performance compared to its alternatives.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Provides theoretical analysis to explain experimental results.",
+    "category": "OTHER",
+    "quote": "Furthermore, we provide a theoretical\n  analysis to explain some experimental results.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Transformer-base",
+   "BERT",
+   "WoBERT"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We train the baseline model and our RoFormer under the same settings and report the results in Table (1).",
+   "page": 9
+  },
+  "scores_copied": {
+   "value": "NO",
+   "quote": "We train the baseline model and our RoFormer under the same settings and report the results in Table (1).",
+   "page": 9
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "We pre-train RoFormer on approximately 34GB of data collected from Chinese Wikipedia, news and forums.",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "The authors train and describe RoFormer and link available models/code, supporting release-report status. Comparator names combine results Tables 1, 2 and 5; NEZHA appears only in a descriptive comparison. The translation comparison supports a controlled RoPE ablation; linear-attention evidence is limited to loss curves. Decay is not separately ablated. Checkpoint averaging and learning-rate searches do not establish independent seeds. Data mixture proportions, total pre-training tokens, and hardware duration or FLOPs are not reported."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "71a3765c9989a4cf6eb235cc5635f80498c11087bcc0117985172444f9986e0e",
+  "timestamp": "2026-12-04T13:18:56+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

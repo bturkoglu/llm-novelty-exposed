@@ -1,0 +1,28 @@
+{
+ "arxiv": "2210.10341",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "data_disclosure",
+    "page": 3,
+    "quote": "We collected all the PubMed items3 that were updated before",
+    "reason": "BioGPT is pre-trained from scratch exclusively on a single publicly accessible source with details sufficient to reconstruct the corpus: all PubMed items updated before 2021 downloaded via wget from the official NCBI FTP site (https://ftp.ncbi.nlm.nih.gov/pubmed/), filtering out empty items with only title and no abstract, leaving 15M items (each with both title and abstract) as 100% of the pre-training dataset. Because the sole source, URL, cutoff, filtering rule, and resulting size are fully disclosed with no omitted sources or mixture ambiguity, this strictly satisfies FULL rather than PARTIAL (categories or some sources). The verbatim quote ends at 'before' because the right-column heading 'Fine-tuning Method' intervenes in the raw extracted page text before '2021'.",
+    "value": "FULL"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 19364,
+   "output_tokens": 15193,
+   "thinking_tokens": 14966,
+   "cache_read_tokens": 0,
+   "total_tokens": 34557
+  },
+  "status": "SUCCESS"
+ }
+}

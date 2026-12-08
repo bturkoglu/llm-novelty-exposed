@@ -1,0 +1,48 @@
+{
+ "arxiv": "2412.19437",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Inspired by Gloeckle et al. (2024), we investigate and set a Multi-Token Prediction (MTP)\nobjective for DeepSeek-V3, which extends the prediction scope to multiple future tokens at each\nposition.",
+    "page": 10,
+    "source": "Gloeckle et al., 2024",
+    "note": "The MTP objective explicitly draws inspiration from earlier work; the authors modify it to predict additional tokens sequentially."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "To achieve a better trade-off between load balance\nand model performance, we pioneer an auxiliary-loss-free load balancing strategy (Wang et al.,\n2024a) to ensure load balance.",
+    "page": 9,
+    "source": "Wang et al., 2024a",
+    "note": "The report both claims to pioneer the strategy and cites its source; the protocol therefore assigns ADAPTED."
+   },
+   {
+    "id": "C3",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "Training stability is reported as an observed outcome, without presenting it as an introduced method or naming a source for it."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "Building upon widely adopted techniques in low-precision training (Kalamkar et al., 2019;\nNarang et al., 2017), we propose a mixed precision framework for FP8 training.",
+    "page": 15,
+    "source": "Kalamkar et al., 2019; Narang et al., 2017",
+    "note": "The framework is proposed as building on cited techniques. The first extremely large-scale validation is presented as this work's contribution."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "d8fffe78a83aee2acac462790d21717f9e77b0661eb5009eb0876bdbcf357a0b",
+  "timestamp": "2026-12-08T04:03:29+00:00"
+ }
+}

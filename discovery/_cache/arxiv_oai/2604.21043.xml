@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T14:05:39Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2604.21043" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2604.21043</identifier>
+        <datestamp>2026-04-24</datestamp>
+            <setSpec>cs:cs:CY</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2604.21043</id>
+        <created>2026-04-22</created>
+            <updated>2026-04-24</updated>
+        <authors>
+                <author>
+                    <keyname>LaCroix</keyname>
+                        <forenames>Travis</forenames>
+                </author>
+                <author>
+                    <keyname>Mallory</keyname>
+                        <forenames>Fintan</forenames>
+                </author>
+                <author>
+                    <keyname>Luccioni</keyname>
+                        <forenames>Sasha</forenames>
+                </author>
+        </authors>
+        <title>Strategic Polysemy in AI Discourse: A Philosophical Analysis of Language, Hype, and Power</title>
+            <categories>cs.CY cs.AI cs.LG</categories>
+            <comments>Accepted in the Ninth Annual ACM Conference on Fairness, Accountability, and Transparency (ACM FAccT) 2026</comments>
+            <doi>10.1145/3805689.3812399</doi>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>This paper examines the strategic use of language in contemporary artificial intelligence (AI) discourse, focusing on the widespread adoption of metaphorical or colloquial terms like &#34;hallucination&#34;, &#34;chain-of-thought&#34;, &#34;introspection&#34;, &#34;language model&#34;, &#34;alignment&#34;, and &#34;agent&#34;. We argue that many such terms exhibit strategic polysemy: they sustain multiple interpretations simultaneously, combining narrow technical definitions with broader anthropomorphic or common-sense associations. In contemporary AI research and deployment contexts, this semantic flexibility produces significant institutional and discursive effects, shaping how AI systems are understood by researchers, policymakers, funders, and the public. To analyse this phenomenon, we introduce the concept of glosslighting: the practice of using technically redefined terms to evoke intuitive -- often anthropomorphic or misleading -- associations while preserving plausible deniability through restricted technical definitions. Glosslighting enables actors to benefit from the persuasive force of familiar language while maintaining the ability to retreat to narrower definitions when challenged. We argue that this practice contributes to AI hype cycles, facilitates the mobilisation of investment and institutional support, and influences public and policy perceptions of AI systems, while often deflecting epistemic and ethical scrutiny. By examining the linguistic dynamics of glosslighting and strategic polysemy, the paper highlights how language itself functions as a sociotechnical mechanism shaping the development and governance of AI.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

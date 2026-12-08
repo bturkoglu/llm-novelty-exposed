@@ -1,0 +1,66 @@
+{
+ "arxiv": "2405.16712",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "Both coders aligned this TRAIN claim from p. 3. Although Section II.C (p. 5) asserts in prose that rewarming and exponential decay outperformed not rewarming and miniCPM's linear decay, the report presents no ablation table, numerical results, loss curves, or experimental setup for either schedule comparison; Table III only compares Phase 1 (0.95T tokens) vs annealed (1T tokens). Under the strict protocol, bare prose assertions without reported comparison evidence are coded NO."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not kept under the strict C1 definition: the quoted improvement claim appears in Section II. MODEL (p. 4) as an implementation detail of the GSA block ('Additionally, each input to the GSA block is...') rather than a contribution stated as new/novel/first/key in the abstract, contribution list (Section I.B), or introduction text (Section I.A); Fig. 2's caption on p. 3 merely describes the diagram without a novelty or improvement claim. In addition, no ablation comparison (table, numbers, or loss curves) is presented (ablation=NO)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not kept for two reasons: (1) it is already subsumed within aligned claim pair0 from the exact same sentence on p. 3, so keeping it would violate one entry per distinct claim; and (2) the authors do not state LR rewarming as their own novel contribution—the p. 3 sentence begins 'Like Ibrahim et al. (2024)', p. 5 calls it 'a similar finding to Ibrahim et al. (2024)', and Section I.B frames two-phase training as a 'Successful replication'. Moreover, p. 5 provides only a bare prose assertion without any table, numbers, or loss curves (ablation=NO)."
+   }
+  ],
+  "fields": [
+   {
+    "field": "rerun",
+    "page": 6,
+    "quote": "We were unable to collect evaluation results for OLMo 1.0 MMLU, nor any results for OLMo 1.7 (AI2, 2024), due to incompatibilities with the language model evaluation harness (Gao et al., 2023) v0.4.0.",
+    "reason": "The Table III footnote on p. 6 explicitly states that the authors collected evaluation results for comparators using lm-evaluation-harness (Gao et al., 2023) v0.4.0—explaining why OLMo 1.0 MMLU is N/A and OLMo 1.7 is excluded rather than copied from their reports—and Fig. 4 (p. 7) also states competing models were evaluated using vLLM.",
+    "value": "YES"
+   }
+  ]
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 44822,
+   "output_tokens": 38681,
+   "thinking_tokens": 38001,
+   "cache_read_tokens": 0,
+   "total_tokens": 83503
+  },
+  "status": "SUCCESS"
+ }
+}

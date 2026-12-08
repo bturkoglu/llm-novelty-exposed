@@ -1,0 +1,48 @@
+{
+ "arxiv": "2405.04434",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "For FFNs, we employ the DeepSeekMoE architecture (Dai et al., 2024).",
+    "page": 9,
+    "source": "Dai et al., 2024",
+    "note": "The cited architecture includes fine-grained expert segmentation and shared expert isolation."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "In order to achieve the best of both worlds, we introduce MLA, an\nattention mechanism equipped with low-rank key-value joint compression.",
+    "page": 4,
+    "source": "",
+    "note": "MLA and its joint compression are introduced in this work; other attention mechanisms are comparisons."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Then, inspired by Riquelme\net al. (2021), we drop tokens with the lowest affinity scores on each device until reaching the\ncomputational budget.",
+    "page": 11,
+    "source": "Riquelme et al., 2021",
+    "note": "The bundle includes adapted token dropping. Device-limited routing and device and communication balance losses are presented as own designs; expert-level balance loss is adopted from Fedus et al. (2021) and Lepikhin et al. (2021)."
+   },
+   {
+    "id": "C4",
+    "origin": "OWN",
+    "quote": "For attention, we design MLA, which utilizes low-rank key-value joint compression to\neliminate the bottleneck of inference-time key-value cache, thus supporting efficient inference.",
+    "page": 6,
+    "source": "",
+    "note": "The report explicitly presents MLA with joint compression as its own design."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "18767ba05aec6cf2ee5eec1e021b67179596f039a41ff474cbf2350b5d17d26d",
+  "timestamp": "2026-12-07T23:02:07+00:00"
+ }
+}

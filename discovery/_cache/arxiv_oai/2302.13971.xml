@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-09T13:51:26Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2302.13971" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2302.13971</identifier>
+        <datestamp>2023-02-28</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2302.13971</id>
+        <created>2023-02-27</created>
+            <updated>2023-02-28</updated>
+        <authors>
+                <author>
+                    <keyname>Touvron</keyname>
+                        <forenames>Hugo</forenames>
+                </author>
+                <author>
+                    <keyname>Lavril</keyname>
+                        <forenames>Thibaut</forenames>
+                </author>
+                <author>
+                    <keyname>Izacard</keyname>
+                        <forenames>Gautier</forenames>
+                </author>
+                <author>
+                    <keyname>Martinet</keyname>
+                        <forenames>Xavier</forenames>
+                </author>
+                <author>
+                    <keyname>Lachaux</keyname>
+                        <forenames>Marie-Anne</forenames>
+                </author>
+                <author>
+                    <keyname>Lacroix</keyname>
+                        <forenames>Timothée</forenames>
+                </author>
+                <author>
+                    <keyname>Rozière</keyname>
+                        <forenames>Baptiste</forenames>
+                </author>
+                <author>
+                    <keyname>Goyal</keyname>
+                        <forenames>Naman</forenames>
+                </author>
+                <author>
+                    <keyname>Hambro</keyname>
+                        <forenames>Eric</forenames>
+                </author>
+                <author>
+                    <keyname>Azhar</keyname>
+                        <forenames>Faisal</forenames>
+                </author>
+                <author>
+                    <keyname>Rodriguez</keyname>
+                        <forenames>Aurelien</forenames>
+                </author>
+                <author>
+                    <keyname>Joulin</keyname>
+                        <forenames>Armand</forenames>
+                </author>
+                <author>
+                    <keyname>Grave</keyname>
+                        <forenames>Edouard</forenames>
+                </author>
+                <author>
+                    <keyname>Lample</keyname>
+                        <forenames>Guillaume</forenames>
+                </author>
+        </authors>
+        <title>LLaMA: Open and Efficient Foundation Language Models</title>
+            <categories>cs.CL</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We introduce LLaMA, a collection of foundation language models ranging from 7B to 65B parameters. We train our models on trillions of tokens, and show that it is possible to train state-of-the-art models using publicly available datasets exclusively, without resorting to proprietary and inaccessible datasets. In particular, LLaMA-13B outperforms GPT-3 (175B) on most benchmarks, and LLaMA-65B is competitive with the best models, Chinchilla-70B and PaLM-540B. We release all our models to the research community.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-11T23:04:37Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2010.12821" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2010.12821</identifier>
+        <datestamp>2020-10-27</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2010.12821</id>
+        <created>2020-10-24</created>
+            <updated>2020-10-27</updated>
+        <authors>
+                <author>
+                    <keyname>Chung</keyname>
+                        <forenames>Hyung Won</forenames>
+                </author>
+                <author>
+                    <keyname>Févry</keyname>
+                        <forenames>Thibault</forenames>
+                </author>
+                <author>
+                    <keyname>Tsai</keyname>
+                        <forenames>Henry</forenames>
+                </author>
+                <author>
+                    <keyname>Johnson</keyname>
+                        <forenames>Melvin</forenames>
+                </author>
+                <author>
+                    <keyname>Ruder</keyname>
+                        <forenames>Sebastian</forenames>
+                </author>
+        </authors>
+        <title>Rethinking embedding coupling in pre-trained language models</title>
+            <categories>cs.CL cs.LG</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We re-evaluate the standard practice of sharing weights between input and output embeddings in state-of-the-art pre-trained language models. We show that decoupled embeddings provide increased modeling flexibility, allowing us to significantly improve the efficiency of parameter allocation in the input embedding of multilingual models. By reallocating the input embedding parameters in the Transformer layers, we achieve dramatically better performance on standard natural language understanding tasks with the same number of parameters during fine-tuning. We also show that allocating additional capacity to the output embedding provides benefits to the model that persist through the fine-tuning stage even though the output embedding is discarded after pre-training. Our analysis shows that larger output embeddings prevent the model&#39;s last layers from overspecializing to the pre-training task and encourage Transformer representations to be more general and more transferable to other tasks and languages. Harnessing these findings, we are able to train models that achieve strong performance on the XTREME benchmark without increasing the number of parameters at the fine-tuning stage.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

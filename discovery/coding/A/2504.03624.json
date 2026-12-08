@@ -1,0 +1,129 @@
+{
+ "arxiv": "2504.03624",
+ "model": "nemotron_h",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Hybrid Mamba-Transformer architecture replacing most self-attention layers with Mamba-2 layers",
+    "category": "ARCH",
+    "quote": "we replace the majority of self-attention layers in the common Transformer model architecture with Mamba layers that perform constant computation and",
+    "page": 1,
+    "ablation": "YES",
+    "ablation_quote": "Table 5 additionally includes the largest apples-to-apples comparison of a hybrid Mamba-Transformer and pure Transformer model to date (Nemotron-H-8B-Base versus Nemotron-T-8B-Base).",
+    "ablation_page": 21
+   },
+   {
+    "claim": "Up to 3x faster inference with better or on-par accuracy vs similarly sized Transformers",
+    "category": "EFF",
+    "quote": "or on-par accuracy compared to other similarly-sized state-of-the-art open-sourced Transformer models (e.g., Qwen-2.5-7B/72B and Llama-3.1-8B/70B), while being up to 3× faster at inference.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "MiniPuzzle, a new compression via pruning and distillation technique producing Nemotron-H-47B-Base",
+    "category": "POST",
+    "quote": "we created Nemotron-H-47B-Base from the 56B model using a new compression via pruning and distillation technique called MiniPuzzle.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "FP8-based (per-tensor current scaling) training recipe achieving on-par results with BF16",
+    "category": "TRAIN",
+    "quote": "In addition, we introduce an FP8-based training recipe and show that it can achieve on par results with BF16-based training.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Figure 6 shows the accuracy gap between two 8B-parameter Transformers trained for 15 trillion tokens, with one trained in FP8 and the other in BF16.",
+    "ablation_page": 18
+   },
+   {
+    "claim": "Keeping first and last 4 GEMMs in BF16 is important for stability and convergence",
+    "category": "TRAIN",
+    "quote": "we find it important for training stability and convergence to leave the first and last 4 GEMMs of the model in BF16.",
+    "page": 4,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Pre-training on up to 20T tokens of high-quality curated and synthetic data",
+    "category": "DATA",
+    "quote": "we pre-train Nemotron-H models on up to 20 trillion tokens of high-quality curated and synthetically-generated data",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Base models can be post-trained into VLM, instruct and long-context models",
+    "category": "POST",
+    "quote": "The Nemotron-H base models can also be effectively post-trained to produce models with high accuracies on vision-language, instruction following, and long-context (e.g., RULER) benchmarks.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Qwen-2.5-72B-Base",
+   "Llama-3.1-70B-Base",
+   "DeepSeek-V3-671B-Base",
+   "Llama-3.1-405B-Base",
+   "Nemotron-T-8B-Base",
+   "Qwen-2.5-7B-Base",
+   "Llama-3.1-8B-Base",
+   "Gemma-3-12B-Base"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "Numbers in italics are from the DeepSeek-V3 report (DeepSeek-AI, 2025c), all other numbers are run by us.",
+   "page": 20
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "Numbers in italics are from the DeepSeek-V3 report (DeepSeek-AI, 2025c), all other numbers are run by us.",
+   "page": 20
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Our data mixture consists of seven high-level data categories: web crawl, math, wikipedia, code, academic, crawl++, multilingual, and synthetic SFT-style data.",
+   "page": 10
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We trained Nemotron-H-8B-Base on a token horizon of 15 trillion tokens and Nemotron-H-56B-Base on a token horizon of 20 trillion tokens.",
+   "page": 18
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "The FP8 ablation is coded PARTIAL because it uses 8B Transformers, not the hybrid model, and the results appear only as curves in a figure, with no table. Compute is coded N: the report gives the hardware (6144 H100 GPUs) but no training duration or GPU hours. MiniPuzzle is coded POST because it is pruning plus distillation. 'Per-tensor current scaling' is not counted as a rename, because the text does not explicitly call it a prior technique, although it closely resembles standard per-tensor dynamic scaling."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "005cc8da0bad6cb2081bed3360cf1500d6db51493f7f770ee74044bb42526d81",
+  "session_id": "155f3881-07ea-4d28-b84a-17fa2f0064ff",
+  "cost_usd": 0.4517342,
+  "timestamp": "2026-12-04T13:21:46+00:00"
+ }
+}

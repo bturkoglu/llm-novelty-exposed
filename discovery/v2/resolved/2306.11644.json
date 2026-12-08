@@ -1,0 +1,28 @@
+{
+ "arxiv": "2306.11644",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "scores_copied",
+    "page": 2,
+    "quote": "Table 1: We use self-reported scores whenever available. Despite being trained at vastly smaller scale",
+    "reason": "Table 1 cites an external report for every comparator model, its caption explicitly states that self-reported scores are used whenever available, and unavailable MBPP scores are left blank ('-'). There is no statement that the authors evaluated any comparator model themselves; even if any missing self-reported entry were taken from another paper, all comparator scores come from other reports, so YES is supported rather than MIXED.",
+    "value": "YES"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 6231,
+   "output_tokens": 16560,
+   "thinking_tokens": 16415,
+   "cache_read_tokens": 11655,
+   "total_tokens": 22791
+  },
+  "status": "SUCCESS"
+ }
+}

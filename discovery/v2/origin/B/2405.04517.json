@@ -1,0 +1,48 @@
+{
+ "arxiv": "2405.04517",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "In this spirit, we integrate the covariance update rule into the LSTM\nframework, where the forget gate corresponds to decay rate and the input gate to the learning rate,\nwhile the output gate scales the retrieved vector.",
+    "page": 4,
+    "source": "LSTM; Sejnowski, 1977; Dayan & Willshaw, 1991",
+    "note": "mLSTM combines the earlier covariance update rule with LSTM gating to create the matrix-memory variant."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Exponential activation functions can lead to large values that cause\noverflows. Therefore, we stabilize gates with an additional state mt (Milakov & Gimelshein, 2018):",
+    "page": 4,
+    "source": "Milakov & Gimelshein, 2018",
+    "note": "The bundle combines exponential gating and normalization introduced here with stabilization attributed to earlier work."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Those modifications — exponential gating\nand novel memory structures — enrich the LSTM family by two members: (i) the new sLSTM (see\nSection 2.2) with a scalar memory, a scalar update, and memory mixing,",
+    "page": 3,
+    "source": "LSTM",
+    "note": "sLSTM is presented as a modification of LSTM; heads together with exponential gating constitute the authors' new memory mixing."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "Replacing every second LSTM layer by a non-gated feed-forward\nnetwork with GeLU activation function (similar to Vaswani et al.), which corresponds to the post\nup-projection backbone (see Figure 3) further boosts performance.",
+    "page": 42,
+    "source": "Vaswani et al.; Transformers; State Space Models; Srivastava et al., 2015; He et al., 2016",
+    "note": "The blocks combine the new LSTM variants with earlier backbone designs. Pages 5–6 identify Transformer/State Space Model block patterns and sourced residual stacking."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "27193021a939259a887f0652566026f97453b8aed1555730eaa3fd1c5cfb977d",
+  "timestamp": "2026-12-07T23:03:02+00:00"
+ }
+}

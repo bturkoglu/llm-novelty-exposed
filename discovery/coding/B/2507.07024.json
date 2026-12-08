@@ -1,0 +1,112 @@
+{
+ "arxiv": "2507.07024",
+ "model": "flex_olmo",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Independent expert training uses a frozen public model as a shared anchor to teach experts to coordinate without sharing their datasets.",
+    "category": "TRAIN",
+    "quote": "We introduce a training algorithm where each data owner independently trains\nan expert module using the frozen public model as a shared anchor (Figure 1).",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "We further evaluate F LEX O LMO by removing different components\nintroduced in §3.3: learning to coordinate, router initialization, and the bias term.",
+    "ablation_page": 9
+   },
+   {
+    "claim": "Domain-informed routing initializes expert-specific router embeddings from domain embeddings, tunes them independently, and concatenates them for merging without joint training.",
+    "category": "ARCH",
+    "quote": "We address this by assigning each expert a router embedding, initialized from\nits domain embedding using an off-the-shelf embedder [13] and further finetuned on its corresponding\ndata during individual expert training.",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "We further evaluate F LEX O LMO by removing different components\nintroduced in §3.3: learning to coordinate, router initialization, and the bias term.",
+    "ablation_page": 9
+   },
+   {
+    "claim": "The modular MoE permits flexible inclusion and exclusion of experts during inference, with guarantees for opting out of their associated data.",
+    "category": "ARCH",
+    "quote": "This design enables flexible inclusion or exclusion of experts and strict\nopt-out guarantees, e.g., Github data can be excluded at no cost (blurred) during inference.",
+    "page": 2,
+    "ablation": "PARTIAL",
+    "ablation_quote": "In Figure 4, we evaluate the model’s\nperformance after excluding the news expert. As expected, performance drops on in-domain tasks\nsuch as news generation.",
+    "ablation_page": 10
+   },
+   {
+    "claim": "FlexMix combines a public training set with seven domain-specific sets approximating closed-data settings.",
+    "category": "DATA",
+    "quote": "we curate a data mixture called F LEX M IX, which includes a public training\nset along with seven domain-specific sets (e.g., news, educational text, and Reddit).",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "The model outperforms prior merging methods and a compute-matched unrestricted MoE while supporting data restrictions.",
+    "category": "OTHER",
+    "quote": "Our approach also outperforms prior model\nmerging methods by 10.1% on average and surpasses the standard MoE trained\nwithout data restrictions using the same training FLOPs.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Prev. Public model",
+   "Math",
+   "Code",
+   "Educational Text",
+   "News",
+   "Creative Writing",
+   "Academic",
+   "Reddit",
+   "BTM (top-2)"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "All evaluations are done using the O LMES evaluation standard introduced by [117], following key\nmetrics from the OLM O 2 framework [78].",
+   "page": 24
+  },
+  "scores_copied": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Code includes code repositories from Starcoder [76, 77] with additional quality filtering as in [78].",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "This model contains 32 layers with hidden dimension 4,096 and is trained on our\npublic mix for 1 trillion tokens.",
+   "page": 7
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "model is pretrained using 512 H100 GPUs with a global batch size of 4 million tokens for three days.",
+   "page": 7
+  },
+  "renames": [],
+  "note": "Comparators are from Table 2, the full eight-expert main result. Router YES covers controlled initialization and bias ablations, not an isolated test of embedding concatenation. Opt-out is PARTIAL because removing an expert changes model size. Data disclosure is PARTIAL: sources and domain token counts are given, but educational-document sources and within-domain mixture proportions are insufficient to reconstruct the corpus. Generation samples and separately trained domain experts do not establish repeated training seeds. Baseline methods taken from prior work are implemented and evaluated here; copied comparator scores and independent external evaluations are not reported."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "ebc53cdd06ef2016d99a7f987145d572b2cfa1981e906f44c435b01a8d88034f",
+  "timestamp": "2026-12-04T13:27:44+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

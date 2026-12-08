@@ -1,0 +1,40 @@
+{
+ "arxiv": "2507.07024",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "We introduce a training algorithm where each data owner independently trains\nan expert module using the frozen public model as a shared anchor (Figure 1).",
+    "page": 2,
+    "source": "",
+    "note": "The coordinated training algorithm is explicitly introduced here; no earlier work is named as its source."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "This method is motivated by prior model merging\nwork that leverages domain embeddings for routing [68, 42, 69, 70, 71, 72, 73].",
+    "page": 5,
+    "source": "Nexus [68]; AdapterSoup [42]; domain-embedding routing work [69–73]",
+    "note": "The new router combines independent training and concatenation with domain-embedding routing explicitly traced to earlier methods. The cited connection concerns the routing technique itself."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "DEMix [54], BTX [55] and its\nextensions [56, 57, 58], which merge dense, independently trained experts into a mixture-of-experts\n(MoE) framework. We draw inspiration from this work, as we also integrate independently trained\nmodels into a MoE.",
+    "page": 4,
+    "source": "DEMix; BTX and extensions [54–58]",
+    "note": "FlexOlmo is presented as new, while its integration of independently trained models into an MoE explicitly draws inspiration from earlier expert-routing methods."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "00b358be3a19e26e850139b906346ab4a82359c7fc7f5ff1fb93b51a20677dd2",
+  "timestamp": "2026-12-08T04:05:28+00:00"
+ }
+}

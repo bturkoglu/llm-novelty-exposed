@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:16:26Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2411.15242" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2411.15242</identifier>
+        <datestamp>2024-11-26</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2411.15242</id>
+        <created>2024-11-22</created>
+            <updated>2024-11-26</updated>
+        <authors>
+                <author>
+                    <keyname>Glorioso</keyname>
+                        <forenames>Paolo</forenames>
+                </author>
+                <author>
+                    <keyname>Anthony</keyname>
+                        <forenames>Quentin</forenames>
+                </author>
+                <author>
+                    <keyname>Tokpanov</keyname>
+                        <forenames>Yury</forenames>
+                </author>
+                <author>
+                    <keyname>Golubeva</keyname>
+                        <forenames>Anna</forenames>
+                </author>
+                <author>
+                    <keyname>Shyam</keyname>
+                        <forenames>Vasudev</forenames>
+                </author>
+                <author>
+                    <keyname>Whittington</keyname>
+                        <forenames>James</forenames>
+                </author>
+                <author>
+                    <keyname>Pilault</keyname>
+                        <forenames>Jonathan</forenames>
+                </author>
+                <author>
+                    <keyname>Millidge</keyname>
+                        <forenames>Beren</forenames>
+                </author>
+        </authors>
+        <title>The Zamba2 Suite: Technical Report</title>
+            <categories>cs.LG cs.AI cs.CL</categories>
+            <comments>21/11/24 initial upload</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>In this technical report, we present the Zamba2 series -- a suite of 1.2B, 2.7B, and 7.4B parameter hybrid Mamba2-transformer models that achieve state of the art performance against the leading open-weights models of their class, while achieving substantial gains in inference latency, throughput, and memory efficiency. The Zamba2 series builds upon our initial work with Zamba1-7B, optimizing its architecture, training and annealing datasets, and training for up to three trillion tokens. We provide open-source weights for all models of the Zamba2 series as well as instruction-tuned variants that are strongly competitive against comparable instruct-tuned models of their class. We additionally open-source the pretraining dataset, which we call Zyda-2, used to train the Zamba2 series of models. The models and datasets used in this work are openly available at https://huggingface.co/Zyphra</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

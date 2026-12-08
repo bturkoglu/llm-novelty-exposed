@@ -1,0 +1,48 @@
+{
+ "arxiv": "2512.24618",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "\"Commonsense-STEM-Agent\" design principle, which aligns with Jerome Bruner’s Spiral Curriculum\n  theory [Bruner, 1960] and David Ausubel’s Progressive Differentiation principle [Ausubel, 1960].",
+    "page": 17,
+    "source": "Bruner, 1960; Ausubel, 1960",
+    "note": "The authors present their curriculum as aligned with these earlier educational principles; ADAPTED reflects this conceptual basis rather than direct reuse of an existing training recipe."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "we plan to adopt the dense Multi-Latent Attention\n(MLA) [Liu et al., 2024] architecture from the very beginning of Youtu-LLM’s development.",
+    "page": 16,
+    "source": "Liu et al., 2024 (DeepSeek-V2)",
+    "note": "MLA is explicitly adopted and cited; its configuration is also described as consistent with DeepSeek-V3."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "We propose a principled training paradigm that enhances\n  native agentic capabilities through innovations in tokenizer design, data allocation, and multi-stage\n  learning, guided by an agent-centric philosophy.",
+    "page": 3,
+    "source": "",
+    "note": "The overall agent-centric paradigm is explicitly proposed in this work. Citations discussing earlier trajectory training provide background rather than a source for this paradigm."
+   },
+   {
+    "id": "C4",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "Pre-training from scratch is stated as a training choice, without claiming that choice as a new method or attributing it to earlier work."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "bbacd420c4ef2d2aa98d5f01139a989d2b9c51731ced511f411c9d0b601ffcac",
+  "timestamp": "2026-12-08T04:07:03+00:00"
+ }
+}

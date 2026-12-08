@@ -1,0 +1,56 @@
+{
+ "arxiv": "2501.08313",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "This finding inspired\nus to explore a hybrid approach (Hybrid-lightning) that takes the advantages of both lightning and\nsoftmax attention to enhance retrieval performance by substituting lightning attention with softmax\nattention at intervals of every eight layers.",
+    "page": 8,
+    "source": "Lightning attention (Qin et al., 2024b); softmax attention",
+    "note": "The hybrid arrangement is the authors’ combination of existing attention mechanisms."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "To maximize parameter and computation capacity, we implemented a Mixture of\nExperts (MoE) (Fedus et al., 2022; Lepikhin et al., 2021).",
+    "page": 2,
+    "source": "Fedus et al., 2022; Lepikhin et al., 2021",
+    "note": "MoE is explicitly sourced; the selected expert and parameter counts are not presented as a novel component."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "To ensure load balancing in the MoE blocks, we propose a novel load balancing strategy\ninspired by GShard (Lepikhin et al., 2021), which we refer to the global router.",
+    "page": 4,
+    "source": "GShard (Lepikhin et al., 2021)",
+    "note": "Explicitly presented as novel and inspired by GShard."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "However, our novel architecture, which integrates lightning attention, softmax attention, and\nMoE, necessitates a complete redesign of both our training and inference frameworks.",
+    "page": 2,
+    "source": "Lightning attention (Qin et al., 2024b); MoE (Fedus et al., 2022; Lepikhin et al., 2021)",
+    "note": "The integration is presented as novel; its constituent mechanisms are sourced to earlier work."
+   },
+   {
+    "id": "C5",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "Continued training on 512 billion vision-language tokens is reported without an origin attribution or an explicit novelty claim for that training procedure."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "22c33d6ba0a8c0b59496653122733d2c24e8c30495ae7e3280537c993acb5e98",
+  "timestamp": "2026-12-08T04:09:23+00:00"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "arxiv": "2204.06745",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We use rotary embeddings (Su et al., 2021) instead",
+    "page": 2,
+    "source": "Su et al., 2021; Wang and Komatsuzaki, 2021",
+    "note": "Rotary embeddings are attributed to Su et al.; applying them to only 25% of dimensions explicitly follows Wang and Komatsuzaki."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "In Mesh Transformer\nJAX (Wang, 2021), this led to a 15% throughput",
+    "page": 3,
+    "source": "Wang, 2021",
+    "note": "The cited implementation already computes attention and feed-forward layers in parallel. The separate layer-norm oversight is outside this claim."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "duced in Wang (2021), L√2 d . This prevents acti-",
+    "page": 3,
+    "source": "Wang, 2021; Nguyen and Salazar, 2019",
+    "note": "The quote preserves the supplied extraction's split word and formula. FF output initialization is attributed to Wang; initialization elsewhere is explicitly taken from Nguyen and Salazar."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "df1495e95cc96f7f2068ea17b36e5669b74b53638da641aab7d9895c44ac0d53",
+  "timestamp": "2026-12-07T22:59:41+00:00"
+ }
+}

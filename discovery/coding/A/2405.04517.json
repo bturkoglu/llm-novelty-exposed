@@ -1,0 +1,113 @@
+{
+ "arxiv": "2405.04517",
+ "model": "xlstm",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Exponential gating with appropriate normalization and stabilization techniques",
+    "category": "ARCH",
+    "quote": "Firstly, we introduce exponential gating with appropriate normalization and stabilization techniques.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "The ablation studies attribute the strong performance improvement to both the exponential gating and the matrix memory.",
+    "ablation_page": 9
+   },
+   {
+    "claim": "sLSTM with scalar memory, scalar update and new memory mixing (heads + exponential gating)",
+    "category": "ARCH",
+    "quote": "sLSTM with a scalar memory, a scalar update, and new memory mixing",
+    "page": 1,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "mLSTM: fully parallelizable LSTM with matrix memory and covariance update rule",
+    "category": "ARCH",
+    "quote": "mLSTM that is fully parallelizable with a matrix memory and a covariance update rule",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Finally, adding the best Matrix Memory variant found in Table 8 by replacing some sLSTM blocks with the mLSTM (see Figure 11) gives xLSTM[7:1] with the best performance.",
+    "ablation_page": 42
+   },
+   {
+    "claim": "xLSTM blocks (pre/post up-projection residual blocks) residually stacked into xLSTM architectures",
+    "category": "ARCH",
+    "quote": "Integrating these LSTM extensions into residual block backbones yields xLSTM blocks that are then residually stacked into xLSTM architectures.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Table 8 shows that the matrix memory benefits from the pre up-projection block structure, and that the convolution within this block is important.",
+    "ablation_page": 42
+   },
+   {
+    "claim": "xLSTM performs favorably vs state-of-the-art Transformers and SSMs in performance and scaling",
+    "category": "OTHER",
+    "quote": "Exponential gating and modified memory structures boost xLSTM capabilities to perform favorably when compared to state-of-the-art Transformers and State Space Models, both in performance and scaling.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "VAR",
+   "quote": "The reported values in Figure 2 are mean values for the best learning rate and 99% confidence intervals.",
+   "page": 31
+  },
+  "comparators": [
+   "RWKV-4",
+   "Llama",
+   "Mamba"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "we train xLSTMs, Transformers, State Space Models, and other methods on 15B tokens from SlimPajama in the same auto-regressive setting",
+   "page": 9
+  },
+  "scores_copied": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "FULL",
+   "quote": "We therefore increase the amount of training data and train on 300B tokens from SlimPajama.",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We therefore increase the amount of training data and train on 300B tokens from SlimPajama.",
+   "page": 11
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "We developed and trained all our models and baselines over the course of three months on a cluster with 128 nodes of eight NVIDIA A100 GPUs each.",
+   "page": 31
+  },
+  "renames": [
+   {
+    "new_name": "mLSTM (covariance update in LSTM framework)",
+    "existing_technique": "Fast Weight Programmers with decay rate and learning rate",
+    "quote": "The covariance update rule is equivalent to Fast Weight Programmers (Schmidhuber, 1992; Schlag et al., 2021), which have later been equipped with a constant decay rate",
+    "page": 4
+   }
+  ],
+  "note": "Main table taken as Table 3 (300B-token runs with RWKV-4, Llama, Mamba). Table 1 (15B tokens) has 12 more baselines: GPT-3, H3, Hyena, RWKV-5/6, RetNet, HGRN, GLA, HGRN2, plus Llama, Mamba and RWKV-4. The Table 2 ablation adds components step by step and parameter counts differ (506→427→408M), so it is coded PARTIAL. Table 8 compares block variants with different block counts (24 vs 48), so it is also PARTIAL. sLSTM memory mixing is never ablated on its own at matched settings; the formal-language comparisons are between different architectures, so I coded NO. Seeds: 5 seeds with 99% confidence intervals on a toy task, and 2 seeds with ± values on formal languages. The language-model results are single runs. Data is the public SlimPajama dataset, so it is coded FULL. The rename is a judgement call."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "dc4e071ada259be6ccfa531e39a5ddc593e8a19f9e85d55391b962ab133bf3c8",
+  "session_id": "d1e6ffc9-d0bf-419d-8d0f-8d6b672f3b52",
+  "cost_usd": 0.7704142,
+  "timestamp": "2026-12-04T13:20:06+00:00"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "arxiv": "2402.16819",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "scores_copied",
+    "page": 6,
+    "quote": "In our evaluations, we compare against a number of external decoder-only transformer language models and unless otherwise stated we use the numbers published in the reports of the corresponding models.",
+    "reason": "Page 6 explicitly states that external comparator scores are taken from the reports of the corresponding models unless otherwise stated. Every stated exception in the provided pages (Table 3 on p. 6 and Table 5 on p. 7 taking Mistral scores from Gemma Team (2024), and Table 4 on p. 7 reading Mistral's BBH score from a figure in Jiang et al. (2023)) also copies scores from other published reports rather than re-running comparators; Section 3.1 only states that the authors evaluate Nemotron-4 15B itself. Thus scores_copied is YES rather than MIXED.",
+    "value": "YES"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 5424,
+   "output_tokens": 9646,
+   "thinking_tokens": 9432,
+   "cache_read_tokens": 11655,
+   "total_tokens": 15070
+  },
+  "status": "SUCCESS"
+ }
+}

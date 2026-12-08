@@ -1,0 +1,49 @@
+{
+ "arxiv": "2606.19348",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We employ the Muon (Jordan et al., 2024; Liu et al., 2025) optimizer for the majority of modules in DeepSeek-V4 series due to its faster convergence and improved training stability.",
+    "page": 14,
+    "source": "Jordan et al., 2024; Liu et al., 2025",
+    "note": "Muon is cited to prior work; the report also says 'Following Liu et al. (2025)'. The authors add their own hybrid Newton-Schulz iterations, which made ADAPTED a close alternative. ADOPTED was chosen because the optimizer itself is presented as taken from the cited work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "DeepSeek-V4 series incorporate Manifold-Constrained Hyper-Connections (mHC) (Xie et al., 2026) to strengthen the conventional residual connections between adjacent",
+    "page": 7,
+    "source": "Xie et al., 2026",
+    "note": "mHC is cited to the authors' own earlier mHC paper and is reused here, so it is ADOPTED. HC itself comes from Zhu et al., 2025."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "CSA compresses the KV caches along the sequence dimension and then performs DeepSeek Sparse Attention (DSA)",
+    "page": 4,
+    "source": "DeepSeek Sparse Attention (DeepSeek-AI, 2025)",
+    "note": "The authors say they designed the hybrid attention ('we design a hybrid attention mechanism'; page 9: 'we design two efficient attention architectures'). CSA is built on the earlier DSA, which they cite, so the part is their own change to a named earlier part."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "CSA compresses the KV caches along the sequence dimension and then performs DeepSeek Sparse Attention (DSA)",
+    "page": 4,
+    "source": "DeepSeek Sparse Attention (DeepSeek-AI, 2025)",
+    "note": "Same part as C3. The hybrid CSA/HCA design is the authors' own, and CSA is built on the cited DSA."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "7b1c1d93c3161ea3e9aaa142014997c295b89881ee75f9c9a9832e1f55ce4613",
+  "session_id": "88611eac-df71-45ae-8f58-3b9fbf9b40a7",
+  "cost_usd": 0.704129,
+  "timestamp": "2026-12-07T23:03:36+00:00"
+ }
+}

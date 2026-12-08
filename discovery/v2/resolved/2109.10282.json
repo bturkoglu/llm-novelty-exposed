@@ -1,0 +1,54 @@
+{
+ "arxiv": "2109.10282",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "PARTIAL",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 5,
+    "quote": "In Table 2, we have also done some ablation experiments",
+    "reason": "Table 2 (p. 4-5) compares From Scratch (38.24 F1) against + Pretrained Model (72.75 F1) on SROIE only, and Table 1 (p. 4-5) compares DeiT_BASE, BEiT_BASE, and ResNet50 encoders paired with RoBERTa_BASE/LARGE decoders. However, this is PARTIAL rather than YES for the claim of an end-to-end Transformer OCR model jointly using pre-trained image and text Transformers: (1) Table 2 toggles both encoder and decoder pre-training simultaneously without separately ablating image-only vs text-only pre-training to verify the joint contribution, does not specify which model size/variant is ablated, and only tests on SROIE without Stage-1/Stage-2 OCR pre-training; (2) Table 1's ViT vs ResNet50 comparison is confounded by different encoder sizes (~86M vs ~25M) and pre-training schemes, and no controlled ablation compares the Transformer decoder against an RNN/CTC or un-pretrained decoder at matched settings. Conservatively coded PARTIAL per protocol."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 5,
+    "quote": "For encoders, we compare DeiT, BEiT and the ResNet-50",
+    "reason": "keep=true because the authors explicitly claim the convolution-free standard Transformer encoder-decoder (without CNN backbone or complex pre/post-processing) as Contribution #2 (p. 2) and as a distinct architectural advantage in the Introduction (p. 1-2), separate from the pre-trained initialization claim in pair0. Ablation is PARTIAL: Table 1 (p. 4-5) compares convolution-free image Transformer encoders (DeiT_BASE, BEiT_BASE) against a CNN encoder (ResNet50) with RoBERTa decoders on SROIE only, but the comparison is confounded by unmatched encoder sizes (~86M vs ~25M) and pre-training objectives, and there is no controlled comparison of the Transformer decoder or lack of external LM/post-processing against RNN/CTC architectures at matched size and data."
+   }
+  ],
+  "fields": [
+   {
+    "field": "third_party",
+    "page": 0,
+    "quote": "",
+    "reason": "Table 3 (p. 4) states only that 'the baselines come from the SROIE leaderboard', and p. 5 distinguishes 'the TrOCR models' from 'the current SOTA methods on the leaderboard of the SROIE dataset'. On p. 4 (Benchmarks), the authors state they evaluate SROIE using cropped textlines obtained from ground truth bounding boxes. No independent third-party evaluation or leaderboard submission of TrOCR is reported, so third_party is NO.",
+    "value": "NO"
+   }
+  ]
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 23552,
+   "output_tokens": 54828,
+   "thinking_tokens": 54153,
+   "cache_read_tokens": 0,
+   "total_tokens": 78380
+  },
+  "status": "SUCCESS"
+ }
+}

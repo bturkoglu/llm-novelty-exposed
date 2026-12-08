@@ -1,0 +1,33 @@
+{
+ "arxiv": "2508.06471",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "The Fig. 3 caption (p.4) says 'We adapt a multi-stage training recipe and extend the sequence length from 4K to 128K', but it names no source. The mid-training stages are described as stages the authors add, with no citation and no novelty claim. Coded UNSTATED because no earlier work is named; ADOPTED would only be possible if 'adapt' is read as 'adopt' of an unnamed standard recipe."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Different from DeepSeek-V3 [23] and Kimi K2 [34], we reduce the width (hidden dimension and number of routed experts) of the model and increase its height (number of layers)",
+    "page": 2,
+    "source": "DeepSeek-V3; Kimi K2",
+    "note": "The MoE architecture itself is introduced with 'we adopt the MoE architecture' and no citation. The configuration behind the 355B total / 32B activated parameters (narrower and deeper) is presented as the authors' change to the DeepSeek-V3 and Kimi K2 designs, so it is coded ADAPTED. If the claim is read only as 'an MoE model', ADOPTED would apply."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "4ce6d018c8754542aea40052e62303af5d86c824d8aaa3fe6efe57eadf201fb0",
+  "session_id": "f6cdddf8-5c71-4b85-b2f8-815c926575e0",
+  "cost_usd": 0.330505,
+  "timestamp": "2026-12-07T23:02:58+00:00"
+ }
+}

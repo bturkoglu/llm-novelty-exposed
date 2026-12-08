@@ -1,0 +1,42 @@
+{
+ "arxiv": "2001.08210",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "rerun",
+    "page": 0,
+    "quote": "",
+    "reason": "On p.8 fn. 3, for HAN (2018) the authors only state that d-BLEU is recomputed from the provided system output, meaning they re-scored externally provided outputs rather than re-running the HAN model under their harness. For XLM (2019) and MASS (2019) in Table 10 (p.10), the report never states whether the authors evaluated them under the same harness or took their scores from prior papers (p.1 only notes previous pre-training schemes considered subsets of these tasks and they compare where possible, and MASS has dashes on En-Ne/En-Si). Applying the definition strictly and conservatively, neither YES, MIXED, nor NO is established by the text, so NR.",
+    "value": "NR"
+   },
+   {
+    "field": "scores_copied",
+    "page": 0,
+    "quote": "",
+    "reason": "For HAN (2018) in Table 9(b) (p.8 fn. 3), d-BLEU was explicitly recomputed from provided system output rather than copied. For XLM (2019) and MASS (2019) in Table 10 (p.10), the text never states whether their scores were taken from other reports or evaluated by the authors; coder1's quote is only a table row with a year label (the same label format as HAN (2018), whose score was not copied). Although MASS's missing entries on En-Ne/En-Si and p.1 ('compare performance where possible') suggest some scores may be from prior reports, there is no explicit textual statement establishing copied scores, so strictly and conservatively NR.",
+    "value": "NR"
+   },
+   {
+    "field": "data_disclosure",
+    "page": 2,
+    "quote": "Table 1: Languages and Statistics of the CC25 Cor-",
+    "reason": "Section 2.1 and Table 1 (p.2) disclose the CC25 pre-training corpus extracted from Common Crawl (citing Wenzek et al., 2019; Conneau et al., 2019), listing all 25 languages with GB sizes and token counts (sentence counts for unsegmented Zh/Ja) and the up/down-sampling formula with alpha=0.7, ruling out NONE. However, Common Crawl snapshot dates, extraction/filtering/deduplication rules, the 'full CC data' used for the 250k SentencePiece vocabulary, and token counts for Zh/Ja are not specified, so the disclosure is not sufficient to reconstruct the corpus (FULL); conservatively PARTIAL.",
+    "value": "PARTIAL"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 25140,
+   "output_tokens": 64026,
+   "thinking_tokens": 63428,
+   "cache_read_tokens": 0,
+   "total_tokens": 89166
+  },
+  "status": "SUCCESS"
+ }
+}

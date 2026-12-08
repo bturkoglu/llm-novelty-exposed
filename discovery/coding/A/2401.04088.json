@@ -1,0 +1,127 @@
+{
+ "arxiv": "2401.04088",
+ "model": "mixtral",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Sparse Mixture-of-Experts architecture: Mistral 7B architecture with each layer's FFN replaced by 8 experts and top-2 routing (47B total / 13B active parameters)",
+    "category": "ARCH",
+    "quote": "Mixtral has the same architecture as Mistral 7B, with the difference that each layer is composed of 8 feedforward blocks (i.e. experts).",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Detailed results for Mixtral, Mistral 7B and Llama 2 7B/13B/70B and Llama 1 34B2 are reported in Table 2.",
+    "ablation_page": 4
+   },
+   {
+    "claim": "Trained with a 32k-token context and retrieves information anywhere in the 32k window",
+    "category": "CTX",
+    "quote": "Mixtral was trained with a context size of 32k tokens and it outperforms or matches Llama 2 70B and GPT-3.5 across all evaluated benchmarks.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Pretrained with multilingual data, giving strong multilingual performance",
+    "category": "DATA",
+    "quote": "Mixtral is pretrained with multilingual data using a context size of 32k tokens.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Instruction-tuned model Mixtral 8x7B Instruct trained with SFT and DPO, surpassing GPT-3.5 Turbo, Claude-2.1, Gemini Pro and Llama 2 70B chat in human evaluations",
+    "category": "POST",
+    "quote": "We also present Mixtral 8x7B – Instruct, a chat model fine-tuned to follow instructions using supervised fine-tuning and Direct Preference Optimization [25].",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Changes submitted to vLLM with Megablocks CUDA kernels for efficient inference on a fully open-source stack",
+    "category": "EFF",
+    "quote": "To enable the community to run Mixtral with a fully open-source stack, we submitted changes to the vLLM project, which integrates Megablocks CUDA kernels for efficient inference.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Open-weights release of both base and instruct models under Apache 2.0",
+    "category": "OTHER",
+    "quote": "We release both Mixtral 8x7B and Mixtral 8x7B – Instruct under the Apache 2.0 license1 , free for academic and commercial usage",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Instruct model shows reduced biases and more balanced sentiment on BBQ and BOLD",
+    "category": "EVAL",
+    "quote": "Mixtral – Instruct also demonstrates reduced biases, and a more balanced sentiment profile in benchmarks such as BBQ, and BOLD.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "LLaMA 2 7B",
+   "LLaMA 2 13B",
+   "LLaMA 1 33B",
+   "LLaMA 2 70B",
+   "Mistral 7B",
+   "GPT-3.5"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We compare Mixtral to Llama, and re-run all benchmarks with our own evaluation pipeline for fair comparison.",
+   "page": 3
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "Independent human evaluation conducted by LMSys is reported in Figure 63 and shows that Mixtral – Instruct outperforms GPT-3.5-Turbo, Gemini Pro, Claude-2.1, and Llama 2 70B chat.",
+   "page": 6
+  },
+  "data_disclosure": {
+   "value": "NONE",
+   "quote": "",
+   "page": 0
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "ARCH ablation set to PARTIAL: the only comparison with the dense model is Mistral 7B (same base architecture), and it is confounded because the paper says multilingual data was upsampled compared to Mistral 7B. Rerun is YES because the paper explicitly says all Llama benchmarks were re-run. The GPT-3.5 scores in Table 3 are probably copied from elsewhere, but the paper never says so, so scores_copied is NR rather than MIXED. Data disclosure is NONE: the paper only mentions 'multilingual data' and 'upsampled' with no sources or proportions; a reader could argue this is minimal PARTIAL. No token count or compute is given. No seeds are mentioned. The 'Expert Parallelism' term is cited to prior work and is not renamed by the authors."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "b60cd9ea05797c045309c559128178f88dad20414c2dee3476def64f7efc15db",
+  "session_id": "c829832f-c437-4cc1-9d47-659c15edb48e",
+  "cost_usd": 0.1865182,
+  "timestamp": "2026-12-04T13:20:58+00:00"
+ }
+}

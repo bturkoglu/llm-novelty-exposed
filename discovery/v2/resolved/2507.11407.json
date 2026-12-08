@@ -1,0 +1,28 @@
+{
+ "arxiv": "2507.11407",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "data_disclosure",
+    "page": 0,
+    "quote": "",
+    "reason": "The cited sentence on p. 1 ('To further enhancement of expert knowledge, curating training data from specialized domains such as STEM (Science, Technology, Engineering, and Mathematics) fields plays important role on downstream tasks.') is phrased as a general remark rather than an explicit disclosure of EXAONE 4.0's training corpus. Even read charitably in the context of the introductory pretraining paragraph, it names no data sources and provides no overview of training data categories, mentioning STEM only as a single illustrative example ('such as STEM'). Elsewhere on pp. 1-2, the text only lists supported languages (English, Korean, Spanish) and a vague 'careful data selection methodology' (p. 2). Applying the definition of PARTIAL ('categories or some sources') strictly and following the conservative rule to choose the lower level in borderline cases, NONE is supported.",
+    "value": "NONE"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 16730,
+   "output_tokens": 17270,
+   "thinking_tokens": 17047,
+   "cache_read_tokens": 0,
+   "total_tokens": 34000
+  },
+  "status": "SUCCESS"
+ }
+}

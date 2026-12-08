@@ -1,0 +1,33 @@
+{
+ "arxiv": "2503.01743",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "Each Transformer block includes an attention mechanism based on Group Query Attention (GQA) [ALTdJ+ 23], which optimizes key and value memory (KV cache) usage for long-context",
+    "page": 3,
+    "source": "Ainslie et al., 2023 (GQA)",
+    "note": "GQA is cited to Ainslie et al. and used without changes. The only change is the head setup (24 query heads, 8 KV heads), which is a configuration choice."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "By leveraging the Mixture of LoRAs [HSW+ 22], Phi-4-Multimodal extends multimodal capabilities while minimizing",
+    "page": 2,
+    "source": "Hu et al., 2022 (LoRA)",
+    "note": "The report calls the method new: 'novel \"mixture of LoRAs\" technique' on p. 1 and 'Our proposed LoRA solution' on p. 11. It also cites LoRA [HSW+ 22] and says 'We adopt the mixture of LoRAs design' on p. 3. Because it claims the method as new and also names a source, the rule gives ADAPTED. The modality-specific LoRAs and routers on a frozen base model are the authors' own addition."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "7057a4e631c9312689eb6c3354b16e9f1a23359b74492e5f5d706a1647572ce5",
+  "session_id": "807a598c-92f3-400b-ae27-c22acd131963",
+  "cost_usd": 0.442417,
+  "timestamp": "2026-12-07T23:02:14+00:00"
+ }
+}

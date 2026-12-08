@@ -1,0 +1,32 @@
+{
+ "arxiv": "2508.06471",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "The report describes the training stages and says it adapts a multi-stage recipe, but neither names an earlier source for that recipe nor explicitly presents it as new."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "This paper introduces two new models: GLM-4.5 and GLM-4.5-Air, toward the goal of unifying all\nthe different capabilities.",
+    "page": 2,
+    "source": "",
+    "note": "The claimed model is explicitly introduced as new. Citations for individual architectural components do not identify a source for the model itself."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "1285c65504eeb2c4c0f4df8a9e94b9785f37c3eacbb432fc1326f3d2debd1e10",
+  "timestamp": "2026-12-08T04:05:57+00:00"
+ }
+}

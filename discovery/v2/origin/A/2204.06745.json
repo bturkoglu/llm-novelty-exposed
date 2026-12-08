@@ -1,0 +1,41 @@
+{
+ "arxiv": "2204.06745",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We use rotary embeddings (Su et al., 2021) instead",
+    "page": 2,
+    "source": "Su et al., 2021; Wang and Komatsuzaki, 2021",
+    "note": "Rotary embeddings are cited to Su et al. (2021). Applying them to only 25% of dimensions is said to follow Wang and Komatsuzaki (2021) (GPT-J), on p.2-3. Both parts are taken from earlier work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "forming a single all-reduce. In Mesh Transformer JAX (Wang, 2021), this led to a 15% throughput",
+    "page": 3,
+    "source": "Wang, 2021 (Mesh Transformer JAX / GPT-J)",
+    "note": "No explicit 'following' phrase. The parallel layout is shown as already used in Mesh Transformer JAX, and the report says the architecture is almost identical to GPT-J. I chose ADOPTED over UNSTATED because of that prior-use citation."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "For the Feed-Forward output layers before the residuals, we used the initialization scheme introduced in Wang (2021)",
+    "page": 3,
+    "source": "Wang, 2021; Nguyen and Salazar, 2019",
+    "note": "The FF-output init is 'introduced in Wang (2021)'. The small init for other layers is 'from Nguyen and Salazar (2019)'. Both are adopted. The quote may not match verbatim because the PDF text interleaves two columns."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "6c39e1a5b496231866969f6fd72beee6997ff90940b62b353036ede346bbefca",
+  "session_id": "4d83c69f-9019-41df-abcd-e105103ea89c",
+  "cost_usd": 0.575113,
+  "timestamp": "2026-12-07T22:58:28+00:00"
+ }
+}

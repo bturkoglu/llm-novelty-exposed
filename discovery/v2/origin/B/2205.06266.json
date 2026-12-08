@@ -1,0 +1,32 @@
+{
+ "arxiv": "2205.06266",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "extend the transformer-based architecture from\nshared vocabulary is not necessary for cross-lingual  mBERT (Devlin et al., 2019) and XLM-R (Con-\ntransfer. Chung et al. (2021) demonstrate that de-  neau et al., 2020)",
+    "page": 3,
+    "source": "mBERT (Devlin et al., 2019); XLM-R (Conneau et al., 2020)",
+    "note": "X-MOD is presented as an extension of these architectures incorporating language-specific modules. Pre-training those modules from the start is the authors' contribution. Quote preserves interleaved column text."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "contrast with prior work that learns language-\n  specific components post-hoc, we pre-train the  Feed\n  modules of our Cross-lingual Modular (X-  Forward\n  M OD) models from the start.",
+    "page": 1,
+    "source": "",
+    "note": "Pre-training modules from the start is presented as this work's contribution, with no earlier source named for that timing. Quote preserves interleaved figure text."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "95cedb67ab8c59193bfba5506dc35c5dc56bad5f56fed71764e8c0f92d5062e1",
+  "timestamp": "2026-12-07T23:00:01+00:00"
+ }
+}

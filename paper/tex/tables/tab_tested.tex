@@ -1,0 +1,17 @@
+\begin{table}[!t]
+\caption{How Seven Advances Behind Today's LLMs Were Tested in the Papers That Introduced Them. Years Are Those of the Cited Version}\label{tab:tested}
+\centering\footnotesize\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\columnwidth}{@{}P{2.55cm}L@{}}
+\toprule
+\thead{Advance} & \thead{Test in the paper}\\
+\midrule
+Transformer, 2017~\cite{vaswani2017} & Compared with earlier translation models; varied its own parts, such as the number of attention heads\\
+BERT, 2019~\cite{devlin2019} & Removed parts of the training objective one at a time\\
+Scaling laws, 2020~\cite{kaplan2020} & Fitted to many training runs that varied size, data and compute\\
+Compute-optimal training, 2022~\cite{hoffmann2022} & Trained a smaller model on more data with the compute of a larger one\\
+Instruction tuning with human feedback, 2022~\cite{ouyang2022} & Human raters compared the tuned models with the models they started from\\
+Mixture of experts, 2017 and 2021~\cite{shazeer2017,fedus2022} & Compared with dense models that spend the same computation on each token\\
+Test-time compute, 2024~\cite{snell2024} & Set extra computation at answer time against a larger model\\
+\bottomrule
+\end{tabularx}
+\end{table}

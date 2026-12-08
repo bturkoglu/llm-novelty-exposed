@@ -1,0 +1,35 @@
+{
+ "arxiv": "2312.00752",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "seeds",
+    "page": 56,
+    "quote": "and a single run at length 220 was performed",
+    "reason": "In Appendix E.3.4 describing the Great Apes DNA Species Classification main result (Section 4.3, Figure 6, Table 13), the authors explicitly state that a single training run was performed at sequence length 2^20 due to computational cost. Under C3 ('number of independent training runs/seeds stated for any ablation or main result'), this directly supports ONE rather than NR.",
+    "value": "ONE"
+   },
+   {
+    "field": "data_disclosure",
+    "page": 17,
+    "quote": "We use the Pile dataset (L. Gao, Biderman, et al. 2020), and follow the training recipe described in Brown et al. (2020).",
+    "reason": "The language models are trained exclusively (100%) on the Pile (L. Gao, Biderman, et al. 2020), a single public, fixed corpus with published component sources and mixture weights, using the same dataset, GPT-NeoX-20B tokenizer, and 300B-token training length as Pythia and RWKV (p.18). Because the entire pretraining corpus is a single fully specified public dataset sufficient to reconstruct (not merely high-level categories or a subset of sources), FULL is supported rather than PARTIAL.",
+    "value": "FULL"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 20675,
+   "output_tokens": 21892,
+   "thinking_tokens": 21564,
+   "cache_read_tokens": 0,
+   "total_tokens": 42567
+  },
+  "status": "SUCCESS"
+ }
+}

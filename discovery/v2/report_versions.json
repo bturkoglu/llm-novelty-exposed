@@ -1,0 +1,261 @@
+{
+ "note": "arXiv version of each coded report, read from the arXiv stamp on page 1 of the coded PDF (2026-12-08)",
+ "reports": {
+  "2001.08210": {
+   "model": "mbart",
+   "version": 2
+  },
+  "2007.14062": {
+   "model": "big_bird",
+   "version": 2
+  },
+  "2204.06745": {
+   "model": "gpt_neox",
+   "version": 1
+  },
+  "2205.01068": {
+   "model": "opt",
+   "version": 4
+  },
+  "2203.13474": {
+   "model": "codegen",
+   "version": 5
+  },
+  "2206.12131": {
+   "model": "mvp",
+   "version": 3
+  },
+  "2003.10555": {
+   "model": "electra",
+   "version": 1
+  },
+  "2205.06266": {
+   "model": "xmod",
+   "version": 1
+  },
+  "2001.04063": {
+   "model": "prophetnet",
+   "version": 3
+  },
+  "2311.16867": {
+   "model": "falcon",
+   "version": 2
+  },
+  "2312.00752": {
+   "model": "mamba",
+   "version": 2
+  },
+  "2309.11419": {
+   "model": "kosmos2_5",
+   "version": 2
+  },
+  "2310.06825": {
+   "model": "mistral",
+   "version": 1
+  },
+  "2306.11644": {
+   "model": "phi",
+   "version": 2
+  },
+  "2404.14219": {
+   "model": "phi3",
+   "version": 4
+  },
+  "2408.00118": {
+   "model": "gemma2",
+   "version": 3
+  },
+  "2403.08295": {
+   "model": "gemma",
+   "version": 4
+  },
+  "2409.18869": {
+   "model": "emu3",
+   "version": 1
+  },
+  "2410.05355": {
+   "model": "falcon_mamba",
+   "version": 1
+  },
+  "2404.07839": {
+   "model": "recurrent_gemma",
+   "version": 2
+  },
+  "2405.21060": {
+   "model": "mamba2",
+   "version": 1
+  },
+  "2410.00037": {
+   "model": "moshi",
+   "version": 2
+  },
+  "2409.02060": {
+   "model": "olmoe",
+   "version": 2
+  },
+  "2412.19437": {
+   "model": "deepseek_v3",
+   "version": 2
+  },
+  "2411.15242": {
+   "model": "zamba2",
+   "version": 1
+  },
+  "2410.05993": {
+   "model": "aria",
+   "version": 4
+  },
+  "2402.00838": {
+   "model": "olmo",
+   "version": 4
+  },
+  "2402.16819": {
+   "model": "nemotron",
+   "version": 2
+  },
+  "2504.12285": {
+   "model": "bitnet",
+   "version": 2
+  },
+  "2501.08313": {
+   "model": "minimax",
+   "version": 1
+  },
+  "2512.24618": {
+   "model": "youtu",
+   "version": 2
+  },
+  "2506.21734": {
+   "model": "hrm_text",
+   "version": 4
+  },
+  "2503.01743": {
+   "model": "phi4_multimodal",
+   "version": 2
+  },
+  "2507.11407": {
+   "model": "exaone4",
+   "version": 2
+  },
+  "2510.26692": {
+   "model": "kimi_linear",
+   "version": 2
+  },
+  "2508.06471": {
+   "model": "glm4_moe",
+   "version": 1
+  },
+  "2506.05767": {
+   "model": "dots1",
+   "version": 1
+  },
+  "2509.01322": {
+   "model": "longcat_flash",
+   "version": 2
+  },
+  "2601.07022": {
+   "model": "solar_open",
+   "version": 1
+  },
+  "2606.19348": {
+   "model": "deepseek_v4",
+   "version": 1
+  },
+  "2210.10341": {
+   "model": "biogpt",
+   "version": 3
+  },
+  "2211.05100": {
+   "model": "bloom",
+   "version": 4
+  },
+  "2104.09864": {
+   "model": "roformer",
+   "version": 5
+  },
+  "2205.14100": {
+   "model": "git",
+   "version": 5
+  },
+  "2109.10282": {
+   "model": "trocr",
+   "version": 5
+  },
+  "2103.06333": {
+   "model": "plbart",
+   "version": 2
+  },
+  "2302.13971": {
+   "model": "llama",
+   "version": 1
+  },
+  "2306.05284": {
+   "model": "musicgen",
+   "version": 3
+  },
+  "2301.03988": {
+   "model": "gpt_bigcode",
+   "version": 2
+  },
+  "2403.19887": {
+   "model": "jamba",
+   "version": 2
+  },
+  "2405.04517": {
+   "model": "xlstm",
+   "version": 2
+  },
+  "2402.19173": {
+   "model": "starcoder2",
+   "version": 1
+  },
+  "2405.04434": {
+   "model": "deepseek_v2",
+   "version": 5
+  },
+  "2412.09871": {
+   "model": "blt",
+   "version": 1
+  },
+  "2405.16712": {
+   "model": "zamba",
+   "version": 1
+  },
+  "2407.10671": {
+   "model": "qwen2",
+   "version": 4
+  },
+  "2401.04088": {
+   "model": "mixtral",
+   "version": 1
+  },
+  "2406.12793": {
+   "model": "glm",
+   "version": 2
+  },
+  "2512.02556": {
+   "model": "deepseek_v32",
+   "version": 1
+  },
+  "2507.07024": {
+   "model": "flex_olmo",
+   "version": 4
+  },
+  "2503.19786": {
+   "model": "gemma3",
+   "version": 1
+  },
+  "2505.09388": {
+   "model": "qwen3",
+   "version": 1
+  },
+  "2504.03624": {
+   "model": "nemotron_h",
+   "version": 4
+  },
+  "2501.00656": {
+   "model": "olmo2",
+   "version": 3
+  }
+ }
+}

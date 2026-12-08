@@ -1,0 +1,25 @@
+{
+ "arxiv": "2302.13971",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "by Su et al. (2021), at each layer of the network.",
+    "page": 3,
+    "source": "GPT3 / PaLM / GPTNeo; Zhang and Sennrich (2019); Shazeer (2020); Su et al. (2021)",
+    "note": "Section 2.2 describes these as 'various improvements that were subsequently proposed, and used in different models such as PaLM'. Each part is credited to earlier work: pre-norm [GPT3] with RMSNorm 'introduced by Zhang and Sennrich (2019)', SwiGLU [PaLM] 'introduced by Shazeer (2020)', and RoPE [GPTNeo] 'introduced by Su et al. (2021)'. The only change is the SwiGLU hidden size (2/3 4d instead of 4d as in PaLM), which is a hyperparameter, so ADOPTED rather than ADAPTED. Because of the two-column layout, the quoted line covers only the RoPE citation."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "d97c66f3d8e114b1f343a0e86a146a1bf44065f597dc7c85ebe0fb134ebac760",
+  "session_id": "2199cc73-bf11-4eda-b3e9-7701c48aceff",
+  "cost_usd": 0.374609,
+  "timestamp": "2026-12-07T22:59:12+00:00"
+ }
+}

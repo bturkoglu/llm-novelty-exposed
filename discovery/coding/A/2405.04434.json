@@ -1,0 +1,143 @@
+{
+ "arxiv": "2405.04434",
+ "model": "deepseek_v2",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Multi-head Latent Attention (MLA), a new attention mechanism that uses low-rank joint compression of keys and values. It shrinks the KV cache and performs better than MHA.",
+    "category": "ARCH",
+    "quote": "DeepSeek-V2 adopts innovative architectures including Multi-head Latent Attention (MLA) and DeepSeekMoE.",
+    "page": 1,
+    "ablation": "YES",
+    "ablation_quote": "two small MoE models and two large MoE models respectively share the same architecture except for the attention mechanisms",
+    "ablation_page": 31
+   },
+   {
+    "claim": "Uses the DeepSeekMoE architecture for the FFNs, with fine-grained expert segmentation and shared expert isolation, so strong models can be trained cheaply.",
+    "category": "ARCH",
+    "quote": "For Feed-Forward Networks (FFNs), we follow the DeepSeekMoE architecture (Dai et al., 2024), which adopts fine-grained expert segmentation and shared expert isolation",
+    "page": 4,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Additional mechanisms to limit communication overhead and keep load balanced under expert parallelism: device-limited routing, balance losses at the expert, device and communication level, and token dropping.",
+    "category": "TRAIN",
+    "quote": "As we employ expert parallelism during training, we also devise supplementary mechanisms to control communication overheads and ensure load balance.",
+    "page": 4,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Compared with DeepSeek 67B, training costs 42.5% less, the KV cache is 93.3% smaller, and maximum generation throughput is 5.76 times higher.",
+    "category": "EFF",
+    "quote": "saves 42.5% of training costs, reduces the KV cache by 93.3%, and boosts the maximum generation throughput to 5.76 times",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "A high-quality, multi-source pre-training corpus of 8.1T tokens with more Chinese data.",
+    "category": "DATA",
+    "quote": "We construct a high-quality and multi-source pre-training corpus consisting of 8.1T tokens.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Supports a 128K-token context length.",
+    "category": "CTX",
+    "quote": "comprises 236B total parameters, of which 21B are activated for each token, and supports a context length of 128K tokens",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Alignment uses SFT on 1.5M sessions followed by GRPO reinforcement learning.",
+    "category": "POST",
+    "quote": "we follow DeepSeekMath (Shao et al., 2024) to employ Group Relative Policy Optimization (GRPO) to further align the model with human preference",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Top-tier performance among open-source models and the strongest open-source MoE language model.",
+    "category": "OTHER",
+    "quote": "DeepSeek-V2 still achieves top-tier performance among open-source models and becomes the strongest open-source MoE language model",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Release of DeepSeek-V2-Lite, a 15.7B-parameter model with MLA and DeepSeekMoE.",
+    "category": "OTHER",
+    "quote": "we also release DeepSeek-V2-Lite, a smaller model equipped with MLA and DeepSeekMoE, for the open-source community",
+    "page": 5,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "DeepSeek 67B",
+   "Qwen1.5 72B",
+   "Mixtral 8x22B",
+   "LLaMA 3 70B"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We evaluate all these models with our internal evaluation framework, and ensure that they share the same evaluation setting.",
+   "page": 14
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "As for DeepSeek 67B Chat, we directly refer to the evaluation results reported in our previous release.",
+   "page": 16
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "we incorporate more Chinese data, aiming to better leverage the corpus available on the Chinese internet",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We set the maximum sequence length to 4K, and train DeepSeek-V2 on 8.1T tokens.",
+   "page": 12
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "DeepSeek 67B requires 300.6K GPU hours, while DeepSeek-V2 needs only 172.8K GPU hours",
+   "page": 16
+  },
+  "renames": [],
+  "note": "1. MLA ablation is coded YES. Appendix D.2 compares MLA and MHA with matching architecture and tokens at two scales. Activated parameters differ slightly (2.5B vs 2.4B; 25.0B vs 21.5B).\n2. Device-limited routing and load-balance mechanisms are coded NO. The paper only states that M>=3 'roughly aligned' with unrestricted routing and shows no table. I chose the lower level over PARTIAL.\n3. DeepSeekMoE ablation is coded NO. Table 6 compares it with prior models trained on different numbers of tokens; there is no controlled comparison.\n4. Decoupled RoPE is proposed only in Section 2, not in the abstract or introduction, so it is not listed as a claim.\n5. Rerun is coded YES for the main base-model table (Table 2). Scores_copied is MIXED because the chat table uses previously reported DeepSeek 67B Chat results, and the AlignBench table copies scores from papers for models not marked with *.\n6. Third_party is coded NO. The AlignBench and SC-Math6 numbers are not clearly an independent evaluation of DeepSeek-V2 run by another party."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "4247a525979483cd924a41027fb32a8971c7c5b058b889d6fa038247c8f898a5",
+  "session_id": "7d3bfc57-f599-4072-9eab-cdcb8ac6822b",
+  "cost_usd": 0.5615142,
+  "timestamp": "2026-12-04T13:20:29+00:00"
+ }
+}

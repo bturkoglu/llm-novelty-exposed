@@ -1,0 +1,33 @@
+{
+ "arxiv": "2007.14062",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Finally, our work is closely related to and built on the work of Extended Transformers Construction [4].",
+    "page": 3,
+    "source": "ETC (Ainslie et al., 2020)",
+    "note": "Abstract says 'we propose, BigBird, a sparse attention mechanism' (OWN wording), but the report says it is built on ETC [4], and the window part is inspired by Watts-Strogatz [94]. A part called new with a named source is coded ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "This work was designed to encode structure in text for transformers. The idea of global tokens was used extensively by them to achieve their goals.",
+    "page": 3,
+    "source": "ETC (Ainslie et al., 2020)",
+    "note": "Global tokens (and the ETC variant's name) come from Extended Transformers Construction [4]. The authors present the global-token piece as 'inspired from our theoretical analysis' (p.4) and add the ITC variant (existing tokens made global), so ADAPTED rather than ADOPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "1718b815076b1f5b1cd2702a2eb7ca2a7619bed1754d994548c2d177f0242899",
+  "session_id": "2a75eaaf-9b1a-49fb-aeef-1b1d4df50dcc",
+  "cost_usd": 0.49261299999999997,
+  "timestamp": "2026-12-07T22:57:57+00:00"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "arxiv": "2409.18869",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "In this paper, we introduce Emu3, a new suite of state-of-the-art multimodal models trained solely with next-token prediction.",
+    "page": 1,
+    "source": "",
+    "note": "The report presents Emu3 and its single-transformer, next-token-only approach as new. Section 2.3 (p.5) says the backbone keeps the Llama-2 framework and adds an expanded embedding layer. That points to ADAPTED for the backbone alone, but the claim is about the overall approach, so OWN fits best. Emu, Chameleon and CM3Leon are cited only as related work and comparisons, not as the source of the approach."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "In this work, we present Emu3, a new set of state-of-the-art multimodal models based solely on next-token prediction, eliminating the need for diffusion or compositional approaches entirely.",
+    "page": 2,
+    "source": "",
+    "note": "The report presents training multimodal models solely with next-token prediction as its own contribution and names no earlier work as the source. Citations of earlier language-model work on next-token prediction support the motivation only."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "00fd3247f92ac422058199f9eaaf0ed19d95bfa6ba78493c5bfc866edcfb7e75",
+  "session_id": "60c57538-e3c8-41af-abc6-bc4fdd6158ad",
+  "cost_usd": 0.287913,
+  "timestamp": "2026-12-07T23:00:37+00:00"
+ }
+}

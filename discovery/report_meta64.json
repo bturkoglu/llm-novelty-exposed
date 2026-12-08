@@ -1,0 +1,1138 @@
+{
+ "retrieved": "2026-12-04",
+ "source": "Semantic Scholar Graph API /paper/batch",
+ "reports": {
+  "2001.04063": {
+   "model": "prophetnet",
+   "found": true,
+   "title": "ProphetNet: Predicting Future N-gram for Sequence-to-Sequence Pre-training",
+   "s2_year": 2020,
+   "venue": "Findings",
+   "venue_type": "journal",
+   "venue_name": "Findings",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2001.04063",
+   "acl": "2020.findings-emnlp.217",
+   "dblp": "conf/emnlp/QiYGLDCZ020",
+   "citations": 520,
+   "influential": 67,
+   "is_proxy": true
+  },
+  "2001.08210": {
+   "model": "mbart",
+   "found": true,
+   "title": "Multilingual Denoising Pre-training for Neural Machine Translation",
+   "s2_year": 2020,
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "venue_type": "journal",
+   "venue_name": "Transactions of the Association for Computational Linguistics",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.1162/tacl_a_00343",
+   "acl": null,
+   "dblp": "journals/corr/abs-2001-08210",
+   "citations": 2321,
+   "influential": 294,
+   "is_proxy": true
+  },
+  "2003.10555": {
+   "model": "electra",
+   "found": false
+  },
+  "2007.14062": {
+   "model": "big_bird",
+   "found": true,
+   "title": "Big Bird: Transformers for Longer Sequences",
+   "s2_year": 2020,
+   "venue": "Neural Information Processing Systems",
+   "venue_type": "conference",
+   "venue_name": "Neural Information Processing Systems",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2007.14062",
+   "acl": null,
+   "dblp": "conf/nips/ZaheerGDAAOPRWY20",
+   "citations": 3357,
+   "influential": 331,
+   "is_proxy": true
+  },
+  "2103.06333": {
+   "model": "plbart",
+   "found": true,
+   "title": "Unified Pre-training for Program Understanding and Generation",
+   "s2_year": 2021,
+   "venue": "North American Chapter of the Association for Computational Linguistics",
+   "venue_type": "conference",
+   "venue_name": "North American Chapter of the Association for Computational Linguistics",
+   "pub_types": [
+    "JournalArticle",
+    "Conference"
+   ],
+   "doi": "10.48550/arXiv.2103.06333",
+   "acl": "2021.naacl-main.211",
+   "dblp": "journals/corr/abs-2103-06333",
+   "citations": 1007,
+   "influential": 106,
+   "is_proxy": true
+  },
+  "2104.09864": {
+   "model": "roformer",
+   "found": true,
+   "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+   "s2_year": 2021,
+   "venue": "Neurocomputing",
+   "venue_type": "journal",
+   "venue_name": "Neurocomputing",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2104.09864",
+   "acl": null,
+   "dblp": "journals/corr/abs-2104-09864",
+   "citations": 7610,
+   "influential": 604,
+   "is_proxy": true
+  },
+  "2109.10282": {
+   "model": "trocr",
+   "found": true,
+   "title": "TrOCR: Transformer-based Optical Character Recognition with Pre-trained Models",
+   "s2_year": 2021,
+   "venue": "AAAI Conference on Artificial Intelligence",
+   "venue_type": "conference",
+   "venue_name": "AAAI Conference on Artificial Intelligence",
+   "pub_types": [
+    "JournalArticle",
+    "Conference"
+   ],
+   "doi": "10.48550/arXiv.2109.10282",
+   "acl": null,
+   "dblp": "journals/corr/abs-2109-10282",
+   "citations": 873,
+   "influential": 108,
+   "is_proxy": true
+  },
+  "2203.13474": {
+   "model": "codegen",
+   "found": true,
+   "title": "CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis",
+   "s2_year": 2022,
+   "venue": "International Conference on Learning Representations",
+   "venue_type": "conference",
+   "venue_name": "International Conference on Learning Representations",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": "conf/iclr/NijkampPHTWZSX23",
+   "citations": 1689,
+   "influential": 142,
+   "is_proxy": true
+  },
+  "2204.06745": {
+   "model": "gpt_neox",
+   "found": true,
+   "title": "GPT-NeoX-20B: An Open-Source Autoregressive Language Model",
+   "s2_year": 2022,
+   "venue": "BIGSCIENCE",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2204.06745",
+   "acl": "2022.bigscience-1.9",
+   "dblp": "journals/corr/abs-2204-06745",
+   "citations": 1095,
+   "influential": 84,
+   "is_proxy": true
+  },
+  "2205.01068": {
+   "model": "opt",
+   "found": true,
+   "title": "OPT: Open Pre-trained Transformer Language Models",
+   "s2_year": 2022,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": "journals/corr/abs-2205-01068",
+   "citations": 5234,
+   "influential": 547,
+   "is_proxy": true
+  },
+  "2205.06266": {
+   "model": "xmod",
+   "found": true,
+   "title": "Lifting the Curse of Multilinguality by Pre-training Modular Transformers",
+   "s2_year": 2022,
+   "venue": "North American Chapter of the Association for Computational Linguistics",
+   "venue_type": "conference",
+   "venue_name": "North American Chapter of the Association for Computational Linguistics",
+   "pub_types": [
+    "JournalArticle",
+    "Conference"
+   ],
+   "doi": "10.48550/arXiv.2205.06266",
+   "acl": "2022.naacl-main.255",
+   "dblp": "journals/corr/abs-2205-06266",
+   "citations": 203,
+   "influential": 9,
+   "is_proxy": true
+  },
+  "2205.14100": {
+   "model": "git",
+   "found": true,
+   "title": "GIT: A Generative Image-to-text Transformer for Vision and Language",
+   "s2_year": 2022,
+   "venue": "Trans. Mach. Learn. Res.",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2205.14100",
+   "acl": null,
+   "dblp": "journals/tmlr/WangYHLLGLLW22",
+   "citations": 826,
+   "influential": 109,
+   "is_proxy": true
+  },
+  "2206.12131": {
+   "model": "mvp",
+   "found": true,
+   "title": "MVP: Multi-task Supervised Pre-training for Natural Language Generation",
+   "s2_year": 2022,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "venue_type": "conference",
+   "venue_name": "Annual Meeting of the Association for Computational Linguistics",
+   "pub_types": [
+    "JournalArticle",
+    "Conference"
+   ],
+   "doi": "10.48550/arXiv.2206.12131",
+   "acl": null,
+   "dblp": "journals/corr/abs-2206-12131",
+   "citations": 33,
+   "influential": 3,
+   "is_proxy": true
+  },
+  "2210.10341": {
+   "model": "biogpt",
+   "found": true,
+   "title": "BioGPT: Generative Pre-trained Transformer for Biomedical Text Generation and Mining",
+   "s2_year": 2022,
+   "venue": "Briefings Bioinform.",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.1093/bib/bbac409",
+   "acl": null,
+   "dblp": "journals/bib/LuoSXQZPL22",
+   "citations": 1665,
+   "influential": 105,
+   "is_proxy": true
+  },
+  "2211.05100": {
+   "model": "bloom",
+   "found": true,
+   "title": "BLOOM: A 176B-Parameter Open-Access Multilingual Language Model",
+   "s2_year": 2022,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": "journals/corr/abs-2211-05100",
+   "citations": 3196,
+   "influential": 290,
+   "is_proxy": true
+  },
+  "2301.03988": {
+   "model": "gpt_bigcode",
+   "found": true,
+   "title": "SantaCoder: don't reach for the stars!",
+   "s2_year": 2023,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2301.03988",
+   "acl": null,
+   "dblp": "journals/corr/abs-2301-03988",
+   "citations": 265,
+   "influential": 39,
+   "is_proxy": true
+  },
+  "2302.13971": {
+   "model": "llama",
+   "found": true,
+   "title": "LLaMA: Open and Efficient Foundation Language Models",
+   "s2_year": 2023,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": "journals/corr/abs-2302-13971",
+   "citations": 22969,
+   "influential": 2328,
+   "is_proxy": true
+  },
+  "2306.05284": {
+   "model": "musicgen",
+   "found": true,
+   "title": "Simple and Controllable Music Generation",
+   "s2_year": 2023,
+   "venue": "Neural Information Processing Systems",
+   "venue_type": "conference",
+   "venue_name": "Neural Information Processing Systems",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2306.05284",
+   "acl": null,
+   "dblp": "journals/corr/abs-2306-05284",
+   "citations": 921,
+   "influential": 112,
+   "is_proxy": true
+  },
+  "2306.11644": {
+   "model": "phi",
+   "found": true,
+   "title": "Textbooks Are All You Need",
+   "s2_year": 2023,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": "journals/corr/abs-2306-11644",
+   "citations": 712,
+   "influential": 46,
+   "is_proxy": true
+  },
+  "2309.11419": {
+   "model": "kosmos2_5",
+   "found": true,
+   "title": "Kosmos-2.5: A Multimodal Literate Model",
+   "s2_year": 2023,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2309.11419",
+   "acl": null,
+   "dblp": "journals/corr/abs-2309-11419",
+   "citations": 123,
+   "influential": 8,
+   "is_proxy": true
+  },
+  "2310.06825": {
+   "model": "mistral",
+   "found": true,
+   "title": "Mistral 7B",
+   "s2_year": 2023,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2310.06825",
+   "acl": null,
+   "dblp": "journals/corr/abs-2310-06825",
+   "citations": 4302,
+   "influential": 489,
+   "is_proxy": true
+  },
+  "2311.16867": {
+   "model": "falcon",
+   "found": true,
+   "title": "The Falcon Series of Open Language Models",
+   "s2_year": 2023,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2311.16867",
+   "acl": null,
+   "dblp": "journals/corr/abs-2311-16867",
+   "citations": 830,
+   "influential": 81,
+   "is_proxy": true
+  },
+  "2312.00752": {
+   "model": "mamba",
+   "found": true,
+   "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+   "s2_year": 2023,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": "journals/corr/abs-2312-00752",
+   "citations": 10760,
+   "influential": 1481,
+   "is_proxy": true
+  },
+  "2401.04088": {
+   "model": "mixtral",
+   "found": true,
+   "title": "Mixtral of Experts",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2401.04088",
+   "acl": null,
+   "dblp": "journals/corr/abs-2401-04088",
+   "citations": 2353,
+   "influential": 223,
+   "is_proxy": true
+  },
+  "2402.00838": {
+   "model": "olmo",
+   "found": true,
+   "title": "OLMo: Accelerating the Science of Language Models",
+   "s2_year": 2024,
+   "venue": "Annual Meeting of the Association for Computational Linguistics",
+   "venue_type": "conference",
+   "venue_name": "Annual Meeting of the Association for Computational Linguistics",
+   "pub_types": [
+    "JournalArticle",
+    "Conference"
+   ],
+   "doi": "10.48550/arXiv.2402.00838",
+   "acl": null,
+   "dblp": "journals/corr/abs-2402-00838",
+   "citations": 811,
+   "influential": 114,
+   "is_proxy": true
+  },
+  "2402.16819": {
+   "model": "nemotron",
+   "found": true,
+   "title": "Nemotron-4 15B Technical Report",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2402.16819",
+   "acl": null,
+   "dblp": "journals/corr/abs-2402-16819",
+   "citations": 36,
+   "influential": 6,
+   "is_proxy": true
+  },
+  "2402.19173": {
+   "model": "starcoder2",
+   "found": true,
+   "title": "StarCoder 2 and The Stack v2: The Next Generation",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2402.19173",
+   "acl": null,
+   "dblp": "journals/corr/abs-2402-19173",
+   "citations": 811,
+   "influential": 100,
+   "is_proxy": true
+  },
+  "2403.08295": {
+   "model": "gemma",
+   "found": true,
+   "title": "Gemma: Open Models Based on Gemini Research and Technology",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2403.08295",
+   "acl": null,
+   "dblp": "journals/corr/abs-2403-08295",
+   "citations": 1377,
+   "influential": 153,
+   "is_proxy": true
+  },
+  "2403.19887": {
+   "model": "jamba",
+   "found": true,
+   "title": "Jamba: A Hybrid Transformer-Mamba Language Model",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2403.19887",
+   "acl": null,
+   "dblp": "journals/corr/abs-2403-19887",
+   "citations": 577,
+   "influential": 38,
+   "is_proxy": true
+  },
+  "2404.07839": {
+   "model": "recurrent_gemma",
+   "found": true,
+   "title": "RecurrentGemma: Moving Past Transformers for Efficient Open Language Models",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2404.07839",
+   "acl": null,
+   "dblp": "journals/corr/abs-2404-07839",
+   "citations": 66,
+   "influential": 6,
+   "is_proxy": true
+  },
+  "2404.14219": {
+   "model": "phi3",
+   "found": true,
+   "title": "Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2404.14219",
+   "acl": null,
+   "dblp": "journals/corr/abs-2404-14219",
+   "citations": 2729,
+   "influential": 389,
+   "is_proxy": true
+  },
+  "2405.04434": {
+   "model": "deepseek_v2",
+   "found": true,
+   "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2405.04434",
+   "acl": null,
+   "dblp": "journals/corr/abs-2405-04434",
+   "citations": 1702,
+   "influential": 163,
+   "is_proxy": true
+  },
+  "2405.04517": {
+   "model": "xlstm",
+   "found": true,
+   "title": "xLSTM: Extended Long Short-Term Memory",
+   "s2_year": 2024,
+   "venue": "Neural Information Processing Systems",
+   "venue_type": "conference",
+   "venue_name": "Neural Information Processing Systems",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": "journals/corr/abs-2405-04517",
+   "citations": 771,
+   "influential": 65,
+   "is_proxy": true
+  },
+  "2405.16712": {
+   "model": "zamba",
+   "found": true,
+   "title": "Zamba: A Compact 7B SSM Hybrid Model",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2405.16712",
+   "acl": null,
+   "dblp": "journals/corr/abs-2405-16712",
+   "citations": 144,
+   "influential": 16,
+   "is_proxy": true
+  },
+  "2405.21060": {
+   "model": "mamba2",
+   "found": true,
+   "title": "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality",
+   "s2_year": 2024,
+   "venue": "International Conference on Machine Learning",
+   "venue_type": "conference",
+   "venue_name": "International Conference on Machine Learning",
+   "pub_types": [
+    "JournalArticle",
+    "Conference"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": "conf/icml/DaoG24",
+   "citations": 2369,
+   "influential": 376,
+   "is_proxy": true
+  },
+  "2406.12793": {
+   "model": "glm",
+   "found": true,
+   "title": "ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2406.12793",
+   "acl": null,
+   "dblp": "journals/corr/abs-2406-12793",
+   "citations": 1960,
+   "influential": 214,
+   "is_proxy": true
+  },
+  "2407.10671": {
+   "model": "qwen2",
+   "found": true,
+   "title": "Qwen2 Technical Report",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2407.10671",
+   "acl": null,
+   "dblp": "journals/corr/abs-2407-10671",
+   "citations": 2697,
+   "influential": 303,
+   "is_proxy": true
+  },
+  "2408.00118": {
+   "model": "gemma2",
+   "found": true,
+   "title": "Gemma 2: Improving Open Language Models at a Practical Size",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2408.00118",
+   "acl": null,
+   "dblp": "journals/corr/abs-2408-00118",
+   "citations": 2831,
+   "influential": 466,
+   "is_proxy": true
+  },
+  "2409.02060": {
+   "model": "olmoe",
+   "found": true,
+   "title": "OLMoE: Open Mixture-of-Experts Language Models",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2409.02060",
+   "acl": null,
+   "dblp": "journals/corr/abs-2409-02060",
+   "citations": 417,
+   "influential": 75,
+   "is_proxy": true
+  },
+  "2409.18869": {
+   "model": "emu3",
+   "found": true,
+   "title": "Emu3: Next-Token Prediction is All You Need",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2409.18869",
+   "acl": null,
+   "dblp": "journals/corr/abs-2409-18869",
+   "citations": 869,
+   "influential": 78,
+   "is_proxy": true
+  },
+  "2410.00037": {
+   "model": "moshi",
+   "found": true,
+   "title": "Moshi: a speech-text foundation model for real-time dialogue",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2410.00037",
+   "acl": null,
+   "dblp": "journals/corr/abs-2410-00037",
+   "citations": 936,
+   "influential": 188,
+   "is_proxy": true
+  },
+  "2410.05355": {
+   "model": "falcon_mamba",
+   "found": true,
+   "title": "Falcon Mamba: The First Competitive Attention-free 7B Language Model",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2410.05355",
+   "acl": null,
+   "dblp": "journals/corr/abs-2410-05355",
+   "citations": 64,
+   "influential": 10,
+   "is_proxy": true
+  },
+  "2410.05993": {
+   "model": "aria",
+   "found": true,
+   "title": "Aria: An Open Multimodal Native Mixture-of-Experts Model",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2410.05993",
+   "acl": null,
+   "dblp": "journals/corr/abs-2410-05993",
+   "citations": 153,
+   "influential": 15,
+   "is_proxy": true
+  },
+  "2411.15242": {
+   "model": "zamba2",
+   "found": true,
+   "title": "The Zamba2 Suite: Technical Report",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2411.15242",
+   "acl": null,
+   "dblp": "journals/corr/abs-2411-15242",
+   "citations": 24,
+   "influential": 1,
+   "is_proxy": true
+  },
+  "2412.09871": {
+   "model": "blt",
+   "found": true,
+   "title": "Byte Latent Transformer: Patches Scale Better Than Tokens",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2412.09871",
+   "acl": null,
+   "dblp": "journals/corr/abs-2412-09871",
+   "citations": 217,
+   "influential": 28,
+   "is_proxy": true
+  },
+  "2412.19437": {
+   "model": "deepseek_v3",
+   "found": true,
+   "title": "DeepSeek-V3 Technical Report",
+   "s2_year": 2024,
+   "venue": "",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": null,
+   "doi": null,
+   "acl": null,
+   "dblp": null,
+   "citations": 0,
+   "influential": 0,
+   "is_proxy": true
+  },
+  "2501.00656": {
+   "model": "olmo2",
+   "found": true,
+   "title": "2 OLMo 2 Furious",
+   "s2_year": 2024,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2501.00656",
+   "acl": null,
+   "dblp": "journals/corr/abs-2501-00656",
+   "citations": 343,
+   "influential": 55,
+   "is_proxy": true
+  },
+  "2501.08313": {
+   "model": "minimax",
+   "found": true,
+   "title": "MiniMax-01: Scaling Foundation Models with Lightning Attention",
+   "s2_year": 2025,
+   "venue": "",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": null,
+   "doi": null,
+   "acl": null,
+   "dblp": null,
+   "citations": 199,
+   "influential": 12,
+   "is_proxy": true
+  },
+  "2503.01743": {
+   "model": "phi4_multimodal",
+   "found": true,
+   "title": "Phi-4-Mini Technical Report: Compact yet Powerful Multimodal Language Models via Mixture-of-LoRAs",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2503.01743",
+   "acl": null,
+   "dblp": "journals/corr/abs-2503-01743",
+   "citations": 754,
+   "influential": 104,
+   "is_proxy": true
+  },
+  "2503.19786": {
+   "model": "gemma3",
+   "found": true,
+   "title": "Gemma 3 Technical Report",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2503.19786",
+   "acl": null,
+   "dblp": "journals/corr/abs-2503-19786",
+   "citations": 2384,
+   "influential": 392,
+   "is_proxy": true
+  },
+  "2504.03624": {
+   "model": "nemotron_h",
+   "found": true,
+   "title": "Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models",
+   "s2_year": 2025,
+   "venue": "",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": null,
+   "doi": null,
+   "acl": null,
+   "dblp": null,
+   "citations": 118,
+   "influential": 8,
+   "is_proxy": true
+  },
+  "2504.12285": {
+   "model": "bitnet",
+   "found": true,
+   "title": "BitNet b1.58 2B4T Technical Report",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2504.12285",
+   "acl": null,
+   "dblp": "journals/corr/abs-2504-12285",
+   "citations": 58,
+   "influential": 13,
+   "is_proxy": true
+  },
+  "2505.09388": {
+   "model": "qwen3",
+   "found": true,
+   "title": "Qwen3 Technical Report",
+   "s2_year": 2025,
+   "venue": "",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": null,
+   "doi": null,
+   "acl": null,
+   "dblp": null,
+   "citations": 10949,
+   "influential": 1596,
+   "is_proxy": true
+  },
+  "2506.05767": {
+   "model": "dots1",
+   "found": true,
+   "title": "dots.llm1 Technical Report",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2506.05767",
+   "acl": null,
+   "dblp": "journals/corr/abs-2506-05767",
+   "citations": 5,
+   "influential": 0,
+   "is_proxy": true
+  },
+  "2506.21734": {
+   "model": "hrm_text",
+   "found": true,
+   "title": "Hierarchical Reasoning Model",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2506.21734",
+   "acl": null,
+   "dblp": "journals/corr/abs-2506-21734",
+   "citations": 230,
+   "influential": 58,
+   "is_proxy": true
+  },
+  "2507.07024": {
+   "model": "flex_olmo",
+   "found": true,
+   "title": "FlexOlmo: Open Language Models for Flexible Data Use",
+   "s2_year": 2025,
+   "venue": "Neural Information Processing Systems",
+   "venue_type": "conference",
+   "venue_name": "Neural Information Processing Systems",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2507.07024",
+   "acl": null,
+   "dblp": "journals/corr/abs-2507-07024",
+   "citations": 24,
+   "influential": 1,
+   "is_proxy": true
+  },
+  "2507.11407": {
+   "model": "exaone4",
+   "found": true,
+   "title": "EXAONE 4.0: Unified Large Language Models Integrating Non-reasoning and Reasoning Modes",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2507.11407",
+   "acl": null,
+   "dblp": "journals/corr/abs-2507-11407",
+   "citations": 40,
+   "influential": 6,
+   "is_proxy": true
+  },
+  "2508.06471": {
+   "model": "glm4_moe",
+   "found": true,
+   "title": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2508.06471",
+   "acl": null,
+   "dblp": "journals/corr/abs-2508-06471",
+   "citations": 527,
+   "influential": 33,
+   "is_proxy": true
+  },
+  "2509.01322": {
+   "model": "longcat_flash",
+   "found": true,
+   "title": "LongCat-Flash Technical Report",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2509.01322",
+   "acl": null,
+   "dblp": "journals/corr/abs-2509-01322",
+   "citations": 61,
+   "influential": 1,
+   "is_proxy": true
+  },
+  "2510.26692": {
+   "model": "kimi_linear",
+   "found": true,
+   "title": "Kimi Linear: An Expressive, Efficient Attention Architecture",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2510.26692",
+   "acl": null,
+   "dblp": "journals/corr/abs-2510-26692",
+   "citations": 283,
+   "influential": 55,
+   "is_proxy": true
+  },
+  "2512.02556": {
+   "model": "deepseek_v32",
+   "found": true,
+   "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+   "s2_year": 2025,
+   "venue": "arXiv.org",
+   "venue_type": null,
+   "venue_name": "arXiv.org",
+   "pub_types": [
+    "JournalArticle"
+   ],
+   "doi": "10.48550/arXiv.2512.02556",
+   "acl": null,
+   "dblp": "journals/corr/abs-2512-02556",
+   "citations": 1001,
+   "influential": 90,
+   "is_proxy": true
+  },
+  "2512.24618": {
+   "model": "youtu",
+   "found": true,
+   "title": "Youtu-LLM: Unlocking the Native Agentic Potential for Lightweight Large Language Models",
+   "s2_year": 2025,
+   "venue": "",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": null,
+   "doi": null,
+   "acl": null,
+   "dblp": null,
+   "citations": 9,
+   "influential": 0,
+   "is_proxy": true
+  },
+  "2601.07022": {
+   "model": "solar_open",
+   "found": true,
+   "title": "Solar Open Technical Report",
+   "s2_year": 2026,
+   "venue": "",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": null,
+   "doi": null,
+   "acl": null,
+   "dblp": null,
+   "citations": 3,
+   "influential": 0,
+   "is_proxy": true
+  },
+  "2606.19348": {
+   "model": "deepseek_v4",
+   "found": true,
+   "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+   "s2_year": 2026,
+   "venue": "",
+   "venue_type": null,
+   "venue_name": null,
+   "pub_types": [
+    "Review"
+   ],
+   "doi": null,
+   "acl": null,
+   "dblp": null,
+   "citations": 1703,
+   "influential": 127,
+   "is_proxy": true
+  }
+ }
+}

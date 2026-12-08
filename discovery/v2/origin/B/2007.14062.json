@@ -1,0 +1,32 @@
+{
+ "arxiv": "2007.14062",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Finally,\nour work is closely related to and built on the work of Extended Transformers Construction [4].",
+    "page": 3,
+    "source": "Extended Transformers Construction [4]",
+    "note": "The proposed random, window, and global attention combination explicitly builds on earlier ETC work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "Extended Transformers Construction [4].\nThis work was designed to encode structure in text for transformers. The idea of global tokens was\nused extensively by them to achieve their goals.",
+    "page": 3,
+    "source": "Extended Transformers Construction [4]",
+    "note": "Global tokens are attributed to ETC; this report contributes the analysis of their expressivity and performance benefits."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "2757eea8c102cd0eca4b0e446ee971b8d40592f85af402c9134a1fe3f45469c7",
+  "timestamp": "2026-12-07T22:58:26+00:00"
+ }
+}

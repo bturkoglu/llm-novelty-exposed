@@ -1,0 +1,146 @@
+{
+ "arxiv": "2503.19786",
+ "model": "gemma3",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Add a 1B model to the Gemma family.",
+    "category": "SCALE",
+    "quote": "with the addition of a 1B model.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Introduce multimodal Gemma 3 models with image understanding through a vision encoder.",
+    "category": "ARCH",
+    "quote": "We introduce Gemma 3, a multimodal addition to the Gemma family of lightweight open models, ranging",
+    "page": 1,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Improve multilingual coverage through a revised data mixture.",
+    "category": "DATA",
+    "quote": "coverage of languages and longer context – at least 128K tokens.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Extend context length to 128K tokens.",
+    "category": "CTX",
+    "quote": "coverage of languages and longer context – at least 128K tokens.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Increase the ratio of local to global attention layers to reduce KV-cache memory.",
+    "category": "ARCH",
+    "quote": "increasing the ratio of local to global attention layers, and keeping the span on local attention short.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "We consider a 2B model with different local to\nglobal ratios and sliding window sizes (sw). We",
+    "ablation_page": 7
+   },
+   {
+    "claim": "Use a short local attention window to reduce KV-cache memory.",
+    "category": "ARCH",
+    "quote": "increasing the ratio of local to global attention layers, and keeping the span on local attention short.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "We consider a 2B model with different local to\nglobal ratios and sliding window sizes (sw). We",
+    "ablation_page": 7
+   },
+   {
+    "claim": "Condense vision embeddings into 256 vectors to reduce image-processing inference cost.",
+    "category": "ARCH",
+    "quote": "the vision embeddings into a fixed size of 256",
+    "page": 1,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Introduce Pan and Scan adaptive windowing for flexible image resolutions.",
+    "category": "EFF",
+    "quote": "We address this issue with an adaptive windowing",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Introduce a novel post-training recipe that improves mathematics, chat, instruction following, and multilingual abilities.",
+    "category": "POST",
+    "quote": "for both pre-trained and instruction finetuned versions. In particular, our novel post-training recipe",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Gemini 1.5 Flash",
+   "Gemini 1.5 Pro",
+   "Gemini 2.0 Flash",
+   "Gemini 2.0 Pro",
+   "Gemma 2 2B",
+   "Gemma 2 9B",
+   "Gemma 2 27B"
+  ],
+  "rerun": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "Evaluation of Gemma 3 27B IT model in the Chatbot Arena (Chiang et al., 2024).",
+   "page": 5
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "add both monolingual and parallel data, and we",
+   "page": 3
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "we train on 14T tokens for Gemma 3 27B, 12T",
+   "page": 3
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "Table 6 is treated as the main results table; comparator reruns and score provenance are not explicit. Attention ablations show matched model size but do not state matched data and token budgets, so PARTIAL is used conservatively. Vision-resolution comparisons do not isolate adding vision or pooling. Hardware and chip counts lack training duration or FLOPs. Arena confidence intervals are not variation across training runs. Inspiration from LLaVA does not explicitly establish a renamed existing technique."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "1744d9044616f64e6fe2ca123a4904627ad5795a0a3e86e10265d1d8a7588816",
+  "timestamp": "2026-12-04T13:28:58+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

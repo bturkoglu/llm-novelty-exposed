@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T14:18:06Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2003.12206" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2003.12206</identifier>
+        <datestamp>2021-01-01</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2003.12206</id>
+        <created>2020-12-30</created>
+            <updated>2021-01-01</updated>
+        <authors>
+                <author>
+                    <keyname>Pineau</keyname>
+                        <forenames>Joelle</forenames>
+                </author>
+                <author>
+                    <keyname>Vincent-Lamarre</keyname>
+                        <forenames>Philippe</forenames>
+                </author>
+                <author>
+                    <keyname>Sinha</keyname>
+                        <forenames>Koustuv</forenames>
+                </author>
+                <author>
+                    <keyname>Larivière</keyname>
+                        <forenames>Vincent</forenames>
+                </author>
+                <author>
+                    <keyname>Beygelzimer</keyname>
+                        <forenames>Alina</forenames>
+                </author>
+                <author>
+                    <keyname>d&#39;Alché-Buc</keyname>
+                        <forenames>Florence</forenames>
+                </author>
+                <author>
+                    <keyname>Fox</keyname>
+                        <forenames>Emily</forenames>
+                </author>
+                <author>
+                    <keyname>Larochelle</keyname>
+                        <forenames>Hugo</forenames>
+                </author>
+        </authors>
+        <title>Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program)</title>
+            <categories>cs.LG stat.ML</categories>
+            <comments>To appear at JMLR, 16 pages + Appendix</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>One of the challenges in machine learning research is to ensure that presented and published results are sound and reliable. Reproducibility, that is obtaining similar results as presented in a paper or talk, using the same code and data (when available), is a necessary step to verify the reliability of research findings. Reproducibility is also an important step to promote open and accessible research, thereby allowing the scientific community to quickly integrate new findings and convert ideas to practice. Reproducibility also promotes the use of robust experimental workflows, which potentially reduce unintentional errors. In 2019, the Neural Information Processing Systems (NeurIPS) conference, the premier international conference for research in machine learning, introduced a reproducibility program, designed to improve the standards across the community for how we conduct, communicate, and evaluate machine learning research. The program contained three components: a code submission policy, a community-wide reproducibility challenge, and the inclusion of the Machine Learning Reproducibility checklist as part of the paper submission process. In this paper, we describe each of these components, how it was deployed, as well as what we were able to learn from this initiative.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,33 @@
+{
+ "arxiv": "2403.19887",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Jamba is based on a novel hybrid architecture, which combines Transformer layers [51] with Mamba layers [17], a recent state-space model [18, 19]",
+    "page": 1,
+    "source": "Transformer (Vaswani et al., 2017) [51]; Mamba (Gu & Dao, 2023) [17]",
+    "note": "The report calls the hybrid 'novel' and presents it as its own combination. It also names both base parts with citations, Transformer [51] and Mamba [17], so the code is ADAPTED rather than OWN. The 'first production-grade' statement on p.2 is a comparison with prior hybrids (H3, StripedHyena), not a source for the design."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "These choices were inspired by prior work on MoE [8, 54] and verified in preliminary experiments.",
+    "page": 5,
+    "source": "Clark et al., 2022 [8]; Zoph et al., 2022 (ST-MoE) [54]; MoE: Fedus et al. [14], Shazeer et al. [46]",
+    "note": "The MoE module itself is cited as earlier work [14, 46] on p.2 ('Jamba also includes MoE layers [14, 46]'). The specific configuration (MoE every other layer, 16 experts, top-2) is presented as the authors' own choice, 'inspired by' [8, 54], and placed inside their hybrid design. That 'inspired by' wording is an ADAPTED cue, so I chose ADAPTED over ADOPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "72c8ffe953827d97c0b0fa89880112f397320abad152370d908a3ab3b28849c2",
+  "session_id": "1ed45da0-e57e-44f5-8c83-c6d5a0713ef8",
+  "cost_usd": 0.19686900000000002,
+  "timestamp": "2026-12-07T22:59:33+00:00"
+ }
+}

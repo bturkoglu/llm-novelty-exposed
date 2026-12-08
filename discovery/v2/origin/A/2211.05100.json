@@ -1,0 +1,25 @@
+{
+ "arxiv": "2211.05100",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "ALiBi directly attenuates the attention scores based on how far away the keys and queries are (Press et al., 2021)",
+    "page": 16,
+    "source": "Press et al., 2021",
+    "note": "Every bundled part is credited to earlier work. ALiBi is cited to Press et al. (2021). Embedding LayerNorm is 'as recommended by the bitsandbytes library (Dettmers et al., 2022)' (p.16). The causal decoder-only choice follows state-of-the-art LLMs (p.15), backed by the authors' own Wang et al. 2022a study, which it reuses without change. The 'thorough design process' is a selection method, not a new part."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "d0dbc0117eeb5c4ae541a0c48344717846d0eeba42c956a79d367fea8c3f4cb2",
+  "session_id": "b3d09add-4923-40a5-ae82-eacd681abf2c",
+  "cost_usd": 0.7642129999999999,
+  "timestamp": "2026-12-07T22:58:47+00:00"
+ }
+}

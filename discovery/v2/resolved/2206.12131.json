@@ -1,0 +1,66 @@
+{
+ "arxiv": "2206.12131",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 6,
+    "quote": "We only pre-train one group of prompts for all",
+    "reason": "Controlled within-paper ablation in Section 4.1 (p.6) and Table 2 (p.5): MVP+S (frozen 406M MVP + 62M task-specific pre-trained prefix prompts = 468M) is compared against both MVP+R (same 406M backbone + 62M randomly initialized prompts, isolating prompt pre-training at matched 468M size) and MVP+M (same 406M backbone + 62M single multi-task pre-trained prompt on the mixed datasets, isolating task-specificity at matched 468M size and Stage-2 training), as well as MVP without prompts, all evaluated by the authors under identical full-tuning settings across all 7 seen tasks in Table 2."
+   },
+   {
+    "ablation": "YES",
+    "item_id": "pair1",
+    "keep": true,
+    "page": 6,
+    "quote": "train a single model for each task using",
+    "reason": "Controlled within-paper ablation in Section 4.1 (p.6) and Table 2 (p.5): multi-task MVP is compared against Single (seven individual 406M models initialized from BART-large, each pre-trained on its task's intra-task MVPCorpus datasets under the same pre-training settings in multi-task training and validation checkpoint selection), with both fine-tuned and evaluated identically by the authors across all 7 seen tasks in Table 2 (MVP outperforms Single by 5.0% on average). Combining datasets across tasks versus using only intra-task datasets is the element being tested, while all other settings (architecture, size, initialization, hyperparameters, evaluation) are matched."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 7,
+    "quote": "that our MVP model is more capable than BART",
+    "reason": "Keep=true because supervised pre-training for NLG-oriented PLMs (rather than unsupervised pre-training) is a distinct TRAIN novelty claim explicitly presented as the authors' central contribution in the abstract (p.1), Table 1 and Introduction (p.2), and first contribution bullet (p.2), separate from the multi-task vs single-task claim (pair1). Ablation=PARTIAL because although MVP (and Single) is compared against unsupervised BART-large in Table 2 (p.5, +9.3% on p.6) and Tables 4-5 (p.7), the comparison is confounded: MVP is initialized from BART-large parameters (Section 3.3, p.4) and receives additional pre-training on 25GB/32M labeled MVPCorpus examples without a matched-data/tokens unsupervised pre-training control, and BART's main Table 2 scores are copied from prior papers rather than rerun under identical fine-tuning settings (while Flan-T5 differs in architecture, size, and corpus)."
+   }
+  ],
+  "fields": [
+   {
+    "field": "third_party",
+    "page": 0,
+    "quote": "",
+    "reason": "Although Appendix B (p.26) states for GLUE (Table 5, p.7) that 'The evaluation is computed by the official website' (https://gluebenchmark.com/), the authors themselves fine-tuned both BART and MVP using Hugging Face code and ran inference locally, merely uploading test predictions to the GLUE server because test labels are private. No independent evaluation run by another party or public external leaderboard ranking is reported; applying the strict definition and conservative rule gives NO.",
+    "value": "NO"
+   }
+  ]
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "pair1",
+   "pair"
+  ],
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 109123,
+   "output_tokens": 80454,
+   "thinking_tokens": 78812,
+   "cache_read_tokens": 29493,
+   "total_tokens": 189577
+  },
+  "status": "SUCCESS"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "arxiv": "2109.10282",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "To this end, we propose TrOCR, an end-to-end",
+    "page": 1,
+    "source": "",
+    "note": "The joint image-and-text OCR framework is proposed as this work's contribution; its individual pretrained components are reused."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "The standard Transformer decoder also has a stack",
+    "page": 2,
+    "source": "Transformer (Vaswani et al., 2017)",
+    "note": "The report explicitly adopts the vanilla Transformer encoder-decoder structure. Convolution-free operation and absence of complex processing are presented as properties, without a separate novelty claim."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "66296a5cce244676bb6d9d3b2c2c7236e2087b93fdfd677936d4a21f793348a7",
+  "timestamp": "2026-12-07T22:59:09+00:00"
+ }
+}

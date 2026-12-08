@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-13T08:58:48Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2410.00037" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2410.00037</identifier>
+        <datestamp>2024-10-03</datestamp>
+            <setSpec>eess:eess:AS</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:SD</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2410.00037</id>
+        <created>2024-10-02</created>
+            <updated>2024-10-03</updated>
+        <authors>
+                <author>
+                    <keyname>Défossez</keyname>
+                        <forenames>Alexandre</forenames>
+                </author>
+                <author>
+                    <keyname>Mazaré</keyname>
+                        <forenames>Laurent</forenames>
+                </author>
+                <author>
+                    <keyname>Orsini</keyname>
+                        <forenames>Manu</forenames>
+                </author>
+                <author>
+                    <keyname>Royer</keyname>
+                        <forenames>Amélie</forenames>
+                </author>
+                <author>
+                    <keyname>Pérez</keyname>
+                        <forenames>Patrick</forenames>
+                </author>
+                <author>
+                    <keyname>Jégou</keyname>
+                        <forenames>Hervé</forenames>
+                </author>
+                <author>
+                    <keyname>Grave</keyname>
+                        <forenames>Edouard</forenames>
+                </author>
+                <author>
+                    <keyname>Zeghidour</keyname>
+                        <forenames>Neil</forenames>
+                </author>
+        </authors>
+        <title>Moshi: a speech-text foundation model for real-time dialogue</title>
+            <categories>eess.AS cs.AI cs.CL cs.LG cs.SD</categories>
+            <license>http://creativecommons.org/licenses/by-nc-sa/4.0/</license>
+            <abstract>We introduce Moshi, a speech-text foundation model and full-duplex spoken dialogue framework. Current systems for spoken dialogue rely on pipelines of independent components, namely voice activity detection, speech recognition, textual dialogue and text-to-speech. Such frameworks cannot emulate the experience of real conversations. First, their complexity induces a latency of several seconds between interactions. Second, text being the intermediate modality for dialogue, non-linguistic information that modifies meaning -- such as emotion or non-speech sounds -- is lost in the interaction. Finally, they rely on a segmentation into speaker turns, which does not take into account overlapping speech, interruptions and interjections. Moshi solves these independent issues altogether by casting spoken dialogue as speech-to-speech generation. Starting from a text language model backbone, Moshi generates speech as tokens from the residual quantizer of a neural audio codec, while modeling separately its own speech and that of the user into parallel streams. This allows for the removal of explicit speaker turns, and the modeling of arbitrary conversational dynamics. We moreover extend the hierarchical semantic-to-acoustic token generation of previous work to first predict time-aligned text tokens as a prefix to audio tokens. Not only this &#34;Inner Monologue&#34; method significantly improves the linguistic quality of generated speech, but we also illustrate how it can provide streaming speech recognition and text-to-speech. Our resulting model is the first real-time full-duplex spoken large language model, with a theoretical latency of 160ms, 200ms in practice, and is available at https://github.com/kyutai-labs/moshi.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

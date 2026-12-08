@@ -1,0 +1,42 @@
+{
+ "arxiv": "2103.06333",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not an ARCH/TRAIN novelty claim stated as the authors' own contribution. Every architectural and training-objective element in the claim is explicitly attributed to prior work: denoising sequence-to-sequence pre-training to Lewis et al. (2020) and on source code to Lachaux et al. (2020) (p. 2), the BARTbase sequence-to-sequence architecture to Lewis et al. (2020) with extra LayerNorm from Liu et al. (2020) (p. 3), and the three noising strategies (token masking, token deletion, token infilling) to Lewis et al. (2020) (p. 3). The coder's cited text is a descriptive table caption in Section 2.1 (p. 3), not a novelty claim in the abstract or introduction. What the authors introduce on p. 2 is pre-training BART on a unified unlabeled PL+NL corpus (GitHub Java/Python + StackOverflow NL), which is a DATA/model-release contribution rather than a novel ARCH or TRAIN (optimizer, schedule, stability, objective) contribution. Even if kept, there is no ablation of the denoising objective, the three noising strategies, or PL+NL vs. unimodal pre-training (only a confounded comparison against a from-scratch Transformer baseline with zero pre-training data)."
+   }
+  ],
+  "fields": [
+   {
+    "field": "rerun",
+    "page": 6,
+    "quote": "Table 5: Results on source code summarization, evaluated with smoothed BLEU-4 score. The baseline results are\nreported from Feng et al. (2020).",
+    "reason": "The report explicitly states that baseline results in Table 5 (Seq2Seq, Transformer, RoBERTa, CodeBERT) are reported from Feng et al. (2020) (p. 6) and that GraphCodeBERT's performance is reported directly from its paper because its implementation was not yet publicly available (p. 6, Section 3.3.2). Nowhere in the report do the authors state that they reran comparators themselves under the same harness, so rerun is NO rather than NR.",
+    "value": "NO"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 22251,
+   "output_tokens": 46149,
+   "thinking_tokens": 45635,
+   "cache_read_tokens": 0,
+   "total_tokens": 68400
+  },
+  "status": "SUCCESS"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "arxiv": "2409.02060",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We use dropless token choice routing [58]: For each input token, the learned router network determines 8 experts to process it.",
+    "page": 5,
+    "source": "Gale et al., 2022 (MegaBlocks); Shazeer et al., 2017",
+    "note": "Dropless MoE cited to [58], token choice to [154] (p.11). Outperforming EC is the authors' experimental finding, but the routing part itself is taken from prior work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "Komatsuzaki et al. [85] propose turning a dense model into a Mixture-of-Experts model via sparse upcycling",
+    "page": 11,
+    "source": "Komatsuzaki et al., 2023",
+    "note": "Sparse upcycling is attributed to Komatsuzaki et al.; authors experiment with it but do not use it in the final model."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "One critical design decision for making MoEs performant is the use of fine-grained routing with granular experts [42]: we employ 64 small experts in each layer with 8",
+    "page": 3,
+    "source": "DeepSeekMoE (Dai et al., 2024)",
+    "note": "Fine-grained experts credited to DeepSeek ([42]/[39]); also 'high granularity [39, 86]' on p.44. The specific 64/8 configuration is a choice of settings, not presented as new."
+   },
+   {
+    "id": "C4",
+    "origin": "ADOPTED",
+    "quote": "Dai et al. [39] propose training with a shared/fixed expert that is always used in addition to the routed",
+    "page": 10,
+    "source": "Dai et al., 2024 (DeepSeekMoE)",
+    "note": "Shared experts attributed to Dai et al.; authors find them ineffective and do not use them."
+   },
+   {
+    "id": "C5",
+    "origin": "ADOPTED",
+    "quote": "There has been a lot of progress in improving the sparsely-gated MoE layer since its introduction [154]",
+    "page": 24,
+    "source": "Shazeer et al., 2017",
+    "note": "Claim is an experimental finding of the authors; the underlying part (sparse MoE layer) is cited to Shazeer et al. Coded the MoE part as ADOPTED; the speed-up comparison itself is the authors' own experiment."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "56d4a0ea77cd475759d8dc42b9d42c0a9468760ffff710779aea580e99fc0ef2",
+  "session_id": "dfc5914d-c5c9-4a21-8db7-987d1d6a3c3c",
+  "cost_usd": 0.836921,
+  "timestamp": "2026-12-07T23:00:49+00:00"
+ }
+}

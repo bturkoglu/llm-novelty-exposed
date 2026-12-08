@@ -1,0 +1,49 @@
+{
+ "arxiv": "2510.26692",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 8,
+    "quote": "All models were trained with the same FLOPs budget and hyperparameters for a fair comparison. We report the training and validation perplexities (PPLs) in Table 1.",
+    "reason": "Section 5.2 and Table 1 (p.8) report a dedicated controlled ablation table comparing the 3:1 KDA-to-MLA hybrid ratio against pure full attention (0:1) and alternative ratios (1:1, 7:1, 15:1) on the same 16-head, 16-layer base architecture with the same FLOPs budget and hyperparameters (no confounds, tabular PPL results). Additionally, Tables 3-4 (p.11) compare 3:1 Kimi Linear against 0:1 MLA and GDN-H at matched 48B/3B size, 1.4T tokens, and training recipe."
+   }
+  ],
+  "fields": [
+   {
+    "field": "scores_copied",
+    "page": 10,
+    "quote": "All evaluations are conducted using our internal framework derived from LM-Harness-Evaluation [10], ensuring consistent settings across all models.",
+    "reason": "Section 5.4 (p.10) explicitly states that all evaluations across all models are conducted using the authors' internal evaluation framework, and the main-table comparators (MLA and GDN-H in Tables 3-4) are baselines trained from scratch by the authors themselves for this study; thus comparator scores are not copied from other reports.",
+    "value": "NO"
+   },
+   {
+    "field": "data_disclosure",
+    "page": 10,
+    "quote": "For the RL training prompt set, we primarily integrate three data sources: mathematics, code, and STEM.",
+    "reason": "While pretraining (Section 5.4.1, p.10) only cites the proprietary K2 pretraining corpus [50] without listing constituent sources or proportions, Section 5.4.2 (p.10) explicitly discloses high-level training data categories for post-training—including mathematics, code, and STEM for RL prompts, math/coding and reasoning tasks for SFT, and reasoning/general-purpose tasks for PTX—as well as the K2 corpus provenance. This satisfies PARTIAL (categories or some sources) but falls short of FULL.",
+    "value": "PARTIAL"
+   }
+  ]
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 23073,
+   "output_tokens": 34127,
+   "thinking_tokens": 33591,
+   "cache_read_tokens": 0,
+   "total_tokens": 57200
+  },
+  "status": "SUCCESS"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "arxiv": "2410.05355",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "In this technical report, we present Falcon Mamba 7B, a new base large language\n  model based on the novel Mamba architecture.",
+    "page": 1,
+    "source": "Mamba (Gu & Dao, 2023)",
+    "note": "The new model is presented as based on Mamba, whose source is explicitly cited on page 2."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "The Falcon Mamba 7B model architecture is based on Mamba (Gu & Dao, 2023).",
+    "page": 2,
+    "source": "Mamba (Gu & Dao, 2023)",
+    "note": "The pure Mamba design has an explicit earlier source; the performance demonstration does not claim to introduce that design."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "16f41c76af91d8cc81c928250bc5b49bce48fb0754165fe9b6c6cd9ed9735720",
+  "timestamp": "2026-12-08T04:03:07+00:00"
+ }
+}

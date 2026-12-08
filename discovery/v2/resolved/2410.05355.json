@@ -1,0 +1,34 @@
+{
+ "arxiv": "2410.05355",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not an ARCH/TRAIN novelty claim introduced by the authors. The report explicitly states that Falcon Mamba 7B uses the existing Mamba architecture of Gu & Dao (2023) (p. 1-2) and cites prior pure Mamba models up to 7B-8B (Mamba-7B-rw, non-hybrid Mamba2 8B, pp. 1-2). The quoted sentence on p. 1 ('even the pure Mamba design can achieve similar, even superior results') is an empirical scaling and benchmark-performance claim (SCALE/OTHER) at 7B parameters and 5.8T tokens ('at large data and model size scales', p. 2), not a novel architectural layer/mechanism contributed by the authors. No controlled ablation at matched size, data, and tokens is present in the provided pages."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 5120,
+   "output_tokens": 32887,
+   "thinking_tokens": 32653,
+   "cache_read_tokens": 11655,
+   "total_tokens": 38007
+  },
+  "status": "SUCCESS"
+ }
+}

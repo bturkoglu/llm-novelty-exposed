@@ -1,0 +1,28 @@
+{
+ "arxiv": "2205.14100",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "third_party",
+    "page": 0,
+    "quote": "",
+    "reason": "Table 13 (p. 14) reports COCO test set scores evaluated on the public server, which is the standard automated hidden-label scoring server for COCO where the authors themselves run model inference on public test images and upload predicted captions to compute metrics against withheld reference captions. No independent third party runs the model through an external evaluation harness or conducts an independent audit, and no external leaderboard evaluation or ranking is reported. Applying the definition strictly and conservatively (choosing the lower level for a borderline case), a hidden-label benchmark scoring server does not constitute an independent evaluation run by others.",
+    "value": "NO"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 19849,
+   "output_tokens": 18582,
+   "thinking_tokens": 18420,
+   "cache_read_tokens": 0,
+   "total_tokens": 38431
+  },
+  "status": "SUCCESS"
+ }
+}

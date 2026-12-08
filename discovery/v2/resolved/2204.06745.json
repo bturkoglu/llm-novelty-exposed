@@ -1,0 +1,58 @@
+{
+ "arxiv": "2204.06745",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not stated as a new/novel contribution in the abstract or introduction. Section 2.1 explicitly states the architecture is almost identical to GPT-J (Wang and Komatsuzaki, 2021), and Section 2.1.1 explicitly attributes rotary embeddings to Su et al. (2021) and applying them to the first 25% of dimensions to following Wang and Komatsuzaki (2021). No ablation results are presented in the paper."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only1",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not stated as a new/novel contribution in the abstract or introduction. Section 2.1 explicitly states the architecture is almost identical to GPT-J (Wang and Komatsuzaki, 2021) except for an unintentional oversight, and Section 2.1.2 attributes parallel attention and feed-forward layers to prior work in Mesh Transformer JAX (Wang, 2021) and GPT-J (Wang and Komatsuzaki, 2021). No ablation of parallel vs. series layers is performed in this paper."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only2",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not stated as a new/novel contribution in the abstract or introduction. Section 2.1.3 explicitly attributes both initialization schemes to prior work: Wang (2021) for FF output layers and Nguyen and Salazar (2019) small init for all other layers, as part of describing how the GPT-J-like design differs from GPT-3. No ablation is reported."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ],
+  [
+   "A_only2",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 19458,
+   "output_tokens": 10755,
+   "thinking_tokens": 10333,
+   "cache_read_tokens": 0,
+   "total_tokens": 30213
+  },
+  "status": "SUCCESS"
+ }
+}

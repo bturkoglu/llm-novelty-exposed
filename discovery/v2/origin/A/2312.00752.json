@@ -1,0 +1,33 @@
+{
+ "arxiv": "2312.00752",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "we sometimes abbreviate selective SSMs as S6 models, because they are S4 models with a selection mechanism and computed with a scan.",
+    "page": 9,
+    "source": "S4 (Gu, Goel, and Ré 2022)",
+    "note": "The report calls the selection mechanism its own (p.2: 'We propose a new class of selective state space models'; 'we design a simple selection mechanism'). It also names S4 as the base, and Appendix A says the mechanism is 'inspired by' gating. Because it is presented as both new and built on S4, the code is ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "We simplify prior deep sequence model architectures by combining the design of prior SSM architectures (Dao, Fu, Saab, et al. 2023) with the MLP block of Transformers into a single block",
+    "page": 2,
+    "source": "H3 (Dao, Fu, Saab, et al. 2023); GAU (Hua et al. 2022)",
+    "note": "The block is the authors' own combination of the H3 block and the MLP block. Section 3.4 also says the design is 'inspired by the gated attention unit (GAU) (Hua et al. 2022)'."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "2cd792c073e3df09b2865f7f7956b48cf8906cc745b00e2d3dfad0b580be34cc",
+  "session_id": "713ee152-1572-4d0b-b583-57801f995b1a",
+  "cost_usd": 0.509029,
+  "timestamp": "2026-12-07T22:59:26+00:00"
+ }
+}

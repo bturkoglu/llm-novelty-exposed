@@ -1,0 +1,24 @@
+{
+ "arxiv": "2406.12793",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "we proposed the General\nLanguage Model (GLM) architecture [11] featured with the autoregressive blank infilling objective",
+    "page": 2,
+    "source": "Du et al., 2022 (GLM)",
+    "note": "The report attributes this architecture and objective to the authors’ earlier work [11], without describing a change to this part."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "e2242eda2d5e8d2140790507d6acb644ddc3eb74b624e0458004c3332cf8084e",
+  "timestamp": "2026-12-07T23:03:47+00:00"
+ }
+}

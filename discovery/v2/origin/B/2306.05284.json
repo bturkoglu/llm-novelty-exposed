@@ -1,0 +1,48 @@
+{
+ "arxiv": "2306.05284",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "To improve controllability of the generated samples, we additionally\nintroduce unsupervised melody conditioning, which allows the model to generate music that matches\na given harmonic and melodic structure.",
+    "page": 2,
+    "source": "",
+    "note": "The joint text/melody model and unsupervised melody conditioning are presented as contributions. Agostinelli et al. is a comparison, not an attributed source for this approach."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Prior work, proposed several modeling strategies to handle this issue [Kharitonov\net al., 2022, Agostinelli et al., 2023, Wang et al., 2023]. In this work, we introduce a novel modeling\nframework, which generalizes to various codebook interleaving patterns,",
+    "page": 2,
+    "source": "Kharitonov et al., 2022; Agostinelli et al., 2023; Wang et al., 2023",
+    "note": "The framework is presented as a new generalization of earlier modeling strategies. The delay pattern is specifically attributed to Kharitonov et al. on page 4; EnCodec is separately adopted."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "We reuse the “delay” pattern, with two\npossible variations: (i) “stereo delay” introduces a delay between the left and right channels for\nthe same codebook level,",
+    "page": 8,
+    "source": "Kharitonov et al., 2022",
+    "note": "The stereo extension modifies the existing delay pattern into stereo variants. Page 4 attributes the underlying delay approach to Kharitonov et al."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "Prior work, proposed several modeling strategies to handle this issue [Kharitonov\net al., 2022, Agostinelli et al., 2023, Wang et al., 2023]. In this work, we introduce a novel modeling\nframework, which generalizes to various codebook interleaving patterns,",
+    "page": 2,
+    "source": "Kharitonov et al., 2022; Agostinelli et al., 2023; Wang et al., 2023",
+    "note": "The efficient interleaving framework is the authors' generalization of earlier strategies; its deployed delay pattern is explicitly sourced to Kharitonov et al. on page 4."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "43c56338d750ca7690dd7aad16bd76d98bee25472da45914439a7562fbbbf675",
+  "timestamp": "2026-12-07T23:01:05+00:00"
+ }
+}

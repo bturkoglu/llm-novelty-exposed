@@ -1,0 +1,54 @@
+{
+ "arxiv": "2205.06266",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 7,
+    "quote": "Table 2: Pre-trained language results for the modular and shared model variants, pre-trained on the set of 60 languages for 265k update steps.",
+    "reason": "Both coders listed this core ARCH claim (X-MOD language-specific modular components vs. fully shared baseline). In Section 4.1-4.3, the authors construct a controlled ablation (X-MOD vs. SHARED) matching the 12-layer 768-dim backbone, 384-dim bottleneck, FLOPs, active parameters per language (277M), fine-tuning trainable parameters (270M), CC100 pre-training data, XLM-R vocabulary, 265k update steps/tokens (plus matched-step and matched-per-language-example comparisons across 13/30/60/75 languages in Figures 2 and 4), and 5-seed evaluation, reporting full numerical tables across four downstream tasks (NER, XNLI, XQuAD, MLQA) in Table 2 (and Table 3 for added languages). The increase in total parameters (270M + 60x7M vs. 270M + 7M) is intrinsic to per-language modular capacity rather than an extraneous confound, so ablation is YES."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "B_only0",
+    "keep": true,
+    "page": 4,
+    "quote": "However, this would require training on languages twice—once during pre-training, and once when adding adapters—which is not directly comparable to X-M OD. Nonetheless, we report results in §6.2.",
+    "reason": "Keep=true because pre-training language-specific modules from the start rather than adding them post-hoc is an explicit, distinct TRAIN/ARCH novelty claim stated in the abstract and introduction (contrasting with prior MAD-X/adapter work). Coder B coded ablation=NO, but Section 6.2 (pp. 8-9, Figure 7) does report an empirical comparison between X-MOD and a post-hoc Adapter baseline. However, the comparison is PARTIAL because (1) it has training-budget/schedule confounds (shared_nm trained for 100k steps without modules followed by 25k post-hoc adapter steps at LR 1e-4 vs. 125k joint X-MOD steps, which the authors explicitly note in footnotes 9 and 17 is not directly comparable and only one possible setup) and (2) results are shown only as XNLI accuracy curves in Figure 7 without a numerical table."
+   }
+  ],
+  "fields": [
+   {
+    "field": "scores_copied",
+    "page": 7,
+    "quote": "Table 2: Pre-trained language results for the modular and shared model variants, pre-trained on the set of 60 languages for 265k update steps.",
+    "reason": "All comparators in the paper (SHARED in Tables 2-3 and Figures 2, 4, 6, 7; shared_nm and Adapters in Section 6.2 / Figure 7) are pre-trained from scratch and evaluated by the authors themselves under the same fairseq/5-seed setup rather than copied from prior reports. Because the provenance of all comparator scores is explicitly reported as freshly run by the authors, scores_copied is NO rather than NR.",
+    "value": "NO"
+   }
+  ]
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 28732,
+   "output_tokens": 48728,
+   "thinking_tokens": 47948,
+   "cache_read_tokens": 0,
+   "total_tokens": 77460
+  },
+  "status": "SUCCESS"
+ }
+}

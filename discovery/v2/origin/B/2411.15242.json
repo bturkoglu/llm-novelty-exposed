@@ -1,0 +1,48 @@
+{
+ "arxiv": "2411.15242",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We apply Rotary Position Embeddings (Su et al., 2023)",
+    "page": 2,
+    "source": "Su et al., 2023",
+    "note": "The report directly cites the source of rotary position embeddings."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "We use two alternating shared attention blocks instead  The Zamba2 series of models were trained in two phases:\nof a single shared block as in Zamba1.",
+    "page": 2,
+    "source": "Zamba1",
+    "note": "The authors change Zamba1’s single shared block to two alternating blocks. The quote preserves interleaved column text."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "a Mamba2 (Dao & Gu, 2024) backbone. We found",
+    "page": 2,
+    "source": "Dao & Gu, 2024",
+    "note": "The replacement backbone is explicitly sourced; no modification of Mamba2 itself is claimed."
+   },
+   {
+    "id": "C4",
+    "origin": "ADOPTED",
+    "quote": "We apply non-shared Low-Rank Adapters (LoRAs) (Hu  phase, for all models, we used the Zyda-2 dataset described\n  et al., 2021) to the shared transformer blocks (Attention,",
+    "page": 2,
+    "source": "Hu et al., 2021",
+    "note": "LoRAs are directly cited, without an explicit claim to modify the adapter method. The quote preserves interleaved column text."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "f4b37d40e9d268a65e288507bbcd69d2c3b81152a41fe3e4caa9a1ea99450c54",
+  "timestamp": "2026-12-08T04:03:36+00:00"
+ }
+}

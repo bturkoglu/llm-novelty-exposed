@@ -1,0 +1,1606 @@
+{
+ "2302.13971": {
+  "seeds": {
+   "A": "NR",
+   "B": "ONE"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Modifications to the transformer architecture (pre-norm RMSNorm, SwiGLU, RoPE)",
+     "page": 1,
+     "quote": "In the rest of this paper, we present an overview",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2312.00752": {
+  "seeds": {
+   "A": "NR",
+   "B": "ONE"
+  },
+  "data_disclosure": {
+   "A": "FULL",
+   "B": "PARTIAL"
+  }
+ },
+ "2501.08313": {
+  "seeds": {
+   "A": "NR",
+   "B": "MULTI"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "MoE with 32 experts, 456B total / 45.9B activated parameters",
+     "page": 1,
+     "quote": "creating a model with 32 experts and 456 billion total parameters, of which 45.9 billion are activated for each token",
+     "ablation_quote": "a dense model with 7 billion parameters and an MoE model with 2 billion activation parameters out of a total of 24 billion parameters",
+     "ablation_page": 5
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Novel global router load-balancing strategy for MoE training stability",
+     "page": 4,
+     "quote": "To ensure load balancing in the MoE blocks, we propose a novel load balancing strategy inspired by GShard (Lepikhin et al., 2021), which we refer to the global router.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Integrate lightning attention with MoE to maximize parameter and computational capacity.",
+     "page": 1,
+     "quote": "To maximize computational capacity, we integrate it\n  with Mixture of Experts (MoE), creating a model with 32 experts and 456 billion total parameters, of",
+     "ablation_quote": "a dense model with 7 billion parameters and an MoE model with 2 billion activation parameters\nout of a total of 24 billion parameters.",
+     "ablation_page": 5
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Build the vision-language model by continued training on 512 billion vision-language tokens.",
+     "page": 1,
+     "quote": "Our vision-language model, MiniMax-VL-01 is built through continued training with 512 billion\n  vision-language tokens.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2505.09388": {
+  "seeds": {
+   "A": "NR",
+   "B": "ONE"
+  },
+  "third_party": {
+   "A": "NO",
+   "B": "YES"
+  },
+  "compute_disclosed": {
+   "A": "N",
+   "B": "Y"
+  }
+ },
+ "2001.08210": {
+  "rerun": {
+   "A": "MIXED",
+   "B": "NR"
+  },
+  "scores_copied": {
+   "A": "MIXED",
+   "B": "NR"
+  },
+  "data_disclosure": {
+   "A": "PARTIAL",
+   "B": "NONE"
+  }
+ },
+ "2103.06333": {
+  "rerun": {
+   "A": "NR",
+   "B": "NO"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "PLBART is a sequence-to-sequence model pre-trained on Java/Python functions and NL text with denoising autoencoding (token masking, deletion, infilling)",
+     "page": 3,
+     "quote": "Table 2: Example encoder inputs and decoder outputs during denoising pre-training of PLBART. We use three",
+     "ablation_quote": "els. Transformer baseline has the same number of",
+     "ablation_page": 5
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2301.03988": {
+  "rerun": {
+   "A": "MIXED",
+   "B": "NR"
+  },
+  "scores_copied": {
+   "A": "MIXED",
+   "B": "YES"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Ablation of Multi Query Attention vs Multi Head Attention; MQA only slightly deteriorates performance while speeding inference",
+     "page": 3,
+     "quote": "We run ablations for Multi Query Attention (MQA) (Shazeer, 2019; Chowdhery et al., 2022; Li et al., 2022) and Fill-in-the-Middle (FIM)",
+     "ablation_quote": "We compare our base model to a similar model using MHA instead, with the same hyper-parameters otherwise. Note that the MHA model has more parameters (1.3B) than the base model in this setting.",
+     "ablation_page": 7
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Investigate MQA and find only a small downstream performance decrease relative to MHA.",
+     "page": 3,
+     "quote": "We run ablations for Multi Query Attention (MQA) (Shazeer, 2019; Chowdhery et al.,\n  2022; Li et al., 2022) and Fill-in-the-Middle (FIM) (Fried et al., 2022; Bavarian et al.,\n  2022).",
+     "ablation_quote": "should be noted that the MHA model has more parameters (1.3B) than the MQA model (1.1B),\nand a head-to-head comparison might, therefore, not be entirely fair.",
+     "ablation_page": 10
+    }
+   ]
+  }
+ },
+ "2404.14219": {
+  "rerun": {
+   "A": "YES",
+   "B": "MIXED"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "phi-3.5-MoE (16x3.8B, 6.6B active) outperforms similar-scale open models",
+     "page": 1,
+     "quote": "The phi-3.5-MoE, a 16 x 3.8B MoE model with 6.6 billion active parameters, achieves superior performance in language reasoning, math, and code tasks",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Introduce phi-3.5-MoE with 16 experts and 6.6B active parameters, claiming superior reasoning, math, and code performance relative to similarly scaled open models.",
+     "page": 1,
+     "quote": "The phi-3.5-MoE, a 16 x 3.8B MoE model with 6.6 billion active parameters, achieves",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Introduce phi-3.5-Vision, derived from phi-3.5-mini, supporting reasoning over single-image and multi-image text prompts.",
+     "page": 1,
+     "quote": "Meanwhile, phi-3.5-Vision, a 4.2 billion parameter model derived from phi-3.5-\n  mini, excels in reasoning tasks",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2405.04434": {
+  "rerun": {
+   "A": "YES",
+   "B": "MIXED"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Multi-head Latent Attention (MLA), a new attention mechanism that uses low-rank joint compression of keys and values. It shrinks the KV cache and performs better than MHA.",
+     "page": 1,
+     "quote": "DeepSeek-V2 adopts innovative architectures including Multi-head Latent Attention (MLA) and DeepSeekMoE.",
+     "ablation_quote": "two small MoE models and two large MoE models respectively share the same architecture except for the attention mechanisms",
+     "ablation_page": 31
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Additional mechanisms to limit communication overhead and keep load balanced under expert parallelism: device-limited routing, balance losses at the expert, device and communication level, and token dropping.",
+     "page": 4,
+     "quote": "As we employ expert parallelism during training, we also devise supplementary mechanisms to control communication overheads and ensure load balance.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Multi-head Latent Attention uses low-rank joint key-value compression to improve inference efficiency.",
+     "page": 4,
+     "quote": "we introduce MLA, an\nattention mechanism equipped with low-rank key-value joint compression.",
+     "ablation_quote": "In Table 9, we show the evaluation results for MoE models equipped with MLA and MHA,\nrespectively, on four hard benchmarks.",
+     "ablation_page": 31
+    }
+   ]
+  }
+ },
+ "2405.16712": {
+  "rerun": {
+   "A": "YES",
+   "B": "NR"
+  },
+  "ablation": [
+   {
+    "A": {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Rewarming the learning rate followed by rapid exponential (instead of linear) decay in annealing works better",
+     "page": 3,
+     "quote": "we find it better to rewarm the learning rate followed by a rapid exponential (instead of linear) decay. We find that this significantly improves the performance of our model upon some downstream evaluations,",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    "B": {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Exponential learning-rate decay during annealing outperforms linear decay.",
+     "page": 5,
+     "quote": "schedule outperformed the linear decay used in miniCPM.",
+     "ablation_quote": "schedule outperformed the linear decay used in miniCPM.",
+     "ablation_page": 5
+    }
+   }
+  ],
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Concatenating the initial input embeddings with the residual stream as input to the shared attention block gives a consistent improvement",
+     "page": 4,
+     "quote": "This was done to ensure that information from the start of the network is always available to the self- attention. We find that this gives a consistent improvement in performance",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Rewarming the learning rate before annealing performs better than starting at the final pretraining learning rate.",
+     "page": 3,
+     "quote": "and in contrast to Hu et al. (2024), we find it better to rewarm",
+     "ablation_quote": "performed better than beginning the annealing phase at the",
+     "ablation_page": 5
+    }
+   ]
+  }
+ },
+ "2512.02556": {
+  "rerun": {
+   "A": "MIXED",
+   "B": "YES"
+  }
+ },
+ "2606.19348": {
+  "rerun": {
+   "A": "MIXED",
+   "B": "NR"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Hybrid attention architecture combining Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA) for long-context efficiency",
+     "page": 1,
+     "quote": "a hybrid attention architecture that combines Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA) to improve long-context efficiency",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Hybrid attention combining Compressed Sparse Attention and Heavily Compressed Attention.",
+     "page": 4,
+     "quote": "context efficiency, we design a hybrid attention mechanism combining Compressed Sparse\nAttention (CSA) and Heavily Compressed Attention (HCA).",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2104.09864": {
+  "scores_copied": {
+   "A": "NR",
+   "B": "NO"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Novel Rotary Position Embedding (RoPE) encoding absolute position with a rotation matrix while incorporating explicit relative position dependency in self-attention",
+     "page": 1,
+     "quote": "we propose a novel method named Rotary Position Embedding(RoPE) to effectively leverage the positional information.",
+     "ablation_quote": "We train the baseline model and our RoFormer under the same settings and report the results in Table (1). As can be seen, our model gives better BLEU scores compared to the baseline Transformer.",
+     "ablation_page": 9
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Introduces Rotary Position Embedding, encoding positional information through rotations of context representations.",
+     "page": 2,
+     "quote": "introduce a novel method, namely Rotary Position Embedding(RoPE), to leverage the positional information",
+     "ablation_quote": "We train the baseline model and our RoFormer under the same settings and report the results in Table (1).",
+     "ablation_page": 9
+    },
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "RoPE provides inter-token dependency that decays with relative distance.",
+     "page": 2,
+     "quote": "We study the properties of RoPE and show that it decays with the relative distance increased",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2205.01068": {
+  "scores_copied": {
+   "A": "MIXED",
+   "B": "NR"
+  },
+  "compute_disclosed": {
+   "A": "Y",
+   "B": "N"
+  }
+ },
+ "2205.06266": {
+  "scores_copied": {
+   "A": "NR",
+   "B": "NO"
+  },
+  "ablation": [
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Language-specific modular components pre-trained from the start (X-MOD) mitigate negative interference between languages and achieve positive transfer",
+     "page": 2,
+     "quote": "that our modular architecture not only is effective at mitigating interference between languages, but also",
+     "ablation_quote": "Table 2: Pre-trained language results for the modular and shared model variants, pre-trained on the set of 60",
+     "ablation_page": 7
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Introduce language-specific modular capacity, maintaining constant trainable parameters per language, to mitigate interference and enable positive transfer.",
+     "page": 1,
+     "quote": "which allows us to grow the total capacity of\n  the model, while keeping the total number of\n  trainable parameters per language constant.",
+     "ablation_quote": "Table 2: Pre-trained language results for the modular and shared model variants, pre-trained on the set of 60\nlanguages for 265k update steps.",
+     "ablation_page": 7
+    }
+   }
+  ],
+  "unaligned_arch_train": {
+   "A_only": [],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Pre-train language-specific modules from the start rather than adding them post-hoc.",
+     "page": 1,
+     "quote": "In\n  contrast with prior work that learns language-\n  specific components post-hoc, we pre-train the",
+     "ablation_quote": "",
+     "ablation_page": 9
+    }
+   ]
+  }
+ },
+ "2306.11644": {
+  "scores_copied": {
+   "A": "YES",
+   "B": "MIXED"
+  }
+ },
+ "2402.00838": {
+  "scores_copied": {
+   "A": "NR",
+   "B": "NO"
+  }
+ },
+ "2402.16819": {
+  "scores_copied": {
+   "A": "YES",
+   "B": "MIXED"
+  }
+ },
+ "2405.04517": {
+  "scores_copied": {
+   "A": "NR",
+   "B": "NO"
+  },
+  "data_disclosure": {
+   "A": "FULL",
+   "B": "PARTIAL"
+  }
+ },
+ "2412.09871": {
+  "scores_copied": {
+   "A": "NO",
+   "B": "NR"
+  },
+  "compute_disclosed": {
+   "A": "N",
+   "B": "Y"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "BLT, a new byte-level latent LLM architecture (local encoder/decoder plus latent global transformer with cross-attention) that dynamically allocates compute",
+     "page": 2,
+     "quote": "We introduce BLT, a byte latent llm architecture that dynamically allocates compute to improve flop efficiency",
+     "ablation_quote": "Ablations on the use of Cross Attention for a 1B BLT model trained on 100B bytes. We report bits-per-byte (bpb) on different datasets.",
+     "ablation_page": 18
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "BLT introduces a tokenizer-free architecture mixing byte-level and patch-level representations.",
+     "page": 1,
+     "quote": "and a new model architecture that mixes byte and patch information.",
+     "ablation_quote": "For each bpe model, we also\ntrain a corresponding BLT model on the same data, using a Latent Transformer that matches the size and\narchitecture of the corresponding bpe Transformer.",
+     "ablation_page": 11
+    }
+   ]
+  }
+ },
+ "2501.00656": {
+  "scores_copied": {
+   "A": "NR",
+   "B": "NO"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Training-stability techniques (initialization, z-loss, AdamW epsilon, no weight decay on embeddings, n-gram filtering)",
+     "page": 4,
+     "quote": "We discuss techniques we used to improve training stability, which was critical to ensuring performance of the final trained model",
+     "ablation_quote": "In our ablation, the new initialization had no loss spikes, and the spike score for the L2 norm of the gradient went from 0.40 to 0.03.",
+     "ablation_page": 14
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Two-stage pretraining with a mid-training stage (late-stage curriculum)",
+     "page": 4,
+     "quote": "We discuss the advantages of splitting pretraining into two stages, with the latter mid-training stage being used to infuse new knowledge and patch deficiencies in capabilities.",
+     "ablation_quote": "OLMo 2 7B model improves, on average by 10.6 points, surpassing the larger 13B model after the pretraining stage.",
+     "ablation_page": 20
+    }
+   ],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Develop training interventions that improve pretraining stability.",
+     "page": 4,
+     "quote": "We discuss techniques we\n  used to improve training stability, which was critical to ensuring performance of the final trained model",
+     "ablation_quote": "In our ablation, the new initialization had no loss spikes,\nand the spike score for the L2 norm of the gradient went from 0.40 to 0.03.",
+     "ablation_page": 14
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Split pretraining into two stages, using mid-training to add knowledge and address capability deficiencies.",
+     "page": 4,
+     "quote": "We discuss the advantages of splitting pretraining into two stages, with the latter mid-training stage being\n  used to infuse new knowledge and patch deficiencies in capabilities.",
+     "ablation_quote": "Evaluations comparing OLMo 2 1B, 7B, 13B and 32B at the end of pretraining and mid-training stages",
+     "ablation_page": 20
+    }
+   ]
+  }
+ },
+ "2510.26692": {
+  "scores_copied": {
+   "A": "NR",
+   "B": "NO"
+  },
+  "data_disclosure": {
+   "A": "NONE",
+   "B": "PARTIAL"
+  },
+  "ablation": [
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Kimi Linear hybrid architecture with 3:1 KDA-to-global attention ratio",
+     "page": 2,
+     "quote": "The Kimi Linear architecture: a hybrid design adopting a 3:1 KDA-to-global attention ratio, reducing memory",
+     "ablation_quote": "All models were trained with the same FLOPs budget and hyperparameters for a fair comparison.",
+     "ablation_page": 8
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Kimi Linear interleaves KDA and global attention at a 3:1 ratio to improve quality while reducing memory and KV-cache usage.",
+     "page": 2,
+     "quote": "The Kimi Linear architecture: a hybrid design adopting a 3:1 KDA-to-global attention ratio, reducing memory\n  footprint while surpassing full-attention quality.",
+     "ablation_quote": "All models were trained with the same FLOPs budget and hyperparameters for a fair comparison.",
+     "ablation_page": 8
+    }
+   }
+  ]
+ },
+ "2109.10282": {
+  "third_party": {
+   "A": "NO",
+   "B": "YES"
+  },
+  "ablation": [
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "TrOCR is the first end-to-end Transformer OCR model to jointly use pre-trained image and text Transformers for text recognition",
+     "page": 2,
+     "quote": "this is the first work that jointly leverages pre-trained image and text Transformers for the text recognition task in OCR.",
+     "ablation_quote": "Table 2: Ablation study of pretrained model initialization,  data augmentation and two stages of pre-training on the",
+     "ablation_page": 4
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "TrOCR jointly uses pretrained image and text Transformers in an end-to-end, convolution-free encoder-decoder OCR model.",
+     "page": 2,
+     "quote": "Figure 1: The architecture of TrOCR, where an encoder-decoder model is designed with a pre-trained image Transformer as\nthe encoder and a pre-trained text Transformer as the decoder.",
+     "ablation_quote": "For encoders, we compare DeiT, BEiT and the ResNet-50",
+     "ablation_page": 5
+    }
+   }
+  ],
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "A standard convolution-free Transformer encoder-decoder that needs no complex pre/post-processing steps",
+     "page": 2,
+     "quote": "TrOCR achieves state-of-the-art results with a stan-  dard Transformer-based encoder-decoder model, which  is convolution free and does not rely on any complex",
+     "ablation_quote": "Table 1: Ablation study on the SROIE dataset, where all the",
+     "ablation_page": 4
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2205.14100": {
+  "third_party": {
+   "A": "NO",
+   "B": "YES"
+  }
+ },
+ "2206.12131": {
+  "third_party": {
+   "A": "NO",
+   "B": "YES"
+  },
+  "ablation": [
+   {
+    "A": {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "Pre-train task-specific soft (prefix) prompts per task to stimulate task capacity and mitigate multi-task neutralization",
+     "page": 2,
+     "quote": "To mitigate this potential issue, we propose to learn",
+     "ablation_quote": "\u2022 Randomly initialized prompts (MVP+R): The  task prompt (MVP+S) consistently surpasses the",
+     "ablation_page": 6
+    },
+    "B": {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Pre-train task-specific soft prompts to retain specialized knowledge and stimulate task-specific generation capacity.",
+     "page": 1,
+     "quote": "For each task, we further pre-train specific soft",
+     "ablation_quote": "MVP+R  44.14  21.45  40.72  67.61  47.65  76.70  25.71  27.03  53.09  85.95  77.22",
+     "ablation_page": 5
+    }
+   },
+   {
+    "A": {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "Multi-task pre-training combining labeled datasets across tasks improves over single-task pre-training",
+     "page": 2,
+     "quote": "key to generalizing to new tasks for large PLMs,  we combine these labeled datasets for multi-task",
+     "ablation_quote": "\u2022 Single-task pre-training (Single): We individ-  pre-training (MVP) and single-task (Single), our",
+     "ablation_page": 6
+    },
+    "B": {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Develop NLG-oriented multi-task supervised pre-training by unifying labeled tasks in an instruction-based text-to-text format.",
+     "page": 2,
+     "quote": "work presents a simple yet general approach for\n  pre-training a more capable NLG model by lever-\n  aging various labeled NLG datasets.",
+     "ablation_quote": "We individ-\n  ually train a single model for each task using\n  intra-task datasets under the same pre-training\n  settings in multi-task training.",
+     "ablation_page": 6
+    }
+   }
+  ],
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Supervised pre-training (with labeled data) for NLG-oriented PLMs, rather than unsupervised pre-training",
+     "page": 2,
+     "quote": "To fill this gap, we explore supervised\npre-training and multi-task learning for deriving",
+     "ablation_quote": "\u2022 BARTLARGE (Lewis et al., 2020): BART is a  First, supervised pre-training models (i.e., MVP,",
+     "ablation_page": 6
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2311.16867": {
+  "third_party": {
+   "A": "NO",
+   "B": "YES"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "PaLM-based architecture with independently validated decisions resulting in minor tweaks (multigroup, no GLU, no biases, etc.)",
+     "page": 2,
+     "quote": "The architecture of the models is based on PaLM (Chowdhery et al., 2022), although we independently validated each decision, ultimately resulting in some minor tweaks",
+     "ablation_quote": "In Table 11, training 1B models on 30B tokens of The Pile, we find no clear benefits from adopting SwiGLU for zero-shot performance",
+     "ablation_page": 15
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2506.21734": {
+  "third_party": {
+   "A": "NO",
+   "B": "YES"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Hierarchical convergence avoids the premature convergence of standard recurrent models",
+     "page": 3,
+     "quote": "avoids the rapid convergence of standard recurrent models through a process we term",
+     "ablation_quote": "Standard architectures saturates, failing to benefit from increased depth. HRM overcomes this fundamental limitation",
+     "ablation_page": 3
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Deep supervision across segments, with the hidden state detached between segments",
+     "page": 7,
+     "quote": "we incorporate a deep supervision mechanism into HRM, as detailed next.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Adaptive computation time (halting learned with Q-learning), which also gives inference-time scaling",
+     "page": 7,
+     "quote": "Inspired by the above mechanism, we incorporate an adaptive halting strategy into HRM that",
+     "ablation_quote": "Figure 5 presents a performance comparison between two HRM variants: one incorporating ACT and another employing a fixed computational step count",
+     "ablation_page": 8
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Hierarchical convergence preserves computational activity by repeatedly restarting low-level convergence under high-level updates.",
+     "page": 5,
+     "quote": "HRM is explicitly designed to counteract this premature convergence through a process we term\nhierarchical convergence.",
+     "ablation_quote": "HRM shows hierarchical conver-\ngence: the H-module steadily converges, while the L-module repeatedly converges within cycles\nbefore being reset by H, resulting in residual spikes.",
+     "ablation_page": 5
+    }
+   ]
+  }
+ },
+ "2210.10341": {
+  "data_disclosure": {
+   "A": "PARTIAL",
+   "B": "FULL"
+  }
+ },
+ "2310.06825": {
+  "data_disclosure": {
+   "A": "NONE",
+   "B": "PARTIAL"
+  }
+ },
+ "2401.04088": {
+  "data_disclosure": {
+   "A": "NONE",
+   "B": "PARTIAL"
+  },
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Sparse Mixture-of-Experts architecture: Mistral 7B architecture with each layer's FFN replaced by 8 experts and top-2 routing (47B total / 13B active parameters)",
+     "page": 1,
+     "quote": "Mixtral has the same architecture as Mistral 7B, with the difference that each layer is composed of 8 feedforward blocks (i.e. experts).",
+     "ablation_quote": "Detailed results for Mixtral, Mistral 7B and Llama 2 7B/13B/70B and Llama 1 34B2 are reported in Table 2.",
+     "ablation_page": 4
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Mixtral introduces a sparse MoE language model with eight feedforward experts per layer and two experts selected per token.",
+     "page": 1,
+     "quote": "that each layer is composed of 8 feedforward blocks (i.e. experts).",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2405.21060": {
+  "data_disclosure": {
+   "A": "FULL",
+   "B": "PARTIAL"
+  },
+  "ablation": [
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Introduce heads from multi-head attention to SSMs (head structure design, MVA/MIS pattern)",
+     "page": 2,
+     "quote": "For example, we introduce the analog of heads from multi-head attention (MHA) to SSMs.",
+     "ablation_quote": "Table 5 ablates choices of the multi-head structure for the Mamba-2 architecture.",
+     "ablation_page": 35
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Introduce grouped-value attention head structure.",
+     "page": 2,
+     "quote": "The main ideas include introducing grouped-value attention",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   },
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Modified Mamba block with grouped-value head structure and parallel data-dependent projections at block start",
+     "page": 2,
+     "quote": "The main ideas include introducing grouped-value attention (GVA) head structure, and moving all data-dependent projections to occur in parallel at the beginning of the block.",
+     "ablation_quote": "Table 4 ablates these architecture changes to the block, which occur outside of the core SSM layer.",
+     "ablation_page": 35
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Move data-dependent parameter projections to the beginning of the block in parallel.",
+     "page": 2,
+     "quote": "moving all data-dependent projections to occur in parallel at the beginning of the block.",
+     "ablation_quote": "Sequential  \u2713  129.3M  11.54\n  Parallel  \u2717  126.5M  11.66\n  Mamba-2  Parallel  \u2713  126.5M  11.49",
+     "ablation_page": 35
+    }
+   }
+  ],
+  "unaligned_arch_train": {
+   "A_only": [],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Generalize linear attention to structured masked attention.",
+     "page": 2,
+     "quote": "tensor contractions, and then generalize it to a new family\n  of structured masked attention (SMA) (Section 4).",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Introduce attention-like heads and a vocabulary of alternative head structures for SSMs.",
+     "page": 2,
+     "quote": "For example, we introduce the analog of heads from multi-head attention",
+     "ablation_quote": "Multi-input (MIS)  Multi-value (MVA)  24  1  1  24  24  126.5M  11.66\n  Multi-contract (MCS)  Multi-query (MQA)  24  1  24  1  24  126.5M  12.62",
+     "ablation_page": 36
+    }
+   ]
+  }
+ },
+ "2507.11407": {
+  "data_disclosure": {
+   "A": "NONE",
+   "B": "PARTIAL"
+  }
+ },
+ "2509.01322": {
+  "compute_disclosed": {
+   "A": "N",
+   "B": "Y"
+  },
+  "ablation": [
+   {
+    "A": {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Multi-pronged stability suite: router-gradient balancing, hidden z-loss, optimizer configuration",
+     "page": 4,
+     "quote": "A multi-pronged stability suite incorporates principled router-gradient balancing, a hidden z-loss to suppress massive activations, and fine-tuned optimizer configurations",
+     "ablation_quote": "The introduction of a negligible-coefficient hidden z-loss stabilizes the norm curve without degrading training loss.",
+     "ablation_page": 15
+    },
+    "B": {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Principled router-gradient balancing improves training stability.",
+     "page": 4,
+     "quote": "A multi-pronged stability suite incorporates\n  principled router-gradient balancing, a hidden z-loss to suppress massive activations, and fine-tuned optimizer\n  configurations.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   }
+  ],
+  "unaligned_arch_train": {
+   "A_only": [],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "PID-controlled expert bias maintains the average computation budget.",
+     "page": 4,
+     "quote": "To ensure consistent computation load, we employ expert\n  bias adjusted by a PID-controller, maintaining an average of \u223c27 billion activated parameters per token.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Hidden z-loss suppresses massive activations for training stability.",
+     "page": 4,
+     "quote": "a hidden z-loss to suppress massive activations, and fine-tuned optimizer\n  configurations.",
+     "ablation_quote": "The introduction of a negligible-coefficient hidden z-loss stabilizes the norm curve without degrading training loss.",
+     "ablation_page": 15
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Fine-tuned optimizer configurations improve large-scale training stability.",
+     "page": 4,
+     "quote": "A multi-pronged stability suite incorporates\n  principled router-gradient balancing, a hidden z-loss to suppress massive activations, and fine-tuned optimizer\n  configurations.",
+     "ablation_quote": "Exploring the impact of the Root Mean Square (RMS) norm of gradients and epsilon on loss across different\nmodel sizes.",
+     "ablation_page": 16
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Deterministic computation ensures exact reproducibility and enables silent-data-corruption detection.",
+     "page": 4,
+     "quote": "To enhance the reliability of large-scale cluster training, we introduce deterministic computation.\n  This guarantees the exact reproducibility of experiments and enables the detection of SDC (Silent Data Corruption)\n  during the training process.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2001.04063": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "Novel self-supervised objective: future n-gram prediction, i.e. predicting the next n tokens at once at each time step",
+     "page": 3,
+     "quote": "For simplicity, we take bigram (n = 2) as an example to introduce ProphetNet, whose modeling target is",
+     "ablation_quote": "ProphetNetbase -2gram 42.52 19.78 39.59 ProphetNetbase -3gram 42.61 19.83 39.67",
+     "ablation_page": 8
+    },
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Proposed n-stream self-attention in the decoder (extends XLNet two-stream attention), with main and predicting streams that can be switched off at inference",
+     "page": 4,
+     "quote": "N-stream self-attention mechanism which contains a main stream self-attention and n predicting stream self-attention.",
+     "ablation_quote": "Transformer (Raffel et al., 2019) 39.19 17.60 36.69 ProphetNetw/o pre-train 40.66 18.05 37.79",
+     "ablation_page": 7
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Mask-based auto-encoder denoising (token span masking) for Seq2Seq pre-training",
+     "page": 4,
+     "quote": "This paper uses token span masking as our de-",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Novel future n-gram prediction objective predicts multiple future tokens simultaneously to encourage future planning and reduce local-correlation overfitting.",
+     "page": 2,
+     "quote": "fications: (a) The novel self-supervised objective\npredict the future n-gram at each time step in an  called future n-gram prediction as described in",
+     "ablation_quote": "",
+     "ablation_page": 8
+    }
+   ]
+  }
+ },
+ "2003.10555": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "Replaced token detection: a new, more sample-efficient pre-training task in which a discriminator predicts, for every input token, whether a small generator replaced it",
+     "page": 1,
+     "quote": "As an alternative, we propose a more sample-efficient pre-training task called replaced token detection.",
+     "ablation_quote": "To provide a fair comparison, we also train a BERT-Small model using the same hyperparameters.",
+     "ablation_page": 6
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "Learning from all input tokens rather than the masked subset makes the task more compute-efficient than MLM",
+     "page": 1,
+     "quote": "A key advantage of our discriminative task is that the model learns from all input tokens instead of just the small masked-out subset, making it more computationally efficient.",
+     "ablation_quote": "First, we find that ELECTRA is greatly benefiting from having a loss defined over all input tokens rather than just a subset: ELECTRA 15% performs much worse than ELECTRA.",
+     "ablation_page": 8
+    },
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Sharing embeddings between the generator and discriminator (proposed model extension)",
+     "page": 4,
+     "quote": "We propose improving the efficiency of the pre-training by sharing weights be- tween the generator and discriminator.",
+     "ablation_quote": "GLUE scores are 83.6 for no weight tying, 84.3 for tying token embeddings, and 84.4 for tying all weights.",
+     "ablation_page": 4
+    },
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Using a smaller generator (1/4 to 1/2 the size of the discriminator) works best",
+     "page": 5,
+     "quote": "Nevertheless, we find that models work best with generators 1/4-1/2 the size of the discriminator.",
+     "ablation_quote": "GLUE scores for differently-sized generators and discriminators are shown in the left of Figure 3. All models are trained for 500k steps,",
+     "ablation_page": 5
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Joint maximum-likelihood training of the generator works better than two-stage or adversarial training",
+     "page": 5,
+     "quote": "Although still outperforming BERT, we found adversarial training to underperform maximum-likelihood training.",
+     "ablation_quote": "During two-stage training, downstream task performance notably improves after the switch from the generative to the discriminative objective, but does not end up outscoring joint training.",
+     "ablation_page": 5
+    }
+   ],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "Introduce replaced token detection: discriminate original tokens from generator replacements, learning over all input positions.",
+     "page": 1,
+     "quote": "As an alternative, we propose replaced token detection, a pre-training task in which the model learns\nto distinguish real input tokens from plausible but synthetically generated replacements.",
+     "ablation_quote": "This model is identical to ELECTRA except the discriminator loss only\n  comes from the 15% of the tokens that were masked out of the input.",
+     "ablation_page": 8
+    }
+   ]
+  }
+ },
+ "2007.14062": {
+  "ablation": [
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "BigBird sparse attention mechanism (random + window + global tokens) whose complexity is linear in sequence length",
+     "page": 1,
+     "quote": "To remedy this, we propose, B IG B IRD, a sparse attention mechanism that reduces this quadratic dependency to linear.",
+     "ablation_quote": "We found that random blocks and local window were insufficient in capturing all the context necessary to compete with the performance of BERT.",
+     "ablation_page": 4
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "A linear-complexity sparse attention architecture combining random, local-window, and global attention.",
+     "page": 1,
+     "quote": "To remedy this, we propose, B IG B IRD, a sparse\n  attention mechanism that reduces this quadratic dependency to linear.",
+     "ablation_quote": "",
+     "ablation_page": 4
+    }
+   },
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Global tokens (ITC/ETC) attending to the entire sequence are critical for expressivity and performance",
+     "page": 1,
+     "quote": "our theoretical analysis reveals some of the benefits of having O(1) global tokens (such as CLS), that attend to the entire sequence as part of the sparse attention mechanism.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Identifies globally attending tokens, including additional global tokens, as important for sparse attention's expressivity and performance.",
+     "page": 1,
+     "quote": "our theoretical analysis reveals some of the benefits of having\n  O(1) global tokens (such as CLS), that attend to the entire sequence as part of the\n  sparse attention mechanism.",
+     "ablation_quote": "B IG B IRD-ITC  75.7  86.8  67.7  70.8  53.3  79.5  75.9\n  B IG B IRD-ETC  75.5  87.1  67.8  73.9  54.9  78.7  75.9",
+     "ablation_page": 7
+    }
+   }
+  ]
+ },
+ "2204.06745": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Uses rotary positional embeddings, applied to 25% of dimensions, instead of learned positional embeddings",
+     "page": 2,
+     "quote": "We use rotary embeddings (Su et al., 2021) instead",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Computes attention and feed-forward layers in parallel",
+     "page": 3,
+     "quote": "layers in parallel4 and sum the results, rather than",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Uses a different initialization scheme (Wang init for FF outputs, small init elsewhere)",
+     "page": 3,
+     "quote": "fact that the parallel and feed-forward layers are",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2211.05100": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Thorough design process for model architecture and training objective (ALiBi, embedding LayerNorm, causal decoder)",
+     "page": 4,
+     "quote": "we undertook a thorough design process for each of its components, including the training dataset (Section 3.1), model architecture and training objective (Section 3.2)",
+     "ablation_quote": "we found it also led to smoother training and better downstream performance even at the original sequence length \u2013 outperforming both learned",
+     "ablation_page": 16
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2306.05284": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Single-stage transformer LM over multiple EnCodec token streams using efficient codebook interleaving patterns (delay), a general framework generalizing prior work, removing need for cascaded models",
+     "page": 2,
+     "quote": "We show that M USIC G EN can generate consistent music with a single-stage language model through an efficient codebook interleaving strategy.",
+     "ablation_quote": "While flattening improves generation, it comes at a high computational cost and similar performance can be reached for a fraction of this cost using a simple delay approach.",
+     "ablation_page": 9
+    },
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Framework extends to stereo generation at no extra computational cost",
+     "page": 2,
+     "quote": "We show how this framework allows to extend generation to stereo audio at no extra computational cost.",
+     "ablation_quote": "Stereo audio was overall rated higher than the mono counterpart, and the \u201cstereo partial delay\u201d benefits from a small boost both in overall quality and text relevance compared with the \u201cstereo delay\u201d pattern.",
+     "ablation_page": 8
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "MusicGen uses a single-stage language model with an efficient framework for codebook interleaving to generate consistent music.",
+     "page": 2,
+     "quote": "We show that M USIC G EN can generate consistent music with a single-stage language model\nthrough an efficient codebook interleaving strategy.",
+     "ablation_quote": "Table 4: Codebook patterns. We compare different codebook interleaving patterns on 30-seconds,\naudio sequences.",
+     "ablation_page": 9
+    }
+   ]
+  }
+ },
+ "2309.11419": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Shared decoder-only Transformer architecture combining ViT-based vision encoder and language decoder via resampler, unified for both tasks",
+     "page": 3,
+     "quote": "The model architecture of KOSMOS -2.5 leverages a shared Transformer architecture that combines a ViT-based vision",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "A shared decoder-only autoregressive Transformer with task-specific prompts unifies spatially-aware and markdown transcription.",
+     "page": 1,
+     "quote": "This unified multimodal literate capability is achieved\n  through a shared decoder-only autoregressive Transformer\narchitecture and task-specific prompts.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2403.19887": {
+  "ablation": [
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "MoE added to some layers (every other layer, 16 experts, top-2) to increase capacity while keeping active parameters manageable",
+     "page": 1,
+     "quote": "MoE is added in some of these layers to increase model capacity while keeping active parameter usage manageable.",
+     "ablation_quote": "Indeed, Table 7 shows that MoE improves the performance of the hybrid Attention-Mamba architecture at large scale (7B parameters trained on 50B tokens).",
+     "ablation_page": 11
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Adding MoE to selected hybrid layers increases capacity while keeping active parameter usage manageable.",
+     "page": 1,
+     "quote": "MoE is added in some of these layers to increase model capacity\n  while keeping active parameter usage manageable.",
+     "ablation_quote": "Indeed, Table 7 shows\nthat MoE improves the performance of the hybrid Attention-Mamba architecture at large scale (7B\nparameters trained on 50B tokens).",
+     "ablation_page": 11
+    }
+   }
+  ]
+ },
+ "2406.12793": {
+  "unaligned_arch_train": {
+   "A_only": [],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "GLM architecture featuring an autoregressive blank-infilling objective.",
+     "page": 2,
+     "quote": "we proposed the General\nLanguage Model (GLM) architecture [11] featured with the autoregressive blank infilling objective",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2407.10671": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "A Mixture-of-Experts model with 57B total parameters and 14B activated per token",
+     "page": 3,
+     "quote": "plus a Mixture-of-Experts (MoE) model with 57 billion parameters, of which 14 billion are activated for each token",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2408.00118": {
+  "ablation": [
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "Grouped-query attention (known technique applied)",
+     "page": 1,
+     "quote": "attentions (Beltagy et al., 2020a) and group-query attention (Ainslie et al., 2023). We also train the 2B",
+     "ablation_quote": "GQA versus MHA. In Table 8, we compare two instances of our 9B with MHA or GQA.",
+     "ablation_page": 5
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Apply grouped-query attention in Gemma 2.",
+     "page": 1,
+     "quote": "several known technical modifications to the Transformer architecture, such as interleaving local-global\n  attentions (Beltagy et al., 2020a) and group-query attention (Ainslie et al., 2023).",
+     "ablation_quote": "Head Attention (MHA) with GQA on a 9B model\naveraged over 4 benchmarks.",
+     "ablation_page": 5
+    }
+   }
+  ]
+ },
+ "2409.02060": {
+  "ablation": [
+   {
+    "A": {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "Sparse upcycling from a dense model has limited benefits except at small compute budgets",
+     "page": 3,
+     "quote": "challenge prior work, such as the ineffectiveness of shared experts [42] and the limited benefits of sparsely",
+     "ablation_quote": "We find that after 500B tokens, an otherwise equivalent MoE trained from scratch already catches up with the upcycled model",
+     "ablation_page": 12
+    },
+    "B": {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Sparse upcycling has limited benefits except under small compute budgets.",
+     "page": 3,
+     "quote": "cycling a pretrained dense LM into an MoE [85] unless under small compute budgets.",
+     "ablation_quote": "We upcycle OLMo-1B (0724) at 2T tokens into an MoE",
+     "ablation_page": 12
+    }
+   }
+  ],
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "MoEs train ~2x faster than dense LMs with equivalent active parameters",
+     "page": 3,
+     "quote": "Our experiments show that MoEs train \u223c2\u00d7 faster than dense LMs",
+     "ablation_quote": "Apart from MoE-related changes, we train both with the same configuration for 130B tokens.",
+     "ablation_page": 9
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2409.18869": {
+  "unaligned_arch_train": {
+   "A_only": [],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "State-of-the-art multimodal models trained solely with next-token prediction.",
+     "page": 1,
+     "quote": "a new suite of state-of-the-art multimodal models trained solely with next-token\n  prediction.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2410.00037": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "YES",
+     "claim": "New hierarchical streaming architecture (Helium + small Depth Transformer, RQ-Transformer) for audio tokens",
+     "page": 3,
+     "quote": "a new architecture for audio language modeling, which combines Helium with a smaller Transformer (Vaswani et al., 2017) model to predict audio",
+     "ablation_quote": "In that context, modeling RVQ tokens with an RQ-Transformer significantly improves perplexity over using separate classification heads.",
+     "ablation_page": 26
+    },
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "First multi-stream audio language model for full-duplex dialogue",
+     "page": 2,
+     "quote": "We furthermore introduce the first multi-stream audio language model, i.e. a model that explicitly processes the input and output audio streams jointly into two autoregressive token streams.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "Introduce improved training tricks for Mimi's semantic-acoustic codec.",
+     "page": 3,
+     "quote": "first level of acoustic tokens and introduce improved training tricks.",
+     "ablation_quote": "This human evaluation shows a significant improve-\nment from using adversarial losses only, with a MUSHRA score of 81.0 against 58.8 when\nusing the mix of loss functions used in Encodec.",
+     "ablation_page": 24
+    },
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Introduce a hierarchical, streaming Moshi audio-language-model architecture supporting real-time generation.",
+     "page": 3,
+     "quote": "We propose Moshi, a new architecture for audio language modeling, which combines\n  Helium with a smaller Transformer (Vaswani et al., 2017) model to predict audio to-\n  kens in a hierarchical and streaming fashion.",
+     "ablation_quote": "All models are initialized\nwith Helium and pretrained on audio. When not using RQ-Transformer, we predict the 8\nlevels of tokens with independent classification heads, following Copet et al. (2023).",
+     "ablation_page": 25
+    },
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Introduce joint multi-stream input/output audio modeling, removing explicit speaker turns and enabling full-duplex overlap and interruptions.",
+     "page": 3,
+     "quote": "We furthermore extend this ar-\n  chitecture to model several audio streams in parallel, allowing for a conceptually and\n  practically simple handling of full-duplex dialogues with arbitrary dynamics.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2410.05355": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "A pure Mamba design can match or beat Transformer and hybrid designs",
+     "page": 1,
+     "quote": "we demonstrate that even the pure Mamba design can achieve similar, even superior results compared to the Transformer and hybrid designs.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2410.05993": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Fine-grained MoE decoder gives faster training and inference than dense decoders through expert specialization",
+     "page": 1,
+     "quote": "The core of our model is a fine-grained mixture-of-experts decoder, which enables faster training and inference speed over dense decoders, due to more efficient parameter utilization through expert specialization.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2412.19437": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Remarkably stable training with no irrecoverable loss spikes or rollbacks",
+     "page": 1,
+     "quote": "In addition, its training process is remarkably stable. Throughout the entire training process, we did not experience any irrecoverable loss spikes or perform any rollbacks.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "FP8 mixed-precision framework, with first validation on an extremely large-scale model.",
+     "page": 5,
+     "quote": "We design an FP8 mixed precision training framework and, for the first time, validate the\n  feasibility and effectiveness of FP8 training on an extremely large-scale model.",
+     "ablation_quote": "We validate our FP8 mixed precision framework with a comparison to BF16 training on top of\ntwo baseline models across different scales.",
+     "ablation_page": 47
+    }
+   ]
+  }
+ },
+ "2503.01743": {
+  "ablation": [
+   {
+    "A": {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Novel mixture-of-LoRAs modality extension with modality-specific LoRAs and routers on a frozen base LM, unifying text, vision and speech in one model",
+     "page": 1,
+     "quote": "Its novel modality extension approach leverages LoRA adapters and modality-specific routers to allow multiple inference modes combining various modalities without interference.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    "B": {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Unified multimodal model using modality-specific mixture-of-LoRAs and routers with a frozen language backbone, minimizing interference and preserving text capabilities.",
+     "page": 1,
+     "quote": "Its novel modality extension approach leverages LoRA adapters and modality-specific routers to allow",
+     "ablation_quote": "maintaining language capabilities while achieving minimal performance loss on multimodal bench-\n  marks compared to fully fine-tuned baselines.",
+     "ablation_page": 11
+    }
+   }
+  ]
+ },
+ "2503.19786": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "All models trained with knowledge distillation, outperforming Gemma 2",
+     "page": 1,
+     "quote": "The Gemma 3 models are trained with distillation and achieve superior performance to Gemma 2",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": [
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Introduce multimodal Gemma 3 models with image understanding through a vision encoder.",
+     "page": 1,
+     "quote": "We introduce Gemma 3, a multimodal addition to the Gemma family of lightweight open models, ranging",
+     "ablation_quote": "",
+     "ablation_page": 0
+    },
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Use a short local attention window to reduce KV-cache memory.",
+     "page": 1,
+     "quote": "increasing the ratio of local to global attention layers, and keeping the span on local attention short.",
+     "ablation_quote": "We consider a 2B model with different local to\nglobal ratios and sliding window sizes (sw). We",
+     "ablation_page": 7
+    },
+    {
+     "category": "ARCH",
+     "ablation": "NO",
+     "claim": "Condense vision embeddings into 256 vectors to reduce image-processing inference cost.",
+     "page": 1,
+     "quote": "the vision embeddings into a fixed size of 256",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ]
+  }
+ },
+ "2504.03624": {
+  "ablation": [
+   {
+    "A": {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "FP8-based (per-tensor current scaling) training recipe achieving on-par results with BF16",
+     "page": 1,
+     "quote": "In addition, we introduce an FP8-based training recipe and show that it can achieve on par results with BF16-based training.",
+     "ablation_quote": "Figure 6 shows the accuracy gap between two 8B-parameter Transformers trained for 15 trillion tokens, with one trained in FP8 and the other in BF16.",
+     "ablation_page": 18
+    },
+    "B": {
+     "category": "TRAIN",
+     "ablation": "YES",
+     "claim": "An FP8 training recipe achieves accuracy on par with BF16 training and is used to pretrain the 56B model.",
+     "page": 1,
+     "quote": "In addition, we introduce an FP8-based training recipe and show that it\n  can achieve on par results with BF16-based training.",
+     "ablation_quote": "Downstream task accuracies for a pair of 8B-parameter Transformer models trained on\n15 trillion tokens with BF16 and mixed precision FP8.",
+     "ablation_page": 18
+    }
+   }
+  ],
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Keeping first and last 4 GEMMs in BF16 is important for stability and convergence",
+     "page": 4,
+     "quote": "we find it important for training stability and convergence to leave the first and last 4 GEMMs of the model in BF16.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2504.12285": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Architectural innovations specific to the 1-bit paradigm (BitLinear layers with ternary absmean weights, 8-bit activations, subln, ReLU2)",
+     "page": 2,
+     "quote": "trained from scratch on a substantial dataset of 4 trillion tokens, leveraging architectural and training innovations specific to the 1-bit paradigm.",
+     "ablation_quote": "BitNet b1.58 2B4T maintains stronger overall performance than the INT4 quantized versions of Qwen2.5-1.5B on the evaluated benchmarks.",
+     "ablation_page": 6
+    },
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Training innovations specific to 1-bit training (two-stage high-LR/cooldown schedule, two-stage weight decay, summed SFT loss)",
+     "page": 2,
+     "quote": "trained from scratch on a substantial dataset of 4 trillion tokens, leveraging architectural and training innovations specific to the 1-bit paradigm.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2512.24618": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "NO",
+     "claim": "Pre-trained from scratch rather than relying on distillation",
+     "page": 1,
+     "quote": "Unlike typical small models that rely on distillation, Youtu-LLM (1.96B) is pre-trained from scratch to systematically cultivate reasoning and planning capabilities.",
+     "ablation_quote": "",
+     "ablation_page": 0
+    }
+   ],
+   "B_only": []
+  }
+ },
+ "2601.07022": {
+  "unaligned_arch_train": {
+   "A_only": [
+    {
+     "category": "ARCH",
+     "ablation": "PARTIAL",
+     "claim": "Solar Open: 102B total / 12B active MoE model trained on 20T tokens",
+     "page": 2,
+     "quote": "Solar Open is built on a Mixture-of-Experts (MoE) architecture with 102 billion total parameters and 12 billion active parameters per token",
+     "ablation_quote": "Training stability guides our remaining architectural decisions through comparative experi- ments between our 10B-A1B MoE prototype and a 3B dense baseline across 50B\u2013100B training tokens.",
+     "ablation_page": 7
+    }
+   ],
+   "B_only": [
+    {
+     "category": "TRAIN",
+     "ablation": "PARTIAL",
+     "claim": "Progressive bilingual and reasoning-targeted curriculum jointly coordinates data composition, language-aware quality thresholds and domain coverage.",
+     "page": 3,
+     "quote": "We implement a multi-phase curriculum (Section 3) with general quality",
+     "ablation_quote": "We compare Solar Open\u2019s training trajectory against GLM-4.5-Base (Zeng et al.,\n2025), a comparable-scale model (106B) trained on 23 trillion tokens.",
+     "ablation_page": 13
+    }
+   ]
+  }
+ }
+}

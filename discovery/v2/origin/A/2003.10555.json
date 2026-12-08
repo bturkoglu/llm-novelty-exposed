@@ -1,0 +1,65 @@
+{
+ "arxiv": "2003.10555",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "As an alternative, we propose a more sample-efficient pre-training task called replaced token detection.",
+    "page": 1,
+    "source": "",
+    "note": "Presented as new (also 'a new self-supervised task' in conclusion p.10). Relations to NCE/CBOW/GAN discriminators in related work are comparisons, not sources."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "A key advantage of our discriminative task is that the model learns from all input tokens instead of just the small masked-out subset, making it more computationally efficient.",
+    "page": 1,
+    "source": "",
+    "note": "Property of the authors' own proposed task; no source cited."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "We propose improving the efficiency of the pre-training by sharing weights",
+    "page": 4,
+    "source": "",
+    "note": "Generator-discriminator embedding sharing proposed as a model extension. 'as in BERT' refers only to tying the generator's input/output embeddings, a different part."
+   },
+   {
+    "id": "C4",
+    "origin": "OWN",
+    "quote": "We suggest using a smaller generator to reduce this factor.",
+    "page": 5,
+    "source": "",
+    "note": "Authors' own suggestion; the 1/4-1/2 size comes from their own experiments."
+   },
+   {
+    "id": "C5",
+    "origin": "OWN",
+    "quote": "The proposed training objective jointly trains the generator and discriminator.",
+    "page": 5,
+    "source": "",
+    "note": "Joint MLE training is the authors' proposed objective. Caccia et al. is cited only as motivation for avoiding GANs, and MaskGAN is only called reminiscent."
+   },
+   {
+    "id": "C6",
+    "origin": "OWN",
+    "quote": "As an alternative, we propose replaced token detection, a pre-training task in which the model learns to distinguish real input tokens from plausible but synthetically generated replacements.",
+    "page": 1,
+    "source": "",
+    "note": "Same part as C1; explicitly proposed by the authors with no source named."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "c1ffc7817dae460b95681bc9e7c071ddea123e65d4c6f8dc4d4dd8c11c318361",
+  "session_id": "fb4398a5-0885-4d2d-82e8-335bcb0d8e96",
+  "cost_usd": 0.26887700000000003,
+  "timestamp": "2026-12-07T22:58:00+00:00"
+ }
+}

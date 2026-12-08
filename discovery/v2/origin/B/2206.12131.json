@@ -1,0 +1,40 @@
+{
+ "arxiv": "2206.12131",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "We follow prefix-tuning (Li and Liang, 2021) to pre-train task-specific prompts by prepending trainable vectors to multi-head attention modules at each layer.",
+    "page": 4,
+    "source": "Li and Liang, 2021",
+    "note": "The report proposes task-specific prompt pre-training while explicitly taking its structure from prefix-tuning."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "multi-task pre-training (Aribandi et al., 2022) is the key to generalizing to new tasks for large PLMs, we combine these labeled datasets for multi-task pre-training.",
+    "page": 2,
+    "source": "Aribandi et al., 2022",
+    "note": "The citation directly names multi-task pre-training. The improvement over single-task training is the report's experimental finding."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "In this paper, we propose to pre-train a universal NLG model in a supervised manner with collections of labeled datasets (23GB).",
+    "page": 2,
+    "source": "",
+    "note": "The universal NLG application is presented as this work's proposal; earlier supervised pre-training studies provide motivation."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "1e7cbdbededb08b456e03893c6252e9d5841405808df5e586dcacd9661d99287",
+  "timestamp": "2026-12-07T23:00:38+00:00"
+ }
+}

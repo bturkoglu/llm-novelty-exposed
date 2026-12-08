@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:12:25Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1804.00344" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1804.00344</identifier>
+        <datestamp>2018-04-05</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1804.00344</id>
+        <created>2018-04-04</created>
+            <updated>2018-04-05</updated>
+        <authors>
+                <author>
+                    <keyname>Junczys-Dowmunt</keyname>
+                        <forenames>Marcin</forenames>
+                </author>
+                <author>
+                    <keyname>Grundkiewicz</keyname>
+                        <forenames>Roman</forenames>
+                </author>
+                <author>
+                    <keyname>Dwojak</keyname>
+                        <forenames>Tomasz</forenames>
+                </author>
+                <author>
+                    <keyname>Hoang</keyname>
+                        <forenames>Hieu</forenames>
+                </author>
+                <author>
+                    <keyname>Heafield</keyname>
+                        <forenames>Kenneth</forenames>
+                </author>
+                <author>
+                    <keyname>Neckermann</keyname>
+                        <forenames>Tom</forenames>
+                </author>
+                <author>
+                    <keyname>Seide</keyname>
+                        <forenames>Frank</forenames>
+                </author>
+                <author>
+                    <keyname>Germann</keyname>
+                        <forenames>Ulrich</forenames>
+                </author>
+                <author>
+                    <keyname>Aji</keyname>
+                        <forenames>Alham Fikri</forenames>
+                </author>
+                <author>
+                    <keyname>Bogoychev</keyname>
+                        <forenames>Nikolay</forenames>
+                </author>
+                <author>
+                    <keyname>Martins</keyname>
+                        <forenames>André F. T.</forenames>
+                </author>
+                <author>
+                    <keyname>Birch</keyname>
+                        <forenames>Alexandra</forenames>
+                </author>
+        </authors>
+        <title>Marian: Fast Neural Machine Translation in C++</title>
+            <categories>cs.CL</categories>
+            <comments>Demonstration paper</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We present Marian, an efficient and self-contained Neural Machine Translation framework with an integrated automatic differentiation engine based on dynamic computation graphs. Marian is written entirely in C++. We describe the design of the encoder-decoder framework and demonstrate that a research-friendly toolkit can achieve high training and translation speed.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

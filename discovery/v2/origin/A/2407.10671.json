@@ -1,0 +1,25 @@
+{
+ "arxiv": "2407.10671",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "The architecture of Qwen2 MoE models closely mirrors that of Qwen1.5-MoE-A2.7B (Qwen Team, 2024c).",
+    "page": 4,
+    "source": "Qwen1.5-MoE-A2.7B (Qwen Team, 2024c)",
+    "note": "The MoE architecture is presented as closely mirroring the team's own earlier Qwen1.5-MoE, so it is a reuse of their own prior work. Fine-grained experts (Dai et al., 2024) and shared experts (Rajbhandari et al., 2022; Dai et al., 2024) are also adopted from cited work. The report's own changes (diversified upcycling initialisation, p.5, compared with Komatsuzaki et al., 2023) concern expert initialisation, not the overall 57B-A14B MoE model, so ADOPTED fits better than ADAPTED. The 57B/14B sizes themselves are only stated, with no 'we propose' or 'novel' wording."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "eefe902511b078b44c23f8837e38940c4ab7508cdb04bced29a70e6de89ebcff",
+  "session_id": "b23e5beb-aff7-4c2c-b3d1-58af2fb6f5d6",
+  "cost_usd": 0.36118100000000003,
+  "timestamp": "2026-12-07T23:00:13+00:00"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "arxiv": "2302.13971",
+ "model": "llama",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "State-of-the-art models can be trained using only publicly available data, compatible with open-sourcing",
+    "category": "DATA",
+    "quote": "the restriction of only using data that is publicly available, and compatible with open sourcing.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Training smaller models on more tokens than typical (beyond Chinchilla-optimal) to optimise for inference budget; 7B keeps improving after 1T tokens",
+    "category": "SCALE",
+    "quote": "that the performance of a 7B model continues to",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "LLaMA-13B outperforms GPT-3 on most benchmarks despite being 10x smaller; LLaMA-65B competitive with Chinchilla-70B and PaLM-540B",
+    "category": "OTHER",
+    "quote": "LLaMA-13B model also outperforms GPT-3 on most benchmarks despite being 10× smaller.",
+    "page": 5,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Modifications to the transformer architecture (pre-norm RMSNorm, SwiGLU, RoPE)",
+    "category": "ARCH",
+    "quote": "In the rest of this paper, we present an overview",
+    "page": 1,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Series of foundation models (7B-65B) released openly to the research community",
+    "category": "OTHER",
+    "quote": "We hope that releasing these models will help to",
+    "page": 10,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "GPT-3",
+   "Gopher",
+   "Chinchilla",
+   "PaLM",
+   "PaLM-cont",
+   "OPT",
+   "GPT-J",
+   "GPT-NeoX",
+   "GPT-Neo",
+   "LaMDA",
+   "Minerva",
+   "OPT-IML",
+   "Flan-PaLM",
+   "Flan-T5-XXL",
+   "GLM"
+  ],
+  "rerun": {
+   "value": "NO",
+   "quote": "The numbers for PaLM and Minerva are taken from Lewkowycz et al. (2022), and we",
+   "page": 5
+  },
+  "scores_copied": {
+   "value": "YES",
+   "quote": "The numbers for PaLM and Minerva are taken from Lewkowycz et al. (2022), and we",
+   "page": 5
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "FULL",
+   "quote": "Our training dataset is a mixture of several sources,",
+   "page": 2
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "65B were trained on 1.4T tokens. The smaller models",
+   "page": 3
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "Finally, we estimate that we used 2048 A100-80GB for a period of approximately 5 months to develop",
+   "page": 10
+  },
+  "renames": [],
+  "note": "The two-column layout mixes text from both columns on page 1, so I took some quotes from later pages where the text reads in order. The architecture changes (pre-normalisation, SwiGLU, RoPE) are credited to earlier work; I coded the claim as ARCH, but no ablation is given for it. I coded data disclosure as FULL because Table 1 lists every source with its sampling proportion, even though the filtering classifiers are not released. Comparator scores are taken from the original papers (Table 3 text and Table 7); I found no evidence that the authors reran the comparators. I coded third-party evaluation as NO: PerspectiveAPI and OpenAI API scoring are tools, not independent evaluations."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "20efc3e6a50673f0d623a7895c4c0dbcf40348b2c090fa1be489cd8cc880cdce",
+  "session_id": "d6921de1-fb34-43e4-b5e0-77efda14f3ff",
+  "cost_usd": 0.4339221999999999,
+  "timestamp": "2026-12-04T13:19:27+00:00"
+ }
+}

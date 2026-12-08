@@ -1,0 +1,28 @@
+{
+ "arxiv": "2310.06825",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "data_disclosure",
+    "page": 0,
+    "quote": "",
+    "reason": "No pre-training data sources, categories, or mixture are disclosed for Mistral 7B. The passage cited by coder2 on p. 4 refers only to a preliminary instruction fine-tuning demonstration ('Mistral 7B – Instruct') trained on 'instruction datasets publicly available on the Hugging Face repository' with 'No proprietary data', which names no specific dataset/source (Hugging Face is a hosting platform, not a data source) and provides no substantive data categories beyond stating that instruction fine-tuning used public instruction datasets. Applying the definition of PARTIAL ('categories or some sources') strictly and following the conservative tie-breaking rule, NONE is the supported value.",
+    "value": "NONE"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 17465,
+   "output_tokens": 8137,
+   "thinking_tokens": 7959,
+   "cache_read_tokens": 0,
+   "total_tokens": 25602
+  },
+  "status": "SUCCESS"
+ }
+}

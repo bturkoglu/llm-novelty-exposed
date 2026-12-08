@@ -1,0 +1,33 @@
+{
+ "arxiv": "2510.26692",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "At its core lies Kimi Delta Attention (KDA), a hardware-efficient linear attention module that extends Gated DeltaNet [111] with a finer-grained gating mechanism.",
+    "page": 2,
+    "source": "Gated DeltaNet (Yang et al., 2025) [111]",
+    "note": "The report calls KDA its own proposal ('We propose Kimi Delta Attention (KDA), a new gated linear attention variant', p.4). It also says KDA extends and refines GDN, with channel-wise gating 'akin to GLA'. Because it is both new and based on a named earlier method, this is ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Building on this paradigm, we implement a simple yet effective strategy: interleaving linear and full attention layers at a fixed 3:1 ratio (see § 5.2 for ablations).",
+    "page": 18,
+    "source": "inter-layer hybrid paradigm (MiniMax-01, Jamba, Hunyuan-TurboS [66, 57, 97]); MLA [19]",
+    "note": "The authors chose the 3:1 KDA-to-MLA ratio themselves after an ablation, and their linear layer is KDA rather than Mamba2. They present this as 'building on' the earlier inter-layer hybrid design they cite, and they cite MLA [19] as the full-attention layer. Their own combination of named earlier parts makes this ADAPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "fe431cf15cf26820780f898b439a6cc1f2cb207e0d6293779f272bf419c703a5",
+  "session_id": "2911b9af-6049-4f73-bc4b-a50e839e9d91",
+  "cost_usd": 0.39199300000000004,
+  "timestamp": "2026-12-07T23:02:58+00:00"
+ }
+}

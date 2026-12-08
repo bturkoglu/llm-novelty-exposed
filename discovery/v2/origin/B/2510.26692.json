@@ -1,0 +1,32 @@
+{
+ "arxiv": "2510.26692",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "a hardware-efficient linear attention module that extends Gated DeltaNet [111] with a finer-grained gating mechanism.",
+    "page": 2,
+    "source": "Gated DeltaNet [111]",
+    "note": "KDA changes Gated DeltaNet by introducing finer-grained channel-wise gating."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Long-context retrieval remains the primary bottleneck for pure linear attention, we\ntherefore hybridize KDA with a small number of full global-attention (Full MLA) layers [19].",
+    "page": 6,
+    "source": "DeepSeek-V3 (Full MLA) [19]",
+    "note": "The hybrid combines the authors’ KDA extension with earlier Full MLA; the authors empirically select the 3:1 ratio."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "364ed0f0283a2a0614b94a281a51c9646571a94c2733356ae08390bea4b0fccd",
+  "timestamp": "2026-12-08T04:06:20+00:00"
+ }
+}

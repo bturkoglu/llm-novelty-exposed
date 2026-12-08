@@ -1,0 +1,24 @@
+{
+ "arxiv": "2505.09388",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "The three-stage strategy is described without a novelty claim or source. Qwen2.5 attribution concerns RoPE frequency scaling and hyperparameter scaling laws, not the three-stage strategy itself."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "d4e75e167a85741c1ae2141b24746ca29ecacb836662d670c94055eec731c434",
+  "timestamp": "2026-12-08T04:05:01+00:00"
+ }
+}

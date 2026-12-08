@@ -1,0 +1,42 @@
+{
+ "arxiv": "2505.09388",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "seeds",
+    "page": 0,
+    "quote": "",
+    "reason": "Page 11 states that controlling entropy yields consistent improvements 'over the course of a single RL run, without any manual intervention on hyperparameters' (illustrated by Qwen3-235B-A22B AIME'24 improving from 70.1 to 85.1 over 170 steps). In context (pp. 10-11), 'a single RL run' refers to uninterrupted training stability without restarts or manual hyperparameter adjustments, not a statement of the number of independent training runs/seeds conducted for an ablation or main evaluation result. Repeated sampling on p. 13 (10x GPQA, 64x AIME, 8x CodeForces) is inference-time evaluation sampling rather than independent training runs. Conservatively coded as NR.",
+    "value": "NR"
+   },
+   {
+    "field": "third_party",
+    "page": 0,
+    "quote": "",
+    "reason": "Page 13 explicitly states that 'For BFCL, all Qwen3 models are evaluated using the FC format, and yarn was used to deploy the models to a context length of 64k for Multi-Turn evaluation,' meaning the authors evaluated Qwen3 in-house. Only 'Some baselines are derived from the BFCL leaderboard,' which reflects copying comparator scores (scores_copied) rather than reporting an independent third-party evaluation of the released model. No independent external evaluation of Qwen3 is reported in the text. Conservatively coded as NO.",
+    "value": "NO"
+   },
+   {
+    "field": "compute_disclosed",
+    "page": 0,
+    "quote": "",
+    "reason": "The report does not disclose pre-training compute, total training compute, or full post-training compute (nor GPU hardware type) for any released Qwen3 model. Table 21 (p. 21; described on p. 20) only reports unspecified-GPU hours (17,920 for RL vs. 1,800 for on-policy distillation, with '-' for off-policy distillation) for a simplified math-and-code-only ablation on an 8B checkpoint ('For simplicity, we focus solely on math and code-related queries in this comparison') to demonstrate a ~1/10 relative efficiency ratio. Under a strict and conservative application of compute disclosure for a model release report, this partial ablation figure without hardware specification does not disclose the released model's training compute, so coded as N.",
+    "value": "N"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 24729,
+   "output_tokens": 21279,
+   "thinking_tokens": 20725,
+   "cache_read_tokens": 0,
+   "total_tokens": 46008
+  },
+  "status": "SUCCESS"
+ }
+}

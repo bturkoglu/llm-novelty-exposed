@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:13:55Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2210.10341" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2210.10341</identifier>
+        <datestamp>2023-04-04</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2210.10341</id>
+        <created>2023-04-03</created>
+            <updated>2023-04-04</updated>
+        <authors>
+                <author>
+                    <keyname>Luo</keyname>
+                        <forenames>Renqian</forenames>
+                </author>
+                <author>
+                    <keyname>Sun</keyname>
+                        <forenames>Liai</forenames>
+                </author>
+                <author>
+                    <keyname>Xia</keyname>
+                        <forenames>Yingce</forenames>
+                </author>
+                <author>
+                    <keyname>Qin</keyname>
+                        <forenames>Tao</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Sheng</forenames>
+                </author>
+                <author>
+                    <keyname>Poon</keyname>
+                        <forenames>Hoifung</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Tie-Yan</forenames>
+                </author>
+        </authors>
+        <title>BioGPT: Generative Pre-trained Transformer for Biomedical Text Generation and Mining</title>
+            <categories>cs.CL cs.AI</categories>
+            <comments>Published at Briefings in Bioinformatics. Code is available at https://github.com/microsoft/BioGPT</comments>
+            <journal-ref>Briefings in Bioinformatics, 2022;, bbac409</journal-ref>
+            <doi>10.1093/bib/bbac409</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Pre-trained language models have attracted increasing attention in the biomedical domain, inspired by their great success in the general natural language domain. Among the two main branches of pre-trained language models in the general language domain, i.e., BERT (and its variants) and GPT (and its variants), the first one has been extensively studied in the biomedical domain, such as BioBERT and PubMedBERT. While they have achieved great success on a variety of discriminative downstream biomedical tasks, the lack of generation ability constrains their application scope. In this paper, we propose BioGPT, a domain-specific generative Transformer language model pre-trained on large scale biomedical literature. We evaluate BioGPT on six biomedical NLP tasks and demonstrate that our model outperforms previous models on most tasks. Especially, we get 44.98%, 38.42% and 40.76% F1 score on BC5CDR, KD-DTI and DDI end-to-end relation extraction tasks respectively, and 78.2% accuracy on PubMedQA, creating a new record. Our case study on text generation further demonstrates the advantage of BioGPT on biomedical literature to generate fluent descriptions for biomedical terms. Code is available at https://github.com/microsoft/BioGPT.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

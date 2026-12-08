@@ -1,0 +1,34 @@
+{
+ "arxiv": "2403.19887",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "PARTIAL",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 11,
+    "quote": "Indeed, Table 7 shows that MoE improves the performance of the hybrid Attention-Mamba architecture at large scale (7B parameters trained on 50B tokens).",
+    "reason": "Table 7 (p.12) and Section 6.3 (p.11) provide a quantitative comparison of Jamba (no MoE) versus Jamba+MoE trained for 50B tokens, so a comparison exists. However, the comparison is confounded by model size/compute: Jamba (no MoE) in Table 7 has identical scores to the 7B dense hybrid in Table 5 (p.10; 7B active / 7B total parameters), whereas Jamba+MoE applies n=16 experts, K=2 active experts per token, every e=2 layers 'as described in Section 3.1' (p.11), which yields the 7B-based model with 12B active parameters and 52B total parameters (p.1, p.12). Because neither active parameters/compute (12B vs 7B) nor total parameters (52B vs 7B) are matched—and the specific choices of e=2, n=16, and K=2 are not separately ablated—this does not meet the matched-size controlled comparison standard for YES and is conservatively coded PARTIAL."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 18724,
+   "output_tokens": 17758,
+   "thinking_tokens": 17415,
+   "cache_read_tokens": 0,
+   "total_tokens": 36482
+  },
+  "status": "SUCCESS"
+ }
+}

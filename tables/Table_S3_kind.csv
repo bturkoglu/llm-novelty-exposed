@@ -1,0 +1,882 @@
+item,lister,arxiv,category,claim,kind_coder_A,kind_coder_B,kind_final
+K1,A,2001.04063,TRAIN,"Novel self-supervised objective: future n-gram prediction, i.e. predicting the next n tokens at once at each time step",DESIGN,DESIGN,DESIGN
+K2,A,2001.04063,ARCH,"Proposed n-stream self-attention in the decoder (extends XLNet two-stream attention), with main and predicting streams that can be switched off at inference",DESIGN,DESIGN,DESIGN
+K3,A,2001.04063,TRAIN,Mask-based auto-encoder denoising (token span masking) for Seq2Seq pre-training,DESIGN,DESIGN,DESIGN
+K4,A,2001.04063,DATA,Pre-trained on a base-scale 16GB dataset (BookCorpus + Wikipedia) and a large-scale 160GB corpus,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K5,A,2001.04063,OTHER,"New state-of-the-art results on CNN/DailyMail, Gigaword and SQuAD question generation, with less pre-training than BART, T5 and PEGASUS",RESULT,RESULT,RESULT
+K6,A,2001.08210,TRAIN,mBART is the first method to pre-train a complete sequence-to-sequence model by denoising full texts in multiple languages,DESIGN,DESIGN,DESIGN
+K7,A,2001.08210,OTHER,mBART initialization yields significant gains (up to 12 BLEU) on low/medium-resource MT,RESULT,RESULT,RESULT
+K8,A,2003.10555,TRAIN,"Replaced token detection: a new, more sample-efficient pre-training task in which a discriminator predicts, for every input token, whether a small generator replaced it",DESIGN,DESIGN,DESIGN
+K9,A,2003.10555,TRAIN,Learning from all input tokens rather than the masked subset makes the task more compute-efficient than MLM,DESIGN,DESIGN,DESIGN
+K10,A,2003.10555,EFF,ELECTRA-Small can be trained on one GPU in 4 days and outperforms GPT on GLUE,RESULT,EFFICIENCY,DISPUTED
+K11,A,2003.10555,SCALE,"At large scale ELECTRA matches RoBERTa/XLNet with under 1/4 of their compute, beats them at equal compute, and sets a new SQuAD 2.0 state of the art",RESULT,RESULT,RESULT
+K12,A,2003.10555,ARCH,Sharing embeddings between the generator and discriminator (proposed model extension),DESIGN,DESIGN,DESIGN
+K13,A,2003.10555,ARCH,Using a smaller generator (1/4 to 1/2 the size of the discriminator) works best,DESIGN,DESIGN,DESIGN
+K14,A,2003.10555,TRAIN,Joint maximum-likelihood training of the generator works better than two-stage or adversarial training,DESIGN,DESIGN,DESIGN
+K15,A,2007.14062,ARCH,BigBird sparse attention mechanism (random + window + global tokens) whose complexity is linear in sequence length,DESIGN,DESIGN,DESIGN
+K16,A,2007.14062,ARCH,Global tokens (ITC/ETC) attending to the entire sequence are critical for expressivity and performance,DESIGN,DESIGN,DESIGN
+K17,A,2007.14062,OTHER,BigBird is a universal approximator of sequence functions and Turing complete,RESULT,RESULT,RESULT
+K18,A,2007.14062,CTX,Handles sequences up to 8x longer than previously possible on similar hardware,EFFICIENCY,DATA_SCALE,DISPUTED
+K19,A,2007.14062,OTHER,State-of-the-art results on question answering and document summarization,RESULT,RESULT,RESULT
+K20,A,2007.14062,OTHER,Novel application of attention models to genomics sequences (DNA) with long-context MLM pretraining,OTHER,DESIGN,DISPUTED
+K21,A,2103.06333,TRAIN,"PLBART is a sequence-to-sequence model pre-trained on Java/Python functions and NL text with denoising autoencoding (token masking, deletion, infilling)",DESIGN,DESIGN,DESIGN
+K22,A,2103.06333,OTHER,"PLBART outperforms or rivals state-of-the-art models on code summarization, generation and translation",RESULT,RESULT,RESULT
+K23,A,2103.06333,OTHER,"PLBART is effective on discriminative program understanding tasks (clone detection, vulnerability detection)",RESULT,RESULT,RESULT
+K24,A,2103.06333,EVAL,Analysis shows PLBART learns program syntax and logical flow and does well even with limited annotations,RESULT,RESULT,RESULT
+K25,A,2104.09864,ARCH,Novel Rotary Position Embedding (RoPE) encoding absolute position with a rotation matrix while incorporating explicit relative position dependency in self-attention,DESIGN,DESIGN,DESIGN
+K26,A,2104.09864,ARCH,"RoPE has long-term decay with relative distance and is compatible with linear self-attention, unlike prior relative position encodings",DESIGN,DESIGN,DESIGN
+K27,A,2104.09864,EVAL,RoFormer evaluated on various long text benchmarks consistently achieves better performance than alternatives,RESULT,RESULT,RESULT
+K28,A,2109.10282,ARCH,TrOCR is the first end-to-end Transformer OCR model to jointly use pre-trained image and text Transformers for text recognition,DESIGN,DESIGN,DESIGN
+K29,A,2109.10282,ARCH,A standard convolution-free Transformer encoder-decoder that needs no complex pre/post-processing steps,DESIGN,DESIGN,DESIGN
+K30,A,2109.10282,OTHER,"Outperforms current state-of-the-art models on printed, handwritten and scene text recognition",RESULT,RESULT,RESULT
+K31,A,2109.10282,DATA,Pre-trained on large-scale synthetic data and fine-tuned on human-labeled datasets,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K32,A,2109.10282,OTHER,Models and code are publicly released,ACCESS,ACCESS,ACCESS
+K33,A,2203.13474,OTHER,Train and release a family of LLMs up to 16.1B parameters (CodeGen) on natural language and programming language data,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K34,A,2203.13474,EFF,Open source the custom training library JAXFORMER for TPU-v4,ACCESS,ACCESS,ACCESS
+K35,A,2203.13474,EVAL,Model is competitive with previous state of the art on zero-shot Python code generation on HumanEval,RESULT,RESULT,RESULT
+K36,A,2203.13474,SCALE,Study multi-turn program synthesis emerging in autoregressive models under scaling laws,RESULT,RESULT,RESULT
+K37,A,2203.13474,OTHER,Introduce a multi-turn program synthesis paradigm; multi-turn specification improves synthesis over single-turn,DESIGN,OTHER,DISPUTED
+K38,A,2203.13474,EVAL,"Novel open Multi-Turn Programming Benchmark (MTPB) with 115 problems, first multi-turn program synthesis benchmark",EVALUATION,EVALUATION,EVALUATION
+K39,A,2204.06745,OTHER,"Introduces and openly releases GPT-NeoX-20B, a 20B dense autoregressive model with weights under a permissive license, claimed to be the largest publicly available dense model at the time",ACCESS,ACCESS,ACCESS
+K40,A,2204.06745,OTHER,Releases intermediate checkpoints every 1000 steps to support research on training dynamics,ACCESS,ACCESS,ACCESS
+K41,A,2204.06745,DATA,Training on duplicated data for more than one epoch shows no performance loss,RESULT,RESULT,RESULT
+K42,A,2204.06745,EVAL,GPT-NeoX-20B is a powerful few-shot learner and gains much more from five-shot prompting than GPT-3 and FairSeq models,RESULT,RESULT,RESULT
+K43,A,2204.06745,ARCH,"Uses rotary positional embeddings, applied to 25% of dimensions, instead of learned positional embeddings",DESIGN,DESIGN,DESIGN
+K44,A,2204.06745,ARCH,Computes attention and feed-forward layers in parallel,DESIGN,DESIGN,DESIGN
+K45,A,2204.06745,TRAIN,"Uses a different initialization scheme (Wang init for FF outputs, small init elsewhere)",DESIGN,DESIGN,DESIGN
+K46,A,2204.06745,TOK,"New BPE tokenizer trained on the Pile, with consistent space delimitation and tokens for repeated whitespace",DESIGN,DESIGN,DESIGN
+K47,A,2205.01068,SCALE,"Suite of decoder-only pre-trained transformers from 125M to 175B parameters (OPT), shared with researchers",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K48,A,2205.01068,OTHER,OPT-175B is comparable to GPT-3 while requiring only 1/7th the carbon footprint,RESULT,RESULT,RESULT
+K49,A,2205.01068,EFF,metaseq codebase enabled training OPT-175B on 992 A100 GPUs at 147 TFLOP/s per GPU,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K50,A,2205.01068,OTHER,Release of logbook of model creation and the codebase,ACCESS,ACCESS,ACCESS
+K51,A,2205.01068,DATA,Applying latest best practices in data collection and efficient training,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K52,A,2205.06266,ARCH,Language-specific modular components pre-trained from the start (X-MOD) mitigate negative interference between languages and achieve positive transfer,DESIGN,DESIGN,DESIGN
+K53,A,2205.06266,OTHER,X-MOD can be extended to unseen languages post-hoc with no measurable drop in performance,DESIGN,RESULT,DISPUTED
+K54,A,2205.14100,ARCH,"Simplified architecture of only one image encoder and one text decoder, without object detectors, taggers or OCR",DESIGN,DESIGN,DESIGN
+K55,A,2205.14100,TRAIN,Pre-training with a single language modeling task on image-text pairs,DESIGN,DESIGN,DESIGN
+K56,A,2205.14100,SCALE,Scaling up pre-training data and model size to boost performance,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K57,A,2205.14100,OTHER,"New state of the art on numerous image/video captioning and QA benchmarks, surpassing human performance on TextCaps for the first time",RESULT,RESULT,RESULT
+K58,A,2205.14100,OTHER,State-of-the-art on video tasks without video-dedicated encoders,RESULT,RESULT,RESULT
+K59,A,2205.14100,OTHER,New generation-based scheme for image classification and scene text recognition,DESIGN,DESIGN,DESIGN
+K60,A,2206.12131,DATA,"Collect MVPCorpus, a large-scale labeled NLG corpus of 77 datasets over 11 NLG tasks (claimed largest NLG dataset collection)",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K61,A,2206.12131,TRAIN,"Supervised pre-training (with labeled data) for NLG-oriented PLMs, rather than unsupervised pre-training",DESIGN,DESIGN,DESIGN
+K62,A,2206.12131,TRAIN,Multi-task pre-training combining labeled datasets across tasks improves over single-task pre-training,DESIGN,DESIGN,DESIGN
+K63,A,2206.12131,TRAIN,Pre-train task-specific soft (prefix) prompts per task to stimulate task capacity and mitigate multi-task neutralization,DESIGN,DESIGN,DESIGN
+K64,A,2206.12131,OTHER,"MVP achieves state-of-the-art on 13 of 17 datasets, outperforming BART by 9.3% and Flan-T5 by 5.8%",RESULT,RESULT,RESULT
+K65,A,2210.10341,DATA,"BioGPT, a domain-specific generative Transformer LM pre-trained from scratch on large-scale biomedical literature (15M PubMed abstracts)",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K66,A,2210.10341,OTHER,"State-of-the-art results on BC5CDR, KD-DTI, DDI relation extraction and PubMedQA",RESULT,RESULT,RESULT
+K67,A,2210.10341,OTHER,Demonstrates biomedical text generation capability compared to general-domain GPT,RESULT,RESULT,RESULT
+K68,A,2210.10341,POST,"Study of prompt design and natural-language target sequence format for fine-tuning, finding natural-language targets beat structured formats",DESIGN,RESULT,DISPUTED
+K69,A,2211.05100,SCALE,"BLOOM, a 176B-parameter open-access language model built by a collaboration of hundreds of researchers",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K70,A,2211.05100,DATA,Trained on the ROOTS corpus covering 46 natural and 13 programming languages,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K71,A,2211.05100,POST,"Competitive benchmark performance, stronger after multitask prompted finetuning (BLOOMZ)",RESULT,RESULT,RESULT
+K72,A,2211.05100,OTHER,Public release of models and code under the Responsible AI License,ACCESS,ACCESS,ACCESS
+K73,A,2211.05100,ARCH,"Thorough design process for model architecture and training objective (ALiBi, embedding LayerNorm, causal decoder)",DESIGN,DESIGN,DESIGN
+K74,A,2211.05100,OTHER,Documenting the coordinated collaborative process behind the model's development,OTHER,OTHER,OTHER
+K75,A,2301.03988,DATA,PII redaction pipeline and a PII benchmark of 400 annotated code files,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K76,A,2301.03988,ARCH,Ablation of Multi Query Attention vs Multi Head Attention; MQA only slightly deteriorates performance while speeding inference,DESIGN,RESULT,DISPUTED
+K77,A,2301.03988,TRAIN,Ablation of Fill-in-the-Middle training objective; FIM only slightly deteriorates left-to-right performance,DESIGN,RESULT,DISPUTED
+K78,A,2301.03988,DATA,More aggressive near-deduplication boosts performance and GitHub-stars filtering deteriorates performance,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K79,A,2301.03988,OTHER,Final 1.1B SantaCoder model outperforms InCoder-6.7B and CodeGen-Multi-2.7B despite being smaller; released under OpenRAIL,RESULT,RESULT,RESULT
+K80,A,2302.13971,DATA,"State-of-the-art models can be trained using only publicly available data, compatible with open-sourcing",DATA_SCALE,RESULT,DISPUTED
+K81,A,2302.13971,SCALE,Training smaller models on more tokens than typical (beyond Chinchilla-optimal) to optimise for inference budget; 7B keeps improving after 1T tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K82,A,2302.13971,OTHER,LLaMA-13B outperforms GPT-3 on most benchmarks despite being 10x smaller; LLaMA-65B competitive with Chinchilla-70B and PaLM-540B,RESULT,RESULT,RESULT
+K83,A,2302.13971,ARCH,"Modifications to the transformer architecture (pre-norm RMSNorm, SwiGLU, RoPE)",DESIGN,DESIGN,DESIGN
+K84,A,2302.13971,OTHER,Series of foundation models (7B-65B) released openly to the research community,ACCESS,DATA_SCALE,DISPUTED
+K85,A,2306.05284,ARCH,"Single-stage transformer LM over multiple EnCodec token streams using efficient codebook interleaving patterns (delay), a general framework generalizing prior work, removing need for cascaded models",DESIGN,DESIGN,DESIGN
+K86,A,2306.05284,ARCH,Single model for text and unsupervised melody (chromagram) conditioning,DESIGN,DESIGN,DESIGN
+K87,A,2306.05284,ARCH,Framework extends to stereo generation at no extra computational cost,DESIGN,RESULT,DISPUTED
+K88,A,2306.05284,EVAL,Extensive objective and human evaluations of key design choices,EVALUATION,EVALUATION,EVALUATION
+K89,A,2306.11644,DATA,"phi-1, a 1.3B code model trained on filtered web 'textbook quality' data plus GPT-3.5 synthetic textbooks and exercises",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K90,A,2306.11644,SCALE,"Despite small scale, phi-1 reaches 50.6% HumanEval and 55.5% MBPP pass@1",RESULT,RESULT,RESULT
+K91,A,2306.11644,POST,Finetuning on CodeExercises unlocks emergent capabilities absent in phi-1-base,RESULT,RESULT,RESULT
+K92,A,2306.11644,DATA,High-quality data breaks existing scaling laws; data selection is key to the result,RESULT,RESULT,RESULT
+K93,A,2306.11644,SCALE,Number of parameters plays a key role in emergence (phi-1 vs phi-1-small),RESULT,RESULT,RESULT
+K94,A,2306.11644,EVAL,Alternative evaluation (LLM-graded unconventional problems) and contamination study via data pruning,EVALUATION,EVALUATION,EVALUATION
+K95,A,2309.11419,TRAIN,"Two complementary pre-training tasks: document-level text recognition (spatially-aware text with bounding boxes) and image-to-markdown generation, unified via task prompts",DESIGN,DESIGN,DESIGN
+K96,A,2309.11419,ARCH,"Shared decoder-only Transformer architecture combining ViT-based vision encoder and language decoder via resampler, unified for both tasks",DESIGN,DESIGN,DESIGN
+K97,A,2309.11419,DATA,Curated large diverse pre-training corpus of 357.4M document pages with automated curation pipeline,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K98,A,2309.11419,EVAL,New benchmarks OCREval and MarkdownEval for document-level reading,EVALUATION,EVALUATION,EVALUATION
+K99,A,2309.11419,POST,KOSMOS-2.5-CHAT fine-tuned document understanding generalist competitive with 7B models at 1.3B,RESULT,RESULT,RESULT
+K100,A,2310.06825,OTHER,"Mistral 7B outperforms the best open 13B model (Llama 2) on all evaluated benchmarks, and Llama 1 34B in reasoning, mathematics and code",RESULT,RESULT,RESULT
+K101,A,2310.06825,ARCH,Uses grouped-query attention (GQA) for faster inference and lower decoding memory,DESIGN,DESIGN,DESIGN
+K102,A,2310.06825,ARCH,Uses sliding window attention (SWA) to handle sequences of arbitrary length at reduced inference cost,DESIGN,DESIGN,DESIGN
+K103,A,2310.06825,POST,Instruction-tuned model Mistral 7B – Instruct surpasses Llama 2 13B – Chat on human and automated benchmarks,RESULT,RESULT,RESULT
+K104,A,2310.06825,OTHER,Models released under Apache 2.0 with reference implementation for easy deployment,ACCESS,ACCESS,ACCESS
+K105,A,2311.16867,SCALE,"Falcon-180B trained on over 3.5T tokens, the largest openly documented pretraining run",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K106,A,2311.16867,OTHER,"Falcon-180B nears PaLM-2-Large performance at reduced cost, one of the three best LMs",RESULT,RESULT,RESULT
+K107,A,2311.16867,EFF,"Custom distributed training codebase enabling efficient pretraining on up to 4,096 A100s on AWS with limited interconnect",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K108,A,2311.16867,DATA,Open release of 600B token RefinedWeb extract and Falcon-7/40/180B models,ACCESS,ACCESS,ACCESS
+K109,A,2311.16867,SCALE,First publicly documented GPT-3-sized model following Chinchilla scaling recommendations,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K110,A,2311.16867,DATA,"RefinedWeb: 5T-token filtered and deduplicated web dataset, largest publicly documented",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K111,A,2311.16867,ARCH,"PaLM-based architecture with independently validated decisions resulting in minor tweaks (multigroup, no GLU, no biases, etc.)",DESIGN,DESIGN,DESIGN
+K112,A,2311.16867,OTHER,Extensive public documentation of pretraining of a large-scale model,OTHER,OTHER,OTHER
+K113,A,2312.00752,ARCH,"Selection mechanism: making SSM parameters (Δ, B, C) input-dependent (selective SSM / S6)",DESIGN,DESIGN,DESIGN
+K114,A,2312.00752,EFF,"Hardware-aware parallel scan algorithm (kernel fusion, recomputation) for selective SSMs",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K115,A,2312.00752,ARCH,Simplified homogeneous Mamba block architecture without attention or MLP blocks,DESIGN,DESIGN,DESIGN
+K116,A,2312.00752,EFF,Fast inference (5x throughput) and linear scaling in sequence length,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K117,A,2312.00752,CTX,Performance improves with context up to million-length sequences,RESULT,RESULT,RESULT
+K118,A,2312.00752,OTHER,First linear-time sequence model achieving Transformer-quality language modeling performance,RESULT,RESULT,RESULT
+K119,A,2312.00752,OTHER,Mamba-3B outperforms same-size Transformers and matches Transformers twice its size,RESULT,RESULT,RESULT
+K120,A,2312.00752,OTHER,State of the art on audio and genomics modeling,RESULT,RESULT,RESULT
+K121,A,2401.04088,ARCH,Sparse Mixture-of-Experts architecture: Mistral 7B architecture with each layer's FFN replaced by 8 experts and top-2 routing (47B total / 13B active parameters),DESIGN,DESIGN,DESIGN
+K122,A,2401.04088,CTX,Trained with a 32k-token context and retrieves information anywhere in the 32k window,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K123,A,2401.04088,DATA,"Pretrained with multilingual data, giving strong multilingual performance",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K124,A,2401.04088,POST,"Instruction-tuned model Mixtral 8x7B Instruct trained with SFT and DPO, surpassing GPT-3.5 Turbo, Claude-2.1, Gemini Pro and Llama 2 70B chat in human evaluations",DESIGN,DESIGN,DESIGN
+K125,A,2401.04088,EFF,Changes submitted to vLLM with Megablocks CUDA kernels for efficient inference on a fully open-source stack,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K126,A,2401.04088,OTHER,Open-weights release of both base and instruct models under Apache 2.0,ACCESS,ACCESS,ACCESS
+K127,A,2401.04088,EVAL,Instruct model shows reduced biases and more balanced sentiment on BBQ and BOLD,RESULT,RESULT,RESULT
+K128,A,2402.00838,OTHER,"OLMo is a truly open LM released with open training data and training and evaluation code, unlike prior efforts that released only weights and inference code",ACCESS,ACCESS,ACCESS
+K129,A,2402.00838,DATA,"Full pretraining data (Dolma) is openly released, along with the code that produces it and tools for analysing it",ACCESS,ACCESS,ACCESS
+K130,A,2402.00838,SCALE,"The release includes four 7B variants and one 1B model, all trained on at least 2T tokens",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K131,A,2402.00838,OTHER,"Release of hundreds of intermediate checkpoints, training logs and the whole framework under Apache 2.0",ACCESS,ACCESS,ACCESS
+K132,A,2402.16819,SCALE,"Nemotron-4 15B, a 15B-parameter multilingual LLM trained on 8 trillion text tokens",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K133,A,2402.16819,OTHER,Outperforms all similarly-sized open models on 4 of 7 evaluation areas and is competitive on the rest,RESULT,RESULT,RESULT
+K134,A,2402.16819,DATA,"Best multilingual capabilities among similarly-sized models, attributed to significant multilingual training data",RESULT,RESULT,RESULT
+K135,A,2402.16819,EFF,Designed to be the best general-purpose LLM that fits on a single A100 or H100 GPU,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K136,A,2402.16819,OTHER,"Better average accuracy across programming languages than Starcoder and Mistral 7B, especially on low-resource languages",RESULT,RESULT,RESULT
+K137,A,2402.19173,DATA,"Build The Stack v2 with Software Heritage, spanning 619 programming languages plus other curated sources; training set 4x larger than the first StarCoder dataset",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K138,A,2402.19173,SCALE,"Train StarCoder2 models of 3B, 7B and 15B parameters on 3.3 to 4.3 trillion tokens",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K139,A,2402.19173,OTHER,StarCoder2-3B outperforms similar-size Code LLMs and StarCoderBase-15B; StarCoder2-15B outperforms comparable models and matches or beats CodeLlama-34B,RESULT,RESULT,RESULT
+K140,A,2402.19173,OTHER,Release model weights under OpenRAIL and provide full training-data transparency via SWHIDs,ACCESS,ACCESS,ACCESS
+K141,A,2402.19173,CTX,"Two-stage training: base training with 4k context, then fine-tuning with 16k context",DESIGN,DESIGN,DESIGN
+K142,A,2402.19173,SCALE,Train well beyond the Chinchilla compute-optimal token count while keeping at most about 5 epochs over the data,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K143,A,2403.08295,OTHER,"Release of a family of open models in two sizes (2B and 7B), with both pretrained and fine-tuned checkpoints",ACCESS,ACCESS,ACCESS
+K144,A,2403.08295,EVAL,Gemma outperforms similarly sized open models on 11 of 18 text-based tasks,RESULT,RESULT,RESULT
+K145,A,2403.08295,EVAL,Comprehensive safety and responsibility evaluations of the models,EVALUATION,EVALUATION,EVALUATION
+K146,A,2403.08295,SCALE,Models trained on up to 6T tokens of text,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K147,A,2403.19887,ARCH,Novel hybrid architecture interleaving Transformer and Mamba layers; first production-grade Attention-SSM hybrid,DESIGN,DESIGN,DESIGN
+K148,A,2403.19887,ARCH,"MoE added to some layers (every other layer, 16 experts, top-2) to increase capacity while keeping active parameters manageable",DESIGN,DESIGN,DESIGN
+K149,A,2403.19887,EFF,"High throughput and small memory footprint; fits in a single 80GB GPU, 3x Mixtral throughput on long contexts",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K150,A,2403.19887,CTX,"Supports 256K-token context, the longest for production-grade publicly available models",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K151,A,2403.19887,OTHER,"State-of-the-art performance on standard benchmarks, comparable to Mixtral-8x7B and Llama-2 70B",RESULT,RESULT,RESULT
+K152,A,2403.19887,OTHER,Release of weights under Apache 2.0 and planned release of ablation checkpoints,ACCESS,ACCESS,ACCESS
+K153,A,2404.07839,ARCH,"RecurrentGemma uses the Griffin architecture, which combines linear recurrences with local attention and has a fixed-size state",DESIGN,DESIGN,DESIGN
+K154,A,2404.07839,SCALE,"Release of 2B and 9B models, each with pre-trained and instruction-tuned variants",ACCESS,ACCESS,ACCESS
+K155,A,2404.07839,OTHER,Performance comparable to Gemma despite being trained on fewer tokens,RESULT,RESULT,RESULT
+K156,A,2404.07839,EFF,Faster inference than Gemma models because the state is compressed to a fixed size,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K157,A,2404.07839,EFF,"Release of efficient JAX code, including a specialized Pallas kernel for the linear recurrence on TPUs, plus a PyTorch reference implementation",ACCESS,ACCESS,ACCESS
+K158,A,2404.14219,SCALE,"phi-3-mini, a 3.8B model trained on 3.3T tokens, rivals Mixtral 8x7B and GPT-3.5",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K159,A,2404.14219,DATA,Training data is a scaled-up phi-2 dataset of heavily filtered web data and synthetic data,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K160,A,2404.14219,EFF,Small enough to be deployed on a phone,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K161,A,2404.14219,POST,"Model aligned for robustness, safety and chat format",DESIGN,DESIGN,DESIGN
+K162,A,2404.14219,SCALE,Parameter-scaling results with 7B and 14B models trained on 4.8T tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K163,A,2404.14219,CTX,"phi-3.5 series improves multilingual, multimodal and long-context capabilities",RESULT,RESULT,RESULT
+K164,A,2404.14219,ARCH,"phi-3.5-MoE (16x3.8B, 6.6B active) outperforms similar-scale open models",RESULT,RESULT,RESULT
+K165,A,2404.14219,OTHER,phi-3.5-Vision 4.2B multimodal model handles single- and multi-image prompts,RESULT,RESULT,RESULT
+K166,A,2405.04434,ARCH,"Multi-head Latent Attention (MLA), a new attention mechanism that uses low-rank joint compression of keys and values. It shrinks the KV cache and performs better than MHA.",DESIGN,DESIGN,DESIGN
+K167,A,2405.04434,ARCH,"Uses the DeepSeekMoE architecture for the FFNs, with fine-grained expert segmentation and shared expert isolation, so strong models can be trained cheaply.",DESIGN,DESIGN,DESIGN
+K168,A,2405.04434,TRAIN,"Additional mechanisms to limit communication overhead and keep load balanced under expert parallelism: device-limited routing, balance losses at the expert, device and communication level, and token dropping.",DESIGN,DESIGN,DESIGN
+K169,A,2405.04434,EFF,"Compared with DeepSeek 67B, training costs 42.5% less, the KV cache is 93.3% smaller, and maximum generation throughput is 5.76 times higher.",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K170,A,2405.04434,DATA,"A high-quality, multi-source pre-training corpus of 8.1T tokens with more Chinese data.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K171,A,2405.04434,CTX,Supports a 128K-token context length.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K172,A,2405.04434,POST,Alignment uses SFT on 1.5M sessions followed by GRPO reinforcement learning.,DESIGN,DESIGN,DESIGN
+K173,A,2405.04434,OTHER,Top-tier performance among open-source models and the strongest open-source MoE language model.,RESULT,RESULT,RESULT
+K174,A,2405.04434,OTHER,"Release of DeepSeek-V2-Lite, a 15.7B-parameter model with MLA and DeepSeekMoE.",ACCESS,ACCESS,ACCESS
+K175,A,2405.04517,ARCH,Exponential gating with appropriate normalization and stabilization techniques,DESIGN,DESIGN,DESIGN
+K176,A,2405.04517,ARCH,"sLSTM with scalar memory, scalar update and new memory mixing (heads + exponential gating)",DESIGN,DESIGN,DESIGN
+K177,A,2405.04517,ARCH,mLSTM: fully parallelizable LSTM with matrix memory and covariance update rule,DESIGN,DESIGN,DESIGN
+K178,A,2405.04517,ARCH,xLSTM blocks (pre/post up-projection residual blocks) residually stacked into xLSTM architectures,DESIGN,DESIGN,DESIGN
+K179,A,2405.04517,OTHER,xLSTM performs favorably vs state-of-the-art Transformers and SSMs in performance and scaling,RESULT,RESULT,RESULT
+K180,A,2405.16712,ARCH,"Novel SSM-transformer hybrid architecture: Mamba backbone with a single global shared attention (and MLP) block, giving the benefits of attention at minimal parameter cost",DESIGN,DESIGN,DESIGN
+K181,A,2405.16712,ARCH,Neuroscience-inspired shared-attention optimization that preserves the performance of independent attention blocks while saving memory,DESIGN,DESIGN,DESIGN
+K182,A,2405.16712,ARCH,Concatenating the initial input embeddings with the residual stream as input to the shared attention block gives a consistent improvement,DESIGN,DESIGN,DESIGN
+K183,A,2405.16712,TRAIN,Successful replication of two-phase training (pretraining then annealing on high-quality data with rapid LR decay) in a large-scale model,DESIGN,DESIGN,DESIGN
+K184,A,2405.16712,TRAIN,Rewarming the learning rate followed by rapid exponential (instead of linear) decay in annealing works better,DESIGN,DESIGN,DESIGN
+K185,A,2405.16712,OTHER,Trained on only 1T tokens of open datasets and the best non-transformer / highest-performing SSM at 7B scale,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K186,A,2405.16712,EFF,Significantly faster inference and substantially less memory for long-sequence generation than comparable transformers,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K187,A,2405.16712,OTHER,Open-source release of weights and all checkpoints for phase 1 and annealing,ACCESS,ACCESS,ACCESS
+K188,A,2405.21060,OTHER,Theoretical state space duality (SSD) framework connecting SSMs and attention variants via semiseparable matrices,OTHER,OTHER,OTHER
+K189,A,2405.21060,OTHER,Generalization of linear attention to structured masked attention (SMA),DESIGN,DESIGN,DESIGN
+K190,A,2405.21060,OTHER,Proof that any kernel attention with a fast recurrent form must be an SSM,OTHER,OTHER,OTHER
+K191,A,2405.21060,EFF,"New hardware-efficient SSD algorithm, faster than Mamba scan and competitive with FlashAttention-2",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K192,A,2405.21060,ARCH,"Introduce heads from multi-head attention to SSMs (head structure design, MVA/MIS pattern)",DESIGN,DESIGN,DESIGN
+K193,A,2405.21060,ARCH,Modified Mamba block with grouped-value head structure and parallel data-dependent projections at block start,DESIGN,DESIGN,DESIGN
+K194,A,2405.21060,ARCH,Mamba-2 architecture combining parallel block with SSD as inner SSM layer,DESIGN,DESIGN,DESIGN
+K195,A,2405.21060,SCALE,Mamba-2 Pareto dominates Mamba and Transformer++ in Chinchilla scaling laws,RESULT,RESULT,RESULT
+K196,A,2405.21060,OTHER,"Mamba-2 2.7B outperforms Mamba-2.8B, Pythia-2.8B and Pythia-6.9B on downstream evaluations",RESULT,RESULT,RESULT
+K197,A,2405.21060,EFF,Tensor-parallel-friendly design halving synchronization points per block,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K198,A,2405.21060,EFF,Sequence parallelism for SSMs by passing recurrent states between devices,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K199,A,2405.21060,EFF,Efficient variable-length training without padding tokens,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K200,A,2406.12793,DATA,"GLM-4 models are pre-trained on ten trillion tokens, mostly Chinese and English plus a small corpus covering 24 languages",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K201,A,2406.12793,POST,Alignment is achieved through a multi-stage post-training process using SFT and learning from human feedback,DESIGN,DESIGN,DESIGN
+K202,A,2406.12793,OTHER,GLM-4 closely rivals or outperforms GPT-4 on general benchmarks,RESULT,RESULT,RESULT
+K203,A,2406.12793,CTX,GLM-4 matches GPT-4 Turbo (128K) and Claude 3 on long-context tasks,RESULT,RESULT,RESULT
+K204,A,2406.12793,POST,GLM-4 All Tools is aligned to decide on its own when to use tools and which ones to use,DESIGN,RESULT,DISPUTED
+K205,A,2406.12793,OTHER,"Open-sourced a series of models (ChatGLM-6B, GLM-4-9B, GLM-4V-9B, etc.)",ACCESS,ACCESS,ACCESS
+K206,A,2406.12793,SCALE,Developed models at multiple sizes to establish their own scaling laws,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K207,A,2406.12793,EFF,GLM-4-Air matches GLM-4 (0116) with lower latency and inference cost,RESULT,RESULT,RESULT
+K208,A,2406.12793,CTX,Experimental GLM-4-9B-Chat-1M model with a 1M-token context length,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K209,A,2406.12793,OTHER,GLM-4-9B outperforms Llama-3-8B while using less training compute,RESULT,RESULT,RESULT
+K210,A,2407.10671,SCALE,"Release of a suite of base and instruction-tuned models from 0.5B to 72B parameters, both dense and MoE",ACCESS,ACCESS,ACCESS
+K211,A,2407.10671,ARCH,A Mixture-of-Experts model with 57B total parameters and 14B activated per token,DESIGN,DESIGN,DESIGN
+K212,A,2407.10671,DATA,Pre-training on a high-quality dataset of over 7 trillion tokens with more and better code and mathematics data,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K213,A,2407.10671,POST,Post-training with supervised fine-tuning and DPO for alignment with human preferences,DESIGN,DESIGN,DESIGN
+K214,A,2407.10671,OTHER,Strong multilingual ability in about 30 languages,RESULT,RESULT,RESULT
+K215,A,2407.10671,OTHER,"Outperforms most prior open-weight models, including Qwen1.5, and is competitive with proprietary models",RESULT,RESULT,RESULT
+K216,A,2407.10671,EFF,Small models designed for deployment on portable devices,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K217,A,2408.00118,ARCH,Interleaving local sliding-window and global attention layers (known technique applied),DESIGN,DESIGN,DESIGN
+K218,A,2408.00118,ARCH,Grouped-query attention (known technique applied),DESIGN,DESIGN,DESIGN
+K219,A,2408.00118,TRAIN,Training 2B and 9B models with knowledge distillation instead of next-token prediction,DESIGN,DESIGN,DESIGN
+K220,A,2408.00118,OTHER,"Models deliver best performance for their size, competitive with models 2-3x bigger",RESULT,RESULT,RESULT
+K221,A,2408.00118,OTHER,Release of all models to the community,ACCESS,ACCESS,ACCESS
+K222,A,2409.02060,OTHER,"OLMoE: a fully open, state-of-the-art sparse MoE language model (1B active / 7B total)",ACCESS,ACCESS,ACCESS
+K223,A,2409.02060,SCALE,Pretrained on 5 trillion tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K224,A,2409.02060,POST,Instruction/preference-tuned OLMoE-1B-7B-Instruct exceeds larger instruct models,RESULT,RESULT,RESULT
+K225,A,2409.02060,ARCH,MoEs train ~2x faster than dense LMs with equivalent active parameters,RESULT,EFFICIENCY,DISPUTED
+K226,A,2409.02060,ARCH,"Fine-grained routing with 64 small experts, 8 active, is critical",DESIGN,DESIGN,DESIGN
+K227,A,2409.02060,ARCH,Dropless token-choice routing outperforms expert-choice routing,DESIGN,RESULT,DISPUTED
+K228,A,2409.02060,ARCH,Shared experts are ineffective,RESULT,RESULT,RESULT
+K229,A,2409.02060,TRAIN,Sparse upcycling from a dense model has limited benefits except at small compute budgets,RESULT,RESULT,RESULT
+K230,A,2409.02060,OTHER,"Routing analysis: early router saturation, rare co-activation, domain and vocabulary specialization",RESULT,RESULT,RESULT
+K231,A,2409.02060,OTHER,"Open release of code, intermediate checkpoints, logs and training data",ACCESS,ACCESS,ACCESS
+K232,A,2409.18869,ARCH,"Emu3: multimodal models trained solely with next-token prediction; a single transformer trained from scratch on mixed image/text/video token sequences, without diffusion or compositional architectures",DESIGN,DESIGN,DESIGN
+K233,A,2409.18869,OTHER,Emu3 outperforms well-established task-specific models such as SDXL and LLaVA-1.6 in generation and perception,RESULT,RESULT,RESULT
+K234,A,2409.18869,OTHER,Emu3 generates high-fidelity video and extends videos by predicting the next token,RESULT,RESULT,RESULT
+K235,A,2409.18869,TOK,Open-source robust vision tokenizer converting videos and images into discrete tokens,ACCESS,ACCESS,ACCESS
+K236,A,2409.18869,POST,DPO can be seamlessly applied to autoregressive vision generation to align with human preferences,DESIGN,DESIGN,DESIGN
+K237,A,2410.00037,SCALE,"Helium, a 7B text LLM pretrained on 2.1T tokens of public English data",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K238,A,2410.00037,TOK,Mimi neural audio codec distilling semantic information into first level of acoustic tokens with improved training tricks,DESIGN,DESIGN,DESIGN
+K239,A,2410.00037,ARCH,"New hierarchical streaming architecture (Helium + small Depth Transformer, RQ-Transformer) for audio tokens",DESIGN,DESIGN,DESIGN
+K240,A,2410.00037,ARCH,First multi-stream audio language model for full-duplex dialogue,DESIGN,DESIGN,DESIGN
+K241,A,2410.00037,TRAIN,Inner Monologue: predicting time-aligned text tokens as prefix to audio tokens,DESIGN,DESIGN,DESIGN
+K242,A,2410.00037,OTHER,Delay between text and audio tokens yields streaming ASR and TTS,DESIGN,DESIGN,DESIGN
+K243,A,2410.00037,EFF,First real-time full-duplex spoken LLM with 160ms theoretical latency,RESULT,RESULT,RESULT
+K244,A,2410.00037,OTHER,State of the art among speech-text models for speech modeling and spoken QA,RESULT,RESULT,RESULT
+K245,A,2410.05355,ARCH,"Falcon Mamba 7B is a new base LLM with a pure Mamba (attention-free) architecture and the first SSLM in the Falcon series, presented as the first competitive attention-free 7B model",DESIGN,DESIGN,DESIGN
+K246,A,2410.05355,ARCH,A pure Mamba design can match or beat Transformer and hybrid designs,RESULT,RESULT,RESULT
+K247,A,2410.05355,DATA,Trained on 5.8T tokens with carefully selected data mixtures,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K248,A,2410.05355,OTHER,Outperforms leading open-weight Transformer models of similar scale,RESULT,RESULT,RESULT
+K249,A,2410.05355,EFF,Significantly faster inference and less memory for long sequence generation; constant memory regardless of context length,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K250,A,2410.05355,OTHER,Weights released publicly under a permissive license,ACCESS,ACCESS,ACCESS
+K251,A,2410.05993,ARCH,First open mixture-of-experts model that is multimodal native,DESIGN,ACCESS,DISPUTED
+K252,A,2410.05993,ARCH,Fine-grained MoE decoder gives faster training and inference than dense decoders through expert specialization,DESIGN,DESIGN,DESIGN
+K253,A,2410.05993,ARCH,"Lightweight 438M visual encoder handles variable-length, variable-size and variable-aspect visual input",DESIGN,DESIGN,DESIGN
+K254,A,2410.05993,CTX,Long multimodal context window of 64k tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K255,A,2410.05993,DATA,Pre-trained on 6.4T language tokens and 400B multimodal tokens using a rigorous curation procedure,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K256,A,2410.05993,TRAIN,4-stage training pipeline that progressively adds capabilities,DESIGN,DESIGN,DESIGN
+K257,A,2410.05993,OTHER,Best-in-class performance; outperforms Pixtral-12B and Llama3.2-11B and is competitive with proprietary models,RESULT,RESULT,RESULT
+K258,A,2410.05993,OTHER,Open-source weights under Apache 2.0 plus a fine-tuning codebase,ACCESS,ACCESS,ACCESS
+K259,A,2411.15242,ARCH,"Switched from a Mamba1 to a Mamba2 backbone, which allows a larger state size at the same throughput",DESIGN,DESIGN,DESIGN
+K260,A,2411.15242,ARCH,"Two alternating shared attention blocks instead of a single shared block, which improves performance against parameter-matched baselines",DESIGN,DESIGN,DESIGN
+K261,A,2411.15242,ARCH,Non-shared LoRAs applied to the shared transformer blocks,DESIGN,DESIGN,DESIGN
+K262,A,2411.15242,ARCH,Rotary position embeddings in the shared attention blocks improve performance,DESIGN,DESIGN,DESIGN
+K263,A,2411.15242,OTHER,Hybrid Mamba2-transformer suite with state-of-the-art performance among open-weight models of its class,DESIGN,DESIGN,DESIGN
+K264,A,2411.15242,EFF,30-50% reduction in time-to-first-token and 6x reduction in KV cache memory compared with transformers,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K265,A,2411.15242,SCALE,Training for up to three trillion tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K266,A,2411.15242,POST,Release of instruction-tuned variants that are competitive with comparable instruct models,ACCESS,ACCESS,ACCESS
+K267,A,2411.15242,DATA,"Open-source release of the Zyda-2 pretraining dataset, unlike prior leading open-weight models",ACCESS,ACCESS,ACCESS
+K268,A,2411.15242,OTHER,Weights released under the Apache 2.0 license,ACCESS,ACCESS,ACCESS
+K269,A,2412.09871,ARCH,"BLT, a new byte-level latent LLM architecture (local encoder/decoder plus latent global transformer with cross-attention) that dynamically allocates compute",DESIGN,DESIGN,DESIGN
+K270,A,2412.09871,ARCH,"Dynamic, learnable entropy-based patching of bytes into patches",DESIGN,DESIGN,DESIGN
+K271,A,2412.09871,SCALE,First flop-controlled scaling study of byte-level models up to 8B parameters and 4T training bytes,RESULT,EVALUATION,DISPUTED
+K272,A,2412.09871,EFF,First byte-level model matching tokenization-based LLM performance at scale; training-flop parity with Llama 3 up to 8B with up to 50% inference flop savings,RESULT,RESULT,RESULT
+K273,A,2412.09871,SCALE,BLT unlocks a new scaling dimension: model size grows with patch size at fixed inference budget,RESULT,RESULT,RESULT
+K274,A,2412.09871,OTHER,Improved robustness to input noise and awareness of sub-word aspects,RESULT,RESULT,RESULT
+K275,A,2412.09871,OTHER,Release of training and inference code,ACCESS,ACCESS,ACCESS
+K276,A,2412.19437,ARCH,Pioneers an auxiliary-loss-free load balancing strategy for MoE that minimizes performance degradation from load balancing,DESIGN,DESIGN,DESIGN
+K277,A,2412.19437,TRAIN,Multi-Token Prediction training objective improves model performance and enables speculative decoding,DESIGN,DESIGN,DESIGN
+K278,A,2412.19437,EFF,FP8 mixed precision training framework validated for the first time on an extremely large-scale model,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K279,A,2412.19437,EFF,"Co-design of algorithms, frameworks and hardware (DualPipe, all-to-all kernels) achieving near-full computation-communication overlap in cross-node MoE training",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K280,A,2412.19437,SCALE,Economical pre-training on 14.8T tokens at 2.664M H800 GPU hours producing the strongest open-source base model,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K281,A,2412.19437,POST,Innovative methodology to distill reasoning capability from long-CoT DeepSeek-R1 models into standard LLMs,DESIGN,DESIGN,DESIGN
+K282,A,2412.19437,TRAIN,Remarkably stable training with no irrecoverable loss spikes or rollbacks,RESULT,RESULT,RESULT
+K283,A,2501.00656,ARCH,"Modified model architecture (RMSNorm, reordered norm, QK-norm, etc.) for better training stability and per-token efficiency",DESIGN,DESIGN,DESIGN
+K284,A,2501.00656,TRAIN,"Training-stability techniques (initialization, z-loss, AdamW epsilon, no weight decay on embeddings, n-gram filtering)",DESIGN,DESIGN,DESIGN
+K285,A,2501.00656,DATA,New specialized mid-training data mix Dolmino Mix 1124,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K286,A,2501.00656,TRAIN,Two-stage pretraining with a mid-training stage (late-stage curriculum),DESIGN,DESIGN,DESIGN
+K287,A,2501.00656,DATA,Micro-annealing technique to assess mid-training data sources cheaply,DESIGN,DESIGN,DESIGN
+K288,A,2501.00656,POST,OLMo 2-Instruct via Tulu 3 recipe with permissive data and multi-stage RLVR,DESIGN,DESIGN,DESIGN
+K289,A,2501.00656,EFF,Infrastructure investments reduce failure rates and increase cluster utilization,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K290,A,2501.00656,OTHER,Base models on Pareto frontier of performance vs training compute,RESULT,RESULT,RESULT
+K291,A,2501.00656,OTHER,"Fully open release of weights, data, code, logs and checkpoints",ACCESS,ACCESS,ACCESS
+K292,A,2501.08313,ARCH,Hybrid architecture: one softmax-attention block after every seven lightning-attention (transnormer) blocks,DESIGN,DESIGN,DESIGN
+K293,A,2501.08313,ARCH,"MoE with 32 experts, 456B total / 45.9B activated parameters",DESIGN,DESIGN,DESIGN
+K294,A,2501.08313,TRAIN,Novel global router load-balancing strategy for MoE training stability,DESIGN,DESIGN,DESIGN
+K295,A,2501.08313,SCALE,First successful large-scale implementation of linear attention,DESIGN,DESIGN,DESIGN
+K296,A,2501.08313,CTX,"Context window of 1M tokens in training, extrapolating to 4M at inference",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K297,A,2501.08313,EFF,"Distributed training framework: EP/ETP, varlen ring attention, improved LASP (LASP+)",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K298,A,2501.08313,EFF,CUDA kernels for lightning attention inference reaching over 75% MFU on H20,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K299,A,2501.08313,DATA,Pre-training corpus curation with reward-based quality enhancement and mixture balancing,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K300,A,2501.08313,OTHER,"Practical experimental methodology for exploring models, datasets, evaluations, algorithms",OTHER,OTHER,OTHER
+K301,A,2501.08313,OTHER,Vision-language model MiniMax-VL-01 via continued training on 512B VL tokens,DESIGN,DATA_SCALE,DISPUTED
+K302,A,2501.08313,OTHER,Public release of weights and cost-effective API,ACCESS,ACCESS,ACCESS
+K303,A,2503.01743,ARCH,"Novel mixture-of-LoRAs modality extension with modality-specific LoRAs and routers on a frozen base LM, unifying text, vision and speech in one model",DESIGN,DESIGN,DESIGN
+K304,A,2503.01743,TOK,Expanded 200K-token vocabulary to better support multilingual applications,DESIGN,DESIGN,DESIGN
+K305,A,2503.01743,ARCH,Group query attention for more efficient long-sequence generation,DESIGN,DESIGN,DESIGN
+K306,A,2503.01743,DATA,Carefully curated synthetic data recipe emphasizing high-quality math and coding data drives performance,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K307,A,2503.01743,OTHER,"State-of-the-art language performance for its size, matching models twice its size on math and coding",RESULT,RESULT,RESULT
+K308,A,2503.01743,OTHER,State-of-the-art code understanding and generation for its size,RESULT,RESULT,RESULT
+K309,A,2503.01743,OTHER,State-of-the-art multimodal performance for its size,RESULT,RESULT,RESULT
+K310,A,2503.01743,OTHER,Strong speech performance: ranks first on OpenASR leaderboard and is the first open-sourced model with speech summarization,RESULT,RESULT,RESULT
+K311,A,2503.01743,POST,"Reasoning-enhanced Phi-4-Mini (distillation pretraining, fine-tuning, roll-out DPO) matches or surpasses larger 7B/8B reasoning models",DESIGN,DESIGN,DESIGN
+K312,A,2503.19786,OTHER,Introduces vision understanding (multimodality) to the Gemma family via a SigLIP encoder,DESIGN,DESIGN,DESIGN
+K313,A,2503.19786,DATA,Wider multilingual coverage via revised data mixture,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K314,A,2503.19786,CTX,Longer context of at least 128K tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K315,A,2503.19786,ARCH,Architecture change reducing KV-cache memory: higher local:global attention ratio (5:1) with short local span (1024),DESIGN,DESIGN,DESIGN
+K316,A,2503.19786,TRAIN,"All models trained with knowledge distillation, outperforming Gemma 2",DESIGN,DESIGN,DESIGN
+K317,A,2503.19786,POST,"Novel post-training recipe improving math, chat, instruction following and multilingual abilities",DESIGN,DESIGN,DESIGN
+K318,A,2503.19786,EFF,Reduced image-processing inference cost by condensing vision embeddings to 256 vectors,DESIGN,DESIGN,DESIGN
+K319,A,2503.19786,OTHER,Pan and Scan method for flexible image resolutions,DESIGN,DESIGN,DESIGN
+K320,A,2503.19786,TOK,"Uses Gemini 2.0 tokenizer (262k vocab), more balanced for non-English",DESIGN,DESIGN,DESIGN
+K321,A,2503.19786,OTHER,Release of all models to the community,ACCESS,ACCESS,ACCESS
+K322,A,2504.03624,ARCH,Hybrid Mamba-Transformer architecture replacing most self-attention layers with Mamba-2 layers,DESIGN,DESIGN,DESIGN
+K323,A,2504.03624,EFF,Up to 3x faster inference with better or on-par accuracy vs similarly sized Transformers,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K324,A,2504.03624,POST,"MiniPuzzle, a new compression via pruning and distillation technique producing Nemotron-H-47B-Base",DESIGN,DESIGN,DESIGN
+K325,A,2504.03624,TRAIN,FP8-based (per-tensor current scaling) training recipe achieving on-par results with BF16,EFFICIENCY,DESIGN,DISPUTED
+K326,A,2504.03624,TRAIN,Keeping first and last 4 GEMMs in BF16 is important for stability and convergence,RESULT,DESIGN,DISPUTED
+K327,A,2504.03624,DATA,Pre-training on up to 20T tokens of high-quality curated and synthetic data,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K328,A,2504.03624,POST,"Base models can be post-trained into VLM, instruct and long-context models",RESULT,RESULT,RESULT
+K329,A,2504.12285,SCALE,"First open-source, native 1-bit LLM at the 2-billion parameter scale, trained on 4T tokens",DESIGN,ACCESS,DISPUTED
+K330,A,2504.12285,OTHER,Native 1-bit LLM trained at scale achieves performance comparable to leading full-precision open-weight models of similar size,RESULT,RESULT,RESULT
+K331,A,2504.12285,EFF,"Significant efficiency advantages: reduced memory footprint, energy consumption and decoding latency",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K332,A,2504.12285,EFF,"Release of weights plus open-source inference implementations for GPU and CPU (custom CUDA kernel, bitnet.cpp)",ACCESS,ACCESS,ACCESS
+K333,A,2504.12285,ARCH,"Architectural innovations specific to the 1-bit paradigm (BitLinear layers with ternary absmean weights, 8-bit activations, subln, ReLU2)",DESIGN,DESIGN,DESIGN
+K334,A,2504.12285,TRAIN,"Training innovations specific to 1-bit training (two-stage high-LR/cooldown schedule, two-stage weight decay, summed SFT loss)",DESIGN,DESIGN,DESIGN
+K335,A,2505.09388,POST,Integration of thinking and non-thinking modes into a single unified model with dynamic mode switching,DESIGN,DESIGN,DESIGN
+K336,A,2505.09388,POST,Thinking budget mechanism letting users allocate inference compute adaptively,DESIGN,DESIGN,DESIGN
+K337,A,2505.09388,POST,Strong-to-weak distillation from flagship models reduces the compute needed to build smaller models,DESIGN,DESIGN,DESIGN
+K338,A,2505.09388,DATA,Multilingual support expanded from 29 to 119 languages and dialects,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K339,A,2505.09388,SCALE,Pre-trained on 36 trillion tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K340,A,2505.09388,DATA,"Training data expanded by using Qwen2.5-VL to extract text from PDFs, plus synthetic data from domain-specific models",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K341,A,2505.09388,TRAIN,"Three-stage pre-training strategy (general, reasoning/knowledge-intensive, long-context)",DESIGN,DESIGN,DESIGN
+K342,A,2505.09388,CTX,"Long-context stage extends the maximum context length from 4,096 to 32,768 tokens",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K343,A,2505.09388,POST,Multi-stage post-training pipeline that supports both thinking and non-thinking modes,DESIGN,DESIGN,DESIGN
+K344,A,2506.05767,DATA,"Scalable, fine-grained three-stage data processing framework (document preparation, rule-based, model-based) for high-quality, diverse pretraining data",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K345,A,2506.05767,DATA,No synthetic data is used during pretraining,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K346,A,2506.05767,OTHER,142B-total/14B-active MoE model achieving performance comparable to Qwen2.5-72B at reduced training and inference cost,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K347,A,2506.05767,EFF,Innovative MoE all-to-all communication/computation overlap based on interleaved 1F1B pipeline scheduling and an efficient grouped GEMM implementation,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K348,A,2506.05767,OTHER,Open-sourcing intermediate training checkpoints every one trillion tokens,ACCESS,ACCESS,ACCESS
+K349,A,2506.21734,ARCH,"Hierarchical Reasoning Model: a new recurrent architecture with two coupled modules, a slow high-level module and a fast low-level module",DESIGN,DESIGN,DESIGN
+K350,A,2506.21734,ARCH,Hierarchical convergence avoids the premature convergence of standard recurrent models,DESIGN,DESIGN,DESIGN
+K351,A,2506.21734,TRAIN,One-step gradient approximation removes the need for BPTT and uses O(1) memory,DESIGN,DESIGN,DESIGN
+K352,A,2506.21734,TRAIN,"Deep supervision across segments, with the hidden state detached between segments",DESIGN,DESIGN,DESIGN
+K353,A,2506.21734,TRAIN,"Adaptive computation time (halting learned with Q-learning), which also gives inference-time scaling",DESIGN,DESIGN,DESIGN
+K354,A,2506.21734,OTHER,"With 27M parameters and about 1000 training samples, and no pre-training, HRM achieves strong results on Sudoku, Maze and ARC",RESULT,RESULT,RESULT
+K355,A,2506.21734,EVAL,Introduces the Sudoku-Extreme benchmark dataset,EVALUATION,EVALUATION,EVALUATION
+K356,A,2507.07024,ARCH,FlexOlmo: a new class of LMs (MoE) supporting distributed training without data sharing and data-flexible inference with opt-in/opt-out of experts,DESIGN,DESIGN,DESIGN
+K357,A,2507.07024,ARCH,"New domain-informed routing: router embeddings initialized from domain embeddings of an off-the-shelf embedder, concatenated at merge time without joint training",DESIGN,DESIGN,DESIGN
+K358,A,2507.07024,TRAIN,Training algorithm where each expert is trained independently with the frozen public model as a shared anchor (training to coordinate),DESIGN,DESIGN,DESIGN
+K359,A,2507.07024,DATA,FlexMix corpus: public mix plus seven domain-specific simulated closed sets,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K360,A,2507.07024,OTHER,41% relative improvement over public model and 10.1% over prior merging methods; surpasses standard MoE at same training FLOPs,RESULT,RESULT,RESULT
+K361,A,2507.11407,POST,Unifies non-reasoning and reasoning modes in a single model,DESIGN,DESIGN,DESIGN
+K362,A,2507.11407,POST,Introduces agentic tool use capability,RESULT,RESULT,RESULT
+K363,A,2507.11407,DATA,Adds Spanish language support alongside English and Korean,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K364,A,2507.11407,SCALE,Significantly more pretraining tokens to bolster world knowledge,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K365,A,2507.11407,DATA,Curation of specialized STEM-domain training data,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K366,A,2507.11407,CTX,Context length extended to 128K tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K367,A,2507.11407,ARCH,Hybrid global/local (sliding window) attention to reduce compute with minimal degradation,DESIGN,DESIGN,DESIGN
+K368,A,2507.11407,SCALE,Two model sizes: 32B and on-device 1.2B,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K369,A,2507.11407,OTHER,"Superior performance vs open-weight models in class, competitive with frontier models",RESULT,RESULT,RESULT
+K370,A,2508.06471,ARCH,GLM-4.5 is an open-source MoE LLM with 355B total parameters and 32B activated parameters,DATA_SCALE,ACCESS,DISPUTED
+K371,A,2508.06471,POST,Hybrid reasoning method supporting both thinking and direct response modes,DESIGN,DESIGN,DESIGN
+K372,A,2508.06471,TRAIN,Multi-stage pre-/mid-training on 23T tokens,DATA_SCALE,DESIGN,DISPUTED
+K373,A,2508.06471,POST,Comprehensive post-training with expert model iteration and reinforcement learning,DESIGN,DESIGN,DESIGN
+K374,A,2508.06471,OTHER,Strong ARC performance; ranks 3rd overall and 2nd on agentic benchmarks with fewer parameters than competitors,RESULT,RESULT,RESULT
+K375,A,2508.06471,OTHER,Release of a compact GLM-4.5-Air (106B) model,DATA_SCALE,ACCESS,DISPUTED
+K376,A,2508.06471,OTHER,Parameter efficiency: lies on Pareto frontier of SWE-bench Verified vs parameters,RESULT,RESULT,RESULT
+K377,A,2508.06471,EVAL,Open-sourced evaluation toolkit for reproducibility,ACCESS,ACCESS,ACCESS
+K378,A,2509.01322,ARCH,Zero-computation experts for dynamic per-token computation budget (18.6B-31.3B active),DESIGN,DESIGN,DESIGN
+K379,A,2509.01322,ARCH,Shortcut-connected MoE (ScMoE) to expand computation-communication overlap,DESIGN,DESIGN,DESIGN
+K380,A,2509.01322,TRAIN,Hyperparameter transfer from smaller proxy models,DESIGN,DESIGN,DESIGN
+K381,A,2509.01322,TRAIN,Model-growth initialization from half-scale checkpoint,DESIGN,DESIGN,DESIGN
+K382,A,2509.01322,TRAIN,"Multi-pronged stability suite: router-gradient balancing, hidden z-loss, optimizer configuration",DESIGN,DESIGN,DESIGN
+K383,A,2509.01322,EFF,Deterministic computation for reproducibility and SDC detection,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K384,A,2509.01322,EFF,Pre-training 560B model on 20T tokens in 30 days with 98.48% availability,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K385,A,2509.01322,EFF,Inference over 100 TPS at $0.7 per million output tokens,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K386,A,2509.01322,DATA,Two-stage pretraining data fusion strategy concentrating reasoning-intensive data,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K387,A,2509.01322,CTX,Mid-training extending context to 128k,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K388,A,2509.01322,POST,Multi-agent synthesis framework for agentic training tasks,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K389,A,2509.01322,EVAL,New benchmarks Meeseeks and VitaBench,EVALUATION,EVALUATION,EVALUATION
+K390,A,2509.01322,OTHER,Competitive performance as non-thinking model with strengths in agentic tasks,RESULT,RESULT,RESULT
+K391,A,2510.26692,ARCH,Kimi Delta Attention (KDA): linear attention refining gated delta rule with fine-grained channel-wise gating,DESIGN,DESIGN,DESIGN
+K392,A,2510.26692,ARCH,Kimi Linear hybrid architecture with 3:1 KDA-to-global attention ratio,DESIGN,DESIGN,DESIGN
+K393,A,2510.26692,EFF,Bespoke chunkwise-parallel algorithm via constrained DPLR variant reducing computation,DESIGN,DESIGN,DESIGN
+K394,A,2510.26692,EFF,Up to 6x higher decoding throughput at 1M context and 75% KV cache reduction,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K395,A,2510.26692,EVAL,Fair empirical validation at 1.4T tokens showing Kimi Linear outperforms full attention in short/long context and RL,RESULT,RESULT,RESULT
+K396,A,2510.26692,OTHER,"Open-source KDA kernels, vLLM integration and checkpoints",ACCESS,ACCESS,ACCESS
+K397,A,2512.02556,ARCH,DeepSeek Sparse Attention (DSA): lightning indexer plus fine-grained top-k token selection that reduces attention complexity while preserving long-context performance,DESIGN,DESIGN,DESIGN
+K398,A,2512.02556,POST,Stable and scalable RL protocol with post-training compute exceeding 10% of pre-training cost,DESIGN,DESIGN,DESIGN
+K399,A,2512.02556,DATA,"Novel large-scale agentic task synthesis pipeline generating over 1,800 environments and 85,000 prompts",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K400,A,2512.02556,OTHER,High-compute variant DeepSeek-V3.2-Speciale achieves gold-medal performance in IMO and IOI 2025,RESULT,RESULT,RESULT
+K401,A,2512.24618,ARCH,Dense Multi-Latent Attention (MLA) architecture for a lightweight 1.96B model,DESIGN,DESIGN,DESIGN
+K402,A,2512.24618,TOK,Novel STEM-oriented vocabulary / multi-stage tokenizer,DESIGN,DESIGN,DESIGN
+K403,A,2512.24618,CTX,128k context window support for long-horizon agent tasks,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K404,A,2512.24618,TRAIN,Commonsense-STEM-Agent multi-stage curriculum progressively shifting data distribution,DATA_SCALE,DESIGN,DISPUTED
+K405,A,2512.24618,TRAIN,Pre-trained from scratch rather than relying on distillation,DESIGN,DESIGN,DESIGN
+K406,A,2512.24618,DATA,Curated ~11T token pre-training corpus,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K407,A,2512.24618,TRAIN,Principled agent-centric training paradigm (agentic mid-training) inducing native agentic capabilities,DESIGN,DESIGN,DESIGN
+K408,A,2512.24618,DATA,"Scalable frameworks for constructing agentic trajectory data (200B tokens) across math, code, deep research, tool use",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K409,A,2512.24618,OTHER,Lightweight open-source agentic LLM outperforming SOTA models of similar or larger size on agent benchmarks,RESULT,ACCESS,DISPUTED
+K410,A,2512.24618,OTHER,"First systematic analysis of agentic pre-training in lightweight LLMs, revealing scalable growth",RESULT,RESULT,RESULT
+K411,A,2601.07022,DATA,"Synthesize 4.5T tokens of high-quality, domain-specific, RL-oriented synthetic data to address data scarcity for underserved languages",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K412,A,2601.07022,DATA,"Progressive bilingual curriculum jointly optimizing composition, quality thresholds and domain coverage across 20T tokens",DATA_SCALE,DESIGN,DISPUTED
+K413,A,2601.07022,POST,"SnapPO, a cyclic off-policy RL framework decoupling generation, reward computation and training for scalable multi-domain RL",DESIGN,DESIGN,DESIGN
+K414,A,2601.07022,ARCH,Solar Open: 102B total / 12B active MoE model trained on 20T tokens,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K415,A,2606.19348,ARCH,Hybrid attention architecture combining Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA) for long-context efficiency,DESIGN,DESIGN,DESIGN
+K416,A,2606.19348,ARCH,Manifold-Constrained Hyper-Connections (mHC) replacing/upgrading conventional residual connections,DESIGN,DESIGN,DESIGN
+K417,A,2606.19348,TRAIN,Muon optimizer for faster convergence and training stability,DESIGN,DESIGN,DESIGN
+K418,A,2606.19348,CTX,Efficient native support for one-million-token context,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K419,A,2606.19348,DATA,"Pre-training on more than 32T diverse, high-quality tokens",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K420,A,2606.19348,POST,Two-stage post-training: specialist SFT+RL experts consolidated via on-policy distillation,DESIGN,DESIGN,DESIGN
+K421,A,2606.19348,EFF,Large reduction in inference FLOPs and KV cache vs DeepSeek-V3.2 at 1M context,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K422,A,2606.19348,EFF,"Single fused MoE kernel overlapping computation, communication and memory access",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K423,A,2606.19348,EFF,Use of TileLang DSL for kernel development,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K424,A,2606.19348,EFF,Batch-invariant and deterministic kernel libraries for bitwise reproducibility,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K425,A,2606.19348,EFF,"Training framework extensions: tensor-level checkpointing, hybrid ZeRO for Muon, mHC implementations, two-stage contextual parallelism",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K426,A,2606.19348,EFF,Heterogeneous KV cache structure with on-disk storage for shared-prefix reuse,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K427,A,2606.19348,EFF,FP4 quantization-aware training for MoE expert weights and indexer QK path in post-training,EFFICIENCY,DESIGN,DISPUTED
+K428,A,2606.19348,OTHER,DeepSeek-V4-Pro-Max redefines state of the art for open models,RESULT,RESULT,RESULT
+K429,B,2001.04063,TRAIN,Novel future n-gram prediction objective predicts multiple future tokens simultaneously to encourage future planning and reduce local-correlation overfitting.,DESIGN,DESIGN,DESIGN
+K430,B,2001.04063,OTHER,ProphetNet achieves new state-of-the-art summarization and question-generation results against models using the same scale of pre-training corpus.,RESULT,RESULT,RESULT
+K431,B,2001.04063,EFF,Large-scale ProphetNet obtains state-of-the-art summarization results using about one-third of BART's pre-training epochs and one-fifth of T5/PEGASUS pre-training corpus.,RESULT,RESULT,RESULT
+K432,B,2001.08210,TRAIN,First complete sequence-to-sequence pre-training by denoising full texts in multiple languages.,DESIGN,DESIGN,DESIGN
+K433,B,2001.08210,POST,A single pre-trained model can be directly fine-tuned for supervised sentence/document translation and unsupervised translation without task-specific modifications.,RESULT,RESULT,RESULT
+K434,B,2001.08210,OTHER,"Multilingual denoising initialization improves sentence-level, document-level and unsupervised MT, including low-resource gains, state-of-the-art results with back-translation and non-degenerate dissimilar-language unsupervised results.",RESULT,DESIGN,DISPUTED
+K435,B,2001.08210,OTHER,Fine-tuning on one language pair enables translation for other pre-trained languages without their bi-text or further training.,RESULT,RESULT,RESULT
+K436,B,2001.08210,OTHER,"Pre-training transfers to languages absent from the pre-training corpus, suggesting partially language-universal initialization.",RESULT,RESULT,RESULT
+K437,B,2001.08210,OTHER,"Extensive analysis identifies factors influencing effective multilingual pre-training, including language count and similarity.",RESULT,RESULT,RESULT
+K438,B,2003.10555,TRAIN,"Introduce replaced token detection: discriminate original tokens from generator replacements, learning over all input positions.",DESIGN,DESIGN,DESIGN
+K439,B,2003.10555,EFF,Learning from all positions improves compute efficiency over masked language modeling.,DESIGN,DESIGN,DESIGN
+K440,B,2003.10555,EFF,"Develop a small, accessible model trainable on one GPU in four days that outperforms comparable BERT and larger GPT.",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K441,B,2003.10555,SCALE,"Scale ELECTRA to large models, matching RoBERTa/XLNet with fewer parameters and one-quarter the compute, and surpassing them with comparable compute.",RESULT,DATA_SCALE,DISPUTED
+K442,B,2003.10555,OTHER,Further-trained ELECTRA-Large surpasses ALBERT on GLUE and establishes a new SQuAD 2.0 state of the art.,RESULT,RESULT,RESULT
+K443,B,2007.14062,ARCH,"A linear-complexity sparse attention architecture combining random, local-window, and global attention.",DESIGN,DESIGN,DESIGN
+K444,B,2007.14062,OTHER,Proves universal approximation of continuous sequence-to-sequence functions with linear attention connections.,RESULT,RESULT,RESULT
+K445,B,2007.14062,OTHER,Proves Turing completeness of sparse-attention transformers under precision assumptions.,RESULT,RESULT,RESULT
+K446,B,2007.14062,ARCH,"Identifies globally attending tokens, including additional global tokens, as important for sparse attention's expressivity and performance.",RESULT,DESIGN,DISPUTED
+K447,B,2007.14062,CTX,Supports sequences up to eight times longer on similar hardware.,EFFICIENCY,DATA_SCALE,DISPUTED
+K448,B,2007.14062,OTHER,"Extended context improves NLP performance, achieving state-of-the-art question answering and document summarization results.",RESULT,RESULT,RESULT
+K449,B,2007.14062,OTHER,Introduces long-context attention-based contextual DNA representations and pretraining for improved promoter-region and chromatin-profile prediction.,DESIGN,DESIGN,DESIGN
+K450,B,2103.06333,OTHER,"PLBART outperforms or rivals state-of-the-art models on code summarization, generation, and translation.",RESULT,RESULT,RESULT
+K451,B,2103.06333,OTHER,Discriminative task results demonstrate PLBART's effectiveness in program understanding.,RESULT,RESULT,RESULT
+K452,B,2103.06333,OTHER,"Analysis shows that PLBART learns program syntax, identifier naming style, and logical flow.",RESULT,RESULT,RESULT
+K453,B,2104.09864,OTHER,Investigates existing relative position encoding approaches.,OTHER,OTHER,OTHER
+K454,B,2104.09864,ARCH,"Introduces Rotary Position Embedding, encoding positional information through rotations of context representations.",DESIGN,DESIGN,DESIGN
+K455,B,2104.09864,CTX,RoPE provides flexibility in sequence length.,DESIGN,DESIGN,DESIGN
+K456,B,2104.09864,ARCH,RoPE provides inter-token dependency that decays with relative distance.,DESIGN,DESIGN,DESIGN
+K457,B,2104.09864,ARCH,RoPE equips linear self-attention with relative position encoding.,DESIGN,DESIGN,DESIGN
+K458,B,2104.09864,EVAL,Evaluates RoFormer on long-text benchmarks and reports better performance than alternatives.,RESULT,RESULT,RESULT
+K459,B,2104.09864,OTHER,Provides theoretical analysis to explain experimental results.,OTHER,OTHER,OTHER
+K460,B,2109.10282,ARCH,"TrOCR jointly uses pretrained image and text Transformers in an end-to-end, convolution-free encoder-decoder OCR model.",DESIGN,DESIGN,DESIGN
+K461,B,2109.10282,TOK,TrOCR generates wordpiece-level text rather than character-level text.,DESIGN,DESIGN,DESIGN
+K462,B,2109.10282,OTHER,"TrOCR achieves state-of-the-art results on printed, handwritten and scene text recognition without complex preprocessing or postprocessing.",RESULT,RESULT,RESULT
+K463,B,2109.10282,OTHER,The authors publicly release TrOCR models and code.,ACCESS,ACCESS,ACCESS
+K464,B,2203.13474,OTHER,"Train and openly release the CodeGen family, up to 16.1B parameters, for program synthesis.",ACCESS,ACCESS,ACCESS
+K465,B,2203.13474,SCALE,Study the emergence of multi-turn program synthesis as model and data scale.,RESULT,OTHER,DISPUTED
+K466,B,2203.13474,OTHER,Introduce multi-turn program synthesis by progressively specifying subproblems in natural language; demonstrate improved synthesis over single-turn specifications.,DESIGN,OTHER,DISPUTED
+K467,B,2203.13474,EVAL,"Introduce MTPB, a novel benchmark of 115 problems for quantitative multi-turn program synthesis evaluation.",EVALUATION,EVALUATION,EVALUATION
+K468,B,2203.13474,EFF,Develop and open-source the custom JAXFORMER training library for scaling models on TPU-v4.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K469,B,2203.13474,EVAL,Demonstrate competitive zero-shot Python code generation against the previous state of the art on HumanEval.,RESULT,RESULT,RESULT
+K470,B,2204.06745,SCALE,"Introduce and publicly release GPT-NeoX-20B, claimed to be the largest dense autoregressive model with publicly available weights at submission.",ACCESS,ACCESS,ACCESS
+K471,B,2204.06745,OTHER,Open-source the training and evaluation code alongside model weights.,ACCESS,ACCESS,ACCESS
+K472,B,2204.06745,OTHER,Make intermediate checkpoints available throughout training at 1000-step intervals to facilitate training-dynamics research.,ACCESS,ACCESS,ACCESS
+K473,B,2204.06745,DATA,Find no evidence of performance loss despite duplicated training data and training for more than one epoch.,RESULT,RESULT,RESULT
+K474,B,2204.06745,EVAL,Find that the previously reported lack of few-shot improvement on advanced knowledge tasks is specific to GPT-3 and does not apply to GPT-NeoX-20B or FairSeq.,RESULT,RESULT,RESULT
+K475,B,2205.01068,OTHER,"Release of the OPT model suite, spanning 125M–175B parameters, for research access.",ACCESS,ACCESS,ACCESS
+K476,B,2205.01068,EFF,OPT-175B achieves performance comparable to GPT-3 with one-seventh of its development carbon footprint.,RESULT,RESULT,RESULT
+K477,B,2205.01068,OTHER,Release of the model-creation logbook and training/experimentation codebase.,ACCESS,ACCESS,ACCESS
+K478,B,2205.06266,ARCH,"Introduce language-specific modular capacity, maintaining constant trainable parameters per language, to mitigate interference and enable positive transfer.",DESIGN,DESIGN,DESIGN
+K479,B,2205.06266,TRAIN,Pre-train language-specific modules from the start rather than adding them post-hoc.,DESIGN,DESIGN,DESIGN
+K480,B,2205.06266,POST,Enable adding unseen languages after pre-training without degrading existing-language performance.,DESIGN,RESULT,DISPUTED
+K481,B,2205.14100,ARCH,GIT simplifies the architecture to one image encoder and one text decoder.,DESIGN,DESIGN,DESIGN
+K482,B,2205.14100,TRAIN,GIT trains the entire network with a single language-modeling task.,DESIGN,DESIGN,DESIGN
+K483,B,2205.14100,SCALE,Scaling pre-training data and model size improves performance.,RESULT,RESULT,RESULT
+K484,B,2205.14100,OTHER,GIT achieves new state-of-the-art results across image/video captioning and question answering.,RESULT,RESULT,RESULT
+K485,B,2205.14100,OTHER,GIT surpasses human performance on TextCaps for the first time.,RESULT,RESULT,RESULT
+K486,B,2205.14100,OTHER,Image-text pre-training enables state-of-the-art video performance without video-dedicated encoders.,RESULT,DESIGN,DISPUTED
+K487,B,2205.14100,OTHER,The authors introduce a generation-based image-classification scheme.,DESIGN,DESIGN,DESIGN
+K488,B,2205.14100,OTHER,The authors introduce generation-based scene text recognition.,DESIGN,DESIGN,DESIGN
+K489,B,2205.14100,SCALE,"The authors present a scaling study across nine benchmarks, three model sizes and three pre-training data scales.",RESULT,OTHER,DISPUTED
+K490,B,2206.12131,DATA,"Collect MVPCorpus, a claimed largest NLG dataset collection, comprising 77 datasets over 11 tasks.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K491,B,2206.12131,TRAIN,Develop NLG-oriented multi-task supervised pre-training by unifying labeled tasks in an instruction-based text-to-text format.,DESIGN,DESIGN,DESIGN
+K492,B,2206.12131,TRAIN,Pre-train task-specific soft prompts to retain specialized knowledge and stimulate task-specific generation capacity.,DESIGN,DESIGN,DESIGN
+K493,B,2206.12131,OTHER,"Demonstrate effectiveness and generality across NLG and unseen tasks, including state-of-the-art results on 13 of 17 datasets.",RESULT,RESULT,RESULT
+K494,B,2210.10341,DATA,BioGPT is a domain-specific generative language model pre-trained on biomedical literature.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K495,B,2210.10341,EVAL,BioGPT achieves state-of-the-art results on biomedical relation extraction and PubMedQA.,RESULT,RESULT,RESULT
+K496,B,2210.10341,EVAL,BioGPT demonstrates improved biomedical text generation.,RESULT,RESULT,RESULT
+K497,B,2210.10341,POST,"The authors design and analyze downstream prompts and target sequence formats, finding natural-language targets preferable to structured formats.",DESIGN,DESIGN,DESIGN
+K498,B,2211.05100,SCALE,"Release of BLOOM, a 176B-parameter open-access language model built through a collaboration of hundreds of researchers.",ACCESS,ACCESS,ACCESS
+K499,B,2211.05100,POST,"BLOOM achieves competitive benchmark performance, with stronger results after multitask prompted finetuning.",RESULT,RESULT,RESULT
+K500,B,2211.05100,OTHER,Documentation of the coordinated process used to develop the model.,OTHER,OTHER,OTHER
+K501,B,2301.03988,DATA,Develop and describe a PII redaction pipeline used for all model-training experiments.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K502,B,2301.03988,EVAL,Create a 400-file annotated benchmark for evaluating PII detection.,EVALUATION,EVALUATION,EVALUATION
+K503,B,2301.03988,ARCH,Investigate MQA and find only a small downstream performance decrease relative to MHA.,RESULT,RESULT,RESULT
+K504,B,2301.03988,TRAIN,Investigate FIM training and find that enabling infilling slightly decreases left-to-right performance.,RESULT,RESULT,RESULT
+K505,B,2301.03988,DATA,Find that filtering training repositories for at least five GitHub stars significantly deteriorates performance.,RESULT,RESULT,RESULT
+K506,B,2301.03988,DATA,Investigate comments-to-code filtering as a training-data preprocessing method.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K507,B,2301.03988,DATA,Find that more aggressive near-duplicate filtering can improve performance.,RESULT,RESULT,RESULT
+K508,B,2301.03988,DATA,Investigate filtering training files with a low character-to-token ratio.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K509,B,2301.03988,OTHER,"Train and release SantaCoder, a 1.1B-parameter model competitive with larger multilingual code models on generation and infilling.",ACCESS,ACCESS,ACCESS
+K510,B,2302.13971,OTHER,"Introduce and release LLaMA, a family of foundation language models ranging from 7B to 65B parameters.",ACCESS,ACCESS,ACCESS
+K511,B,2302.13971,DATA,Demonstrate state-of-the-art models trained exclusively on publicly available datasets.,DATA_SCALE,RESULT,DISPUTED
+K512,B,2302.13971,SCALE,Train on more tokens than typically used to target performance at different inference budgets.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K513,B,2302.13971,SCALE,Find that a 7B model continues improving beyond one trillion training tokens.,RESULT,RESULT,RESULT
+K514,B,2302.13971,OTHER,LLaMA-13B outperforms GPT-3 on most benchmarks despite being approximately ten times smaller.,RESULT,RESULT,RESULT
+K515,B,2302.13971,OTHER,LLaMA-65B is competitive with Chinchilla-70B and PaLM-540B.,RESULT,RESULT,RESULT
+K516,B,2306.05284,ARCH,MusicGen uses a single-stage language model with an efficient framework for codebook interleaving to generate consistent music.,DESIGN,DESIGN,DESIGN
+K517,B,2306.05284,ARCH,Unsupervised melody conditioning enables a single model to follow both textual descriptions and melodic structure.,DESIGN,DESIGN,DESIGN
+K518,B,2306.05284,EFF,The codebook framework extends generation to stereo audio without additional computational cost.,DESIGN,DESIGN,DESIGN
+K519,B,2306.05284,EVAL,Extensive objective and human evaluations examine key design choices and demonstrate superiority over evaluated baselines.,RESULT,EVALUATION,DISPUTED
+K520,B,2306.11644,SCALE,"Introduce phi-1, a substantially smaller code language model with competitive benchmark performance.",RESULT,DATA_SCALE,DISPUTED
+K521,B,2306.11644,DATA,Use high-quality filtered and synthetic textbook-style data to achieve strong code-model performance with substantially less data and compute.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K522,B,2306.11644,POST,Finetuning on coding exercises yields surprising emergent capabilities relative to the pretrained base model.,RESULT,DESIGN,DISPUTED
+K523,B,2306.11644,SCALE,Compare phi-1 with the same-pipeline 350M-parameter phi-1-small to support the role of parameter count in capability emergence.,RESULT,RESULT,RESULT
+K524,B,2309.11419,TRAIN,Two complementary document-reading pre-training tasks learn document order and structure: document-level text recognition and image-to-markdown generation.,DESIGN,DESIGN,DESIGN
+K525,B,2309.11419,ARCH,A shared decoder-only autoregressive Transformer with task-specific prompts unifies spatially-aware and markdown transcription.,DESIGN,DESIGN,DESIGN
+K526,B,2309.11419,POST,Fine-tuning the pre-trained model yields the document-understanding generalist KOSMOS-2.5-CHAT with competitive performance at 1.3B parameters.,RESULT,DESIGN,DISPUTED
+K527,B,2309.11419,DATA,"A large, diverse corpus of 357.4 million document images annotated with bounding boxes or markdown is curated for pre-training.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K528,B,2309.11419,DATA,"An automated data collection, filtering, and quality-control pipeline provides insights for future document-reading research.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K529,B,2309.11419,EVAL,"Two comprehensive benchmarks, OCREval and MarkdownEval, evaluate document-level text recognition and image-to-markdown generation across diverse domains.",EVALUATION,EVALUATION,EVALUATION
+K530,B,2310.06825,OTHER,"Introduce Mistral 7B, a high-performance, efficient 7B model outperforming larger released models.",RESULT,RESULT,RESULT
+K531,B,2310.06825,ARCH,Use grouped-query attention to accelerate inference and reduce decoding memory requirements.,DESIGN,DESIGN,DESIGN
+K532,B,2310.06825,ARCH,Use sliding-window attention to handle longer sequences at reduced computational cost.,DESIGN,DESIGN,DESIGN
+K533,B,2310.06825,POST,"Provide Mistral 7B Instruct, outperforming Llama 2 13B Chat on human and automated benchmarks.",RESULT,RESULT,RESULT
+K534,B,2310.06825,EFF,Provide a reference implementation enabling local and cloud deployment.,ACCESS,ACCESS,ACCESS
+K535,B,2311.16867,OTHER,"Introduce and openly release the Falcon-7B, Falcon-40B, and Falcon-180B model family.",ACCESS,ACCESS,ACCESS
+K536,B,2311.16867,SCALE,"First publicly documented GPT-3-sized model following updated Chinchilla scaling recommendations; largest openly documented pretraining run, at 3.5 trillion tokens.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K537,B,2311.16867,DATA,"Develop RefinedWeb, claimed to be the largest publicly documented high-quality filtered and deduplicated web dataset.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K538,B,2311.16867,DATA,Release a 600-billion-token extract of the web dataset to support open research.,ACCESS,ACCESS,ACCESS
+K539,B,2311.16867,EFF,"Custom distributed training tooling enables efficient pretraining on up to 4,096 A100 GPUs on cost-efficient AWS infrastructure with limited interconnect.",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K540,B,2311.16867,OTHER,Provide extensive public documentation of large-scale Falcon pretraining and its methods.,OTHER,ACCESS,DISPUTED
+K541,B,2311.16867,OTHER,"Falcon-180B nearly matches PaLM-2 Large, claimed to be the best open model and among the top three language models.",RESULT,RESULT,RESULT
+K542,B,2312.00752,ARCH,Input-dependent SSM parameters provide a selection mechanism for content-dependent propagation and forgetting.,DESIGN,DESIGN,DESIGN
+K543,B,2312.00752,EFF,A hardware-aware recurrent parallel-scan algorithm avoids materializing expanded states and improves computational efficiency.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K544,B,2312.00752,ARCH,Mamba simplifies the end-to-end architecture by combining prior SSM and Transformer MLP components into a homogeneous block.,DESIGN,DESIGN,DESIGN
+K545,B,2312.00752,EFF,Mamba provides substantially higher generation throughput than similarly sized Transformers.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K546,B,2312.00752,CTX,Model quality improves with context length on real audio and genomics data up to million-length sequences.,RESULT,RESULT,RESULT
+K547,B,2312.00752,CTX,Mamba solves synthetic copying and induction tasks and extrapolates beyond one million tokens.,RESULT,RESULT,RESULT
+K548,B,2312.00752,OTHER,Mamba achieves state-of-the-art audio and genomics modeling and downstream performance.,RESULT,RESULT,RESULT
+K549,B,2312.00752,OTHER,"Mamba is the first linear-time sequence model to achieve Transformer-quality language modeling, matching models twice its size.",RESULT,RESULT,RESULT
+K550,B,2401.04088,ARCH,Mixtral introduces a sparse MoE language model with eight feedforward experts per layer and two experts selected per token.,DESIGN,DESIGN,DESIGN
+K551,B,2401.04088,EFF,"Sparse activation enables efficient inference: only 13B of 47B parameters are active per token, with faster inference and higher throughput.",DESIGN,DESIGN,DESIGN
+K552,B,2401.04088,OTHER,"Mixtral matches or exceeds Llama 2 70B and GPT-3.5 on most benchmarks, with particular strengths in mathematics, code and multilingual tasks.",RESULT,RESULT,RESULT
+K553,B,2401.04088,CTX,Mixtral supports a 32k-token context and retrieves information across sequence lengths and positions.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K554,B,2401.04088,POST,Mixtral Instruct uses supervised fine-tuning and DPO and surpasses the named competing chat models on human evaluation benchmarks.,DESIGN,DESIGN,DESIGN
+K555,B,2401.04088,OTHER,Mixtral Instruct is presented as exhibiting reduced bias and a more balanced sentiment profile.,RESULT,RESULT,RESULT
+K556,B,2401.04088,OTHER,Both base and instruction-tuned models are released under Apache 2.0.,ACCESS,ACCESS,ACCESS
+K557,B,2401.04088,EFF,The authors contribute vLLM integration using Megablocks CUDA kernels to enable efficient inference with an open-source stack.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K558,B,2402.00838,OTHER,"Introduce OLMo as a competitive, truly open language model and release its full training-to-evaluation framework.",ACCESS,RESULT,DISPUTED
+K559,B,2402.00838,OTHER,Release multiple model variants and hundreds of intermediate training checkpoints for research.,ACCESS,ACCESS,ACCESS
+K560,B,2402.00838,DATA,"Release the full Dolma pretraining data, data-production code, and analysis tools.",ACCESS,ACCESS,ACCESS
+K561,B,2402.00838,EVAL,Provide downstream and perplexity evaluation resources based on Catwalk and Paloma.,EVALUATION,EVALUATION,EVALUATION
+K562,B,2402.00838,POST,Include instruction- and feedback-based model adaptation in the open framework.,DESIGN,DESIGN,DESIGN
+K563,B,2402.16819,SCALE,"Introduces Nemotron-4 15B, a multilingual 15-billion-parameter model trained on 8 trillion tokens.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K564,B,2402.16819,OTHER,Outperforms similarly sized open models in four of seven evaluation areas and is competitive in the others.,RESULT,RESULT,RESULT
+K565,B,2402.16819,OTHER,"Achieves leading multilingual capability at its size, outperforming much larger and multilingual-specialized models.",RESULT,RESULT,RESULT
+K566,B,2402.16819,EFF,Developed as a strong general-purpose model that fits on a single A100 or H100 GPU.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K567,B,2402.16819,OTHER,Achieves better average and low-resource programming-language accuracy than Starcoder and Mistral 7B.,RESULT,RESULT,RESULT
+K568,B,2402.19173,DATA,"Introduces The Stack v2, combining Software Heritage code across 619 programming languages with additional high-quality code-related sources.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K569,B,2402.19173,DATA,"Constructs a training dataset exceeding 900B unique tokens, four times larger than the first StarCoder training dataset.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K570,B,2402.19173,SCALE,"Introduces StarCoder2 models with 3B, 7B, and 15B parameters trained on 3.3–4.3 trillion tokens.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K571,B,2402.19173,CTX,Uses two-stage training to extend context from 4k to 16k.,DESIGN,DESIGN,DESIGN
+K572,B,2402.19173,EVAL,Provides comprehensive evaluation across Code LLM benchmarks.,EVALUATION,EVALUATION,EVALUATION
+K573,B,2402.19173,OTHER,StarCoder2-3B outperforms similarly sized models on most benchmarks and matches or surpasses StarCoderBase-15B.,RESULT,RESULT,RESULT
+K574,B,2402.19173,OTHER,StarCoder2-15B outperforms comparable-size models and matches or outperforms CodeLlama-34B.,RESULT,RESULT,RESULT
+K575,B,2402.19173,OTHER,StarCoder2-15B outperforms DeepSeekCoder-33B on math and code reasoning benchmarks and several low-resource languages.,RESULT,RESULT,RESULT
+K576,B,2402.19173,OTHER,StarCoder2-7B outperforms CodeLlama-7B but trails DeepSeekCoder-6.7B.,RESULT,RESULT,RESULT
+K577,B,2402.19173,OTHER,Releases model weights under an OpenRAIL license and source-code SWHIDs for training-data transparency.,ACCESS,ACCESS,ACCESS
+K578,B,2403.08295,OTHER,"Introduces and releases Gemma, an open lightweight language-model family with 2B and 7B pretrained and fine-tuned checkpoints.",ACCESS,ACCESS,ACCESS
+K579,B,2403.08295,EVAL,"Gemma advances comparable-scale open-model performance, outperforming similarly sized models on 11 of 18 text tasks.",RESULT,RESULT,RESULT
+K580,B,2403.08295,EVAL,Provides comprehensive safety and responsibility evaluations and a detailed account of model development.,EVALUATION,EVALUATION,EVALUATION
+K581,B,2403.19887,ARCH,"A novel hybrid Transformer–Mamba architecture, presented as the first production-grade Attention–SSM hybrid model.",DESIGN,DESIGN,DESIGN
+K582,B,2403.19887,ARCH,Adding MoE to selected hybrid layers increases capacity while keeping active parameter usage manageable.,DESIGN,DESIGN,DESIGN
+K583,B,2403.19887,EFF,A small memory footprint permits single-GPU inference with contexts exceeding 128K tokens.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K584,B,2403.19887,EFF,Long-context throughput is three times that of Mixtral-8x7B.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K585,B,2403.19887,CTX,"Support for 256K context, claimed as the longest supported context among production-grade publicly available models.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K586,B,2403.19887,EVAL,State-of-the-art performance on standard language-model benchmarks and long-context evaluations.,RESULT,RESULT,RESULT
+K587,B,2403.19887,OTHER,"Architectural ablations and insights identify important choices for combining Transformer, Mamba, and expert layers at large scale.",RESULT,RESULT,RESULT
+K588,B,2403.19887,OTHER,Public release of Jamba weights under a permissive license.,ACCESS,ACCESS,ACCESS
+K589,B,2404.07839,OTHER,"Introduce an open RecurrentGemma language-model family, with pretrained and instruction-tuned releases.",ACCESS,ACCESS,ACCESS
+K590,B,2404.07839,ARCH,Use the novel Griffin architecture combining linear recurrence and local attention.,DESIGN,DESIGN,DESIGN
+K591,B,2404.07839,EFF,Fixed-size recurrent state reduces memory requirements and enables efficient long-sequence inference.,DESIGN,DESIGN,DESIGN
+K592,B,2404.07839,OTHER,Achieve comparable performance to similarly sized Gemma models despite using fewer training tokens.,RESULT,RESULT,RESULT
+K593,B,2404.07839,EFF,Release efficient JAX evaluation and fine-tuning code with a specialized TPU recurrence kernel and a reference PyTorch implementation.,ACCESS,ACCESS,ACCESS
+K594,B,2404.14219,OTHER,"Introduce phi-3-mini, a small language model with performance rivaling substantially larger models and suitable for local phone deployment.",RESULT,DATA_SCALE,DISPUTED
+K595,B,2404.14219,DATA,Scale up the phi-2 training-data recipe using heavily filtered public web data and synthetic data.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K596,B,2404.14219,POST,"Further align the model for robustness, safety, and chat use.",DESIGN,DESIGN,DESIGN
+K597,B,2404.14219,SCALE,Provide parameter-scaling results for the more capable 7B phi-3-small and 14B phi-3-medium models.,RESULT,RESULT,RESULT
+K598,B,2404.14219,CTX,"Introduce the phi-3.5 series to enhance multilingual, multimodal, and long-context capabilities.",RESULT,RESULT,RESULT
+K599,B,2404.14219,ARCH,"Introduce phi-3.5-MoE with 16 experts and 6.6B active parameters, claiming superior reasoning, math, and code performance relative to similarly scaled open models.",DESIGN,DESIGN,DESIGN
+K600,B,2404.14219,ARCH,"Introduce phi-3.5-Vision, derived from phi-3.5-mini, supporting reasoning over single-image and multi-image text prompts.",DESIGN,RESULT,DISPUTED
+K601,B,2405.04434,SCALE,DeepSeek-V2 is a released MoE model with 236B total parameters and 21B activated parameters.,DATA_SCALE,ACCESS,DISPUTED
+K602,B,2405.04434,ARCH,Multi-head Latent Attention uses low-rank joint key-value compression to improve inference efficiency.,DESIGN,DESIGN,DESIGN
+K603,B,2405.04434,ARCH,DeepSeekMoE provides economical sparse computation through fine-grained experts and shared expert isolation.,DESIGN,DESIGN,DESIGN
+K604,B,2405.04434,EFF,Supplementary mechanisms control communication overhead and maintain load balance during expert-parallel training.,DESIGN,EFFICIENCY,DISPUTED
+K605,B,2405.04434,DATA,"The authors construct an expanded, higher-quality, multi-source pre-training corpus containing 8.1T tokens.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K606,B,2405.04434,POST,DeepSeek-V2 Chat (SFT) is trained using 1.5M conversational sessions covering multiple domains.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K607,B,2405.04434,POST,GRPO preference alignment produces DeepSeek-V2 Chat (RL).,DESIGN,DESIGN,DESIGN
+K608,B,2405.04434,CTX,DeepSeek-V2 supports a context length of 128K tokens.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K609,B,2405.04434,EFF,"Compared with DeepSeek 67B, DeepSeek-V2 reduces training costs by 42.5%, KV cache by 93.3%, and increases maximum generation throughput 5.76-fold.",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K610,B,2405.04434,OTHER,DeepSeek-V2 achieves top-tier open-source performance and is claimed to be the strongest open-source MoE language model.,RESULT,RESULT,RESULT
+K611,B,2405.04434,OTHER,The authors also release DeepSeek-V2-Lite to support research on MLA and DeepSeekMoE.,ACCESS,ACCESS,ACCESS
+K612,B,2405.04517,ARCH,Exponential gating with normalization and stabilization.,DESIGN,DESIGN,DESIGN
+K613,B,2405.04517,ARCH,sLSTM introduces new memory mixing with scalar memory and scalar updates.,DESIGN,DESIGN,DESIGN
+K614,B,2405.04517,ARCH,Fully parallelizable mLSTM with matrix memory and a covariance update rule.,DESIGN,DESIGN,DESIGN
+K615,B,2405.04517,ARCH,xLSTM blocks integrate the extended cells into residual backbones and stack them into architectures.,DESIGN,DESIGN,DESIGN
+K616,B,2405.16712,ARCH,Zamba introduces a competitive 7B Transformer–SSM hybrid combining Mamba with global shared attention.,DESIGN,DESIGN,DESIGN
+K617,B,2405.16712,ARCH,The novel shared-attention optimization preserves independent attention blocks' modeling performance while saving memory.,DESIGN,DESIGN,DESIGN
+K618,B,2405.16712,OTHER,Zamba is the highest-performing SSM around 7B and the highest-performing available dense SSM.,RESULT,RESULT,RESULT
+K619,B,2405.16712,EFF,Zamba's architecture enables faster inference and substantially lower generation memory.,DESIGN,EFFICIENCY,DISPUTED
+K620,B,2405.16712,TRAIN,"Zamba successfully replicates two-phase training at scale, following general pretraining with high-quality-data annealing.",DESIGN,DESIGN,DESIGN
+K621,B,2405.16712,TRAIN,Rewarming the learning rate before annealing performs better than starting at the final pretraining learning rate.,DESIGN,RESULT,DISPUTED
+K622,B,2405.16712,TRAIN,Exponential learning-rate decay during annealing outperforms linear decay.,DESIGN,RESULT,DISPUTED
+K623,B,2405.16712,OTHER,The authors release checkpoints throughout pretraining and annealing for scientific study.,ACCESS,ACCESS,ACCESS
+K624,B,2405.21060,OTHER,Establish equivalence between state space models and semiseparable matrices.,OTHER,OTHER,OTHER
+K625,B,2405.21060,OTHER,Provide a tensor-contraction proof of the recurrent form of linear attention.,OTHER,OTHER,OTHER
+K626,B,2405.21060,ARCH,Generalize linear attention to structured masked attention.,DESIGN,DESIGN,DESIGN
+K627,B,2405.21060,OTHER,Connect SSMs and structured masked attention through dual linear and quadratic forms.,OTHER,OTHER,OTHER
+K628,B,2405.21060,OTHER,Prove that kernel attention with a fast recurrent form must be an SSM.,OTHER,OTHER,OTHER
+K629,B,2405.21060,EFF,"Introduce a hardware-efficient SSD algorithm using block decompositions, combining linear recurrence and quadratic computation.",DESIGN,DESIGN,DESIGN
+K630,B,2405.21060,ARCH,"Introduce Mamba-2, combining a modified parallel Mamba block with an SSD inner layer.",DESIGN,DESIGN,DESIGN
+K631,B,2405.21060,ARCH,Introduce attention-like heads and a vocabulary of alternative head structures for SSMs.,DESIGN,DESIGN,DESIGN
+K632,B,2405.21060,ARCH,Move data-dependent parameter projections to the beginning of the block in parallel.,DESIGN,DESIGN,DESIGN
+K633,B,2405.21060,ARCH,Introduce grouped-value attention head structure.,DESIGN,DESIGN,DESIGN
+K634,B,2405.21060,OTHER,Train a Mamba-2 model family competitive with Mamba and open-source Transformers.,RESULT,RESULT,RESULT
+K635,B,2405.21060,EFF,Design Mamba-2 to support tensor parallelism with half as many synchronization points per block.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K636,B,2405.21060,EFF,Describe sequence-parallel training for SSMs and Mamba-2 by passing recurrent states between devices.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K637,B,2405.21060,EFF,Enable efficient variable-length Mamba-2 training without padding tokens.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K638,B,2406.12793,OTHER,Introduction of the ChatGLM language-model family.,OTHER,OTHER,OTHER
+K639,B,2406.12793,TRAIN,GLM architecture featuring an autoregressive blank-infilling objective.,DESIGN,DESIGN,DESIGN
+K640,B,2406.12793,SCALE,"GLM-4 pre-training at approximately ten trillion tokens, predominantly Chinese and English.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K641,B,2406.12793,POST,"Multi-stage post-training combining SFT, RLHF, and safety alignment.",DESIGN,DESIGN,DESIGN
+K642,B,2406.12793,EFF,GLM-4-Air offers comparable performance to GLM-4 (0116) with lower latency and inference cost.,RESULT,RESULT,RESULT
+K643,B,2406.12793,POST,GLM-4 All Tools is aligned to understand intent and autonomously select tools.,RESULT,RESULT,RESULT
+K644,B,2406.12793,OTHER,Open release of GLM-4-9B with 128K and 1M context variants.,ACCESS,ACCESS,ACCESS
+K645,B,2406.12793,CTX,Experimental GLM-4-9B-Chat-1M supports a one-million-token context.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K646,B,2406.12793,SCALE,Models with the same pre-training loss exhibit the same downstream performance across different sizes and training-token counts.,RESULT,RESULT,RESULT
+K647,B,2406.12793,OTHER,A pre-training-loss threshold explains the emergence of above-chance performance on some tasks.,RESULT,RESULT,RESULT
+K648,B,2406.12793,CTX,LongAlign provides a comprehensive recipe for long-context alignment.,DESIGN,DESIGN,DESIGN
+K649,B,2406.12793,POST,ChatGLM-Math uses self-critique for mathematical training-data selection.,DESIGN,DATA_SCALE,DISPUTED
+K650,B,2406.12793,POST,ChatGLM-RLHF describes practices for applying PPO and DPO to language-model alignment.,DESIGN,DESIGN,DESIGN
+K651,B,2406.12793,POST,Self-Contrast enables feedback-free alignment through self-generated negative samples.,DESIGN,DESIGN,DESIGN
+K652,B,2406.12793,POST,AgentTuning and AgentInstruct improve agent capabilities using interaction trajectories.,DESIGN,DESIGN,DESIGN
+K653,B,2406.12793,EFF,APAR trains models to plan and execute parallel autoregressive generation.,DESIGN,DESIGN,DESIGN
+K654,B,2406.12793,EVAL,AgentBench evaluates language models as agents.,EVALUATION,EVALUATION,EVALUATION
+K655,B,2406.12793,EVAL,LongBench evaluates long-context handling.,EVALUATION,EVALUATION,EVALUATION
+K656,B,2406.12793,EVAL,AlignBench evaluates Chinese-language alignment.,EVALUATION,EVALUATION,EVALUATION
+K657,B,2406.12793,EVAL,HumanEval-X extends HumanEval evaluation to programming languages beyond Python.,EVALUATION,EVALUATION,EVALUATION
+K658,B,2406.12793,EVAL,NaturalCodeBench evaluates practical programming tasks.,EVALUATION,EVALUATION,EVALUATION
+K659,B,2407.10671,SCALE,Qwen2 introduces a family of dense and MoE models spanning multiple parameter scales.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K660,B,2407.10671,DATA,Qwen2 expands linguistic coverage and improves the quantity and quality of code and mathematics pre-training data.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K661,B,2407.10671,OTHER,Qwen2 surpasses most prior open-weight models and competes with proprietary models across diverse benchmarks.,RESULT,RESULT,RESULT
+K662,B,2407.10671,OTHER,Qwen2 provides robust multilingual capabilities in approximately 30 languages.,RESULT,RESULT,RESULT
+K663,B,2408.00118,OTHER,Introduce and release the Gemma 2 open model family at 2B–27B scale.,ACCESS,ACCESS,ACCESS
+K664,B,2408.00118,ARCH,Apply interleaved local and global attention in Gemma 2.,DESIGN,DESIGN,DESIGN
+K665,B,2408.00118,ARCH,Apply grouped-query attention in Gemma 2.,DESIGN,DESIGN,DESIGN
+K666,B,2408.00118,TRAIN,"Train small models with knowledge distillation instead of next-token prediction, extending distillation to heavily overtrained models.",DESIGN,DESIGN,DESIGN
+K667,B,2408.00118,OTHER,Achieve best performance for model size and compete with models two to three times larger.,RESULT,RESULT,RESULT
+K668,B,2409.02060,OTHER,"Introduce a fully open, state-of-the-art MoE language model and release weights, data, code and logs.",ACCESS,ACCESS,ACCESS
+K669,B,2409.02060,SCALE,Pretrain the sparse 1B-active/7B-total model on approximately five trillion tokens.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K670,B,2409.02060,POST,Create an instruction- and preference-tuned model that exceeds larger instruction models.,RESULT,DESIGN,DISPUTED
+K671,B,2409.02060,EFF,MoEs train approximately twice as fast as dense language models with equivalent active parameters.,RESULT,EFFICIENCY,DISPUTED
+K672,B,2409.02060,OTHER,Provide controlled experiments identifying key MoE and general language-model design choices.,RESULT,RESULT,RESULT
+K673,B,2409.02060,ARCH,Fine-grained routing with many small experts is a critical performant MoE design choice.,RESULT,DESIGN,DISPUTED
+K674,B,2409.02060,ARCH,Dropless token-based routing outperforms expert-based routing.,RESULT,RESULT,RESULT
+K675,B,2409.02060,ARCH,Shared experts are ineffective in the tested MoE setup.,RESULT,RESULT,RESULT
+K676,B,2409.02060,TRAIN,Sparse upcycling has limited benefits except under small compute budgets.,RESULT,RESULT,RESULT
+K677,B,2409.02060,OTHER,Analyze routing and find that routing saturates early in pretraining.,RESULT,RESULT,RESULT
+K678,B,2409.02060,OTHER,Find that experts are rarely co-activated.,RESULT,RESULT,RESULT
+K679,B,2409.02060,OTHER,Find expert specialization by data domain.,RESULT,RESULT,RESULT
+K680,B,2409.02060,OTHER,Find expert specialization by vocabulary.,RESULT,RESULT,RESULT
+K681,B,2409.18869,ARCH,"A unified single transformer trained from scratch on discrete image, text, and video sequences eliminates diffusion and compositional architectures.",DESIGN,DESIGN,DESIGN
+K682,B,2409.18869,TRAIN,State-of-the-art multimodal models trained solely with next-token prediction.,RESULT,DESIGN,DISPUTED
+K683,B,2409.18869,OTHER,"Emu3 surpasses established task-specific models in generation and perception, including SDXL and LLaVA-1.6.",RESULT,RESULT,RESULT
+K684,B,2409.18869,OTHER,Causal next-token prediction enables high-fidelity video generation and future video extension.,DESIGN,DESIGN,DESIGN
+K685,B,2409.18869,TOK,Release of a robust image/video discrete vision tokenizer previously publicly unavailable.,ACCESS,ACCESS,ACCESS
+K686,B,2409.18869,POST,DPO can be applied directly to autoregressive vision generation to align outputs with human preferences.,DESIGN,DESIGN,DESIGN
+K687,B,2409.18869,EFF,Simplification to tokens unlocks scaling potential during both training and inference.,DESIGN,DESIGN,DESIGN
+K688,B,2410.00037,OTHER,"Present Helium, a 7B text language model pretrained on 2.1T public English tokens.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K689,B,2410.00037,TOK,"Introduce Mimi, a neural audio tokenizer combining distilled semantic information with acoustic RVQ tokens.",DESIGN,DESIGN,DESIGN
+K690,B,2410.00037,TRAIN,Introduce improved training tricks for Mimi's semantic-acoustic codec.,DESIGN,DESIGN,DESIGN
+K691,B,2410.00037,ARCH,"Introduce a hierarchical, streaming Moshi audio-language-model architecture supporting real-time generation.",DESIGN,DESIGN,DESIGN
+K692,B,2410.00037,ARCH,"Introduce joint multi-stream input/output audio modeling, removing explicit speaker turns and enabling full-duplex overlap and interruptions.",DESIGN,DESIGN,DESIGN
+K693,B,2410.00037,ARCH,Introduce Inner Monologue: predict time-aligned text before audio to improve linguistic quality and factuality.,DESIGN,DESIGN,DESIGN
+K694,B,2410.00037,OTHER,Derive streaming ASR and TTS by delaying aligned text relative to audio.,DESIGN,DESIGN,DESIGN
+K695,B,2410.00037,EVAL,"Evaluate Moshi components across text understanding, speech quality and spoken question answering, claiming state-of-the-art speech-text performance.",RESULT,RESULT,RESULT
+K696,B,2410.00037,CTX,"Support several minutes of conversational context, demonstrated with five minutes.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K697,B,2410.05355,ARCH,"Introduce the first competitive pure attention-free Mamba 7B model, matching or surpassing leading Transformer and hybrid models at this scale.",RESULT,DESIGN,DISPUTED
+K698,B,2410.05355,EFF,Achieve efficient long-sequence inference with constant memory cost and substantially faster generation.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K699,B,2410.05355,OTHER,Publicly release Falcon Mamba 7B weights under a permissive license.,ACCESS,ACCESS,ACCESS
+K700,B,2410.05993,ARCH,"First open multimodal-native mixture-of-experts model, using a fine-grained MoE decoder for efficient parameter utilization.",DESIGN,DESIGN,DESIGN
+K701,B,2410.05993,OTHER,Provides a quantifiable definition of multimodal-native models based on matching modality-specialized models across input modalities.,OTHER,EVALUATION,DISPUTED
+K702,B,2410.05993,ARCH,Uses a lightweight visual encoder supporting variable visual inputs.,DESIGN,DESIGN,DESIGN
+K703,B,2410.05993,CTX,Provides a 64k-token multimodal context window.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K704,B,2410.05993,DATA,Develops rigorous high-quality data curation from diverse sources for language and multimodal pretraining.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K705,B,2410.05993,TRAIN,"Designs a four-stage from-scratch training pipeline that progressively develops language, multimodal, long-context, and instruction-following capabilities.",DESIGN,DESIGN,DESIGN
+K706,B,2410.05993,OTHER,"Achieves best-in-class open multimodal-native performance across multimodal, language, and coding tasks, competitive with proprietary models.",RESULT,RESULT,RESULT
+K707,B,2410.05993,OTHER,Open-sources model weights and adoption/adaptation code under Apache 2.0.,ACCESS,ACCESS,ACCESS
+K708,B,2410.05993,EFF,Releases a training framework enabling finetuning across diverse data sources and formats with as few as one GPU.,ACCESS,ACCESS,ACCESS
+K709,B,2411.15242,OTHER,"Release a state-of-the-art small-model family at 1.2B, 2.7B and 7.4B scales.",ACCESS,ACCESS,ACCESS
+K710,B,2411.15242,EFF,"Achieve improved inference latency, throughput and memory efficiency relative to comparable transformers.",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K711,B,2411.15242,SCALE,Train the family for up to three trillion tokens.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K712,B,2411.15242,POST,Release competitive instruction-tuned variants alongside the base models.,ACCESS,ACCESS,ACCESS
+K713,B,2411.15242,DATA,Open-source the Zyda-2 pretraining dataset used for the model family.,ACCESS,ACCESS,ACCESS
+K714,B,2411.15242,ARCH,"Replace the Mamba1 backbone with Mamba2, exploiting higher throughput to increase state size and improve performance.",DESIGN,DESIGN,DESIGN
+K715,B,2411.15242,ARCH,"Use two alternating shared attention blocks instead of one, improving performance per parameter and reducing FLOPs.",DESIGN,DESIGN,DESIGN
+K716,B,2411.15242,ARCH,Add non-shared low-rank adapters to shared transformer blocks to increase layer-specific expressivity.,DESIGN,DESIGN,DESIGN
+K717,B,2411.15242,ARCH,Apply rotary position embeddings to shared attention blocks to improve performance.,DESIGN,DESIGN,DESIGN
+K718,B,2412.09871,ARCH,BLT introduces a tokenizer-free architecture mixing byte-level and patch-level representations.,DESIGN,DESIGN,DESIGN
+K719,B,2412.09871,ARCH,Dynamic entropy-based patching groups bytes to allocate compute according to prediction complexity.,DESIGN,DESIGN,DESIGN
+K720,B,2412.09871,SCALE,The authors present the first FLOP-controlled scaling study of byte-level models up to 8B parameters and 4T training bytes.,RESULT,EVALUATION,DISPUTED
+K721,B,2412.09871,EFF,BLT matches training-FLOP-controlled Llama 3 performance while permitting inference FLOP savings up to 50%.,RESULT,RESULT,RESULT
+K722,B,2412.09871,SCALE,BLT introduces a scaling axis that increases model and patch sizes together within a fixed inference budget.,DESIGN,DESIGN,DESIGN
+K723,B,2412.09871,OTHER,"BLT improves robustness to input noise and awareness of sub-word information, including long-tail generalization.",RESULT,RESULT,RESULT
+K724,B,2412.19437,ARCH,Pioneer auxiliary-loss-free expert load balancing to reduce performance degradation.,DESIGN,DESIGN,DESIGN
+K725,B,2412.19437,TRAIN,Multi-token prediction improves model performance and supports speculative decoding acceleration.,DESIGN,DESIGN,DESIGN
+K726,B,2412.19437,TRAIN,"FP8 mixed-precision framework, with first validation on an extremely large-scale model.",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K727,B,2412.19437,EFF,DualPipe pipeline parallelism reduces bubbles and overlaps computation with communication.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K728,B,2412.19437,EFF,Efficient cross-node all-to-all kernels exploit IB and NVLink bandwidth to overcome communication bottlenecks.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K729,B,2412.19437,EFF,Memory-footprint optimizations enable training without costly tensor parallelism.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K730,B,2412.19437,SCALE,Scale to a 671B-parameter MoE with 37B activated parameters.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K731,B,2412.19437,EFF,Economical 14.8T-token pretraining produces the strongest open-source base model.,DATA_SCALE,EFFICIENCY,DISPUTED
+K732,B,2412.19437,POST,"Innovative distillation of long-CoT DeepSeek-R1 reasoning into standard LLMs, preserving output style and length.",DESIGN,DESIGN,DESIGN
+K733,B,2412.19437,OTHER,Educational knowledge performance surpasses other open-source models and approaches leading closed-source models.,RESULT,RESULT,RESULT
+K734,B,2412.19437,OTHER,"Superior open-source factuality, including stronger Chinese factual knowledge than the named closed-source models.",RESULT,RESULT,RESULT
+K735,B,2412.19437,OTHER,State-of-the-art mathematical benchmark performance among non-long-CoT models.,RESULT,RESULT,RESULT
+K736,B,2412.19437,OTHER,Leading coding competition performance and competitive engineering-task performance.,RESULT,RESULT,RESULT
+K737,B,2501.00656,OTHER,"Release the fully open OLMo 2 family at 7B, 13B and 32B scales with complete training artifacts.",ACCESS,ACCESS,ACCESS
+K738,B,2501.00656,ARCH,Modify the model architecture to improve training stability and per-token efficiency.,DESIGN,DESIGN,DESIGN
+K739,B,2501.00656,TRAIN,Develop training interventions that improve pretraining stability.,DESIGN,DESIGN,DESIGN
+K740,B,2501.00656,DATA,"Introduce Dolmino Mix 1124, a specialized mixture that improves downstream capabilities during late-stage curriculum training.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K741,B,2501.00656,TRAIN,"Split pretraining into two stages, using mid-training to add knowledge and address capability deficiencies.",DESIGN,DESIGN,DESIGN
+K742,B,2501.00656,EFF,Introduce micro-annealing to assess individual mid-training data sources at reduced experimentation cost.,EVALUATION,EVALUATION,EVALUATION
+K743,B,2501.00656,POST,Introduce OLMo 2-Instruct using the Tülu 3 recipe and demonstrate that base-model improvements transfer to chat models.,DESIGN,DESIGN,DESIGN
+K744,B,2501.00656,POST,Emphasize permissive post-training data and extend RLVR to multiple stages.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K745,B,2501.00656,EFF,Improve infrastructure monitoring and orchestration to reduce failures and increase cluster utilization.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K746,B,2501.08313,OTHER,Introduce MiniMax-Text-01 and MiniMax-VL-01 with top-tier benchmark performance.,RESULT,RESULT,RESULT
+K747,B,2501.08313,CTX,Support one-million-token training contexts and extrapolate to four million tokens during inference.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K748,B,2501.08313,ARCH,Use a novel hybrid lightning/softmax attention architecture.,DESIGN,DESIGN,DESIGN
+K749,B,2501.08313,ARCH,Integrate lightning attention with MoE to maximize parameter and computational capacity.,DESIGN,DESIGN,DESIGN
+K750,B,2501.08313,SCALE,First successful large-scale deployment of linear attention.,DESIGN,DESIGN,DESIGN
+K751,B,2501.08313,EFF,Develop optimized parallel strategies and computation-communication overlap for MoE and lightning attention.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K752,B,2501.08313,EFF,Design variable-length ring attention to reduce redundant long-context computation.,EFFICIENCY,DESIGN,DISPUTED
+K753,B,2501.08313,EFF,Improve Linear Attention Sequence Parallelism to exploit device parallelism.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K754,B,2501.08313,EFF,Implement lightning-attention inference CUDA kernels achieving over 75% end-to-end MFU on H20.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K755,B,2501.08313,OTHER,"Provide a practical experimental methodology for exploring models, data, evaluations and algorithms.",OTHER,OTHER,OTHER
+K756,B,2501.08313,OTHER,Publicly release model weights and offer a cost-effective API.,ACCESS,ACCESS,ACCESS
+K757,B,2501.08313,TRAIN,Build the vision-language model by continued training on 512 billion vision-language tokens.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K758,B,2501.08313,CTX,Propose a three-stage pretraining procedure to extend the context window to one million tokens.,DESIGN,DESIGN,DESIGN
+K759,B,2503.01743,ARCH,"Unified multimodal model using modality-specific mixture-of-LoRAs and routers with a frozen language backbone, minimizing interference and preserving text capabilities.",DESIGN,DESIGN,DESIGN
+K760,B,2503.01743,DATA,Curated synthetic data recipe emphasizing high-quality math and coding data enables strong compact-model reasoning performance.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K761,B,2503.01743,TOK,Expanded 200K-token vocabulary for multilingual support relative to Phi-3.5-Mini.,DESIGN,DESIGN,DESIGN
+K762,B,2503.01743,ARCH,Group query attention enables more efficient long-sequence generation.,DESIGN,DESIGN,DESIGN
+K763,B,2503.01743,OTHER,"State-of-the-art language understanding and generation performance for the model's size, including reasoning and mathematics.",RESULT,RESULT,RESULT
+K764,B,2503.01743,OTHER,State-of-the-art code understanding and generation performance for the model's size.,RESULT,RESULT,RESULT
+K765,B,2503.01743,OTHER,"State-of-the-art multimodal performance for the model's size, integrating images, text, and speech.",RESULT,RESULT,RESULT
+K766,B,2503.01743,OTHER,Strong multilingual speech recognition and translation performance and first open-source model with speech summarization capability.,RESULT,RESULT,RESULT
+K767,B,2503.01743,POST,"Further reasoning optimization of Phi-4-Mini yields superior reasoning performance for its size, comparable to larger reasoning models.",RESULT,DESIGN,DISPUTED
+K768,B,2503.19786,SCALE,Add a 1B model to the Gemma family.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K769,B,2503.19786,ARCH,Introduce multimodal Gemma 3 models with image understanding through a vision encoder.,DESIGN,DESIGN,DESIGN
+K770,B,2503.19786,DATA,Improve multilingual coverage through a revised data mixture.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K771,B,2503.19786,CTX,Extend context length to 128K tokens.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K772,B,2503.19786,ARCH,Increase the ratio of local to global attention layers to reduce KV-cache memory.,DESIGN,DESIGN,DESIGN
+K773,B,2503.19786,ARCH,Use a short local attention window to reduce KV-cache memory.,DESIGN,DESIGN,DESIGN
+K774,B,2503.19786,ARCH,Condense vision embeddings into 256 vectors to reduce image-processing inference cost.,DESIGN,DESIGN,DESIGN
+K775,B,2503.19786,EFF,Introduce Pan and Scan adaptive windowing for flexible image resolutions.,DESIGN,DESIGN,DESIGN
+K776,B,2503.19786,POST,"Introduce a novel post-training recipe that improves mathematics, chat, instruction following, and multilingual abilities.",DESIGN,DESIGN,DESIGN
+K777,B,2504.03624,ARCH,Nemotron-H introduces hybrid Mamba-Transformer models that replace most self-attention layers with Mamba layers.,DESIGN,DESIGN,DESIGN
+K778,B,2504.03624,EFF,Nemotron-H achieves comparable or better accuracy with up to threefold faster inference than similarly sized Transformer models.,RESULT,RESULT,RESULT
+K779,B,2504.03624,POST,MiniPuzzle combines pruning and distillation to compress models for deployment constraints while largely preserving accuracy.,DESIGN,EFFICIENCY,DISPUTED
+K780,B,2504.03624,TRAIN,An FP8 training recipe achieves accuracy on par with BF16 training and is used to pretrain the 56B model.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K781,B,2504.03624,POST,"Nemotron-H base models support effective post-training for vision-language, instruction following, and long-context capabilities.",RESULT,RESULT,RESULT
+K782,B,2504.12285,SCALE,"First open-source native 1-bit LLM trained at scale, with 2 billion parameters and 4 trillion training tokens.",ACCESS,ACCESS,ACCESS
+K783,B,2504.12285,OTHER,Demonstrate broad task-performance parity between a scaled native 1-bit LLM and similarly sized full-precision models.,RESULT,RESULT,RESULT
+K784,B,2504.12285,EFF,"Achieve substantially reduced memory footprint, energy consumption, and decoding latency.",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K785,B,2504.12285,EFF,Release optimized open-source GPU and CPU inference implementations alongside the model weights.,ACCESS,ACCESS,ACCESS
+K786,B,2505.09388,SCALE,Release of a dense and MoE model family spanning 0.6B to 235B parameters.,ACCESS,ACCESS,ACCESS
+K787,B,2505.09388,POST,Integration of thinking and non-thinking modes into one model.,DESIGN,DESIGN,DESIGN
+K788,B,2505.09388,EFF,Thinking budgets allow adaptive inference computation and latency-performance control.,DESIGN,DESIGN,DESIGN
+K789,B,2505.09388,POST,Strong-to-weak distillation transfers capabilities from larger models to smaller models with improved performance and training efficiency.,DESIGN,DESIGN,DESIGN
+K790,B,2505.09388,DATA,Expanded multilingual pre-training uses 36 trillion tokens covering 119 languages and dialects.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K791,B,2505.09388,DATA,A multimodal data expansion approach extracts text from PDF documents using a finetuned Qwen2.5-VL model.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K792,B,2505.09388,DATA,Domain-specific models generate synthetic mathematical and coding pre-training data.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K793,B,2505.09388,TRAIN,"A three-stage pre-training strategy develops general knowledge, reasoning, and long-context capabilities.",DESIGN,DESIGN,DESIGN
+K794,B,2505.09388,CTX,"Long-context training extends the maximum training context from 4,096 to 32,768 tokens.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K795,B,2505.09388,POST,"Multi-stage post-training develops reasoning through long-CoT cold-start finetuning and reasoning RL, then adds mode fusion and general-domain RL.",DESIGN,DESIGN,DESIGN
+K796,B,2505.09388,OTHER,"Qwen3 achieves state-of-the-art benchmark performance across coding, mathematical reasoning, and agent tasks.",RESULT,RESULT,RESULT
+K797,B,2506.05767,DATA,"A scalable, fine-grained three-stage processing framework produces high-quality, diverse pretraining data, with the process openly documented.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K798,B,2506.05767,EFF,"Release dots.llm1, a 142B-total/14B-active MoE model delivering competitive performance at reduced training and inference cost, pretrained without synthetic data or model distillation.",ACCESS,ACCESS,ACCESS
+K799,B,2506.05767,EFF,An innovative MoE all-to-all communication/computation overlap recipe based on interleaved 1F1B pipeline scheduling.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K800,B,2506.05767,EFF,An efficient grouped GEMM implementation boosts MoE computational efficiency.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K801,B,2506.05767,OTHER,Open-source intermediate checkpoints at every trillion tokens to enable transparency and research into model learning dynamics.,ACCESS,ACCESS,ACCESS
+K802,B,2506.21734,ARCH,Introduces a two-module hierarchical recurrent architecture with distinct computational timescales for deep latent reasoning.,DESIGN,DESIGN,DESIGN
+K803,B,2506.21734,ARCH,Hierarchical convergence preserves computational activity by repeatedly restarting low-level convergence under high-level updates.,DESIGN,DESIGN,DESIGN
+K804,B,2506.21734,TRAIN,"Proposes one-step gradient approximation for HRM training, eliminating BPTT and providing constant-memory backpropagation.",DESIGN,DESIGN,DESIGN
+K805,B,2506.21734,OTHER,"Demonstrates small-model, small-sample reasoning without pretraining or intermediate CoT supervision, including Sudoku and optimal maze pathfinding.",RESULT,RESULT,RESULT
+K806,B,2506.21734,OTHER,"Demonstrates ARC performance exceeding substantially larger, longer-context models.",RESULT,RESULT,RESULT
+K807,B,2507.07024,TRAIN,Independent expert training uses a frozen public model as a shared anchor to teach experts to coordinate without sharing their datasets.,DESIGN,DESIGN,DESIGN
+K808,B,2507.07024,ARCH,"Domain-informed routing initializes expert-specific router embeddings from domain embeddings, tunes them independently, and concatenates them for merging without joint training.",DESIGN,DESIGN,DESIGN
+K809,B,2507.07024,ARCH,"The modular MoE permits flexible inclusion and exclusion of experts during inference, with guarantees for opting out of their associated data.",DESIGN,DESIGN,DESIGN
+K810,B,2507.07024,DATA,FlexMix combines a public training set with seven domain-specific sets approximating closed-data settings.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K811,B,2507.07024,OTHER,The model outperforms prior merging methods and a compute-matched unrestricted MoE while supporting data restrictions.,RESULT,RESULT,RESULT
+K812,B,2507.11407,POST,Unify non-reasoning and reasoning modes in one model.,DESIGN,DESIGN,DESIGN
+K813,B,2507.11407,POST,Introduce agentic tool-use capabilities.,RESULT,RESULT,RESULT
+K814,B,2507.11407,SCALE,Increase pretraining token scale to strengthen world knowledge.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K815,B,2507.11407,DATA,Curate specialized-domain training data to enhance expert knowledge.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K816,B,2507.11407,CTX,Extend maximum context length to 128K tokens.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K817,B,2507.11407,ARCH,Adopt hybrid global/local attention to reduce training and inference computational costs while limiting performance degradation.,DESIGN,DESIGN,DESIGN
+K818,B,2507.11407,OTHER,Add Spanish support while retaining the existing tokenizer and vocabulary.,DATA_SCALE,RESULT,DISPUTED
+K819,B,2507.11407,SCALE,Provide a high-performance 32B model and a small 1.2B model for on-device applications.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K820,B,2507.11407,OTHER,Achieve superior performance against same-class open-weight models and competitive performance against frontier models.,RESULT,RESULT,RESULT
+K821,B,2508.06471,OTHER,"Introduce and release the GLM-4.5 and GLM-4.5-Air model family unifying agentic, reasoning, and coding capabilities.",ACCESS,ACCESS,ACCESS
+K822,B,2508.06471,ARCH,"Introduce the team's first mixture-of-experts model, with 355B total and 32B activated parameters.",DESIGN,DESIGN,DESIGN
+K823,B,2508.06471,POST,Hybrid reasoning supports thinking and immediate/direct-response modes.,DESIGN,DESIGN,DESIGN
+K824,B,2508.06471,TRAIN,Multi-stage training recipe on 23T tokens develops unified ARC capabilities.,DESIGN,DESIGN,DESIGN
+K825,B,2508.06471,POST,Expert model iteration and reinforcement learning in post-training produce strong unified ARC performance.,DESIGN,DESIGN,DESIGN
+K826,B,2508.06471,EFF,"Achieve competitive ARC performance with substantially fewer parameters, including a SWE-bench parameter-performance Pareto frontier.",RESULT,RESULT,RESULT
+K827,B,2508.06471,EVAL,Release an open-source evaluation toolkit for benchmark reproducibility.,ACCESS,ACCESS,ACCESS
+K828,B,2509.01322,ARCH,Zero-computation experts enable context-dependent dynamic computation budgets.,DESIGN,DESIGN,DESIGN
+K829,B,2509.01322,TRAIN,PID-controlled expert bias maintains the average computation budget.,DESIGN,DESIGN,DESIGN
+K830,B,2509.01322,ARCH,Shortcut-connected MoE expands computation-communication overlap for efficient training and inference.,DESIGN,DESIGN,DESIGN
+K831,B,2509.01322,TRAIN,Hyperparameter transfer predicts optimal large-model configurations from smaller proxies.,DESIGN,DESIGN,DESIGN
+K832,B,2509.01322,TRAIN,Model-growth initialization from a refined half-scale checkpoint improves performance.,DESIGN,DESIGN,DESIGN
+K833,B,2509.01322,TRAIN,Principled router-gradient balancing improves training stability.,DESIGN,DESIGN,DESIGN
+K834,B,2509.01322,TRAIN,Hidden z-loss suppresses massive activations for training stability.,DESIGN,DESIGN,DESIGN
+K835,B,2509.01322,TRAIN,Fine-tuned optimizer configurations improve large-scale training stability.,DESIGN,DESIGN,DESIGN
+K836,B,2509.01322,TRAIN,Deterministic computation ensures exact reproducibility and enables silent-data-corruption detection.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K837,B,2509.01322,POST,A multi-stage training pipeline develops advanced agentic capabilities.,DESIGN,DESIGN,DESIGN
+K838,B,2509.01322,DATA,Two-stage pretraining data fusion concentrates reasoning-intensive domains.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K839,B,2509.01322,CTX,Mid-training extends context to 128k for agentic post-training.,DATA_SCALE,DESIGN,DISPUTED
+K840,B,2509.01322,DATA,Multi-agent synthesis generates difficult agentic tasks along three controlled complexity axes.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K841,B,2509.01322,EVAL,Meeseeks is a new iterative-feedback benchmark for multi-turn instruction following.,EVALUATION,EVALUATION,EVALUATION
+K842,B,2509.01322,EVAL,VitaBench is a new real-world-business benchmark for complex task proficiency.,EVALUATION,EVALUATION,EVALUATION
+K843,B,2509.01322,EFF,Architecture-infrastructure co-design achieves rapid training and high-speed low-cost inference.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K844,B,2510.26692,ARCH,Kimi Delta Attention extends the gated delta rule with fine-grained channel-wise forgetting for improved recurrent memory control.,DESIGN,DESIGN,DESIGN
+K845,B,2510.26692,ARCH,Kimi Linear interleaves KDA and global attention at a 3:1 ratio to improve quality while reducing memory and KV-cache usage.,DESIGN,DESIGN,DESIGN
+K846,B,2510.26692,EFF,A specialized constrained DPLR transition enables a hardware-efficient chunkwise-parallel algorithm with less computation than general DPLR.,DESIGN,DESIGN,DESIGN
+K847,B,2510.26692,EVAL,"Matched-scale empirical validation demonstrates superior performance to full attention across short-context, long-context, and RL-style settings.",RESULT,RESULT,RESULT
+K848,B,2510.26692,OTHER,"Release of KDA kernels, vLLM integration, and pretrained and instruction-tuned model checkpoints compatible with existing attention pipelines.",ACCESS,ACCESS,ACCESS
+K849,B,2512.02556,ARCH,DeepSeek Sparse Attention reduces attention computation while preserving long-context performance.,DESIGN,DESIGN,DESIGN
+K850,B,2512.02556,POST,"A stable, scalable reinforcement learning framework enables increased post-training compute and improved reasoning.",DESIGN,DESIGN,DESIGN
+K851,B,2512.02556,DATA,A novel large-scale agentic task synthesis pipeline generates training data to improve tool-use generalization and instruction following.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K852,B,2512.24618,OTHER,Release of a lightweight open-source agentic language model with leading performance at similar or larger scales.,ACCESS,ACCESS,ACCESS
+K853,B,2512.24618,ARCH,Compact dense MLA architecture for a lightweight agentic model.,DESIGN,DESIGN,DESIGN
+K854,B,2512.24618,TOK,Novel STEM-oriented tokenizer vocabulary.,DESIGN,DESIGN,DESIGN
+K855,B,2512.24618,CTX,128k context support enabling long-horizon reasoning and state tracking with a small memory footprint.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K856,B,2512.24618,DATA,Curation of an approximately 11T-token pre-training corpus.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K857,B,2512.24618,TRAIN,Principled Commonsense-STEM-Agent multi-stage curriculum shifting the data distribution toward STEM and agentic tasks.,DATA_SCALE,DESIGN,DISPUTED
+K858,B,2512.24618,TRAIN,Induction of native agentic capabilities by systematically injecting agent-oriented signals during pre-training.,DATA_SCALE,DESIGN,DISPUTED
+K859,B,2512.24618,DATA,"Scalable frameworks synthesizing diverse high-quality agentic trajectories across mathematics, coding, deep research and tool use.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K860,B,2512.24618,OTHER,"First systematic analysis of agentic pre-training in lightweight models, including scalable growth of agent capabilities.",RESULT,RESULT,RESULT
+K861,B,2601.07022,OTHER,"Introduce Solar Open, a bilingual Korean/English open-weight 102B-parameter MoE language model.",DATA_SCALE,DATA_SCALE,DATA_SCALE
+K862,B,2601.07022,DATA,Generate 4.5T tokens of synthetic data to address Korean data scarcity and support RL-oriented reasoning development across training stages.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K863,B,2601.07022,TRAIN,"Progressive bilingual and reasoning-targeted curriculum jointly coordinates data composition, language-aware quality thresholds and domain coverage.",DATA_SCALE,DESIGN,DISPUTED
+K864,B,2601.07022,POST,"Propose SnapPO, a cyclic off-policy RL framework decoupling generation, reward computation and training for scalable multi-domain optimization.",DESIGN,DESIGN,DESIGN
+K865,B,2606.19348,SCALE,Introduce the DeepSeek-V4-Pro and DeepSeek-V4-Flash model family at trillion/hundred-billion parameter scales.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K866,B,2606.19348,CTX,Efficient native support for million-token contexts.,DATA_SCALE,DATA_SCALE,DATA_SCALE
+K867,B,2606.19348,ARCH,Hybrid attention combining Compressed Sparse Attention and Heavily Compressed Attention.,DESIGN,DESIGN,DESIGN
+K868,B,2606.19348,ARCH,Incorporate manifold-constrained hyper-connections to strengthen residual connections.,DESIGN,DESIGN,DESIGN
+K869,B,2606.19348,TRAIN,Introduce Muon optimization for faster convergence and training stability.,DESIGN,DESIGN,DESIGN
+K870,B,2606.19348,EFF,"Single fused MoE kernel overlapping computation, communication, and memory access.",EFFICIENCY,EFFICIENCY,EFFICIENCY
+K871,B,2606.19348,EFF,Employ TileLang to balance kernel-development productivity and runtime efficiency.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K872,B,2606.19348,EFF,Provide efficient batch-invariant deterministic kernel libraries for bitwise reproducibility.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K873,B,2606.19348,EFF,Extend autograd with tensor-level activation checkpointing for fine-grained recomputation control.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K874,B,2606.19348,EFF,Hybrid ZeRO strategy to implement Muon efficiently.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K875,B,2606.19348,EFF,Cost-effective mHC implementation using recomputation and fused kernels.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K876,B,2606.19348,EFF,Two-stage contextual parallelism for compressed attention.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K877,B,2606.19348,EFF,Heterogeneous KV-cache structure and on-disk storage for efficient shared-prefix reuse.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K878,B,2606.19348,POST,FP4 quantization-aware post-training of expert weights and indexer QK path to reduce computation and memory.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K879,B,2606.19348,EFF,Substantially reduced inference FLOPs and KV-cache requirements versus DeepSeek-V3.2 at million-token context.,EFFICIENCY,EFFICIENCY,EFFICIENCY
+K880,B,2606.19348,POST,Two-stage post-training paradigm: train domain specialists and consolidate by on-policy distillation.,DESIGN,DESIGN,DESIGN
+K881,B,2606.19348,OTHER,DeepSeek-V4-Pro-Max sets a new state of the art for open models.,RESULT,RESULT,RESULT

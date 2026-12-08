@@ -1,0 +1,49 @@
+{
+ "arxiv": "2405.04517",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "In this spirit, we integrate the covariance update rule into the LSTM framework, where the forget gate corresponds to decay rate and the input gate to the learning rate,",
+    "page": 4,
+    "source": "Sejnowski, 1977; Dayan & Willshaw, 1991; LSTM",
+    "note": "The report calls mLSTM new (novel matrix memory), but it is built by modifying the LSTM and adding the covariance update rule, which is cited to earlier work. Both are named as sources."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "To empower LSTMs with the ability to revise storage decisions, we introduce exponential gates (red) together with normalization and stabilization.",
+    "page": 3,
+    "source": "LSTM; Milakov & Gimelshein, 2018",
+    "note": "The authors present exponential gating as their own change to LSTM gating. The stabilizer state is cited to Milakov & Gimelshein (2018) on p. 4. Because the report presents the part as new but also names sources, the code is ADAPTED."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Secondly, we modify the LSTM memory structure, obtaining: (i) sLSTM with a scalar memory, a scalar update, and new memory mixing,",
+    "page": 1,
+    "source": "LSTM (Hochreiter & Schmidhuber, 1997)",
+    "note": "sLSTM is presented as the authors' change to the original LSTM. The 'new memory mixing' (heads plus exponential gating) is the part they claim as their own."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "xLSTM architectures are constructed by residually stacking building blocks (Srivastava et al., 2015; He et al., 2016).",
+    "page": 7,
+    "source": "Srivastava et al., 2015; He et al., 2016; Transformer/SSM blocks",
+    "note": "Residual stacking is cited to earlier work, and the block designs are described as 'like Transformers' and 'like State Space Models' (p. 5). Putting the new LSTM cells into these blocks is the authors' own combination, so the code is ADAPTED. The quote mainly shows the cited source for stacking."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "ee91973880a5ca5a96070f48b845880c06323494e8564ff6ecc2fa3a04fe2c7f",
+  "session_id": "e62f393e-a51d-4440-8780-63b409bda701",
+  "cost_usd": 0.713345,
+  "timestamp": "2026-12-07T22:59:55+00:00"
+ }
+}

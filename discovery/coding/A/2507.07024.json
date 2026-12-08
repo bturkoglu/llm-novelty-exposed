@@ -1,0 +1,115 @@
+{
+ "arxiv": "2507.07024",
+ "model": "flex_olmo",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "FlexOlmo: a new class of LMs (MoE) supporting distributed training without data sharing and data-flexible inference with opt-in/opt-out of experts",
+    "category": "ARCH",
+    "quote": "We introduce F LEX O LMO, a new class of language models (LMs) that supports (1) distributed training without data sharing, where different model parameters are independently trained on closed datasets",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Compared to the unrestricted MoE trained without consider-ing data restrictions (§4.3), F LEX O LMO outperforms the FLOP-controlled setting (1× FLOPs, 0.5× Data). It slightly underperforms the data-controlled model (2× FLOPs, 1× Data).",
+    "ablation_page": 9
+   },
+   {
+    "claim": "New domain-informed routing: router embeddings initialized from domain embeddings of an off-the-shelf embedder, concatenated at merge time without joint training",
+    "category": "ARCH",
+    "quote": "We address this by assigning each expert a router embedding, initialized from its domain embedding using an off-the-shelf embedder [13] and further finetuned on its corresponding data during individual expert training.",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "using external embedders for router initialization, compared to using the public model’s hidden states as the initialization (Table 3).",
+    "ablation_page": 9
+   },
+   {
+    "claim": "Training algorithm where each expert is trained independently with the frozen public model as a shared anchor (training to coordinate)",
+    "category": "TRAIN",
+    "quote": "We introduce a training algorithm where each data owner independently trains an expert module using the frozen public model as a shared anchor (Figure 1).",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "We further evaluate F LEX O LMO by removing different components introduced in §3.3: learning to coordinate, router initialization, and the bias term.",
+    "ablation_page": 9
+   },
+   {
+    "claim": "FlexMix corpus: public mix plus seven domain-specific simulated closed sets",
+    "category": "DATA",
+    "quote": "To validate F LEX O LMO, we curate a data mixture called F LEX M IX, which includes a public training set along with seven domain-specific sets (e.g., news, educational text, and Reddit).",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "41% relative improvement over public model and 10.1% over prior merging methods; surpasses standard MoE at same training FLOPs",
+    "category": "OTHER",
+    "quote": "Our approach also outperforms prior model merging methods by 10.1% on average and surpasses the standard MoE trained without data restrictions using the same training FLOPs.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Public model",
+   "Math expert",
+   "Code expert",
+   "Educational Text expert",
+   "Model soup (average)",
+   "Model soup (weighted)",
+   "BTM",
+   "Prompt-based routing (OLMo)",
+   "Prompt-based routing (Llama)",
+   "BTX",
+   "Unrestricted MoE",
+   "OLMo-2 7B"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We compare our method against several baselines, either taken directly from prior work or minimally adapted to our problem setting.",
+   "page": 7
+  },
+  "scores_copied": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Our corpus comprises a single Public Mix and seven closed sets—either real or simulated—which are designed to be disjoint from each other and from the Public Mix.",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "This model contains 32 layers with hidden dimension 4,096 and is trained on our public mix for 1 trillion tokens.",
+   "page": 7
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "The public model is pretrained using 512 H100 GPUs with a global batch size of 4 million tokens for three days.",
+   "page": 7
+  },
+  "renames": [],
+  "note": "Baselines were built by the authors (continued-pretrained dense experts then merged), so they count as rerun. Data is coded PARTIAL rather than FULL: per-source token counts are given (Fig. 5), but some sets, such as the educational PDFs, are not reconstructible. The FlexOlmo-vs-unrestricted-MoE comparison is coded PARTIAL because it is confounded by FLOPs/data. The router-init ablation in Table 3 is matched (Public vs GRIT embeddings). The bias term is introduced only in §3.3, not in the abstract or intro, so it is not listed as a claim. No seeds or variance are reported."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "6f256d850d052d2831ceefcc7931679af81b779ac798fe1b38d827ab9a7c2dd5",
+  "session_id": "52ed7cae-54a4-4611-a782-9c7013eb79b0",
+  "cost_usd": 0.3796102,
+  "timestamp": "2026-12-04T13:21:20+00:00"
+ }
+}

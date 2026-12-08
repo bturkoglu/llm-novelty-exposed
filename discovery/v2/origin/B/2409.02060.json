@@ -1,0 +1,56 @@
+{
+ "arxiv": "2409.02060",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We use dropless token choice routing [58]: For each input token, the learned",
+    "page": 5,
+    "source": "Gale et al., 2022 (MegaBlocks)",
+    "note": "The routing method is explicitly sourced; its comparative performance is this report's finding."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "Komatsuzaki et al. [85] propose turning a dense model into a Mixture-of-Experts model via sparse",
+    "page": 11,
+    "source": "Komatsuzaki et al., 2023",
+    "note": "Sparse upcycling is attributed to earlier work, although the authors ultimately exclude it."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "Dai et al. [39] propose to use small fine-grained experts to allow more combinations of experts",
+    "page": 9,
+    "source": "Dai et al., 2024 (DeepSeekMoE)",
+    "note": "Fine-grained experts are sourced; the 64-expert, 8-active configuration is selected experimentally without a novelty claim."
+   },
+   {
+    "id": "C4",
+    "origin": "ADOPTED",
+    "quote": "Dai et al. [39] propose training with a shared/fixed expert that is always used",
+    "page": 10,
+    "source": "Dai et al., 2024 (DeepSeekMoE)",
+    "note": "Shared experts are attributed to earlier work; their ineffectiveness is this report's finding."
+   },
+   {
+    "id": "C5",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "The approximately twofold speedup is an experimental result, without a claimed new or sourced training part. Earlier speedup citations provide comparisons."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "28d57d13f5b3a2e8f591f58b4fc94790e9312dd00dcecde6e04f23a461dd39cf",
+  "timestamp": "2026-12-07T23:04:53+00:00"
+ }
+}

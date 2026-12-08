@@ -1,0 +1,158 @@
+{
+ "arxiv": "2402.19173",
+ "model": "starcoder2",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Introduces The Stack v2, combining Software Heritage code across 619 programming languages with additional high-quality code-related sources.",
+    "category": "DATA",
+    "quote": "Alongside the SWH repositories spanning 619 programming languages,\n  we carefully select other high-quality data sources, such as GitHub pull requests, Kaggle\n  notebooks, and code documentation.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Constructs a training dataset exceeding 900B unique tokens, four times larger than the first StarCoder training dataset.",
+    "category": "DATA",
+    "quote": "new training set of 900B+ unique tokens, 4× larger than the first StarCoder dataset",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Introduces StarCoder2 models with 3B, 7B, and 15B parameters trained on 3.3–4.3 trillion tokens.",
+    "category": "SCALE",
+    "quote": "We train StarCoder2 models with 3B, 7B, and 15B parameters on\n  3.3 to 4.3 trillion tokens",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Uses two-stage training to extend context from 4k to 16k.",
+    "category": "CTX",
+    "quote": "We start base model training with a 4k context\nwindow and subsequently fine-tune the model with a 16k context window.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Provides comprehensive evaluation across Code LLM benchmarks.",
+    "category": "EVAL",
+    "quote": "and thoroughly evaluate them on a comprehensive set of Code LLM\n  benchmarks.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "StarCoder2-3B outperforms similarly sized models on most benchmarks and matches or surpasses StarCoderBase-15B.",
+    "category": "OTHER",
+    "quote": "The StarCoder2-3B model outperforms other Code LLMs of similar size (StableCode-3B and\n  DeepSeekCoder-1.3B) on most benchmarks. Moreover, it matches or surpasses the performance of\n  StarCoderBase-15B.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "StarCoder2-15B outperforms comparable-size models and matches or outperforms CodeLlama-34B.",
+    "category": "OTHER",
+    "quote": "The StarCoder2-15B model significantly outperforms other models of comparable size (CodeLlama-\n  13B), and matches or outperforms CodeLlama-34B.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "StarCoder2-15B outperforms DeepSeekCoder-33B on math and code reasoning benchmarks and several low-resource languages.",
+    "category": "OTHER",
+    "quote": "we find\n  that StarCoder2-15B outperforms it on math and code reasoning benchmarks, as well as\n  several low-resource languages.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "StarCoder2-7B outperforms CodeLlama-7B but trails DeepSeekCoder-6.7B.",
+    "category": "OTHER",
+    "quote": "The StarCoder2-7B model outperforms CodeLlama-7B but is behind DeepSeekCoder-6.7B.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Releases model weights under an OpenRAIL license and source-code SWHIDs for training-data transparency.",
+    "category": "OTHER",
+    "quote": "We make the model weights available under an OpenRAIL\n  license and ensure full transparency regarding the training data by releasing the SoftWare\n  Heritage persistent IDentifiers (SWHIDs) of the source code data.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "StarCoderBase-3B",
+   "DeepSeekCoder-1.3B",
+   "StableCode-3B",
+   "StarCoderBase-7B",
+   "CodeLlama-7B",
+   "DeepSeekCoder-6.7B",
+   "StarCoderBase-15B",
+   "CodeLlama-13B",
+   "CodeLlama-34B",
+   "DeepSeekCoder-33B"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "All models were\nevaluated at temperature 0.2 and top-p 0.95. Scores reflect mean pass@1 accuracy averaged over 40 samples.",
+   "page": 26
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "The results for non-StarCoder2 models are from the benchmark paper.",
+   "page": 28
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "FULL",
+   "quote": "For the 15B, we include the-stack-v2-train-full dataset and all\nextra data sources listed in §2, resulting in a dataset with 913B+ unique tokens.",
+   "page": 16
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "and train relatively small models within the range of 3.3 to 4.3 trillion tokens.",
+   "page": 3
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "A cumulative of 145,152 hours of computation was performed on hardware of type H100 (TDP of 660W).",
+   "page": 22
+  },
+  "renames": [],
+  "note": "Claims are restricted to the abstract and introduction; architectural changes described only in §6.1 are outside C1's scope. Comparators come from Table 9. Evaluation provenance is mixed: common-setting evaluations are described, while Tables 13 and 16 explicitly copy comparator results. No independent evaluation of StarCoder2 is identified. CRUXEval noise estimates concern sampling and benchmark selection, not independent training runs. FULL data disclosure reflects named sources, preprocessing details, and per-source token volumes and model inclusion in Table 4."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "f4c8051aa5ef4ca55850f8b1baad3f521a5e6f071f140214158cca6485f9b329",
+  "timestamp": "2026-12-04T13:24:18+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

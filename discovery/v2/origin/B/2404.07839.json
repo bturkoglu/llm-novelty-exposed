@@ -1,0 +1,24 @@
+{
+ "arxiv": "2404.07839",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "We make only a single modification to the Griffin architec-  unwanted or unsafe utterances, and to filter out personal or\n  ture (De et al., 2024), which is to multiply the input embed-",
+    "page": 1,
+    "source": "Griffin (De et al., 2024)",
+    "note": "The report modifies the earlier Griffin architecture by scaling input embeddings. The quote preserves the supplied text’s interleaved columns."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "7e9333df966aba66564c1c8c028916c61129f90d40b9a3eb685d0b6e246ea018",
+  "timestamp": "2026-12-07T23:01:54+00:00"
+ }
+}

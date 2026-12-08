@@ -1,0 +1,120 @@
+{
+ "arxiv": "2302.13971",
+ "model": "llama",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Introduce and release LLaMA, a family of foundation language models ranging from 7B to 65B parameters.",
+    "category": "OTHER",
+    "quote": "resulting models, called LLaMA, ranges from 7B\n  all our models to the research community1 .\n  to 65B parameters with competitive performance",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Demonstrate state-of-the-art models trained exclusively on publicly available datasets.",
+    "category": "DATA",
+    "quote": "state-of-the-art models using publicly avail-  improve even after 1T tokens.\n  able datasets exclusively, without resorting\n  to proprietary and inaccessible datasets.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Train on more tokens than typically used to target performance at different inference budgets.",
+    "category": "SCALE",
+    "quote": "formance at various inference budgets, by training\n  65B is competitive with the best models,  on more tokens than what is typically used.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Find that a 7B model continues improving beyond one trillion training tokens.",
+    "category": "SCALE",
+    "quote": "of tokens, and show that it is possible to train  that the performance of a 7B model continues to\n  state-of-the-art models using publicly avail-  improve even after 1T tokens.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "LLaMA-13B outperforms GPT-3 on most benchmarks despite being approximately ten times smaller.",
+    "category": "OTHER",
+    "quote": "LLaMA-13B outperforms GPT-3 on most bench-\n  Large Languages Models (LLMs) trained on mas-  marks, despite being 10× smaller.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "LLaMA-65B is competitive with Chinchilla-70B and PaLM-540B.",
+    "category": "OTHER",
+    "quote": "65B is competitive with the best models,  on more tokens than what is typically used. The\n  Chinchilla-70B and PaLM-540B.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "ONE",
+   "quote": "this paper, we only conducted a single experiment",
+   "page": 7
+  },
+  "comparators": [
+   "GPT-3",
+   "Gopher",
+   "Chinchilla",
+   "PaLM",
+   "PaLM-cont",
+   "Minerva",
+   "LaMDA",
+   "GPT-NeoX"
+  ],
+  "rerun": {
+   "value": "NO",
+   "quote": "In Table 3, we compare with existing models  13B  61.6  47.2\nof various sizes and report numbers from the cor-  LLaMA\n  33B  64.1  48.3\nresponding papers.",
+   "page": 5
+  },
+  "scores_copied": {
+   "value": "YES",
+   "quote": "The numbers for PaLM and Minerva\n  are taken from Lewkowycz et al. (2022), and we",
+   "page": 5
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "FULL",
+   "quote": "training, for each subset we list the sampling propor-\nmains. For the most part, we reuse data sources  tion, number of epochs performed on the subset when\n  training on 1.4T tokens, and disk size.",
+   "page": 2
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "params  dimension  n heads  n layers  learning rate  batch size  n tokens\n  6.7B  4096  32  32  3.0e−4  4M  1.0T",
+   "page": 3
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "LLaMA-33B  A100-80GB  400W  530,432  233 MWh  90\n  LLaMA-65B  A100-80GB  400W  1,022,362  449 MWh  173",
+   "page": 11
+  },
+  "renames": [],
+  "note": "Quotes preserve the supplied column interleaving and line breaks. C1 is restricted to abstract/introduction contributions; Section 2 attributes architectural choices to prior work. Comparators cover Section 3 results tables. ONE refers specifically to the instruction-finetuning experiment; repeated pretraining seeds are not reported. Comparator scores are explicitly copied, with no comparator reruns reported. FULL reflects named sources and sampling proportions in Table 1 and Section 2.1. Author-run evaluations using external scoring APIs do not establish independent third-party evaluation."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "104b050413937471117f70589579917677253fef8e1c5ae818b6241b8ecf015c",
+  "timestamp": "2026-12-04T13:22:14+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

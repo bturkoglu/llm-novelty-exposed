@@ -1,0 +1,49 @@
+{
+ "arxiv": "2411.15242",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We apply Rotary Position Embeddings (Su et al., 2023)",
+    "page": 2,
+    "source": "Su et al., 2023",
+    "note": "RoPE is cited to Su et al. and applied to the shared attention blocks. The performance gain is an empirical finding, not a claim of novelty. The quote is the contiguous part of the line before the column break."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "of a single shared block as in Zamba1. This improves",
+    "page": 2,
+    "source": "Zamba1 (Glorioso et al., 2024)",
+    "note": "Presented as the authors' own change to their earlier Zamba1 single shared block: 'We use two alternating shared attention blocks instead of a single shared block as in Zamba1'. Interleaved columns limit the quote to the contiguous span."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "a Mamba2 (Dao & Gu, 2024) backbone. We found",
+    "page": 2,
+    "source": "Dao & Gu, 2024",
+    "note": "The Mamba2 backbone is taken from Dao & Gu (2024) and replaces Mamba1 (Gu & Dao, 2023). The state-size trade-off is how they use it, not a change to the part."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "We apply non-shared Low-Rank Adapters (LoRAs) (Hu",
+    "page": 2,
+    "source": "Hu et al., 2021",
+    "note": "LoRA is cited to Hu et al. 2021. Putting non-shared LoRAs on shared transformer blocks is the authors' own combination, presented as giving each shared block extra expressivity, so I coded ADAPTED rather than ADOPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "0dd4e8ee278882eeea8002532b369d7aad49b8d540c0cf48cf02c721caebcfb2",
+  "session_id": "aacc0dc2-b945-4fa5-bb54-327c7c7f6672",
+  "cost_usd": 0.22800099999999998,
+  "timestamp": "2026-12-07T23:01:25+00:00"
+ }
+}

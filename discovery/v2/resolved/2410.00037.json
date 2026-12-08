@@ -1,0 +1,82 @@
+{
+ "arxiv": "2410.00037",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 26,
+    "quote": "In that context, modeling RVQ tokens with an RQ-Transformer significantly improves perplexity over using separate classification heads.",
+    "reason": "The authors explicitly propose Moshi's hierarchical streaming architecture (combining Helium with a smaller Depth/RQ-Transformer) as a novel ARCH contribution on p. 3. Table 5 (p. 25) and Section 5.3 (p. 26) report a controlled with-vs-without ablation of the RQ-Transformer against independent classification heads at matched Helium initialization, audio pretraining, and delay patterns (perplexity 36.8 vs 135.4 at [0,2,2,2,2,2,2,2] and 40.3 vs 42.2 at [0,1,2,3,4,5,6,7]), and Table 6 (p. 25) additionally ablates streaming delay patterns and depthwise parametrization under matched settings."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only1",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "The authors explicitly claim the first multi-stream audio language model jointly modeling input and output audio streams for full-duplex dialogue as a novel ARCH contribution (p. 2, p. 3). No controlled ablation comparing multi-stream parallel modeling against a single-stream or turn-based alternative at matched settings is reported (Table 7 on p. 27 only compares sequential training stages across pretraining and multi-stream instruct finetuning)."
+   },
+   {
+    "ablation": "YES",
+    "item_id": "B_only0",
+    "keep": true,
+    "page": 24,
+    "quote": "using adversarial losses only, with a MUSHRA score of 81.0 against 58.8 when using the mix of loss functions used in Encodec.",
+    "reason": "The authors explicitly state in the contribution list (p. 3) that they introduce improved training tricks for Mimi (specifically training with adversarial losses only and applying a 50% quantization rate during training, which are TRAIN objective/procedure claims). Both are directly ablated at matched settings in Section 5.2: Table 4 (p. 24) compares matched causal 12.5Hz 1.1kbps distilled Mimi models trained with adversarial losses only vs Encodec's mix of reconstruction and adversarial losses (MUSHRA 81.0 vs 58.8), and Table 3 (p. 24) ablates the 50% quantization rate."
+   },
+   {
+    "ablation": "YES",
+    "item_id": "B_only1",
+    "keep": false,
+    "page": 26,
+    "quote": "In that context, modeling RVQ tokens with an RQ-Transformer significantly improves perplexity over using separate classification heads.",
+    "reason": "Duplicate of A_only0: both quote the exact same sentence on p. 3 proposing Moshi's hierarchical streaming architecture combining Helium with a smaller Transformer. Set keep=false to maintain one entry per distinct claim (underlying ablation is YES, per Table 5 and Section 5.3 on pp. 25-26)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only2",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Duplicate of A_only1: both refer to the same ARCH contribution extending Moshi to model input and output audio streams in parallel for full-duplex dialogue (p. 2 introduction and p. 3 contribution bullet). Set keep=false to maintain one entry per distinct claim (underlying ablation is NO)."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ],
+  [
+   "B_only1",
+   "B_only"
+  ],
+  [
+   "B_only2",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 11795,
+   "output_tokens": 36280,
+   "thinking_tokens": 35459,
+   "cache_read_tokens": 11655,
+   "total_tokens": 48075
+  },
+  "status": "SUCCESS"
+ }
+}

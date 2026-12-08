@@ -1,0 +1,118 @@
+{
+ "arxiv": "2109.10282",
+ "model": "trocr",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "TrOCR is the first end-to-end Transformer OCR model to jointly use pre-trained image and text Transformers for text recognition",
+    "category": "ARCH",
+    "quote": "this is the first work that jointly leverages pre-trained image and text Transformers for the text recognition task in OCR.",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "Table 2: Ablation study of pretrained model initialization,  data augmentation and two stages of pre-training on the",
+    "ablation_page": 4
+   },
+   {
+    "claim": "A standard convolution-free Transformer encoder-decoder that needs no complex pre/post-processing steps",
+    "category": "ARCH",
+    "quote": "TrOCR achieves state-of-the-art results with a stan-  dard Transformer-based encoder-decoder model, which  is convolution free and does not rely on any complex",
+    "page": 2,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Table 1: Ablation study on the SROIE dataset, where all the",
+    "ablation_page": 4
+   },
+   {
+    "claim": "Outperforms current state-of-the-art models on printed, handwritten and scene text recognition",
+    "category": "OTHER",
+    "quote": "Experiments show that the TrOCR model outperforms the",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Pre-trained on large-scale synthetic data and fine-tuned on human-labeled datasets",
+    "category": "DATA",
+    "quote": "simple but effective, and can be pre-trained with large-scale  ing large-scale pre-trained models unexplored. 2) as image",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Models and code are publicly released",
+    "category": "OTHER",
+    "quote": "The TrOCR models and code are publicly available at  https://aka.ms/trocr.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "CRNN",
+   "Tesseract OCR",
+   "H&H Lab",
+   "MSOLab",
+   "CLOVA OCR",
+   "Bluche and Messina 2017",
+   "Kang et al. 2020",
+   "Diaz et al. 2021",
+   "PlugNet",
+   "SRN",
+   "VisionLAN",
+   "ViTSTR-B",
+   "ABINet",
+   "PARSeqA",
+   "MaskOCR"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "we also evaluate the CRNN baseline model and the Tesseract",
+   "page": 5
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "F1) on the SROIE dataset, where the baselines come",
+   "page": 4
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "In total, the first-stage  pre-training dataset contains 684M textlines.",
+   "page": 4
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "OCR encoder-decoder model, not an LLM. Data sizes are given only as textline counts, not tokens, so tokens_disclosed=N. Hardware is given (32 V100s) but no training duration, so compute_disclosed=N. The convolution-free claim is coded PARTIAL: Table 1 compares a ResNet50 encoder with DeiT/BEiT encoders using the same decoder and SROIE data, but the encoders had different pre-training, so the comparison is confounded. Table 3's SROIE baselines come from the leaderboard, while CRNN and Tesseract were run by the authors, so rerun and scores_copied are both MIXED. No seeds or multiple runs are reported."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "df9968bfe039a6df1533c37bcea68bac4a231360e83154a46025bfaf818787c0",
+  "session_id": "d3229378-6334-4775-ad1c-b63badcb4cb2",
+  "cost_usd": 0.25432619999999995,
+  "timestamp": "2026-12-04T13:18:55+00:00"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "arxiv": "2302.13971",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "improvements that were subsequently proposed,\nand used in different models such as PaLM.",
+    "page": 3,
+    "source": "GPT3; Zhang and Sennrich, 2019; PaLM; Shazeer, 2020; GPTNeo; Su et al., 2021",
+    "note": "The named modifications reuse earlier improvements: pre-normalization from GPT3, RMSNorm from Zhang and Sennrich, SwiGLU from Shazeer/PaLM, and RoPE from Su et al./GPTNeo."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "76f890120018aec74d4f4e395b30e09a890f606161c909a42420699ad8d9e108",
+  "timestamp": "2026-12-07T23:00:26+00:00"
+ }
+}

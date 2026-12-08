@@ -1,0 +1,41 @@
+{
+ "arxiv": "2408.00118",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We also train the 2B and 9B models with knowledge distillation (Hinton et al., 2015) instead of next token prediction.",
+    "page": 1,
+    "source": "Hinton et al., 2015",
+    "note": "Knowledge distillation is cited to Hinton et al. 2015. The new part is using it to train far beyond the compute-optimal token count, which is a new way of using the method rather than a change to it. That makes ADOPTED the more direct reading, though ADAPTED is arguable."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "we apply several known technical modifications to the Transformer architecture, such as interleaving local-global attentions (Beltagy et al., 2020a) and group-query attention (Ainslie et al., 2023).",
+    "page": 1,
+    "source": "Ainslie et al., 2023",
+    "note": "Called a known modification and cited. Page 2 also says 'Grouped-Query Attention (Ainslie et al., 2023). We use GQA with num_groups = 2'."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "we apply several known technical modifications to the Transformer architecture, such as interleaving local-global attentions (Beltagy et al., 2020a) and group-query attention (Ainslie et al., 2023).",
+    "page": 1,
+    "source": "Beltagy et al., 2020a",
+    "note": "Called a known modification and cited. Page 2 cites Beltagy et al. 2020a,b for the sliding-window layers and Luong et al. 2015 for the global attention layers."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "d6f474e08290adf55f1f8f8d8650e7027992d78778afd0d6609fef292acde008",
+  "session_id": "8e825b2f-d057-40ad-9a16-ffbde7294aa0",
+  "cost_usd": 0.279481,
+  "timestamp": "2026-12-07T23:00:28+00:00"
+ }
+}

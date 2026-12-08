@@ -1,0 +1,61 @@
+{
+ "arxiv": "2412.09871",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "PARTIAL",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 18,
+    "quote": "Table 7 Ablations on the use of Cross Attention for a 1B BLT model trained on 100B bytes.",
+    "reason": "Core ARCH novelty claim explicitly stated as Contribution 1 on p.2 (the BLT byte-level latent architecture), so keep=true. Ablation is PARTIAL: controlled tabular ablations at 1B/100B bytes test individual architectural sub-components (cross-attention in Table 7, n-gram hash embeddings in Table 8, local encoder/decoder layer allocation in Table 9, pp.18-19), whereas full BLT vs non-BLT architecture comparisons are either BPB curves only without a table (Figure 6, pp.10-11; Figure 1, p.2) or confounded in benchmark tables (Table 1 adjusts BLT-Entropy's inference threshold from 0.6 to 0.1 at extra inference cost and trains BLT-Space on 6T vs 4.4-4.5T bytes; Table 6's space patching omits cross-attention per footnote 7, and BLT matches the Latent Transformer to the BPE Transformer while adding local encoder/decoder and hash tables, p.11). Conservatively coded as PARTIAL."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 18,
+    "quote": "Table 7 Ablations on the use of Cross Attention for a 1B BLT model trained on 100B bytes.",
+    "reason": "Duplicate of A_only0: both refer to the exact same BLT architecture contribution (described on p.1 as a tokenizer-free architecture mixing byte and patch information via local encoder/decoder and latent patch representations, and summarized as Contribution 1 on p.2). Per the protocol ('One entry per distinct claim'), drop B_only0 (keep=false) in favor of A_only0's more complete formulation to avoid double-counting. Underlying ablation status is PARTIAL for the same reasons as A_only0."
+   }
+  ],
+  "fields": [
+   {
+    "field": "scores_copied",
+    "page": 15,
+    "quote": "We use the same evaluation setup in all tasks and the original prompts from Huggingface.",
+    "reason": "No comparator scores are copied from other reports. The primary baseline models (Llama 3 BPE in Tables 1, 4, 6; Llama 2/3 BPE, Megabyte++, and SpaceByte in Figures 1 and 6) are trained and evaluated by the authors themselves on matched datasets (pp.10-12, 14, 17). The external pretrained Llama 3.1 comparator included in Tables 3 and 5 is explicitly evaluated by the authors under the same setup (p.15; p.16: 'we include the original LLaMA 3.1 model trained on 15T tokens in Table 5 and evaluate it against the BLT derived from LLaMA 3').",
+    "value": "NO"
+   },
+   {
+    "field": "compute_disclosed",
+    "page": 0,
+    "quote": "",
+    "reason": "No training compute (GPU/TPU hours, hardware x duration, or total training FLOP count) is reported for the flagship 8B BLT model (Table 1 states only 'an equivalent flop budget', pp.11-12). Coder 2's Table 2 citation (p.12) reports per-byte inference FLOPs ('equal inference flops per byte'), not training compute. Figures 1, 6, and 8 only display log-scale 'Total Training FLOPs' axes (10^20-10^22) for scaling/ablation plots without disclosing concrete training compute figures. Conservatively coded as N.",
+    "value": "N"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 28088,
+   "output_tokens": 45092,
+   "thinking_tokens": 44224,
+   "cache_read_tokens": 0,
+   "total_tokens": 73180
+  },
+  "status": "SUCCESS"
+ }
+}

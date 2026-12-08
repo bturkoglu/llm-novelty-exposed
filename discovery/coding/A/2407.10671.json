@@ -1,0 +1,136 @@
+{
+ "arxiv": "2407.10671",
+ "model": "qwen2",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Release of a suite of base and instruction-tuned models from 0.5B to 72B parameters, both dense and MoE",
+    "category": "SCALE",
+    "quote": "We release a comprehensive suite of foundational and instruction-tuned language models, encompassing a parameter range from 0.5 to 72 billion, featuring dense models and a Mixture-of-Experts",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "A Mixture-of-Experts model with 57B total parameters and 14B activated per token",
+    "category": "ARCH",
+    "quote": "plus a Mixture-of-Experts (MoE) model with 57 billion parameters, of which 14 billion are activated for each token",
+    "page": 3,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Pre-training on a high-quality dataset of over 7 trillion tokens with more and better code and mathematics data",
+    "category": "DATA",
+    "quote": "All models were pre-trained on a high-quality, large-scale dataset comprising over 7 trillion tokens, covering a wide range of domains and languages.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Post-training with supervised fine-tuning and DPO for alignment with human preferences",
+    "category": "POST",
+    "quote": "Regarding post-training, all models underwent supervised fine-tuning and direct preference optimization",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Strong multilingual ability in about 30 languages",
+    "category": "OTHER",
+    "quote": "Qwen2 demonstrates robust multilingual capabilities, proficient in approximately 30 languages",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Outperforms most prior open-weight models, including Qwen1.5, and is competitive with proprietary models",
+    "category": "OTHER",
+    "quote": "Qwen2 surpasses most prior open-weight models, including its predecessor Qwen1.5, and exhibits competitive performance relative to proprietary models",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Small models designed for deployment on portable devices",
+    "category": "EFF",
+    "quote": "The smaller models, specifically Qwen2-0.5B and Qwen2-1.5B, are designed for easy deployment on portable devices such as smartphones, earphones, and smart glasses.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Mixtral-8x22B",
+   "Llama-3-70B",
+   "Qwen1.5-72B",
+   "Qwen1.5-110B",
+   "Jamba",
+   "Mixtral-8x7B",
+   "Yi-1.5-34B",
+   "Qwen1.5-32B",
+   "Mistral-7B",
+   "Gemma-7B",
+   "Llama-3-8B",
+   "Qwen1.5-7B",
+   "Phi-2",
+   "Gemma-2B",
+   "Qwen1.5-1.8B"
+  ],
+  "rerun": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "we have collected a significantly larger volume of high-quality code, mathematics, and multilingual data, enhancing the model's capa-",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "the pre-training data was expanded from 3 trillion tokens in Qwen1.5 (Qwen Team, 2024a) to 7 trillion tokens.",
+   "page": 6
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "I coded claims only from the abstract and introduction. GQA, DCA+YARN and the MoE design choices are described in Section 2 but are not stated as contributions there. Table 12 does compare YARN+DCA against the model without it (same model), but that claim is not in the intro, so I did not code it. The MoE ARCH claim gets ablation NO: the only comparisons are against other models (Table 3), with no matched dense-versus-MoE run. The paper does not say whether comparator scores were rerun or copied, so both are NR. The 12T vs 7T data comparison is mentioned only in prose. Comparators are taken from the base-model tables 2–5, capped at 15."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "09c40100e7c58d2d0d1f2d22e7932c88bf19d091351cea9e939d65b025e03cdc",
+  "session_id": "f9740168-a5d9-4f61-9e7c-4459f98b63f5",
+  "cost_usd": 0.40203819999999996,
+  "timestamp": "2026-12-04T13:20:56+00:00"
+ }
+}

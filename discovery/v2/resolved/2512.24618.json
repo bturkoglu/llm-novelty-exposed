@@ -1,0 +1,34 @@
+{
+ "arxiv": "2512.24618",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Pre-training from scratch rather than relying on distillation is standard LLM practice and high-level model positioning, not a novel ARCH/TRAIN contribution claimed as the authors' own invention. On page 1, this sentence precedes the authors' explicit list of contributions (\"The key technical advancements are as follows: (1) Compact Architecture with Long-Context Support... (2) Principled 'Commonsense-STEM-Agent' Curriculum... (3) Scalable Agentic Mid-training...\"). Under the protocol, TRAIN strictly covers optimizer, schedule, stability, or objective; merely stating the model is pre-trained from scratch instead of distilled (with distillation under POST and the multi-stage curriculum being a separate advancement) does not qualify as a distinct ARCH/TRAIN novelty claim. No controlled ablation appears on the cited pages."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 16044,
+   "output_tokens": 8180,
+   "thinking_tokens": 7964,
+   "cache_read_tokens": 0,
+   "total_tokens": 24224
+  },
+  "status": "SUCCESS"
+ }
+}

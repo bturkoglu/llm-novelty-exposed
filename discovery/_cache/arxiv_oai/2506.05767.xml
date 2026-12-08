@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:17:06Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2506.05767" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2506.05767</identifier>
+        <datestamp>2025-06-09</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2506.05767</id>
+        <created>2025-06-06</created>
+            <updated>2025-06-09</updated>
+        <authors>
+                <author>
+                    <keyname>Huo</keyname>
+                        <forenames>Bi</forenames>
+                </author>
+                <author>
+                    <keyname>Tu</keyname>
+                        <forenames>Bin</forenames>
+                </author>
+                <author>
+                    <keyname>Qin</keyname>
+                        <forenames>Cheng</forenames>
+                </author>
+                <author>
+                    <keyname>Zheng</keyname>
+                        <forenames>Da</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Debing</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Dongjie</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>En</forenames>
+                </author>
+                <author>
+                    <keyname>Guo</keyname>
+                        <forenames>Fu</forenames>
+                </author>
+                <author>
+                    <keyname>Yao</keyname>
+                        <forenames>Jian</forenames>
+                </author>
+                <author>
+                    <keyname>Lou</keyname>
+                        <forenames>Jie</forenames>
+                </author>
+                <author>
+                    <keyname>Tian</keyname>
+                        <forenames>Junfeng</forenames>
+                </author>
+                <author>
+                    <keyname>Hu</keyname>
+                        <forenames>Li</forenames>
+                </author>
+                <author>
+                    <keyname>Zhu</keyname>
+                        <forenames>Ran</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Shengdong</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Shuo</forenames>
+                </author>
+                <author>
+                    <keyname>Guang</keyname>
+                        <forenames>Su</forenames>
+                </author>
+                <author>
+                    <keyname>Wo</keyname>
+                        <forenames>Te</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Weijun</forenames>
+                </author>
+                <author>
+                    <keyname>Shi</keyname>
+                        <forenames>Xiaoming</forenames>
+                </author>
+                <author>
+                    <keyname>Peng</keyname>
+                        <forenames>Xinxin</forenames>
+                </author>
+                <author>
+                    <keyname>Wu</keyname>
+                        <forenames>Xing</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Yawen</forenames>
+                </author>
+                <author>
+                    <keyname>Ji</keyname>
+                        <forenames>Yuqiu</forenames>
+                </author>
+                <author>
+                    <keyname>Wen</keyname>
+                        <forenames>Ze</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Zhenhai</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Zichao</forenames>
+                </author>
+                <author>
+                    <keyname>Liao</keyname>
+                        <forenames>Zilong</forenames>
+                </author>
+        </authors>
+        <title>dots.llm1 Technical Report</title>
+            <categories>cs.CL cs.AI</categories>
+            <license>http://creativecommons.org/licenses/by-nc-nd/4.0/</license>
+            <abstract>Mixture of Experts (MoE) models have emerged as a promising paradigm for scaling language models efficiently by activating only a subset of parameters for each input token. In this report, we present dots.llm1, a large-scale MoE model that activates 14B parameters out of a total of 142B parameters, delivering performance on par with state-of-the-art models while reducing training and inference costs. Leveraging our meticulously crafted and efficient data processing pipeline, dots.llm1 achieves performance comparable to Qwen2.5-72B after pretraining on 11.2T high-quality tokens and post-training to fully unlock its capabilities. Notably, no synthetic data is used during pretraining. To foster further research, we open-source intermediate training checkpoints at every one trillion tokens, providing valuable insights into the learning dynamics of large language models.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

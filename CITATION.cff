@@ -1,17 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this data or code, please cite the paper."
-title: "The novelty exposed: data, coding and scripts"
+title: "LLMs Exposed: data, coding and scripts"
+version: 2.0.0
 authors:
   - family-names: "Türkoğlu"
     given-names: "Bahaeddin"
     orcid: "https://orcid.org/0000-0003-0255-8422"
     affiliation: "Ankara University"
 license: MIT
-doi: "10.5281/zenodo.24340455"
+doi: "10.5281/zenodo.24340454"
 repository-code: "https://github.com/bturkoglu/llm-novelty-exposed"
 preferred-citation:
   type: article
-  title: "The novelty exposed: ablation, reproducibility and transparency in 40 technical reports of open-weight large language models (LLMs)"
+  title: "LLMs Exposed: Innovation, Reproducibility, and Transparency in Technical Reports"
   authors:
     - family-names: "Türkoğlu"
       given-names: "Bahaeddin"

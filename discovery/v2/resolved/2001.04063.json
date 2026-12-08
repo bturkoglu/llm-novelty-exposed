@@ -1,0 +1,70 @@
+{
+ "arxiv": "2001.04063",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 8,
+    "quote": "ProphetNetbase -2gram 42.52 19.78 39.59 ProphetNetbase -3gram 42.61 19.83 39.67",
+    "reason": "Authors explicitly claim future n-gram prediction as a novel self-supervised objective in the Abstract and Introduction (p. 1). Section 3.6 and Table 6 (pp. 7-8) provide a controlled ablation comparing n=1 (ProphetNetbase-1gram: 42.21/19.54/39.06, without future n-gram loss) against n=2 (42.52/19.78/39.59) and n=3 (42.61/19.83/39.67) at matched 6-layer encoder/decoder, 768 hidden size, 12 attention heads, Wikipedia+BookCorpus data, and 125k steps."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only1",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "Authors explicitly claim the proposed n-stream self-attention mechanism (extending XLNet two-stream self-attention) as a novel architectural contribution in the Abstract (p. 1) and Introduction (p. 2). However, no ablation isolates n-stream self-attention in Section 3 (the mechanism is not mentioned in Section 3): Table 5 (p. 7) tests ProphetNet without pre-training by bundling future n-gram prediction and n-stream self-attention against an external baseline Transformer (Raffel et al., 2019), and Table 6 (p. 8) ablates n-gram length (n=1,2,3) rather than comparing n-stream self-attention against an alternative decoder architecture or testing stream parameter sharing/inference switch-off. Conservatively coded NO rather than PARTIAL."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only2",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not a novel contribution claimed by the authors: the Introduction (p. 2) cites prior work (Song et al., 2019; Lewis et al., 2019; Raffel et al., 2019) for the mask-based auto-encoder denoising task, and Section 2.4 (p. 4) explicitly states it uses token span masking 'which is the same as the MASS (Song et al., 2019)'. Also no ablation of this denoising task is reported."
+   },
+   {
+    "ablation": "YES",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 8,
+    "quote": "ProphetNetbase -2gram 42.52 19.78 39.59 ProphetNetbase -3gram 42.61 19.83 39.67",
+    "reason": "Exact duplicate of A_only0 (both describe ProphetNet's novel future n-gram prediction objective). Dropped (keep=false) to enforce one entry per distinct claim while keeping A_only0; the underlying objective is controlled-ablated in Section 3.6 / Table 6 (pp. 7-8) across n=1, 2, 3 at matched model size, data, and steps."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ],
+  [
+   "A_only2",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 15643,
+   "output_tokens": 49614,
+   "thinking_tokens": 48809,
+   "cache_read_tokens": 11653,
+   "total_tokens": 65257
+  },
+  "status": "SUCCESS"
+ }
+}

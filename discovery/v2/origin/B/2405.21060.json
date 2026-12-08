@@ -1,0 +1,56 @@
+{
+ "arxiv": "2405.21060",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "The combination of the modified parallel Mamba block, together with using SSD as the inner SSM layer, results in the\nMamba-2 architecture.",
+    "page": 2,
+    "source": "Mamba",
+    "note": "The architecture combines an authors-modified Mamba block with SSD."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "For example, we introduce the analog of heads from multi-head attention\n(MHA) to SSMs.",
+    "page": 2,
+    "source": "Multi-head attention",
+    "note": "Heads are introduced by transferring an existing attention concept to SSMs; the MIS/MVA pattern is also identified in original Mamba."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "We also use these ideas to make slight modifications to the Mamba block",
+    "page": 2,
+    "source": "Mamba",
+    "note": "The claimed grouped-value structure and parallel projections are presented as modifications to the earlier Mamba block."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "RetNet (Y. Sun et al. 2023) and GateLoop (Katsch 2023) strengthen this to more general forms of 𝐿 (Section 10). In\nthis work, our formulation of structured masked attention will strongly generalize these ideas.",
+    "page": 5,
+    "source": "RetNet (Y. Sun et al., 2023); GateLoop (Katsch, 2023)",
+    "note": "SMA is explicitly presented as the authors' generalization of earlier linear-attention ideas."
+   },
+   {
+    "id": "C5",
+    "origin": "ADAPTED",
+    "quote": "In order to describe how to do this, we can transfer and generalize\nideas from multihead attention to define similar patterns for SSMs, or any general sequence transformation.",
+    "page": 24,
+    "source": "Multihead attention",
+    "note": "The head-pattern vocabulary transfers and generalizes earlier attention designs to SSMs."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "63f51cfc5d19c559770c1d06c10e9a9b2e36563092f517ea35defa53a069d9ed",
+  "timestamp": "2026-12-07T23:03:16+00:00"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "arxiv": "2211.05100",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "The cited p. 4 sentence describing a thorough design process for each component including model architecture and training objective (Section 3.2) is a paper overview/roadmap rather than an ARCH/TRAIN novelty claim. Neither the abstract (p. 3) nor introduction (pp. 3-4) claims any novel architecture or training objective as the authors' contribution; the abstract only notes BLOOM is a decoder-only Transformer and frames contributions around open release of a 176B multilingual model trained on ROOTS and documenting the collaborative process. Moreover, Section 3.2 (pp. 15-16) explicitly attributes all three bundled components to prior work—causal decoder-only as the standard SOTA >100B choice, ALiBi to Press et al. (2021), and embedding LayerNorm to bitsandbytes/Dettmers et al. (2022)—while referencing separate reports (Wang et al., 2022a; Le Scao et al., 2022) for the design experiments. Hence this is not an ARCH/TRAIN novelty claim stated as the authors' own contribution (keep=false)."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 8461,
+   "output_tokens": 11957,
+   "thinking_tokens": 11660,
+   "cache_read_tokens": 11655,
+   "total_tokens": 20418
+  },
+  "status": "SUCCESS"
+ }
+}

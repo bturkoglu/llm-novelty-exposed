@@ -1,0 +1,49 @@
+{
+ "arxiv": "2512.24618",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "We propose a principled training paradigm that enhances native agentic capabilities through innovations in tokenizer design, data allocation, and multi-stage learning, guided by an agent-centric philosophy.",
+    "page": 3,
+    "source": "",
+    "note": "The multi-stage Commonsense-STEM-Agent curriculum is presented as the authors' own approach. The page 17 statement that it 'aligns with' Bruner's Spiral Curriculum and Ausubel's Progressive Differentiation supports the motivation; it does not name a source for the curriculum, so the code is OWN rather than ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "we plan to adopt the dense Multi-Latent Attention (MLA) [Liu et al., 2024] architecture from the very beginning of",
+    "page": 16,
+    "source": "Liu et al., 2024 (DeepSeek-V2); DeepSeek-V3",
+    "note": "MLA is cited to DeepSeek-V2. The paper also says its MLA configuration 'remains consistent with DeepSeek-V3'."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "We propose a principled training paradigm that enhances native agentic capabilities through innovations in tokenizer design, data allocation, and multi-stage learning, guided by an agent-centric philosophy.",
+    "page": 3,
+    "source": "",
+    "note": "The conclusion on page 30 calls it 'our scalable Agentic Mid-training paradigm'. The paper names no earlier source for it."
+   },
+   {
+    "id": "C4",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "Page 1 only sets pre-training from scratch against typical small models that rely on distillation. It neither calls this practice new nor cites a source for it. OWN is a possible alternative reading."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "e57bd15a363304c854ee62e8ffb00fa9b03d94fa45c095a876bc5958c8ac32e6",
+  "session_id": "8658196b-4cf4-408b-bfa5-c8ce60fd0f30",
+  "cost_usd": 0.5992289999999999,
+  "timestamp": "2026-12-07T23:03:24+00:00"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "arxiv": "2405.04434",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 31,
+    "quote": "Also, two small MoE models and two large MoE models respectively share the same architecture except for the attention mechanisms. From the table, we can observe that MLA shows better performance than MHA.",
+    "reason": "MLA is explicitly claimed by the authors as a novel architectural contribution in both the abstract (p.1) and introduction (p.4), so keep=true. Appendix D.2 (p.31) and Table 9 (p.32) provide a controlled ablation comparing MLA against standard MHA at two matched scales (~16B total params on 1.33T tokens and ~250B total params on 420B tokens) with identical architectures except for the attention mechanism and tabular benchmark scores across four hard benchmarks (BBH, MMLU, C-Eval, CMMLU); the minor parameter count reduction under MLA (15.7B vs 15.8B and 247.4B vs 250.8B) is solely the direct effect of low-rank KV compression rather than a confound. Thus ablation=YES."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only1",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "In the introduction (p.4), after stating they follow prior work (Dai et al., 2024) for the basic DeepSeekMoE architecture, the authors explicitly claim these supplementary mechanisms as their own devised contribution (\"we also devise supplementary mechanisms to control communication overheads and ensure load balance\"), corresponding to Sections 2.2.2-2.2.4 (Device-Limited Routing, Auxiliary Loss for Load Balance, and Token-Dropping Strategy). Because they directly modify MoE routing and the training loss objective/stability, this is a distinct ARCH/TRAIN novelty claim by the authors (keep=true). No controlled or partial ablation comparing with vs. without these mechanisms is reported in the paper (Appendix D ablates only attention mechanisms), so ablation=NO."
+   },
+   {
+    "ablation": "YES",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 31,
+    "quote": "Also, two small MoE models and two large MoE models respectively share the same architecture except for the attention mechanisms. From the table, we can observe that MLA shows better performance than MHA.",
+    "reason": "B_only0 is a duplicate extraction of the exact same Multi-head Latent Attention (MLA) architectural novelty claim already captured by A_only0. Under the protocol rule of one entry per distinct claim, keep=false avoids double-counting MLA alongside A_only0 (whose description is more complete). Its underlying ablation in Appendix D.2 (p.31) and Table 9 (p.32) is YES (controlled comparison against MHA at matched scales and token budgets), not PARTIAL."
+   }
+  ],
+  "fields": [
+   {
+    "field": "rerun",
+    "page": 16,
+    "quote": "we also evaluate Qwen1.5 72B Chat, LLaMA-3-70B Instruct, and Mistral-8x22B Instruct in our evaluation framework and settings. As for DeepSeek 67B Chat, we directly refer to the evaluation results reported in our previous release.",
+    "reason": "Although all four base-model comparators in Table 2 (p.14-15) are evaluated in the authors' internal framework under the same setting, in the main chat/alignment evaluation (Section 4.1, p.16) only Qwen1.5 72B Chat, LLaMA-3-70B Instruct, and Mistral-8x22B Instruct are evaluated in the current evaluation framework and settings, whereas DeepSeek 67B Chat is not rerun and its scores are taken directly from the previous release. Across the report's main evaluations, comparator handling is therefore mixed (and MIXED is also the conservative choice between YES and MIXED).",
+    "value": "MIXED"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 41836,
+   "output_tokens": 32156,
+   "thinking_tokens": 31266,
+   "cache_read_tokens": 11648,
+   "total_tokens": 73992
+  },
+  "status": "SUCCESS"
+ }
+}

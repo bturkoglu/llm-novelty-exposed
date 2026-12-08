@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-12T21:49:48Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2205.01068" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2205.01068</identifier>
+        <datestamp>2022-06-22</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2205.01068</id>
+        <created>2022-06-21</created>
+            <updated>2022-06-22</updated>
+        <authors>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Susan</forenames>
+                </author>
+                <author>
+                    <keyname>Roller</keyname>
+                        <forenames>Stephen</forenames>
+                </author>
+                <author>
+                    <keyname>Goyal</keyname>
+                        <forenames>Naman</forenames>
+                </author>
+                <author>
+                    <keyname>Artetxe</keyname>
+                        <forenames>Mikel</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Moya</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Shuohui</forenames>
+                </author>
+                <author>
+                    <keyname>Dewan</keyname>
+                        <forenames>Christopher</forenames>
+                </author>
+                <author>
+                    <keyname>Diab</keyname>
+                        <forenames>Mona</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Xian</forenames>
+                </author>
+                <author>
+                    <keyname>Lin</keyname>
+                        <forenames>Xi Victoria</forenames>
+                </author>
+                <author>
+                    <keyname>Mihaylov</keyname>
+                        <forenames>Todor</forenames>
+                </author>
+                <author>
+                    <keyname>Ott</keyname>
+                        <forenames>Myle</forenames>
+                </author>
+                <author>
+                    <keyname>Shleifer</keyname>
+                        <forenames>Sam</forenames>
+                </author>
+                <author>
+                    <keyname>Shuster</keyname>
+                        <forenames>Kurt</forenames>
+                </author>
+                <author>
+                    <keyname>Simig</keyname>
+                        <forenames>Daniel</forenames>
+                </author>
+                <author>
+                    <keyname>Koura</keyname>
+                        <forenames>Punit Singh</forenames>
+                </author>
+                <author>
+                    <keyname>Sridhar</keyname>
+                        <forenames>Anjali</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Tianlu</forenames>
+                </author>
+                <author>
+                    <keyname>Zettlemoyer</keyname>
+                        <forenames>Luke</forenames>
+                </author>
+        </authors>
+        <title>OPT: Open Pre-trained Transformer Language Models</title>
+            <categories>cs.CL cs.LG</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Large language models, which are often trained for hundreds of thousands of compute days, have shown remarkable capabilities for zero- and few-shot learning. Given their computational cost, these models are difficult to replicate without significant capital. For the few that are available through APIs, no access is granted to the full model weights, making them difficult to study. We present Open Pre-trained Transformers (OPT), a suite of decoder-only pre-trained transformers ranging from 125M to 175B parameters, which we aim to fully and responsibly share with interested researchers. We show that OPT-175B is comparable to GPT-3, while requiring only 1/7th the carbon footprint to develop. We are also releasing our logbook detailing the infrastructure challenges we faced, along with code for experimenting with all of the released models.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,25 @@
+{
+ "arxiv": "2404.07839",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We present RecurrentGemma, a family of open models based on the Griffin architecture (De et al., 2024).",
+    "page": 1,
+    "source": "De et al., 2024 (Griffin)",
+    "note": "The report cites Griffin to De et al. (2024) and sends readers to that paper for the architecture details. The abstract calls Griffin 'Google's novel Griffin architecture', but the novelty belongs to the earlier Griffin paper, not to this report. The authors make one change, scaling the input embeddings by the square root of the model width. That change is not part of the claim, which is about using Griffin, so the code is ADOPTED rather than ADAPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "eb2faef0e83c1af0a369dd1a80b0bf4b7e726aa416bc922082794a0040141945",
+  "session_id": "b1a89498-21c1-429b-9f5b-2b4d473dd615",
+  "cost_usd": 0.083169,
+  "timestamp": "2026-12-07T22:59:37+00:00"
+ }
+}

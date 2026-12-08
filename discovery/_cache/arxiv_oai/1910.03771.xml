@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-11T16:04:08Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1910.03771" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1910.03771</identifier>
+        <datestamp>2020-07-15</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1910.03771</id>
+        <created>2020-07-14</created>
+            <updated>2020-07-15</updated>
+        <authors>
+                <author>
+                    <keyname>Wolf</keyname>
+                        <forenames>Thomas</forenames>
+                </author>
+                <author>
+                    <keyname>Debut</keyname>
+                        <forenames>Lysandre</forenames>
+                </author>
+                <author>
+                    <keyname>Sanh</keyname>
+                        <forenames>Victor</forenames>
+                </author>
+                <author>
+                    <keyname>Chaumond</keyname>
+                        <forenames>Julien</forenames>
+                </author>
+                <author>
+                    <keyname>Delangue</keyname>
+                        <forenames>Clement</forenames>
+                </author>
+                <author>
+                    <keyname>Moi</keyname>
+                        <forenames>Anthony</forenames>
+                </author>
+                <author>
+                    <keyname>Cistac</keyname>
+                        <forenames>Pierric</forenames>
+                </author>
+                <author>
+                    <keyname>Rault</keyname>
+                        <forenames>Tim</forenames>
+                </author>
+                <author>
+                    <keyname>Louf</keyname>
+                        <forenames>Rémi</forenames>
+                </author>
+                <author>
+                    <keyname>Funtowicz</keyname>
+                        <forenames>Morgan</forenames>
+                </author>
+                <author>
+                    <keyname>Davison</keyname>
+                        <forenames>Joe</forenames>
+                </author>
+                <author>
+                    <keyname>Shleifer</keyname>
+                        <forenames>Sam</forenames>
+                </author>
+                <author>
+                    <keyname>von Platen</keyname>
+                        <forenames>Patrick</forenames>
+                </author>
+                <author>
+                    <keyname>Ma</keyname>
+                        <forenames>Clara</forenames>
+                </author>
+                <author>
+                    <keyname>Jernite</keyname>
+                        <forenames>Yacine</forenames>
+                </author>
+                <author>
+                    <keyname>Plu</keyname>
+                        <forenames>Julien</forenames>
+                </author>
+                <author>
+                    <keyname>Xu</keyname>
+                        <forenames>Canwen</forenames>
+                </author>
+                <author>
+                    <keyname>Scao</keyname>
+                        <forenames>Teven Le</forenames>
+                </author>
+                <author>
+                    <keyname>Gugger</keyname>
+                        <forenames>Sylvain</forenames>
+                </author>
+                <author>
+                    <keyname>Drame</keyname>
+                        <forenames>Mariama</forenames>
+                </author>
+                <author>
+                    <keyname>Lhoest</keyname>
+                        <forenames>Quentin</forenames>
+                </author>
+                <author>
+                    <keyname>Rush</keyname>
+                        <forenames>Alexander M.</forenames>
+                </author>
+        </authors>
+        <title>HuggingFace&#39;s Transformers: State-of-the-art Natural Language Processing</title>
+            <categories>cs.CL</categories>
+            <comments>8 pages, 4 figures, more details at https://github.com/huggingface/transformers</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Recent progress in natural language processing has been driven by advances in both model architecture and model pretraining. Transformer architectures have facilitated building higher-capacity models and pretraining has made it possible to effectively utilize this capacity for a wide variety of tasks. \textit{Transformers} is an open-source library with the goal of opening up these advances to the wider machine learning community. The library consists of carefully engineered state-of-the art Transformer architectures under a unified API. Backing this library is a curated collection of pretrained models made by and available for the community. \textit{Transformers} is designed to be extensible by researchers, simple for practitioners, and fast and robust in industrial deployments. The library is available at \url{https://github.com/huggingface/transformers}.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

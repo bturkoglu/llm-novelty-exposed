@@ -1,0 +1,124 @@
+{
+ "arxiv": "2412.09871",
+ "model": "blt",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "BLT, a new byte-level latent LLM architecture (local encoder/decoder plus latent global transformer with cross-attention) that dynamically allocates compute",
+    "category": "ARCH",
+    "quote": "We introduce BLT, a byte latent llm architecture that dynamically allocates compute to improve flop efficiency",
+    "page": 2,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Ablations on the use of Cross Attention for a 1B BLT model trained on 100B bytes. We report bits-per-byte (bpb) on different datasets.",
+    "ablation_page": 18
+   },
+   {
+    "claim": "Dynamic, learnable entropy-based patching of bytes into patches",
+    "category": "ARCH",
+    "quote": "To efficiently allocate compute, we propose a dynamic, learnable method for grouping bytes into patches (§2) and a new model architecture that mixes byte and patch information.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Benchmark evaluations of two patching schemes for 8b BLT models and BPE Llama3 baseline. These models are trained on the Llama 2 data for the optimal number of steps",
+    "ablation_page": 17
+   },
+   {
+    "claim": "First flop-controlled scaling study of byte-level models up to 8B parameters and 4T training bytes",
+    "category": "SCALE",
+    "quote": "We present the first flop controlled scaling study of byte-level models up to 8B parameters and 4T training bytes.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "First byte-level model matching tokenization-based LLM performance at scale; training-flop parity with Llama 3 up to 8B with up to 50% inference flop savings",
+    "category": "EFF",
+    "quote": "We show that we achieve training flop- controlled parity with Llama 3 up to 8B scale while having the option to trade minor losses in evaluation metrics for flop efficiency gains of up to 50%",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "BLT unlocks a new scaling dimension: model size grows with patch size at fixed inference budget",
+    "category": "SCALE",
+    "quote": "BLT models unlock a new dimension for scaling llms, where model size can now be scaled while maintaining a fixed-inference budget",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Improved robustness to input noise and awareness of sub-word aspects",
+    "category": "OTHER",
+    "quote": "We demonstrate the improved robustness of BLT models to input noise and their awareness of sub-word aspects of input data that token-based llms miss.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Release of training and inference code",
+    "category": "OTHER",
+    "quote": "We release the training and inference code for BLT at https://github.com/facebookresearch/blt.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Llama 3 (BPE, 8B, 1T tokens, trained by authors)",
+   "BLT-Space",
+   "Llama 3.1 8B"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "In Table 1, we compare three models trained on the BLT-1T dataset: a bpe Llama 3 tokenizer-based model,6 and two variants of the BLT model.",
+   "page": 11
+  },
+  "scores_copied": {
+   "value": "NO",
+   "quote": "We use the same evaluation setup in all tasks and the original prompts from Huggingface.",
+   "page": 15
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "BLT-1T: A new dataset with 1 trillion tokens gathered from various public sources, and also including a subset of the pre-training data released by Datacomp-LM (Li et al., 2024).",
+   "page": 8
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We train matching 8B models on non-trivial amounts of training data (up to 1T tokens/4T bytes) and evaluate on downstream tasks",
+   "page": 10
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "Architecture components ablated in matched 1B/100B-byte runs (Tables 7, 8, 9), but there is no single with-vs-without ablation of the whole BLT architecture, so C1 is coded PARTIAL. The patching ablation in Table 6 is coded PARTIAL because footnote 7 says the space-patching runs had no cross-attention. That makes it confounded. Compute is coded N: plots show FLOPs, but no total compute or hardware-by-duration figure is given. Llama 3.1 appears only in the robustness and initialisation tables (3 and 5), not in the main table (Table 1). Entropy patching resembles Nawrot et al. (2023), but it is not presented as a new name for that method, so it is not coded as a rename."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "c1e91db1b2a021cd3a7c4616d5c1bb7e2b74882995125c1aedcc4869d43ed406",
+  "session_id": "058d5144-f8e9-40c5-b3e0-6daea4613ae7",
+  "cost_usd": 0.3533782,
+  "timestamp": "2026-12-04T13:20:33+00:00"
+ }
+}

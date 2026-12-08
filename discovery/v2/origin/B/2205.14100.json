@@ -1,0 +1,32 @@
+{
+ "arxiv": "2205.14100",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "In GIT, we simplify the architecture as one image encoder and one text decoder\n  under a single language modeling task.",
+    "page": 1,
+    "source": "",
+    "note": "The simplification is presented as the authors' design. Sources for individual components do not attribute the simplified architecture itself."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "We present GIT, which consists of only one image encoder and one text decoder, pre-trained on 0.8 billion\n  image-text pairs with the language modeling task.",
+    "page": 3,
+    "source": "",
+    "note": "The single-task pre-training setup is presented as a contribution. Prior LM citations on page 5 support motivation or comparison, rather than identify its source."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "6a9d6b8da49db1eeda703a8e18b311bdf25dafb3de57be6771dd1197ba501169",
+  "timestamp": "2026-12-07T22:59:37+00:00"
+ }
+}

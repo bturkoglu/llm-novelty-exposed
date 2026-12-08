@@ -1,0 +1,89 @@
+{
+ "arxiv": "2509.01322",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "we adopt the layer stacking technique [Du et al., 2024, Kim et al., 2023] to expand parameters and enhance performance.",
+    "page": 12,
+    "source": "Du et al., 2024; Kim et al., 2023",
+    "note": "Model growth via layer stacking explicitly adopted from cited prior work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "We overcome this limitation by employing the Shortcut-connected MoE (ScMoE) architecture [Cai et al., 2024].",
+    "page": 9,
+    "source": "Cai et al., 2024",
+    "note": "Abstract calls it a 'novel design', but every description of the part says it is employed/incorporated from Cai et al.; no modification described. Could arguably be ADAPTED under the new+source rule."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "LongCat-Flash employs a hyperparameter transfer strategy based on width scaling [Everett et al., 2024] to efficiently train large-scale models.",
+    "page": 11,
+    "source": "Everett et al., 2024",
+    "note": "Also 'We specifically adopt the Adam LR Full Align rules' from the same source."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "LongCat-Flash adopts a novel MoE architecture with two key innovations (Figure 2): (1) The MoE block incorporates zero-computation experts [Jin et al., 2024] to enable dynamic computation",
+    "page": 5,
+    "source": "Jin et al., 2024",
+    "note": "Presented both as a novel innovation and cited to Jin et al. (and Zeng et al., 2024); the authors add their own budget-control bias refinement."
+   },
+   {
+    "id": "C5",
+    "origin": "ADAPTED",
+    "quote": "Inspired by the router z-loss [Zoph et al., 2022], we design hidden z-loss to circumvent the widespread occurrence of massive activation",
+    "page": 15,
+    "source": "Zoph et al., 2022",
+    "note": "Bundle: hidden z-loss is adapted from router z-loss; the router monitoring framework is presented as the authors' own ('we propose'); the epsilon setting builds on OLMo."
+   },
+   {
+    "id": "C6",
+    "origin": "ADAPTED",
+    "quote": "We accomplish this by refining the expert bias mechanism from the aux-loss-free strategy [Wang et al., 2024a], introducing an expert-specific bias term",
+    "page": 7,
+    "source": "Wang et al., 2024a",
+    "note": "Refines the aux-loss-free bias into a PID-controller update rule."
+   },
+   {
+    "id": "C7",
+    "origin": "ADAPTED",
+    "quote": "Inspired by the router z-loss [Zoph et al., 2022], we design hidden z-loss to circumvent the widespread occurrence of massive activation",
+    "page": 15,
+    "source": "Zoph et al., 2022",
+    "note": "Own design inspired by the router z-loss."
+   },
+   {
+    "id": "C8",
+    "origin": "ADAPTED",
+    "quote": "OLMo et al. [2024] demonstrated that setting it to 1e-8 yields superior results compared to the default value of 1e-5.",
+    "page": 15,
+    "source": "OLMo et al., 2024",
+    "note": "Builds on OLMo's epsilon finding but picks its own value (1e-16) from its own gradient-RMS analysis. If the OLMo citation counts only as motivation, this would be OWN."
+   },
+   {
+    "id": "C9",
+    "origin": "OWN",
+    "quote": "To enhance the reliability of large-scale cluster training, we introduce deterministic computation.",
+    "page": 4,
+    "source": "",
+    "note": "Implemented through the authors' own kernel redesigns (deterministic FAG, ScatterAdd); no source cited."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "34f5bcb27d4a163d8578c2bc20c1edefad58795224574dd148ab5279e66377e7",
+  "session_id": "57826f64-ddbb-4bad-93bc-2b4fcdcbfaa5",
+  "cost_usd": 0.5214529999999999,
+  "timestamp": "2026-12-07T23:03:24+00:00"
+ }
+}

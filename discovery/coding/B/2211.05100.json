@@ -1,0 +1,100 @@
+{
+ "arxiv": "2211.05100",
+ "model": "bloom",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Release of BLOOM, a 176B-parameter open-access language model built through a collaboration of hundreds of researchers.",
+    "category": "SCALE",
+    "quote": "present BLOOM, a 176B-parameter open-access language model designed and built thanks\n  to a collaboration of hundreds of researchers.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "BLOOM achieves competitive benchmark performance, with stronger results after multitask prompted finetuning.",
+    "category": "POST",
+    "quote": "We find that BLOOM\n  achieves competitive performance on a wide variety of benchmarks, with stronger results\n  after undergoing multitask prompted finetuning.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Documentation of the coordinated process used to develop the model.",
+    "category": "OTHER",
+    "quote": "document the coordinated process that went into its development (Section 2.2).",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "MULTI",
+   "quote": "The results are averaged across three runs with\ndifferent random seeds.",
+   "page": 38
+  },
+  "comparators": [
+   "mGPT",
+   "GPT-J",
+   "T0",
+   "OPT",
+   "M2M-100",
+   "AlexaTM",
+   "GPT-Neo",
+   "GPT-NeoX",
+   "Codex",
+   "XGLM",
+   "mTk-Instruct",
+   "ST5-XL",
+   "LASER2",
+   "MiniLM-L12",
+   "MPNet"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "For each task, we select a random sample of five prompts from\npromptsource and evaluate all models on that set of prompts.",
+   "page": 26
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "Non-BLOOM results come from\nprior work (Chen et al., 2021; Fried et al., 2022).",
+   "page": 34
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "For completeness, we reproduce here evaluations from the HELM benchmark (Liang et al.,\n2022), which ran 5-shot evaluations of a variety of language models on English-only tasks.",
+   "page": 33
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "we further sourced data from OSCAR version 21.09, corresponding to the February 2021\nsnapshot of the Common Crawl (Ortiz Suárez et al., 2019; Abadji et al., 2021), which ended\nup constituting 38% of the corpus.",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "The ROOTS dataset contains around 341 billion tokens of text, so we\naimed to train all models for the equivalent amount of tokens.",
+   "page": 22
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "Training BLOOM took about 3.5 months to com-\nplete and consumed 1,082,990 compute hours.",
+   "page": 18
+  },
+  "renames": [],
+  "note": "C1 is restricted to contributions stated in the abstract/introduction; architectural choices described later are not independently claimed as novel there. MULTI refers to probing-classifier training, not repeated LM pretraining; reported probing standard deviations are across tasks, so VAR is not supported. Comparator families span the main results tables/figures, capped at 15; there is no single overall results table. Rerun and copying are MIXED because SuperGLUE comparators were evaluated together, while HumanEval comparator scores were copied. Data disclosure is PARTIAL because the supplied report lacks a complete reconstructible source mixture."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "7c1ae4d1f04f6368bd50169b608f9b5caa35f2490c0f4a5670c8b610a7b4d324",
+  "timestamp": "2026-12-04T13:19:14+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

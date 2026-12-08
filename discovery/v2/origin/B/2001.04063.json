@@ -1,0 +1,48 @@
+{
+ "arxiv": "2001.04063",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "which introduces a novel self-supervised\n  objective named future n-gram prediction",
+    "page": 1,
+    "source": "",
+    "note": "The objective is explicitly introduced as novel; no earlier work is named as its source."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "we extend the  tecture of ProphetNet. Before we describe our\ntwo-stream self-attention proposed in XLNet (Yang  model in detail, we first introduce the notations\net al., 2019) to n-stream self-attention.",
+    "page": 2,
+    "source": "XLNet (Yang et al., 2019)",
+    "note": "The n-stream mechanism extends XLNet's two-stream attention. Quote preserves the supplied column interleaving."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "noising task, which is the same as the MASS (Song\nwhile the attention value and key are previous t  et al., 2019).",
+    "page": 4,
+    "source": "MASS (Song et al., 2019)",
+    "note": "Token span masking is identified as the same task as MASS. Quote preserves the supplied column interleaving."
+   },
+   {
+    "id": "C4",
+    "origin": "OWN",
+    "quote": "which introduces a novel self-supervised\n  objective named future n-gram prediction",
+    "page": 1,
+    "source": "",
+    "note": "The objective is explicitly introduced as novel; citations concerning future planning motivate it rather than supply its origin."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "cf5924399be4cb1ff1863e337f38d1ffb83d2d70c6d0023bdefa98cc36620757",
+  "timestamp": "2026-12-07T22:58:24+00:00"
+ }
+}

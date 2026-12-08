@@ -1,0 +1,40 @@
+{
+ "arxiv": "2309.11419",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "we propose two complementary generative tasks for pre-",
+    "page": 3,
+    "source": "",
+    "note": "The authors explicitly propose the paired pre-training tasks; no earlier work is named as their source."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "shared Transformer architecture that combines a ViT-based\n  vision encoder and a Transformer-based language decoder\n  connected by a resampler module (Dosovitskiy et al. 2021;",
+    "page": 1,
+    "source": "Dosovitskiy et al., 2021; Lee et al., 2023; Alayrac et al., 2022",
+    "note": "The shared architecture is directly accompanied by source citations; no architectural modification is claimed."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "shared Transformer architecture that combines a ViT-based\n  vision encoder and a Transformer-based language decoder\n  connected by a resampler module (Dosovitskiy et al. 2021;",
+    "page": 1,
+    "source": "Dosovitskiy et al., 2021; Lee et al., 2023; Alayrac et al., 2022",
+    "note": "The shared architecture receives source citations. Task-specific prompting is described without a separate novelty claim."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "6967025e66fb754f19d5c21026daa06bfdbcd46aab641634966f586962e0c63a",
+  "timestamp": "2026-12-07T23:01:16+00:00"
+ }
+}

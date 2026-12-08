@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-11T22:12:26Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2409.02060" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2409.02060</identifier>
+        <datestamp>2025-03-04</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2409.02060</id>
+        <created>2025-03-03</created>
+            <updated>2025-03-04</updated>
+        <authors>
+                <author>
+                    <keyname>Muennighoff</keyname>
+                        <forenames>Niklas</forenames>
+                </author>
+                <author>
+                    <keyname>Soldaini</keyname>
+                        <forenames>Luca</forenames>
+                </author>
+                <author>
+                    <keyname>Groeneveld</keyname>
+                        <forenames>Dirk</forenames>
+                </author>
+                <author>
+                    <keyname>Lo</keyname>
+                        <forenames>Kyle</forenames>
+                </author>
+                <author>
+                    <keyname>Morrison</keyname>
+                        <forenames>Jacob</forenames>
+                </author>
+                <author>
+                    <keyname>Min</keyname>
+                        <forenames>Sewon</forenames>
+                </author>
+                <author>
+                    <keyname>Shi</keyname>
+                        <forenames>Weijia</forenames>
+                </author>
+                <author>
+                    <keyname>Walsh</keyname>
+                        <forenames>Pete</forenames>
+                </author>
+                <author>
+                    <keyname>Tafjord</keyname>
+                        <forenames>Oyvind</forenames>
+                </author>
+                <author>
+                    <keyname>Lambert</keyname>
+                        <forenames>Nathan</forenames>
+                </author>
+                <author>
+                    <keyname>Gu</keyname>
+                        <forenames>Yuling</forenames>
+                </author>
+                <author>
+                    <keyname>Arora</keyname>
+                        <forenames>Shane</forenames>
+                </author>
+                <author>
+                    <keyname>Bhagia</keyname>
+                        <forenames>Akshita</forenames>
+                </author>
+                <author>
+                    <keyname>Schwenk</keyname>
+                        <forenames>Dustin</forenames>
+                </author>
+                <author>
+                    <keyname>Wadden</keyname>
+                        <forenames>David</forenames>
+                </author>
+                <author>
+                    <keyname>Wettig</keyname>
+                        <forenames>Alexander</forenames>
+                </author>
+                <author>
+                    <keyname>Hui</keyname>
+                        <forenames>Binyuan</forenames>
+                </author>
+                <author>
+                    <keyname>Dettmers</keyname>
+                        <forenames>Tim</forenames>
+                </author>
+                <author>
+                    <keyname>Kiela</keyname>
+                        <forenames>Douwe</forenames>
+                </author>
+                <author>
+                    <keyname>Farhadi</keyname>
+                        <forenames>Ali</forenames>
+                </author>
+                <author>
+                    <keyname>Smith</keyname>
+                        <forenames>Noah A.</forenames>
+                </author>
+                <author>
+                    <keyname>Koh</keyname>
+                        <forenames>Pang Wei</forenames>
+                </author>
+                <author>
+                    <keyname>Singh</keyname>
+                        <forenames>Amanpreet</forenames>
+                </author>
+                <author>
+                    <keyname>Hajishirzi</keyname>
+                        <forenames>Hannaneh</forenames>
+                </author>
+        </authors>
+        <title>OLMoE: Open Mixture-of-Experts Language Models</title>
+            <categories>cs.CL cs.AI cs.LG</categories>
+            <comments>63 pages (24 main), 36 figures, 17 tables</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We introduce OLMoE, a fully open, state-of-the-art language model leveraging sparse Mixture-of-Experts (MoE). OLMoE-1B-7B has 7 billion (B) parameters but uses only 1B per input token. We pretrain it on 5 trillion tokens and further adapt it to create OLMoE-1B-7B-Instruct. Our models outperform all available models with similar active parameters, even surpassing larger ones like Llama2-13B-Chat and DeepSeekMoE-16B. We present various experiments on MoE training, analyze routing in our model showing high specialization, and open-source all aspects of our work: model weights, training data, code, and logs.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

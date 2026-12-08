@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-10T15:12:53Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2305.13245" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2305.13245</identifier>
+        <datestamp>2023-12-27</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2305.13245</id>
+        <created>2023-12-23</created>
+            <updated>2023-12-27</updated>
+        <authors>
+                <author>
+                    <keyname>Ainslie</keyname>
+                        <forenames>Joshua</forenames>
+                </author>
+                <author>
+                    <keyname>Lee-Thorp</keyname>
+                        <forenames>James</forenames>
+                </author>
+                <author>
+                    <keyname>de Jong</keyname>
+                        <forenames>Michiel</forenames>
+                </author>
+                <author>
+                    <keyname>Zemlyanskiy</keyname>
+                        <forenames>Yury</forenames>
+                </author>
+                <author>
+                    <keyname>Lebrón</keyname>
+                        <forenames>Federico</forenames>
+                </author>
+                <author>
+                    <keyname>Sanghai</keyname>
+                        <forenames>Sumit</forenames>
+                </author>
+        </authors>
+        <title>GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints</title>
+            <categories>cs.CL cs.LG</categories>
+            <comments>Accepted at EMNLP 2023. Added to related work</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Multi-query attention (MQA), which only uses a single key-value head, drastically speeds up decoder inference. However, MQA can lead to quality degradation, and moreover it may not be desirable to train a separate model just for faster inference. We (1) propose a recipe for uptraining existing multi-head language model checkpoints into models with MQA using 5% of original pre-training compute, and (2) introduce grouped-query attention (GQA), a generalization of multi-query attention which uses an intermediate (more than one, less than number of query heads) number of key-value heads. We show that uptrained GQA achieves quality close to multi-head attention with comparable speed to MQA.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

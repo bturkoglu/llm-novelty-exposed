@@ -1,0 +1,57 @@
+{
+ "arxiv": "2405.21060",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "The combination of the modified parallel Mamba block, together with using SSD as the inner SSM layer, results in the Mamba-2 architecture.",
+    "page": 2,
+    "source": "Mamba (Gu and Dao 2023)",
+    "note": "Mamba-2 is the authors' combination of their modified Mamba block (from their own earlier work) with the new SSD layer."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "For example, we introduce the analog of heads from multi-head attention (MHA) to SSMs.",
+    "page": 2,
+    "source": "multi-head attention (MHA)",
+    "note": "Heads are carried over from MHA to SSMs. The MIS/MVA pattern is called 'a new' pattern (p.24) but is still framed as an analog of attention head patterns."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "We also use these ideas to make slight modifications to the Mamba block, which allows tensor parallelism to be implemented (e.g. in the style of Megatron (Shoeybi et al. 2019)).",
+    "page": 2,
+    "source": "Mamba (Gu and Dao 2023)",
+    "note": "Changes made to the Mamba block. GVA is described as extending grouped-query attention (Ainslie et al. 2023) on p.25."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "More broadly, this form is an instance of our structured masked attention generalization of linear attention, defined in Section 4.",
+    "page": 6,
+    "source": "Katharopoulos et al. 2020",
+    "note": "SMA is presented as the authors' own generalization of linear attention."
+   },
+   {
+    "id": "C5",
+    "origin": "ADAPTED",
+    "quote": "In order to describe how to do this, we can transfer and generalize ideas from multihead attention to define similar patterns for SSMs, or any general sequence transformation.",
+    "page": 24,
+    "source": "multi-head attention",
+    "note": "The head-structure vocabulary is built by transferring and generalizing attention conventions such as MHA, MQA and GQA."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "a8d5389413d51cc3304a7b25f4659673d76906b4341df391152094151fe133a0",
+  "session_id": "99c4993b-6ab9-423a-b7ee-ef880785856d",
+  "cost_usd": 0.741929,
+  "timestamp": "2026-12-07T23:00:13+00:00"
+ }
+}

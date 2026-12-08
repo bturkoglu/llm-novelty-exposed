@@ -1,0 +1,48 @@
+{
+ "arxiv": "2606.19348",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Nesterov (Jordan et al., 2024; Nesterov, 1983) trick, and rescale the Root Mean Square (RMS) of\nthe update matrix for reutilization of our AdamW hyper-parameters. Different from them, we\nuse hybrid Newton-Schulz iterations for orthogonalization.",
+    "page": 14,
+    "source": "Jordan et al., 2024; Liu et al., 2025",
+    "note": "The report cites earlier Muon work and explicitly changes its orthogonalization to hybrid Newton-Schulz iterations."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "As shown in Figure 2, DeepSeek-V4 series incorporate Manifold-Constrained Hyper-Connections\n(mHC) (Xie et al., 2026) to strengthen the conventional residual connections between adjacent\nTransformer blocks.",
+    "page": 7,
+    "source": "Xie et al., 2026",
+    "note": "mHC itself is attributed to the earlier dedicated paper; no modification of that architecture is specified."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "we design a hybrid attention mechanism combining Compressed Sparse\nAttention (CSA) and Heavily Compressed Attention (HCA).",
+    "page": 4,
+    "source": "",
+    "note": "The named CSA–HCA hybrid is presented as the authors' design. The DSA citation attributes a component within CSA, rather than the hybrid itself."
+   },
+   {
+    "id": "C4",
+    "origin": "OWN",
+    "quote": "we design a hybrid attention mechanism combining Compressed Sparse\nAttention (CSA) and Heavily Compressed Attention (HCA).",
+    "page": 4,
+    "source": "",
+    "note": "The named CSA–HCA hybrid is presented as the authors' design. The DSA citation attributes a component within CSA, rather than the hybrid itself."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "762ca441977596b2e52ff463a798da245440daf7d1a39f4d3291c0aa4ebb0a51",
+  "timestamp": "2026-12-08T04:07:40+00:00"
+ }
+}

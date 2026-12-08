@@ -1,0 +1,78 @@
+{
+ "arxiv": "2506.21734",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "PARTIAL",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 5,
+    "quote": "As empirically shown in Figure 3, this mechanism allows HRM both to maintain high computational activity (forward residual) over many steps (in contrast to a standard RNN, whose activity rapidly decays) and to enjoy stable convergence.",
+    "reason": "Hierarchical convergence is explicitly claimed in the Introduction (p.3: \"through a process we term 'hierarchical convergence'\") as a novel ARCH mechanism of HRM avoiding rapid convergence of standard recurrent models, so keep=true (and B_only0 is dropped as its duplicate). Ablation is PARTIAL: Figure 3 (p.5) compares HRM's forward residuals/PCA trajectories against a standard RNN and DNN, and Figure 2 (p.3) compares HRM vs Recurrent Transformer and Transformer across depth on Sudoku-Extreme-Full, but these are curves/trajectories without a table and without a controlled matched ablation isolating hierarchical convergence alone at identical size/training settings (e.g., same deep supervision, ACT, and 1-step gradient)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only1",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Deep supervision is not stated as a contribution in the Introduction (pp. 2-3); it appears only in Section 2 (p.7), where the authors state they \"incorporate a deep supervision mechanism into HRM\" and explicitly cite prior DEQ literature (refs 39, 40, 41) for the detached-state 1-step recursive deep supervision approach rather than claiming it as their own novel contribution. Strictly applying C1, keep=false."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only2",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Adaptive computation time (ACT) and inference-time scaling are not mentioned in the Introduction (pp. 2-3); ACT is introduced only in Section 2 (p.7) alongside deep supervision as \"we incorporate an adaptive halting strategy into HRM\" using Q-learning (ref 47). Strictly applying C1 (claims stated in the abstract, contribution list, or introduction as the authors' own novelty contribution), keep=false."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Duplicate of A_only0: both A_only0 (Introduction, p.3) and B_only0 (Section 2, p.5) describe the exact same ARCH claim of HRM's \"hierarchical convergence\" avoiding premature/rapid convergence of standard recurrent models. Per C1 (\"One entry per distinct claim\" and \"in the abstract, the contribution list or the introduction\"), A_only0 is kept and B_only0 is dropped."
+   }
+  ],
+  "fields": [
+   {
+    "field": "third_party",
+    "page": 0,
+    "quote": "",
+    "reason": "Page 12 states only that the comparator CoT models' ARC-AGI scores were taken from the official leaderboard (\"For ARC-AGI, the scores of the CoT models are taken from the official leaderboard 29\"), which pertains to scores_copied, not an independent third-party evaluation of the authors' released model (HRM). HRM itself was evaluated solely by the authors against withheld test labels from the evaluation set (p.12), with no external/third-party evaluation of HRM reported.",
+    "value": "NO"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ],
+  [
+   "A_only2",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 25311,
+   "output_tokens": 40712,
+   "thinking_tokens": 39940,
+   "cache_read_tokens": 0,
+   "total_tokens": 66023
+  },
+  "status": "SUCCESS"
+ }
+}

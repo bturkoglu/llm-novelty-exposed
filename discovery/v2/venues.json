@@ -1,0 +1,685 @@
+{
+ "retrieved": "2026-12-04",
+ "extra_searched": 64,
+ "reports": {
+  "2001.04063": {
+   "model": "prophetnet",
+   "stratum": "2020-2022",
+   "s2_venue": "Findings",
+   "arxiv_comment_venue": "EMNLP",
+   "extra_venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 520
+  },
+  "2001.08210": {
+   "model": "mbart",
+   "stratum": "2020-2022",
+   "s2_venue": "Transactions of the Association for Computational Linguistics",
+   "arxiv_comment_venue": "",
+   "extra_venue": "Transactions of the Association for Computational Linguistics",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 2321
+  },
+  "2003.10555": {
+   "model": "electra",
+   "stratum": "2020-2022",
+   "s2_venue": "",
+   "arxiv_comment_venue": "ICLR",
+   "extra_venue": "International Conference on Learning Representations",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": null
+  },
+  "2007.14062": {
+   "model": "big_bird",
+   "stratum": "2020-2022",
+   "s2_venue": "Neural Information Processing Systems",
+   "arxiv_comment_venue": "NeurIPS",
+   "extra_venue": "neural information processing systems",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 3357
+  },
+  "2103.06333": {
+   "model": "plbart",
+   "stratum": "2020-2022",
+   "s2_venue": "North American Chapter of the Association for Computational Linguistics",
+   "arxiv_comment_venue": "NAACL",
+   "extra_venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 1007
+  },
+  "2104.09864": {
+   "model": "roformer",
+   "stratum": "2020-2022",
+   "s2_venue": "Neurocomputing",
+   "arxiv_comment_venue": "",
+   "extra_venue": "Neurocomputing",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 7610
+  },
+  "2109.10282": {
+   "model": "trocr",
+   "stratum": "2020-2022",
+   "s2_venue": "AAAI Conference on Artificial Intelligence",
+   "arxiv_comment_venue": "",
+   "extra_venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 873
+  },
+  "2203.13474": {
+   "model": "codegen",
+   "stratum": "2020-2022",
+   "s2_venue": "International Conference on Learning Representations",
+   "arxiv_comment_venue": "",
+   "extra_venue": "International Conference on Learning Representations",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 1689
+  },
+  "2204.06745": {
+   "model": "gpt_neox",
+   "stratum": "2020-2022",
+   "s2_venue": "BIGSCIENCE",
+   "arxiv_comment_venue": "ACL",
+   "extra_venue": "Proceedings of BigScience Episode #5 -- Workshop on Challenges &amp; Perspectives in Creating Large Language Models",
+   "extra_source": "crossref",
+   "reviewed_venue": true,
+   "citations": 1095
+  },
+  "2205.01068": {
+   "model": "opt",
+   "stratum": "2020-2022",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 5234
+  },
+  "2205.06266": {
+   "model": "xmod",
+   "stratum": "2020-2022",
+   "s2_venue": "North American Chapter of the Association for Computational Linguistics",
+   "arxiv_comment_venue": "NAACL",
+   "extra_venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 203
+  },
+  "2205.14100": {
+   "model": "git",
+   "stratum": "2020-2022",
+   "s2_venue": "Trans. Mach. Learn. Res.",
+   "arxiv_comment_venue": "",
+   "extra_venue": "Transactions on machine learning research",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 826
+  },
+  "2206.12131": {
+   "model": "mvp",
+   "stratum": "2020-2022",
+   "s2_venue": "Annual Meeting of the Association for Computational Linguistics",
+   "arxiv_comment_venue": "ACL",
+   "extra_venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 33
+  },
+  "2210.10341": {
+   "model": "biogpt",
+   "stratum": "2020-2022",
+   "s2_venue": "Briefings Bioinform.",
+   "arxiv_comment_venue": "Briefings in Bioinformatics",
+   "extra_venue": "Briefings in Bioinformatics",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 1665
+  },
+  "2211.05100": {
+   "model": "bloom",
+   "stratum": "2020-2022",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 3196
+  },
+  "2301.03988": {
+   "model": "gpt_bigcode",
+   "stratum": "2023",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 265
+  },
+  "2302.13971": {
+   "model": "llama",
+   "stratum": "2023",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 22969
+  },
+  "2306.05284": {
+   "model": "musicgen",
+   "stratum": "2023",
+   "s2_venue": "Neural Information Processing Systems",
+   "arxiv_comment_venue": "Neurips",
+   "extra_venue": "neural information processing systems",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 921
+  },
+  "2306.11644": {
+   "model": "phi",
+   "stratum": "2023",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 712
+  },
+  "2309.11419": {
+   "model": "kosmos2_5",
+   "stratum": "2023",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 123
+  },
+  "2310.06825": {
+   "model": "mistral",
+   "stratum": "2023",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 4302
+  },
+  "2311.16867": {
+   "model": "falcon",
+   "stratum": "2023",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 830
+  },
+  "2312.00752": {
+   "model": "mamba",
+   "stratum": "2023",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 10760
+  },
+  "2401.04088": {
+   "model": "mixtral",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 2353
+  },
+  "2402.00838": {
+   "model": "olmo",
+   "stratum": "2024",
+   "s2_venue": "Annual Meeting of the Association for Computational Linguistics",
+   "arxiv_comment_venue": "",
+   "extra_venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 811
+  },
+  "2402.16819": {
+   "model": "nemotron",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 36
+  },
+  "2402.19173": {
+   "model": "starcoder2",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 811
+  },
+  "2403.08295": {
+   "model": "gemma",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 1377
+  },
+  "2403.19887": {
+   "model": "jamba",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "International Conference on Learning Representations",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 577
+  },
+  "2404.07839": {
+   "model": "recurrent_gemma",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 66
+  },
+  "2404.14219": {
+   "model": "phi3",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 2729
+  },
+  "2405.04434": {
+   "model": "deepseek_v2",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 1702
+  },
+  "2405.04517": {
+   "model": "xlstm",
+   "stratum": "2024",
+   "s2_venue": "Neural Information Processing Systems",
+   "arxiv_comment_venue": "",
+   "extra_venue": "neural information processing systems",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 771
+  },
+  "2405.16712": {
+   "model": "zamba",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 144
+  },
+  "2405.21060": {
+   "model": "mamba2",
+   "stratum": "2024",
+   "s2_venue": "International Conference on Machine Learning",
+   "arxiv_comment_venue": "ICML",
+   "extra_venue": "International Conference on Machine Learning",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 2369
+  },
+  "2406.12793": {
+   "model": "glm",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 1960
+  },
+  "2407.10671": {
+   "model": "qwen2",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 2697
+  },
+  "2408.00118": {
+   "model": "gemma2",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 2831
+  },
+  "2409.02060": {
+   "model": "olmoe",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "International Conference on Learning Representations",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 417
+  },
+  "2409.18869": {
+   "model": "emu3",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 869
+  },
+  "2410.00037": {
+   "model": "moshi",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 936
+  },
+  "2410.05355": {
+   "model": "falcon_mamba",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 64
+  },
+  "2410.05993": {
+   "model": "aria",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 153
+  },
+  "2411.15242": {
+   "model": "zamba2",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 24
+  },
+  "2412.09871": {
+   "model": "blt",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 217
+  },
+  "2412.19437": {
+   "model": "deepseek_v3",
+   "stratum": "2024",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 0
+  },
+  "2501.00656": {
+   "model": "olmo2",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "COLM",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": true,
+   "citations": 343
+  },
+  "2501.08313": {
+   "model": "minimax",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 199
+  },
+  "2503.01743": {
+   "model": "phi4_multimodal",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 754
+  },
+  "2503.19786": {
+   "model": "gemma3",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 2384
+  },
+  "2504.03624": {
+   "model": "nemotron_h",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 118
+  },
+  "2504.12285": {
+   "model": "bitnet",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 58
+  },
+  "2505.09388": {
+   "model": "qwen3",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 10949
+  },
+  "2506.05767": {
+   "model": "dots1",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 5
+  },
+  "2506.21734": {
+   "model": "hrm_text",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 230
+  },
+  "2507.07024": {
+   "model": "flex_olmo",
+   "stratum": "2025",
+   "s2_venue": "Neural Information Processing Systems",
+   "arxiv_comment_venue": "",
+   "extra_venue": "neural information processing systems",
+   "extra_source": "openalex",
+   "reviewed_venue": true,
+   "citations": 24
+  },
+  "2507.11407": {
+   "model": "exaone4",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 40
+  },
+  "2508.06471": {
+   "model": "glm4_moe",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 527
+  },
+  "2509.01322": {
+   "model": "longcat_flash",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 61
+  },
+  "2510.26692": {
+   "model": "kimi_linear",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 283
+  },
+  "2512.02556": {
+   "model": "deepseek_v32",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 1001
+  },
+  "2512.24618": {
+   "model": "youtu",
+   "stratum": "2025",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 9
+  },
+  "2601.07022": {
+   "model": "solar_open",
+   "stratum": "2026",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 3
+  },
+  "2606.19348": {
+   "model": "deepseek_v4",
+   "stratum": "2026",
+   "s2_venue": "",
+   "arxiv_comment_venue": "",
+   "extra_venue": "",
+   "extra_source": "",
+   "reviewed_venue": false,
+   "citations": 1703
+  }
+ },
+ "by_year": {
+  "2020-2022": {
+   "n": 13,
+   "d": 15
+  },
+  "2023": {
+   "n": 1,
+   "d": 8
+  },
+  "2024": {
+   "n": 6,
+   "d": 23
+  },
+  "2025": {
+   "n": 2,
+   "d": 16
+  },
+  "2026": {
+   "n": 0,
+   "d": 2
+  }
+ },
+ "all": {
+  "n": 22,
+  "d": 64
+ },
+ "from2023": {
+  "n": 9,
+  "d": 49
+ },
+ "early": {
+  "n": 13,
+  "d": 15
+ },
+ "citations_total": 113116,
+ "citations_median": 791,
+ "citations_floor": 113000,
+ "citations_missing": 1,
+ "is_proxy": true
+}

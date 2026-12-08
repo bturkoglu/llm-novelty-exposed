@@ -1,0 +1,17 @@
+\begin{table*}[!t]
+\caption{The Five Measured Rules Applied to Two Reports. A Mark Shows Whether the Report Meets the Measured Part of the Rule. Quotes Are Word for Word From the Stated Page}\label{tab:examples}
+\centering\footnotesize\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}P{2.5cm}cLcL@{}}
+\toprule
+ & \multicolumn{2}{l}{\thead{Mamba~\cite{mamba2023}}} & \multicolumn{2}{l}{\thead{Mistral 7B~\cite{mistral2023}}}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+\thead{Rule} & & \thead{Evidence in the report} & & \thead{Evidence in the report}\\
+\midrule
+1. Controlled test of the report's own parts & \EXmambaA & Presents two design parts as its own changes to earlier ones and tests both, for example: ``Replacing any of these with a selective SSM (S6) significantly improves performance'' (p.~32) & \EXmistralA & Presents no design part as its own. It cites the sources of grouped-query and sliding-window attention (p.~1) and reports no comparison with and without them\\
+2. Training runs & \EXmambaB & One run stated, for its longest DNA model: ``a single run at length $2^{20}$ was performed'' (p.~56) & \EXmistralB & Number of runs not stated\\
+3. Compared models rerun & \EXmambaC & Not stated & \EXmistralC & ``We compare Mistral 7B to Llama, and re-run all benchmarks with our own evaluation pipeline for fair comparison'' (p.~3)\\
+4. Third-party evaluation & \EXmambaD & None reported & \EXmistralD & ``independent human evaluation was conducted'' (p.~4)\\
+5. Data, tokens, compute & \EXmambaE & ``We use the Pile dataset'' (p.~17), ``extended to 300B tokens'' (p.~54), compute not given & \EXmistralE & Not given\\
+\bottomrule
+\end{tabularx}
+\end{table*}

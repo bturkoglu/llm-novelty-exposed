@@ -1,0 +1,40 @@
+{
+ "arxiv": "2412.09871",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "We introduce entropy patching, which uses entropy estimates\nto derive patch boundaries.",
+    "page": 4,
+    "source": "",
+    "note": "Entropy patching is explicitly introduced here. Nawrot et al. (2023) is discussed as similar prior work, not as the source of this method."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Our work draws inspiration and is most closely related to MegaByte (Yu et al., 2023),",
+    "page": 20,
+    "source": "MegaByte (Yu et al., 2023)",
+    "note": "The overall architecture is presented as new while explicitly drawing inspiration from MegaByte. Its encoder cross-attention also modifies Perceiver (p. 6)."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Our work draws inspiration and is most closely related to MegaByte (Yu et al., 2023),",
+    "page": 20,
+    "source": "MegaByte (Yu et al., 2023)",
+    "note": "The new architecture mixing byte and patch representations explicitly draws inspiration from MegaByte."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "3afb40c725168f0dbde7c8ae5b5e271a4c6002209e57ddeadf7efde598b82e68",
+  "timestamp": "2026-12-08T04:03:32+00:00"
+ }
+}

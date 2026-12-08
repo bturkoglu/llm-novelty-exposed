@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-13T20:06:31Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1904.09223" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1904.09223</identifier>
+        <datestamp>2019-04-22</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1904.09223</id>
+        <created>2019-04-19</created>
+            <updated>2019-04-22</updated>
+        <authors>
+                <author>
+                    <keyname>Sun</keyname>
+                        <forenames>Yu</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Shuohuan</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Yukun</forenames>
+                </author>
+                <author>
+                    <keyname>Feng</keyname>
+                        <forenames>Shikun</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Xuyi</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Han</forenames>
+                </author>
+                <author>
+                    <keyname>Tian</keyname>
+                        <forenames>Xin</forenames>
+                </author>
+                <author>
+                    <keyname>Zhu</keyname>
+                        <forenames>Danxiang</forenames>
+                </author>
+                <author>
+                    <keyname>Tian</keyname>
+                        <forenames>Hao</forenames>
+                </author>
+                <author>
+                    <keyname>Wu</keyname>
+                        <forenames>Hua</forenames>
+                </author>
+        </authors>
+        <title>ERNIE: Enhanced Representation through Knowledge Integration</title>
+            <categories>cs.CL</categories>
+            <comments>8 pages</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We present a novel language representation model enhanced by knowledge called ERNIE (Enhanced Representation through kNowledge IntEgration). Inspired by the masking strategy of BERT, ERNIE is designed to learn language representation enhanced by knowledge masking strategies, which includes entity-level masking and phrase-level masking. Entity-level strategy masks entities which are usually composed of multiple words.Phrase-level strategy masks the whole phrase which is composed of several words standing together as a conceptual unit.Experimental results show that ERNIE outperforms other baseline methods, achieving new state-of-the-art results on five Chinese natural language processing tasks including natural language inference, semantic similarity, named entity recognition, sentiment analysis and question answering. We also demonstrate that ERNIE has more powerful knowledge inference capacity on a cloze test.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

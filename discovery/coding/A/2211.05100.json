@@ -1,0 +1,124 @@
+{
+ "arxiv": "2211.05100",
+ "model": "bloom",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "BLOOM, a 176B-parameter open-access language model built by a collaboration of hundreds of researchers",
+    "category": "SCALE",
+    "quote": "we present BLOOM, a 176B-parameter open-access language model designed and built thanks to a collaboration of hundreds of researchers",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Trained on the ROOTS corpus covering 46 natural and 13 programming languages",
+    "category": "DATA",
+    "quote": "trained on the ROOTS corpus, a dataset comprising hundreds of sources in 46 natural and 13 programming languages (59 in total)",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Competitive benchmark performance, stronger after multitask prompted finetuning (BLOOMZ)",
+    "category": "POST",
+    "quote": "We find that BLOOM achieves competitive performance on a wide variety of benchmarks, with stronger results after undergoing multitask prompted finetuning.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Public release of models and code under the Responsible AI License",
+    "category": "OTHER",
+    "quote": "To facilitate future research and applications using LLMs, we publicly release our models and code under the Responsible AI License.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Thorough design process for model architecture and training objective (ALiBi, embedding LayerNorm, causal decoder)",
+    "category": "ARCH",
+    "quote": "we undertook a thorough design process for each of its components, including the training dataset (Section 3.1), model architecture and training objective (Section 3.2)",
+    "page": 4,
+    "ablation": "PARTIAL",
+    "ablation_quote": "we found it also led to smoother training and better downstream performance even at the original sequence length – outperforming both learned",
+    "ablation_page": 16
+   },
+   {
+    "claim": "Documenting the coordinated collaborative process behind the model's development",
+    "category": "OTHER",
+    "quote": "but also to document the coordinated process that went into its development (Section 2.2)",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "MULTI",
+   "quote": "The results are averaged across three runs with different random seeds.",
+   "page": 38
+  },
+  "comparators": [
+   "mGPT",
+   "GPT-J",
+   "T0",
+   "OPT",
+   "GPT-Neo",
+   "GPT-NeoX",
+   "Codex",
+   "M2M-100",
+   "AlexaTM",
+   "XGLM",
+   "mTk-Instruct",
+   "GPT-fr"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "For each task, we select a random sample of five prompts from promptsource and evaluate all models on that set of prompts.",
+   "page": 26
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "Non-BLOOM results come from prior work (Chen et al., 2021; Fried et al., 2022).",
+   "page": 34
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "we reproduce here evaluations from the HELM benchmark (Liang et al., 2022), which ran 5-shot evaluations of a variety of language models on English-only tasks.",
+   "page": 33
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "we further sourced data from OSCAR version 21.09, corresponding to the February 2021 snapshot of the Common Crawl",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "The ROOTS dataset contains around 341 billion tokens of text, so we aimed to train all models for the equivalent amount of tokens.",
+   "page": 22
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "Training BLOOM took about 3.5 months to complete and consumed 1,082,990 compute hours.",
+   "page": 18
+  },
+  "renames": [],
+  "note": "I coded the architecture ablation PARTIAL rather than YES. The ALiBi and embedding-LayerNorm comparisons are only described in the text, and the 1.3B ablations are in a separate paper (Le Scao et al., 2022), with no table here. Seeds is MULTI rather than VAR: probing uses 3 seeds and CrowS-Pairs 8 runs, but the reported std is across language tasks, not runs. Comparators were run by the authors in some places (SuperGLUE, WikiLingua) and copied in others (HumanEval, M2M scores from Goyal et al., HELM). Data disclosure is PARTIAL: there are per-language byte sizes and the OSCAR share (38%), but not a full source-level mixture."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "dd5b97b8b4c8b3b480e0dbbf696044759f28788b078d90c0be285114761f49eb",
+  "session_id": "86179fd5-ad6e-40b3-99ee-4f36cfe064de",
+  "cost_usd": 0.8420479999999999,
+  "timestamp": "2026-12-04T13:18:33+00:00"
+ }
+}

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T14:05:56Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2103.03098" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2103.03098</identifier>
+        <datestamp>2021-03-05</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2103.03098</id>
+        <created>2021-03-01</created>
+            <updated>2021-03-05</updated>
+        <authors>
+                <author>
+                    <keyname>Bouthillier</keyname>
+                        <forenames>Xavier</forenames>
+                </author>
+                <author>
+                    <keyname>Delaunay</keyname>
+                        <forenames>Pierre</forenames>
+                </author>
+                <author>
+                    <keyname>Bronzi</keyname>
+                        <forenames>Mirko</forenames>
+                </author>
+                <author>
+                    <keyname>Trofimov</keyname>
+                        <forenames>Assya</forenames>
+                </author>
+                <author>
+                    <keyname>Nichyporuk</keyname>
+                        <forenames>Brennan</forenames>
+                </author>
+                <author>
+                    <keyname>Szeto</keyname>
+                        <forenames>Justin</forenames>
+                </author>
+                <author>
+                    <keyname>Sepah</keyname>
+                        <forenames>Naz</forenames>
+                </author>
+                <author>
+                    <keyname>Raff</keyname>
+                        <forenames>Edward</forenames>
+                </author>
+                <author>
+                    <keyname>Madan</keyname>
+                        <forenames>Kanika</forenames>
+                </author>
+                <author>
+                    <keyname>Voleti</keyname>
+                        <forenames>Vikram</forenames>
+                </author>
+                <author>
+                    <keyname>Kahou</keyname>
+                        <forenames>Samira Ebrahimi</forenames>
+                </author>
+                <author>
+                    <keyname>Michalski</keyname>
+                        <forenames>Vincent</forenames>
+                </author>
+                <author>
+                    <keyname>Serdyuk</keyname>
+                        <forenames>Dmitriy</forenames>
+                </author>
+                <author>
+                    <keyname>Arbel</keyname>
+                        <forenames>Tal</forenames>
+                </author>
+                <author>
+                    <keyname>Pal</keyname>
+                        <forenames>Chris</forenames>
+                </author>
+                <author>
+                    <keyname>Varoquaux</keyname>
+                        <forenames>Gaël</forenames>
+                </author>
+                <author>
+                    <keyname>Vincent</keyname>
+                        <forenames>Pascal</forenames>
+                </author>
+        </authors>
+        <title>Accounting for Variance in Machine Learning Benchmarks</title>
+            <categories>cs.LG stat.ML</categories>
+            <comments>Submitted to MLSys2021</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Strong empirical evidence that one machine-learning algorithm A outperforms another one B ideally calls for multiple trials optimizing the learning pipeline over sources of variation such as data sampling, data augmentation, parameter initialization, and hyperparameters choices. This is prohibitively expensive, and corners are cut to reach conclusions. We model the whole benchmarking process, revealing that variance due to data sampling, parameter initialization and hyperparameter choice impact markedly the results. We analyze the predominant comparison methods used today in the light of this variance. We show a counter-intuitive result that adding more sources of variation to an imperfect estimator approaches better the ideal estimator at a 51 times reduction in compute cost. Building on these results, we study the error rate of detecting improvements, on five different deep-learning tasks/architectures. This study leads us to propose recommendations for performance comparisons.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

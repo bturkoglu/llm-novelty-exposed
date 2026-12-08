@@ -1,9 +1,9 @@
 {
-  "title": "The novelty exposed: data, coding and scripts (40 LLM technical reports)",
+  "title": "LLMs Exposed: data, coding and scripts (64 LLM technical reports)",
   "upload_type": "dataset",
-  "description": "Supplementary data, coding protocol, coder outputs and scripts for: B. Türkoğlu, The novelty exposed: ablation, reproducibility and transparency in 40 technical reports of open-weight large language models (LLMs), arXiv:2611.20003.",
+  "description": "Data, coding protocol, coder outputs, scripts and paper source for: B. Türkoğlu, LLMs Exposed: Innovation, Reproducibility, and Transparency in Technical Reports, arXiv:2611.20003 (version 2). Version 2.0.0 covers all 64 release reports linked from the Hugging Face transformers library (2020 to 2026). Version 1.0.0 covers the 40 sampled reports of the first arXiv version.",
   "creators": [{"name": "Türkoğlu, Bahaeddin", "affiliation": "Ankara University", "orcid": "0000-0003-0255-8422"}],
   "license": "cc-by-4.0",
-  "keywords": ["large language models", "technical reports", "ablation", "reproducibility", "transparency", "meta-research"],
+  "keywords": ["large language models", "technical reports", "innovation", "reproducibility", "transparency", "ablation studies", "open-weight models", "meta-research"],
   "related_identifiers": [{"identifier": "arXiv:2611.20003", "relation": "isSupplementTo", "scheme": "arxiv"}]
 }

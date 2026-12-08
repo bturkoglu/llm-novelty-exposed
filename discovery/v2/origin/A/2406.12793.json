@@ -1,0 +1,25 @@
+{
+ "arxiv": "2406.12793",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "we proposed the General Language Model (GLM) architecture [11] featured with the autoregressive blank infilling objective and open-sourced the GLM-10B model in 2021",
+    "page": 2,
+    "source": "Du et al., 2022 (GLM) [11]",
+    "note": "The GLM architecture and its blank-infilling objective were proposed in the authors' own earlier work [11] in 2021. This report reuses them without changing the objective. By the protocol, reusing the authors' own cited earlier paper is ADOPTED, not OWN. The report's 2D RoPE extension (p.5) changes positional encoding, not the objective."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "ed59cff6ad1b983e659a8bb98a66fee4e9afaad627e929896a0d8b2e2c99216f",
+  "session_id": "d3e93334-1b5f-402b-88f5-5ca106ce0016",
+  "cost_usd": 0.292333,
+  "timestamp": "2026-12-07T23:00:02+00:00"
+ }
+}

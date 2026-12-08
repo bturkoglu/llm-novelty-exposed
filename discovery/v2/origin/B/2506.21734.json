@@ -1,0 +1,64 @@
+{
+ "arxiv": "2506.21734",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "The one-step gradient approximation is theoretically\ngrounded in the mathematics of Deep Equilibrium Mod-\nels (DEQ) 36 which employs the Implicit Function Theo-\nrem (IFT) to bypass BPTT, as detailed next.",
+    "page": 6,
+    "source": "Deep Equilibrium Models (Bai et al., 2019); Geng et al., 2021",
+    "note": "The report proposes an HRM-specific gradient approximation while grounding it in DEQ and the cited existing 1-step gradient."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "we propose the Hierarchical Reasoning Model (HRM), a novel\n  recurrent architecture that attains significant computational depth while maintaining both train-\n  ing stability and efficiency.",
+    "page": 1,
+    "source": "",
+    "note": "The coupled architecture is presented as novel. Brain principles supply biological inspiration, rather than an earlier model as its source."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "HRM is explicitly designed to counteract this premature convergence through a process we term\nhierarchical convergence.",
+    "page": 5,
+    "source": "",
+    "note": "The report names and presents hierarchical convergence as its own mechanism without attributing it to earlier work."
+   },
+   {
+    "id": "C4",
+    "origin": "ADOPTED",
+    "quote": "Consequently, gradients from\nsegment m + 1 do not propagate back through segment m, effectively creating a 1-step approxi-\nmation of the gradient of the recursive deep supervision process 39,40 .",
+    "page": 7,
+    "source": "Bai et al., 2022; Ramzi et al., 2021",
+    "note": "The detached recursive deep supervision procedure carries source citations; no change to that procedure is explicitly claimed."
+   },
+   {
+    "id": "C5",
+    "origin": "ADAPTED",
+    "quote": "we incorporate an adaptive halting strategy into HRM that en-\nables “thinking, fast and slow”. This integration leverages deep supervision and uses the Q-learning",
+    "page": 7,
+    "source": "Deep supervision; Q-learning (Sutton and Barto, 2018)",
+    "note": "The claimed halting mechanism combines deep supervision with Q-learning, cited as reference 47 on page 8. This integration supports ADAPTED for the bundled claim."
+   },
+   {
+    "id": "C6",
+    "origin": "OWN",
+    "quote": "HRM is explicitly designed to counteract this premature convergence through a process we term\nhierarchical convergence.",
+    "page": 5,
+    "source": "",
+    "note": "Repeated low-level convergence under updated high-level context is the report's own named hierarchical convergence mechanism."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "2a644e7459f06cb2518854f291e8a969acf8f967c9be0883143c6f465f81c209",
+  "timestamp": "2026-12-08T04:05:42+00:00"
+ }
+}

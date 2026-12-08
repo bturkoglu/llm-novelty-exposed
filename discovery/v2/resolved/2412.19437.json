@@ -1,0 +1,46 @@
+{
+ "arxiv": "2412.19437",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "The abstract (p. 1) and introduction (p. 4) report stable pre-training without irrecoverable loss spikes or rollbacks as an empirical outcome of the training run rather than a novel ARCH/TRAIN technique or contribution, and it is not listed among the paper's main contributions on p. 5."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "B_only0",
+    "keep": true,
+    "page": 47,
+    "quote": "We validate our FP8 mixed precision framework with a comparison to BF16 training on top of two baseline models across different scales.",
+    "reason": "The authors explicitly state their FP8 mixed-precision training framework and its first validation at extreme scale as a main pre-training contribution (p. 4, p. 5), which directly modifies training numerics, quantization, and stability (TRAIN). Appendix B.1 (p. 47) conducts controlled FP8 vs BF16 comparisons on matched 16B (1.33T tokens) and 230B (0.9T tokens) baseline MoE models, but reports only smoothed training loss curves (Figure 10) and a <0.25% relative error statement without a numerical or benchmark results table, which matches the protocol definition of PARTIAL."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 9155,
+   "output_tokens": 22684,
+   "thinking_tokens": 22357,
+   "cache_read_tokens": 11653,
+   "total_tokens": 31839
+  },
+  "status": "SUCCESS"
+ }
+}

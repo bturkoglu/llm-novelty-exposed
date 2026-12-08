@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-09T20:51:14Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1803.09010" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1803.09010</identifier>
+        <datestamp>2021-12-03</datestamp>
+            <setSpec>cs:cs:DB</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1803.09010</id>
+        <created>2021-12-01</created>
+            <updated>2021-12-03</updated>
+        <authors>
+                <author>
+                    <keyname>Gebru</keyname>
+                        <forenames>Timnit</forenames>
+                </author>
+                <author>
+                    <keyname>Morgenstern</keyname>
+                        <forenames>Jamie</forenames>
+                </author>
+                <author>
+                    <keyname>Vecchione</keyname>
+                        <forenames>Briana</forenames>
+                </author>
+                <author>
+                    <keyname>Vaughan</keyname>
+                        <forenames>Jennifer Wortman</forenames>
+                </author>
+                <author>
+                    <keyname>Wallach</keyname>
+                        <forenames>Hanna</forenames>
+                </author>
+                <author>
+                    <keyname>Daumé</keyname>
+                        <forenames>Hal</forenames>
+                        <suffix>III</suffix>
+                </author>
+                <author>
+                    <keyname>Crawford</keyname>
+                        <forenames>Kate</forenames>
+                </author>
+        </authors>
+        <title>Datasheets for Datasets</title>
+            <categories>cs.DB cs.AI cs.LG</categories>
+            <comments>Published in CACM in December, 2021</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>The machine learning community currently has no standardized process for documenting datasets, which can lead to severe consequences in high-stakes domains. To address this gap, we propose datasheets for datasets. In the electronics industry, every component, no matter how simple or complex, is accompanied with a datasheet that describes its operating characteristics, test results, recommended uses, and other information. By analogy, we propose that every dataset be accompanied with a datasheet that documents its motivation, composition, collection process, recommended uses, and so on. Datasheets for datasets will facilitate better communication between dataset creators and dataset consumers, and encourage the machine learning community to prioritize transparency and accountability.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

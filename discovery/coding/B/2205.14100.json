@@ -1,0 +1,154 @@
+{
+ "arxiv": "2205.14100",
+ "model": "git",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "GIT simplifies the architecture to one image encoder and one text decoder.",
+    "category": "ARCH",
+    "quote": "In GIT, we simplify the architecture as one image encoder and one text decoder",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Comparison between pure self-attention-based decoder and the cross-attention-based decoder under different\namounts of pre-training data. No SCST is applied on captioning. No intermediate fine-tuning is applied for VQA.",
+    "ablation_page": 36
+   },
+   {
+    "claim": "GIT trains the entire network with a single language-modeling task.",
+    "category": "TRAIN",
+    "quote": "The entire network is trained with the language modeling task.",
+    "page": 2,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Scaling pre-training data and model size improves performance.",
+    "category": "SCALE",
+    "quote": "We also scale up the pre-training data and the model\n  size to boost the model performance.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "GIT achieves new state-of-the-art results across image/video captioning and question answering.",
+    "category": "OTHER",
+    "quote": "We demonstrate new state-of-the-art performance over numerous tasks on image/video captioning and QA",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "GIT surpasses human performance on TextCaps for the first time.",
+    "category": "OTHER",
+    "quote": "On TextCaps, we surpass\n  the human performance for the first time.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Image-text pre-training enables state-of-the-art video performance without video-dedicated encoders.",
+    "category": "OTHER",
+    "quote": "We demonstrate that GIT pre-trained on the image-text pairs is capable of achieving new state-of-the-art\n  performance even on video tasks without video-dedicated encoders.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "The authors introduce a generation-based image-classification scheme.",
+    "category": "OTHER",
+    "quote": "We present a new scheme of generation-based image classification.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "The authors introduce generation-based scene text recognition.",
+    "category": "OTHER",
+    "quote": "Furthermore, we present a new scheme of generation-based image classification and\n  scene text recognition, achieving decent performance on standard benchmarks.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "The authors present a scaling study across nine benchmarks, three model sizes and three pre-training data scales.",
+    "category": "SCALE",
+    "quote": "we present a comprehensive study on 9 various benchmarks (3 in main paper\nand 6 in supplementary materials, image/video captioning & QA tasks) with 3 different model sizes and 3\ndifferent pre-training data scales",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "MiniVLM",
+   "DistillVLM",
+   "ViTCap",
+   "OSCAR",
+   "VinVL",
+   "UFO",
+   "Flamingo",
+   "LEMON",
+   "SimVLM",
+   "CoCa",
+   "OFA",
+   "BUTD",
+   "VIVO",
+   "MTMA",
+   "UniversalCap"
+  ],
+  "rerun": {
+   "value": "NO",
+   "quote": "When comparing with existing approaches, the reference numbers are the\nbest one reported in the corresponding paper unless explicitly specified.",
+   "page": 6
+  },
+  "scores_copied": {
+   "value": "YES",
+   "quote": "When comparing with existing approaches, the reference numbers are the\nbest one reported in the corresponding paper unless explicitly specified.",
+   "page": 6
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "Table 13: Results on COCO test set evaluated on the public server.",
+   "page": 14
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Conceptual Captions (CC12M) (Changpinyo et al., 2021), ALT200M (Hu et al., 2021a), and an extra 0.6B\ndata following a similar collection procedure in Hu et al. (2021a).",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "Architecture ablation is conservatively PARTIAL: Table 25 compares decoder fusion architectures, but matched parameter counts are not established and the full architectural simplification is not isolated. Generation-based task applications are OTHER; they reuse the LM objective. Comparators are capped at 15 from Table 2. Public-server evaluation counts as third-party evaluation. Sources are partly named, but the web collection is insufficiently specified for reconstruction. Image-text pair counts are not token counts; A100 hardware is reported without training duration or total compute."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "4b06bdd4b0143955c9e8998195576ee2a522e312a5ec2cf75f0241b011ab3069",
+  "timestamp": "2026-12-04T13:20:26+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

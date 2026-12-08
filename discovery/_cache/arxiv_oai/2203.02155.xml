@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-12T12:59:41Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2203.02155" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2203.02155</identifier>
+        <datestamp>2022-03-07</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2203.02155</id>
+        <created>2022-03-04</created>
+            <updated>2022-03-07</updated>
+        <authors>
+                <author>
+                    <keyname>Ouyang</keyname>
+                        <forenames>Long</forenames>
+                </author>
+                <author>
+                    <keyname>Wu</keyname>
+                        <forenames>Jeff</forenames>
+                </author>
+                <author>
+                    <keyname>Jiang</keyname>
+                        <forenames>Xu</forenames>
+                </author>
+                <author>
+                    <keyname>Almeida</keyname>
+                        <forenames>Diogo</forenames>
+                </author>
+                <author>
+                    <keyname>Wainwright</keyname>
+                        <forenames>Carroll L.</forenames>
+                </author>
+                <author>
+                    <keyname>Mishkin</keyname>
+                        <forenames>Pamela</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Chong</forenames>
+                </author>
+                <author>
+                    <keyname>Agarwal</keyname>
+                        <forenames>Sandhini</forenames>
+                </author>
+                <author>
+                    <keyname>Slama</keyname>
+                        <forenames>Katarina</forenames>
+                </author>
+                <author>
+                    <keyname>Ray</keyname>
+                        <forenames>Alex</forenames>
+                </author>
+                <author>
+                    <keyname>Schulman</keyname>
+                        <forenames>John</forenames>
+                </author>
+                <author>
+                    <keyname>Hilton</keyname>
+                        <forenames>Jacob</forenames>
+                </author>
+                <author>
+                    <keyname>Kelton</keyname>
+                        <forenames>Fraser</forenames>
+                </author>
+                <author>
+                    <keyname>Miller</keyname>
+                        <forenames>Luke</forenames>
+                </author>
+                <author>
+                    <keyname>Simens</keyname>
+                        <forenames>Maddie</forenames>
+                </author>
+                <author>
+                    <keyname>Askell</keyname>
+                        <forenames>Amanda</forenames>
+                </author>
+                <author>
+                    <keyname>Welinder</keyname>
+                        <forenames>Peter</forenames>
+                </author>
+                <author>
+                    <keyname>Christiano</keyname>
+                        <forenames>Paul</forenames>
+                </author>
+                <author>
+                    <keyname>Leike</keyname>
+                        <forenames>Jan</forenames>
+                </author>
+                <author>
+                    <keyname>Lowe</keyname>
+                        <forenames>Ryan</forenames>
+                </author>
+        </authors>
+        <title>Training language models to follow instructions with human feedback</title>
+            <categories>cs.CL cs.AI cs.LG</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Making language models bigger does not inherently make them better at following a user&#39;s intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on our prompt distribution, outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters. Moreover, InstructGPT models show improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets. Even though InstructGPT still makes simple mistakes, our results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

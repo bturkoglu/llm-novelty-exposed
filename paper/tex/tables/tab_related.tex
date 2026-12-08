@@ -1,0 +1,18 @@
+\begin{table*}[!t]
+\caption{Related Lines of Work and What Each One Examined. A Check Mark Means That the Line of Work Studies the Item in the Column Head}\label{tab:related}
+\centering\footnotesize\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}P{3.6cm}P{3.1cm}L>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}>{\centering\arraybackslash}p{1.5cm}@{}}
+\toprule
+\thead{Line of work} & \thead{References} & \thead{What was examined} & \thead{LLM technical reports} & \thead{Evidence for novelty claims} & \thead{Code of the models}\\
+\midrule
+Critique of new metaheuristics & \cite{sorensen2015,weyland2010,camacho2023} & Whether optimization methods presented as new are new & \no & \yes & \no\\
+Shared-implementation tests & \cite{narang2021,narang_update2026} & Whether published Transformer changes help in one shared code base & \no & \no & \yes\\
+Reporting of experiments & \cite{lipton2018,dodge2019,bouthillier2021,melis2018} & Sources of gains, variation across training runs, evaluation under one setup & \no & \no & \no\\
+Contributions of research papers & \cite{pramanick2025} & What kinds of contribution NLP papers state & \no & \no & \no\\
+Lineage of models & \cite{laufer2025,hugginggraph2025,disruptive2026} & Which model builds on which, from the metadata of a model hub & \no & \no & \no\\
+Reporting formats & \cite{mitchell2019,gebru2021,pineau2021} & What a model, a dataset or a paper should document & \no & \no & \no\\
+Transparency and openness indices & \cite{bommasani2023,liesenfeld2023,liesenfeld2024,white2024} & What developers disclose about data, compute, evaluation and access & \yes & \no & \no\\
+\rowcolor{cBlue!8}\textbf{This study} & & Kinds of novelty claimed in 64 technical reports, the origin and the test of each claimed part of the architecture or training, and the code of the models & \yes & \yes & \yes\\
+\bottomrule
+\end{tabularx}
+\end{table*}

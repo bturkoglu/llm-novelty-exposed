@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:13:43Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2205.06266" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2205.06266</identifier>
+        <datestamp>2022-05-13</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2205.06266</id>
+        <created>2022-05-12</created>
+            <updated>2022-05-13</updated>
+        <authors>
+                <author>
+                    <keyname>Pfeiffer</keyname>
+                        <forenames>Jonas</forenames>
+                </author>
+                <author>
+                    <keyname>Goyal</keyname>
+                        <forenames>Naman</forenames>
+                </author>
+                <author>
+                    <keyname>Lin</keyname>
+                        <forenames>Xi Victoria</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Xian</forenames>
+                </author>
+                <author>
+                    <keyname>Cross</keyname>
+                        <forenames>James</forenames>
+                </author>
+                <author>
+                    <keyname>Riedel</keyname>
+                        <forenames>Sebastian</forenames>
+                </author>
+                <author>
+                    <keyname>Artetxe</keyname>
+                        <forenames>Mikel</forenames>
+                </author>
+        </authors>
+        <title>Lifting the Curse of Multilinguality by Pre-training Modular Transformers</title>
+            <categories>cs.CL</categories>
+            <comments>NAACL 2022</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Multilingual pre-trained models are known to suffer from the curse of multilinguality, which causes per-language performance to drop as they cover more languages. We address this issue by introducing language-specific modules, which allows us to grow the total capacity of the model, while keeping the total number of trainable parameters per language constant. In contrast with prior work that learns language-specific components post-hoc, we pre-train the modules of our Cross-lingual Modular (X-Mod) models from the start. Our experiments on natural language inference, named entity recognition and question answering show that our approach not only mitigates the negative interference between languages, but also enables positive transfer, resulting in improved monolingual and cross-lingual performance. Furthermore, our approach enables adding languages post-hoc with no measurable drop in performance, no longer limiting the model usage to the set of pre-trained languages.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

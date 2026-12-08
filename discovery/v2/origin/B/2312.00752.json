@@ -1,0 +1,32 @@
+{
+ "arxiv": "2312.00752",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Our selection mechanism is inspired by and related to concepts such as gating, hypernetworks, and data-dependence.",
+    "page": 41,
+    "source": "RNN gating; hypernetworks; data-dependence",
+    "note": "Although introduced as new, the mechanism is explicitly described as inspired by earlier concepts, supporting ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "We simplify prior deep sequence model architectures by combining the design of prior SSM architectures\n(Dao, Fu, Saab, et al. 2023) with the MLP block of Transformers into a single block,",
+    "page": 2,
+    "source": "Dao, Fu, Saab, et al., 2023 (H3); Transformer MLP",
+    "note": "The homogeneous Mamba block is presented as the authors' combination and simplification of earlier architectural parts."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "f0861f35bd7c83acdbc017fd96e66cb5f8ed04c10842b290efd9f60047da8e6c",
+  "timestamp": "2026-12-07T23:01:29+00:00"
+ }
+}

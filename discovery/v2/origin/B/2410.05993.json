@@ -1,0 +1,48 @@
+{
+ "arxiv": "2410.05993",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "In this report, we present A RIA, the first open mixture-of-experts (MoE) model that is\n  multimodal native.",
+    "page": 1,
+    "source": "",
+    "note": "The complete multimodal native model is presented as introduced in this work."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "We design a 4-stage training pipeline, including language\n  pre-training, multimodal pre-training, multimodal long-context pre-training, and\n  multimodal post-training.",
+    "page": 2,
+    "source": "",
+    "note": "The four-stage pipeline is explicitly presented as the authors’ design, without a named source for the pipeline."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Drawing inspiration from previous work [Li et al., 2023, Bai et al., 2023, Laurençon et al.,\n  2024], our visual encoder consists of a Vision Transformer (ViT) and a projection module.",
+    "page": 3,
+    "source": "Li et al., 2023; Bai et al., 2023; Laurençon et al., 2024",
+    "note": "The encoder is presented as the authors’ design inspired by named earlier work. Its variable-aspect processing and initialization also have cited sources."
+   },
+   {
+    "id": "C4",
+    "origin": "ADOPTED",
+    "quote": "we use a large number of fine-grained experts with smaller FFN hidden dimension\n  than standard FFNs, similar to [Dai et al., 2024].",
+    "page": 3,
+    "source": "Dai et al., 2024",
+    "note": "The fine-grained expert architecture is explicitly linked to earlier work; this passage does not claim an original modification."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "a56cd09998e466d3226dd8934161564c61cdf06fa14f6094cb6c38fcdc1bcaa6",
+  "timestamp": "2026-12-08T04:03:08+00:00"
+ }
+}

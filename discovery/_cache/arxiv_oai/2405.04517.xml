@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-08T15:21:59Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2405.04517" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2405.04517</identifier>
+        <datestamp>2024-12-09</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2405.04517</id>
+        <created>2024-12-06</created>
+            <updated>2024-12-09</updated>
+        <authors>
+                <author>
+                    <keyname>Beck</keyname>
+                        <forenames>Maximilian</forenames>
+                </author>
+                <author>
+                    <keyname>Pöppel</keyname>
+                        <forenames>Korbinian</forenames>
+                </author>
+                <author>
+                    <keyname>Spanring</keyname>
+                        <forenames>Markus</forenames>
+                </author>
+                <author>
+                    <keyname>Auer</keyname>
+                        <forenames>Andreas</forenames>
+                </author>
+                <author>
+                    <keyname>Prudnikova</keyname>
+                        <forenames>Oleksandra</forenames>
+                </author>
+                <author>
+                    <keyname>Kopp</keyname>
+                        <forenames>Michael</forenames>
+                </author>
+                <author>
+                    <keyname>Klambauer</keyname>
+                        <forenames>Günter</forenames>
+                </author>
+                <author>
+                    <keyname>Brandstetter</keyname>
+                        <forenames>Johannes</forenames>
+                </author>
+                <author>
+                    <keyname>Hochreiter</keyname>
+                        <forenames>Sepp</forenames>
+                </author>
+        </authors>
+        <title>xLSTM: Extended Long Short-Term Memory</title>
+            <categories>cs.LG cs.AI stat.ML</categories>
+            <comments>Code available at https://github.com/NX-AI/xlstm</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>In the 1990s, the constant error carousel and gating were introduced as the central ideas of the Long Short-Term Memory (LSTM). Since then, LSTMs have stood the test of time and contributed to numerous deep learning success stories, in particular they constituted the first Large Language Models (LLMs). However, the advent of the Transformer technology with parallelizable self-attention at its core marked the dawn of a new era, outpacing LSTMs at scale. We now raise a simple question: How far do we get in language modeling when scaling LSTMs to billions of parameters, leveraging the latest techniques from modern LLMs, but mitigating known limitations of LSTMs? Firstly, we introduce exponential gating with appropriate normalization and stabilization techniques. Secondly, we modify the LSTM memory structure, obtaining: (i) sLSTM with a scalar memory, a scalar update, and new memory mixing, (ii) mLSTM that is fully parallelizable with a matrix memory and a covariance update rule. Integrating these LSTM extensions into residual block backbones yields xLSTM blocks that are then residually stacked into xLSTM architectures. Exponential gating and modified memory structures boost xLSTM capabilities to perform favorably when compared to state-of-the-art Transformers and State Space Models, both in performance and scaling.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

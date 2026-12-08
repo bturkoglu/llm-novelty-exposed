@@ -1,0 +1,106 @@
+{
+ "arxiv": "2210.10341",
+ "model": "biogpt",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "BioGPT, a domain-specific generative Transformer LM pre-trained from scratch on large-scale biomedical literature (15M PubMed abstracts)",
+    "category": "DATA",
+    "quote": "we propose BioGPT, a domain-specific generative Transformer language model pre-trained on large scale biomedical literature",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "State-of-the-art results on BC5CDR, KD-DTI, DDI relation extraction and PubMedQA",
+    "category": "OTHER",
+    "quote": "BioGPT achieves state-of-the-art results on four benchmarks: BC5CDR, KD-DTI and DDI end-to-end relation extraction task, and PubMedQA question answering task.",
+    "page": 10,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Demonstrates biomedical text generation capability compared to general-domain GPT",
+    "category": "OTHER",
+    "quote": "We also demonstrate the capability of biomedical text generation of BioGPT compared to standard GPT trained on general domain.",
+    "page": 10,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Study of prompt design and natural-language target sequence format for fine-tuning, finding natural-language targets beat structured formats",
+    "category": "POST",
+    "quote": "We study the prompt design and the target sequence design when applying BioGPT to downstream tasks and find that target sequence with natural language semantics are better than structured prompts",
+    "page": 10,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "GPT-2 medium",
+   "GLRE",
+   "REBEL",
+   "REBELpt",
+   "seq2rel",
+   "Transformer + PubMedBERT-attn",
+   "PubMedBERT",
+   "BioELECTRa",
+   "BioLinkBERT base",
+   "BioLinkBERT large",
+   "BioBERT",
+   "PubMedBERT large"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "We use the open-source NER tool7 for the NER tagging. We try our best to run the baseline methods and evaluate them.",
+   "page": 5
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "We compare BioGPT with GPT-2medium , Transformer + PubMedBERT-attn evaluated in [14] and REBEL.",
+   "page": 5
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "We collected all the PubMed items3 that were updated before 2021 from the official site4 using the wget tool. We then filtered out all the empty items with only title but no abstract.",
+   "page": 3
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "Data is a single source (PubMed before 2021, 15M abstracts). It is well described, but I coded it PARTIAL to be conservative because no token count or mixture detail is given. The token count is never stated. It can be derived from 200k steps x 524,288 tokens per batch, but I coded it N for that reason. Compute is also N: the paper gives 8 V100 GPUs and 200k steps but no wall-clock duration or GPU-hours. The ablations (target format and prompt length) are about fine-tuning, so they fall under POST and are not coded. Tables mix baselines the authors ran themselves (GLRE, GPT-2, REBEL) with scores cited from other papers (Transformer+PubMedBERT-attn from [14], and the PubMedQA/HoC baselines that carry citations)."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "7a93cbc06a2feca49c57370abc5b69577764efd3d0f00898b9614e7fcaee003f",
+  "session_id": "3f3030f8-8f4e-4812-8c92-63fe94934fd9",
+  "cost_usd": 0.281304,
+  "timestamp": "2026-12-04T13:18:23+00:00"
+ }
+}

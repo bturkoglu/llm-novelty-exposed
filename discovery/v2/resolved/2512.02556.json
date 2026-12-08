@@ -1,0 +1,28 @@
+{
+ "arxiv": "2512.02556",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "rerun",
+    "page": 13,
+    "quote": "For MCP-Universe (Luo et al., 2025) and MCP-Mark (EvalSys, 2025), we evaluate all models with our internal environment, because the search and playwright environment might be slightly different from the official setting.",
+    "reason": "The authors explicitly confirm evaluating all models in their own internal environment only for MCP-Universe and MCP-Mark, justifying this by potential differences from the official setting—which implies they did not re-run all comparators internally across all Table 2 benchmarks. Consistently, p. 14 describes assessing 'our models' for search agent, reports DeepSeek-V3.2's Terminal Bench 2.0 score under the Claude Code framework due to Terminus incompatibility (so not a uniform harness), notes DeepSeek-V3.2's SWE-bench Verified primary score used 'our internal framework', and Table 2 has missing comparator cells (e.g., '-/60.2*' for Kimi-K2 on BrowseComp and '-' for Gemini-3.0 Pro on SWE Multilingual, BrowseComp, and BrowseCompZh). Applying the definitions strictly and conservatively supports MIXED rather than YES.",
+    "value": "MIXED"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 18313,
+   "output_tokens": 12171,
+   "thinking_tokens": 11886,
+   "cache_read_tokens": 0,
+   "total_tokens": 30484
+  },
+  "status": "SUCCESS"
+ }
+}

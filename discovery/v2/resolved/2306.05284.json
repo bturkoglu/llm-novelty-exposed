@@ -1,0 +1,58 @@
+{
+ "arxiv": "2306.05284",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 9,
+    "quote": "We report objective and subjective evaluations in Table 4. While flattening improves generation, it comes at a high computational cost and similar performance can be reached for a fraction of this cost using a simple delay approach.",
+    "reason": "Core ARCH novelty claim stated in the abstract, introduction, and contribution list (p. 1-2): a single-stage transformer LM over multiple EnCodec token streams using an efficient codebook interleaving strategy (delay). Section 4.4 and Table 4 (p. 8-9) report a controlled ablation comparing Delay against Parallel, Partial delay, Partial flattening, Coarse first, and Flattening on the same 30-second held-out set at matched settings."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "A_only1",
+    "keep": true,
+    "page": 8,
+    "quote": "Stereo audio was overall rated higher than the mono counterpart, and the “stereo partial delay” benefits from a small boost both in overall quality and text relevance compared with the “stereo delay” pattern.",
+    "reason": "Distinct ARCH contribution stated in the introduction (p. 2) and realized in Section 4.3 and Figure 2a (p. 8) by extending codebook interleaving to 2*K=8 left/right streams with stereo delay and stereo partial delay patterns at no extra sequence steps. Table 3 compares stereo partial delay vs stereo delay and against Mono Delay (including downmixed-to-mono), but the stereo vs mono comparison is confounded by 200K additional fine-tuning batches on stereo audio and no non-delay stereo baseline (such as stereo flattening) is compared, so ablation is PARTIAL."
+   },
+   {
+    "ablation": "YES",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 9,
+    "quote": "We report objective and subjective evaluations in Table 4. While flattening improves generation, it comes at a high computational cost and similar performance can be reached for a fraction of this cost using a simple delay approach.",
+    "reason": "Exact duplicate of A_only0: both coders extracted the same ARCH contribution (single-stage LM with efficient codebook interleaving), citing the identical sentence on p. 2 and the same Table 4 ablation on p. 9. Set keep=false here to keep one entry per distinct claim (retained under A_only0 with ablation=YES)."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "A_only1",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 11805,
+   "output_tokens": 30565,
+   "thinking_tokens": 30018,
+   "cache_read_tokens": 11653,
+   "total_tokens": 42370
+  },
+  "status": "SUCCESS"
+ }
+}

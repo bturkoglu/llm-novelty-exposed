@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-12T04:17:58Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2212.04356" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2212.04356</identifier>
+        <datestamp>2022-12-09</datestamp>
+            <setSpec>eess:eess:AS</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:SD</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2212.04356</id>
+        <created>2022-12-06</created>
+            <updated>2022-12-09</updated>
+        <authors>
+                <author>
+                    <keyname>Radford</keyname>
+                        <forenames>Alec</forenames>
+                </author>
+                <author>
+                    <keyname>Kim</keyname>
+                        <forenames>Jong Wook</forenames>
+                </author>
+                <author>
+                    <keyname>Xu</keyname>
+                        <forenames>Tao</forenames>
+                </author>
+                <author>
+                    <keyname>Brockman</keyname>
+                        <forenames>Greg</forenames>
+                </author>
+                <author>
+                    <keyname>McLeavey</keyname>
+                        <forenames>Christine</forenames>
+                </author>
+                <author>
+                    <keyname>Sutskever</keyname>
+                        <forenames>Ilya</forenames>
+                </author>
+        </authors>
+        <title>Robust Speech Recognition via Large-Scale Weak Supervision</title>
+            <categories>eess.AS cs.CL cs.LG cs.SD</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We study the capabilities of speech processing systems trained simply to predict large amounts of transcripts of audio on the internet. When scaled to 680,000 hours of multilingual and multitask supervision, the resulting models generalize well to standard benchmarks and are often competitive with prior fully supervised results but in a zero-shot transfer setting without the need for any fine-tuning. When compared to humans, the models approach their accuracy and robustness. We are releasing models and inference code to serve as a foundation for further work on robust speech processing.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,33 @@
+{
+ "arxiv": "2205.06266",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "we extend the transformer-based architecture from mBERT (Devlin et al., 2019) and XLM-R (Conneau et al., 2020) by incorporating language-specific modules",
+    "page": 3,
+    "source": "mBERT (Devlin et al., 2019); XLM-R (Conneau et al., 2020); adapters of Pfeiffer et al. (2021a)",
+    "note": "X-MOD is presented as the authors' own architecture ('We propose X-MOD'), built by extending mBERT/XLM-R. Its module design is 'inspired by the adapter architecture of Pfeiffer et al. (2021a)'. Coded ADAPTED because a base is named. Warning: the page text mixes two columns line by line, so this quote is not one unbroken span in the extracted text and may fail the exact-match check."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "In contrast with prior work that learns language-specific components post-hoc, we pre-train the modules of our Cross-lingual Modular (X-MOD) models from the start.",
+    "page": 1,
+    "source": "",
+    "note": "Pre-training the modules from the start is presented as new compared with post-hoc adapter work. Prior work is cited only as a contrast, not as the source. Warning: the abstract text is mixed with figure labels, and the extracted text has 'X- M OD' rather than 'X-MOD', so the exact-match check may fail. Page 3 makes the same point: 'In contrast to prior work, we pre-train modular models from the get-go.'"
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "53cc4feb393170113e02e160d26d598538ccd8054cf9a276a1e42a372bbf4e34",
+  "session_id": "b7bbca54-eb43-429f-b923-1047e77b12cc",
+  "cost_usd": 0.306173,
+  "timestamp": "2026-12-07T22:58:37+00:00"
+ }
+}

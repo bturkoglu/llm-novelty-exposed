@@ -1,0 +1,49 @@
+{
+ "arxiv": "2104.09864",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "We study the properties of RoPE and show that it decays with the relative distance increased, which is desired for natural language encoding.",
+    "page": 2,
+    "source": "",
+    "note": "Properties of the authors' own RoPE, presented as their own analysis. The linear-attention formulation is cited to Katharopoulos et al. [2020], but that is the method RoPE is combined with, not the source of RoPE or of these properties."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "Then, we propose a novel method named Rotary Position Embedding(RoPE) to effectively leverage the positional information.",
+    "page": 1,
+    "source": "",
+    "note": "Explicitly presented as novel. The link to the sinusoidal encoding (Vaswani et al.) on p.3 is a comparison, not a stated source."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "introduce a novel method, namely Rotary Position Embedding(RoPE), to leverage the positional information into the learning process of PLMS.",
+    "page": 2,
+    "source": "",
+    "note": "Explicitly presented as a novel method from this work."
+   },
+   {
+    "id": "C4",
+    "origin": "OWN",
+    "quote": "Notably, RoPE enables valuable properties, including the flexibility of sequence length, decaying inter-token dependency with increasing relative distances",
+    "page": 1,
+    "source": "",
+    "note": "The decay is presented as a property of the authors' own RoPE, which they prove in Section 3.4.3. 'Following Vaswani et al.' on p.5 covers only the choice of theta values, not the decay property."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "d1172368f148a406f1fbf82e35d07ab83fce6a9d63a2c717b552372ba0ca35b9",
+  "session_id": "1c8ff9a7-6a6e-4dd2-9133-2ab3ada834ee",
+  "cost_usd": 0.198909,
+  "timestamp": "2026-12-07T22:58:21+00:00"
+ }
+}

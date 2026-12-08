@@ -1,0 +1,40 @@
+{
+ "arxiv": "2408.00118",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "We also train the 2B\n  and 9B models with knowledge distillation (Hinton et al., 2015) instead of next token prediction.",
+    "page": 1,
+    "source": "Hinton et al., 2015",
+    "note": "The claimed training technique is explicitly cited to earlier work."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "attentions (Beltagy et al., 2020a) and group-query attention (Ainslie et al., 2023).",
+    "page": 1,
+    "source": "Ainslie et al., 2023",
+    "note": "The report explicitly attributes grouped-query attention to Ainslie et al."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "we apply\n  several known technical modifications to the Transformer architecture, such as interleaving local-global\n  attentions (Beltagy et al., 2020a)",
+    "page": 1,
+    "source": "Beltagy et al., 2020a",
+    "note": "The report calls interleaving local-global attention a known modification and cites its source."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "e1a390eef95437e000386f85814418ec6d44b8f42d6c3bcf7a3f708295621fc4",
+  "timestamp": "2026-12-07T23:04:25+00:00"
+ }
+}

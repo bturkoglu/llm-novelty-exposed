@@ -1,0 +1,24 @@
+{
+ "arxiv": "2103.06333",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "Similar to BART,\n  PLBART uses denoising pre-training to cope with\n  generative tasks and learns multilingual representa-\n  tions of programming and natural language jointly.",
+    "page": 8,
+    "source": "BART (Lewis et al., 2020)",
+    "note": "The denoising pre-training method is attributed to BART; applying it to Java/Python and NL is not explicitly presented as a modification of that method."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "c8f2db6e3623ff41c990946c03c912a5867a33c12535982cf00cb0ffd6b2f0db",
+  "timestamp": "2026-12-07T22:59:05+00:00"
+ }
+}

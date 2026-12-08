@@ -1,0 +1,127 @@
+{
+ "arxiv": "2205.14100",
+ "model": "git",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Simplified architecture of only one image encoder and one text decoder, without object detectors, taggers or OCR",
+    "category": "ARCH",
+    "quote": "In GIT, we simplify the architecture as one image encoder and one text decoder under a single language modeling task.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Table 25 shows the comparison with different sets of pre-training image-text pairs. With smaller dataset, the latter with cross-attention outperforms, while with large-scale data, the former wins.",
+    "ablation_page": 36
+   },
+   {
+    "claim": "Pre-training with a single language modeling task on image-text pairs",
+    "category": "TRAIN",
+    "quote": "We present GIT, which consists of only one image encoder and one text decoder, pre-trained on 0.8 billion image-text pairs with the language modeling task.",
+    "page": 3,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Scaling up pre-training data and model size to boost performance",
+    "category": "SCALE",
+    "quote": "We also scale up the pre-training data and the model size to boost the model performance.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "New state of the art on numerous image/video captioning and QA benchmarks, surpassing human performance on TextCaps for the first time",
+    "category": "OTHER",
+    "quote": "our model surpasses the human performance for the first time on TextCaps (138.2 vs. 125.5 in CIDEr).",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "State-of-the-art on video tasks without video-dedicated encoders",
+    "category": "OTHER",
+    "quote": "We demonstrate that GIT pre-trained on the image-text pairs is capable of achieving new state-of-the-art performance even on video tasks without video-dedicated encoders.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "New generation-based scheme for image classification and scene text recognition",
+    "category": "OTHER",
+    "quote": "Furthermore, we present a new scheme of generation-based image classification and scene text recognition, achieving decent performance on standard benchmarks.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "CoCa",
+   "Flamingo",
+   "SimVLM",
+   "OFA",
+   "LEMON",
+   "VinVL",
+   "UFO",
+   "OSCAR",
+   "MiniVLM",
+   "DistillVLM",
+   "ViTCap",
+   "UniversalCap",
+   "TAP",
+   "MTMA",
+   "BUTD"
+  ],
+  "rerun": {
+   "value": "NO",
+   "quote": "When comparing with existing approaches, the reference numbers are the best one reported in the corresponding paper unless explicitly specified.",
+   "page": 6
+  },
+  "scores_copied": {
+   "value": "YES",
+   "quote": "When comparing with existing approaches, the reference numbers are the best one reported in the corresponding paper unless explicitly specified.",
+   "page": 6
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Conceptual Captions (CC12M) (Changpinyo et al., 2021), ALT200M (Hu et al., 2021a), and an extra 0.6B data following a similar collection procedure in Hu et al. (2021a).",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "Vision-language model (0.7B GIT, 5.1B GIT2). The ARCH ablation is coded PARTIAL because Table 25 compares only one design element (self-attention vs cross-attention decoder) at matched data. It does not test the whole simplified-architecture claim. Table 26 (decoder initialization) and Table 27 (encoder initialization) are further ablations but do not test the stated contributions directly. The LM objective has no in-paper comparison against MLM; the authors cite Hu et al. instead. The training data is given as pairs (0.8B), not tokens, and the paper names A100s without giving a duration. Public-server test evaluations are not counted as third-party evaluation."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "5f65565598e965622bc5d2e788a6842c6fb693001f2a34829d7b0effb2de079e",
+  "session_id": "33be952d-7149-47a3-9c84-df3c98274116",
+  "cost_usd": 0.5633862000000001,
+  "timestamp": "2026-12-04T13:18:41+00:00"
+ }
+}

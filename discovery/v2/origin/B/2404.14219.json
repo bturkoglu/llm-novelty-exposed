@@ -1,0 +1,40 @@
+{
+ "arxiv": "2404.14219",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "we introduce three models in the phi-3.5 series: phi-3.5-mini, phi-3.5-MoE, and phi-\n  3.5-Vision.",
+    "page": 1,
+    "source": "",
+    "note": "The model is introduced as this work's contribution; comparison models are not presented as its source."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "we introduce three models in the phi-3.5 series: phi-3.5-mini, phi-3.5-MoE, and phi-\n  3.5-Vision.",
+    "page": 1,
+    "source": "",
+    "note": "The claimed MoE model is introduced in this work. SparseMixer is separately sourced for router training, rather than as the source of the model itself."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Meanwhile, phi-3.5-Vision, a 4.2 billion parameter model derived from phi-3.5-\n  mini, excels in reasoning tasks and is adept at handling both single-image and text prompts, as well\n  as multi-image and text prompts.",
+    "page": 1,
+    "source": "phi-3.5-mini",
+    "note": "The introduced vision model explicitly derives from phi-3.5-mini and adds image-input capabilities."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "372ca12605bfca68b2d11937e47d036098e914459567197f448f110db59ae599",
+  "timestamp": "2026-12-07T23:01:58+00:00"
+ }
+}

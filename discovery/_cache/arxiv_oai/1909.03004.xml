@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T14:05:51Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1909.03004" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1909.03004</identifier>
+        <datestamp>2019-09-09</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>stat:stat:ME</setSpec>
+            <setSpec>stat:stat:ML</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1909.03004</id>
+        <created>2019-09-06</created>
+            <updated>2019-09-09</updated>
+        <authors>
+                <author>
+                    <keyname>Dodge</keyname>
+                        <forenames>Jesse</forenames>
+                </author>
+                <author>
+                    <keyname>Gururangan</keyname>
+                        <forenames>Suchin</forenames>
+                </author>
+                <author>
+                    <keyname>Card</keyname>
+                        <forenames>Dallas</forenames>
+                </author>
+                <author>
+                    <keyname>Schwartz</keyname>
+                        <forenames>Roy</forenames>
+                </author>
+                <author>
+                    <keyname>Smith</keyname>
+                        <forenames>Noah A.</forenames>
+                </author>
+        </authors>
+        <title>Show Your Work: Improved Reporting of Experimental Results</title>
+            <categories>cs.LG cs.CL stat.ME stat.ML</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Research in natural language processing proceeds, in part, by demonstrating that new models achieve superior performance (e.g., accuracy) on held-out test data, compared to previous results. In this paper, we demonstrate that test-set performance scores alone are insufficient for drawing accurate conclusions about which model performs best. We argue for reporting additional details, especially performance on validation data obtained during model development. We present a novel technique for doing so: expected validation performance of the best-found model as a function of computation budget (i.e., the number of hyperparameter search trials or the overall training time). Using our approach, we find multiple recent model comparisons where authors would have reached a different conclusion if they had used more (or less) computation. Our approach also allows us to estimate the amount of computation required to obtain a given accuracy; applying it to several recently published results yields massive variation across papers, from hours to weeks. We conclude with a set of best practices for reporting experimental results which allow for robust future comparisons, and provide code to allow researchers to use our technique.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

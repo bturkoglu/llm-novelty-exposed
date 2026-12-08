@@ -1,0 +1,201 @@
+\begin{abstract}
+In 2025 alone, 48 new language-model architectures were added to the Hugging Face transformers library, and many came with a technical report that presents the model as new. What is actually new in these large language models (LLMs), and is it tested? We define six kinds of novelty a release can claim and the evidence each needs. We coded all 64 release reports, from 2020 to 2026, linked from the library. Two language models from different developers coded each report, and a third settled their disagreements. A script checked every quote against the report text, but no human has yet checked the coded values. In the library code, 39 of these 48 take at least two of their three core blocks from another model, against 7 of 43 from 2020 to 2023. The rise coincides with the library's switch to writing new models as edits of older ones. Of 107 claims about architecture or training, 71 concern a part that the report presents as its own, and 23 of these (32\%) come with a controlled test that changes only that part. No report states that such a test was repeated over more than one pre-training run. Of the 64 reports, 16 rerun every model they compare against, and 5 give the data mixture, the token count and the compute together. We propose seven reporting rules and show where each report stands on five of them. We do not judge model quality, and an untested claim may still be true.
+
+\end{abstract}
+\begin{IEEEkeywords}
+Large language models, technical reports, innovation, reproducibility, transparency, ablation studies, open-weight models, meta-research.
+\end{IEEEkeywords}
+
+\section{Introduction}\label{sec:intro}
+
+The Hugging Face \textit{transformers} library is a widely used code base for open models~\cite{wolf2020}. It added 48 language-model architectures in 2025, and many of them come with a technical report that says what is new. Half of the 64 reports studied here had more than 791 citations on Semantic Scholar on 4 December 2026.
+
+The question we ask comes from research on metaheuristics, where Sörensen asked whether methods presented as new were in fact new~\cite{sorensen2015} and other studies took single algorithms apart~\cite{weyland2010,camacho2023}. Studies of innovation add that much of what is new is a new combination of known parts~\cite{weitzman1998,fleming2001,uzzi2013}. For LLMs we ask what can be new in a release, how much of a new model is taken from earlier models, and whether the report gives the evidence for what it calls new.
+
+A model is the result of many choices: architecture, training data, size, training recipe and post-training. A new release often changes several of them at once and is then compared with earlier models, which ranks the models but cannot show which change helped (Fig.~\ref{fig:idea}a). To learn what one change adds, the model has to be trained with and without it while everything else stays the same (Fig.~\ref{fig:idea}b). When many published changes to the Transformer were tested in one shared code base, most did not help~\cite{narang2021}, and a repeat at 1 to 3 billion parameters found the same~\cite{narang_update2026}.
+
+\begin{figure*}[!t]
+\centering
+\input{figs/fig_idea}
+\caption{Two ways to compare a new model. (a) A comparison of finished models changes many things at once. (b) A controlled comparison changes only the part that is claimed as new.}\label{fig:idea}
+\end{figure*}
+
+Section~\ref{sec:new} sets out six kinds of novelty that an LLM release can claim and the evidence that each kind needs. We then coded the 64 technical reports linked from the documentation of the \textit{transformers} library: what each presents as new, whether a claimed part is the report's own, and whether the report gives the evidence (Section~\ref{sec:method}, Section~\ref{sec:reports}). We also compared the code of the library's 171 language-model architectures (Section~\ref{sec:code}) and propose seven reporting rules (Section~\ref{sec:rules}).
+
+\section{What Can Be New in an LLM Release}\label{sec:new}
+
+\subsection{Six Kinds of Novelty and Their Evidence}
+
+Table~\ref{tab:kinds} lists six kinds of novelty that a release can claim and the evidence that shows each. We set the kinds from the claims that the coders had listed, before the kinds were coded. They are close to the types of contribution found in NLP papers, such as new methods, datasets, tasks and knowledge~\cite{pramanick2025}, with lower cost and access added for releases. A new design and the lower cost it brings need separate evidence.
+
+\input{tables/tab_kinds}
+
+A design is new if the report introduces a part, changes an earlier one or combines earlier ones in a new way. The evidence is a controlled test (Fig.~\ref{fig:idea}b), repeated over more than one training run, because results vary between runs that differ only in the random seed, in pre-training as well as in fine-tuning~\cite{sellam2021,dodge2019,bouthillier2021}. The Transformer paper varied its own parts to see what each one added~\cite{vaswani2017}.
+
+A part taken from earlier work is not new, and the report should name its source. The Llama report of 2023 is an example~\cite{touvron2023}. It named an earlier paper for each part of its architecture and presented no new method. Its main contribution was access to capable models trained only on public data.
+
+\subsection{Related Studies}
+
+Of the seven related lines of work in Table~\ref{tab:related}, two are closest: the shared-implementation tests~\cite{narang2021,narang_update2026} and the transparency and openness indices, which score what developers disclose about data, compute and evaluation~\cite{bommasani2023,liesenfeld2023,liesenfeld2024,white2024}. Our disclosure items overlap with the indices. None of the seven lines checks whether each claim of novelty in a report comes with a test.
+
+\input{tables/tab_related}
+
+\section{Data and Method}\label{sec:method}
+
+\subsection{The Reports}
+
+We took the sample from the documentation of the \textit{transformers} library, which describes each architecture on its own page. The first arXiv paper linked on that page counts as the report of the architecture (Fig.~\ref{fig:flow}). The snapshot is commit 0d7a621 of 13 November 2026. It holds 171 architectures with a class for causal language modelling whose name ends in ForCausalLM, which is how we define a language-model architecture. Older models such as GPT-2 name this class differently and are not included. The definition does include encoder-decoder models, models that generate speech, music or text from images, and some encoder models, such as ELECTRA.
+
+Of the 171 architectures, 80 link no arXiv paper. The other 91 link 82 different papers, because some architectures share one. A shared paper is assigned to the architecture that was added to the library first. A paper counted as a technical report if its title or abstract names the model, it dates from 2020 or later, and it describes the model rather than one component of it. This left 64 reports. We coded all of them, each in the latest arXiv version on the day of download.
+
+\begin{figure}[!t]
+\centering
+\input{figs/fig_flow}
+\caption{From the library to the coded reports.}\label{fig:flow}
+\end{figure}
+
+\subsection{What Was Coded}
+
+Table~\ref{tab:scheme} lists the coded items. A novelty claim is a contribution that the authors state as new, novel, first or key in the abstract, the list of contributions or the introduction. Because ``key'' counts, a claim can concern a part that the report adopts. Each claim got a category, and for claims in the categories architecture and training the coders also recorded the evidence. The evidence of the other claims, including those on post-training and tokenizers, was not assessed claim by claim. In a later pass, each claim got one of the six kinds of Table~\ref{tab:kinds}, or none, and each claim about architecture or training got the origin of its part. A claim that names a part and its effect got the kind of the part, and a claim that joins two kinds got the kind it names first.
+
+The evidence has three levels. A \textit{controlled} test compares the model with and without the claimed part at matched size, data and number of training tokens. A \textit{confounded} test compares, but other things change as well. A comparison shown only as training curves, without a table of results, was also coded as confounded, because the coders read the text and not the figures. \textit{None} means the report gives no comparison for the claim.
+
+The origin follows what the report says about the part. The report may present the part as its own, as its own change to or combination of earlier parts, or as taken from earlier work, or it may not say where the part comes from. We call a part the report's \textit{own} when both coders chose one of the first two, and not its own when both chose one of the last two.
+
+\input{tables/tab_scheme}
+
+\subsection{How It Was Coded and Checked}
+
+Two language models from different developers, Claude Opus 5.5 (the first coder) and GPT-6.1 Sol (the second), coded every report independently from the same page-numbered text of the whole report and the same instructions. They coded a random sample of 40 reports, stratified by year, on 14 November 2026, and the other 24 on 4 December, when the study was extended to all reports. GPT-6.1 Sol ran through a cloud service with its default settings in the first round and through its command-line tool, with high reasoning effort, in the second. For every value they had to give a word-for-word quote and its page. A script then searched the text of the stated page and its two neighbours for each quote, ignoring case, spacing, punctuation and line-end hyphens. A value whose quote was not found fell to the lowest level, and a claim whose quote was not found was dropped. This happened to 7 of 766 quotes of the first coder and 10 of 798 of the second. A value at the lowest level, such as ``not reported'' or ``none'', needs no quote, so the script cannot catch a coder who missed something in the report.
+
+The two coders agreed on most report-level items (Table~\ref{tab:agree}). Agreement, given as Cohen's $\kappa$, was lowest for the data mixture (0.51).
+
+\input{tables/tab_agree}
+
+Agreement on which claims a report makes was lower. The first coder listed 130 claims about architecture or training and the second 117. A script paired claims whose words overlap with a Jaccard index of at least 0.25 and whose pages are at most two apart. It found 81 pairs among 166 distinct claims, with $\kappa$ = 0.70 for the evidence level of a pair. The other 85 claims were listed by one coder only. A claim that both coders listed was kept. A third model from another developer, Gemini 4 Neon, read every disputed item together with the pages that the coders had cited and their neighbours. It settled the 16 pairs with different levels and the disputed report-level items. For each claim listed by one coder it decided whether the report states the claim as a contribution, kept 26 and dropped 59, and coded the evidence of those it kept. Its quotes went through the same check. The final coding holds 107 claims about architecture or training, and no two claims of a report reach a Jaccard index of 0.5.
+
+The kind and the origin were added afterwards by the same two models, again without seeing each other's codes. The kind was coded from the claim text alone, for all 881 claims in the two lists. The origin was coded from the full report, with a quote, for all 166 claims about architecture or training that either coder had listed, and the coders did not see the evidence levels. Where one coder found the part the report's own and the other did not, the claim counts as disputed and was not settled by a third model. Section~\ref{sec:reports}-C shows how far the disputed claims could move the result.
+
+\subsection{The Code}
+
+For each of the 171 architectures we checked whether its three core blocks are its own or are taken from another model in the library. The blocks are the classes for attention, for the feed-forward network and for the decoder layer that joins them. An architecture without such a class, for example one without attention, has fewer blocks to take. A block counts as taken when its class inherits from another model's class in the architecture's modular file or is marked as copied from another model in its modeling file. It is credited to the model named there. This measures reuse of code, which need not match where a design idea came from. For five well-known models whose code is written as a variant of Llama, we also compared the code line by line.
+
+\section{What the Code Shows}\label{sec:code}
+
+\subsection{Reuse Over Time}
+
+Fig.~\ref{fig:reuse}a shows the architectures by the year they were added to the library, as given on their documentation pages. From 2020 to 2023, 7 of the 43 new architectures (16\%) took at least two of their three core blocks from another model. In 2024 it was 17 of 30 (57\%), in 2025 39 of 48 (81\%), and in 2026 up to 13 November 38 of 43 (88\%).
+
+The rise coincides with a change in how the library is written. From about 2024, its developers write a new model as an edit of an older one, in what they call modular files. Our data cannot separate this change of practice from a change in how models are designed. Older architectures that were later rewritten as modular files count with their new code, among them three of the seven from 2020 to 2023 that take at least two blocks. Code copied without a mark counts as the architecture's own.
+
+Fig.~\ref{fig:reuse}b shows which models the blocks come from. Across the library, 288 core blocks are taken from another model. Llama lends 80 of them, to 47 architectures. No other model lends more than 17.
+
+\begin{figure}[!t]
+\centering
+\input{figs/fig_reuse}
+\caption{Reuse of code in the Hugging Face \textit{transformers} library. (a) Language-model architectures added each year, by the date on their documentation pages, and those that take at least two of their three core blocks (attention, feed-forward, decoder layer) from another model. The 2026 bar ends on 13 November, and the seven architectures whose pages give no date are left out. (b) The models whose core blocks are reused most.}\label{fig:reuse}
+\end{figure}
+
+\subsection{Five Models Next to Llama}
+
+Fig.~\ref{fig:llama} lists what five open models, chosen because they are well known, change in the library code of Llama: Qwen2~\cite{qwen2_2024}, Qwen3~\cite{qwen3_2025}, Mistral 7B~\cite{mistral2023}, OLMo 2~\cite{olmo2_2025} and Gemma~\cite{gemma2024}.
+
+\begin{figure*}[!t]
+\centering
+\input{figs/fig_llama}
+\caption{Five well-known open models next to Llama in the code of the transformers library. The numbered dots in the diagram mark the blocks that each model in the table changes.}\label{fig:llama}
+\end{figure*}
+
+Most of these parts are older than the models that use them. Sliding-window attention dates from 2019 and 2020~\cite{child2019,beltagy2020}, GLU variants and the normalisation of queries and keys (QK-norm) from 2020~\cite{shazeer2020,henry2020}. Each of the five reports cites an earlier source for its main change, though not always the earliest. The Qwen3 report writes that its authors ``introduce QK-Norm (Dehghani et al., 2023) to the attention mechanism to ensure stable training''~\cite{qwen3_2025,dehghani2023}. The models also differ in data, training and size, which the code comparison does not show.
+
+\section{What the Reports Present as New, and Whether They Test It}\label{sec:reports}
+
+\subsection{What the Reports Present as New}
+
+The two coders listed 428 and 453 novelty claims of all kinds, and a claim that both listed counts twice here. The coders gave the same kind to 92\% of the claims ($\kappa$ = 0.90). A design is the most common kind, at 34\% of all listed claims, followed by results at 22\% and data or scale at 15\% (Fig.~\ref{fig:claims}a). Access, lower cost and new evaluations make up 9\%, 9\% and 2\%. In each coder's list alone, the shares differ from these by at most 3 points. Of the claims on which the coders agree, 98\% fit one of the six kinds, and 93\% of those about architecture or training are a design.
+
+\begin{figure*}[!t]
+\centering
+\input{figs/fig_claims}
+\caption{What the reports present as new and whether they test it. (a) The kinds of all claims that the two coders listed. (b) Every square is one claim about architecture or training, grouped by whether the report presents the part as its own. (c) Every circle is one report, by whether it tests the parts of the architecture or training that it presents as its own.}\label{fig:claims}
+\end{figure*}
+
+\subsection{Is the Part the Report's Own?}
+
+The 107 claims about architecture or training come from 45 of the 64 reports. For 71 of these claims, both coders found that the part is the report's own (Fig.~\ref{fig:claims}b). For 23, both found that the report does not present the part as its own. Mistral 7B is an example: it lists grouped-query and sliding-window attention among its main features and cites the papers that introduced them~\cite{mistral2023}. The coders differ on the origin of the other 13 claims.
+
+\subsection{Are the Report's Own Parts Tested?}
+
+Of the 71 claims about the reports' own parts, 23 (32\%) come with a controlled test, 29 with a confounded test and 19 with no test. Resampling the reports 10,000 times, so that the claims of one report stay together, gives a 95\% interval of 20 to 45\%. However the claims of disputed origin are assigned, the share stays between 28 and 34\%. For parts that are not the report's own, it is 35\% (8 of 23, interval 6 to 60\%), and over all 107 claims it is 31\%.
+
+Only two of the reports with a controlled test, ELECTRA and X-MOD, also state more than one training run, and in both these are fine-tuning runs from one pre-trained model~\cite{rep_electra,rep_xmod}. So no report states that a controlled test was repeated over more than one pre-training run. Over all reports, 8 of 64 state more than one training run or a spread across runs, and only Mamba says that a result comes from a single run.
+
+Counted by report (Fig.~\ref{fig:claims}c), 37 reports present at least one part as their own. Of these, 15 give a controlled test for at least one such part, and 4 for every such part and every part whose origin the coders dispute. Of the 45 reports with a claim about architecture or training, 5 give a controlled test for every such claim.
+
+\subsection{Results and Comparisons}
+
+Scores taken from other reports may come from other prompts and settings~\cite{melis2018}. Sixteen reports reran every compared model in one evaluation setup. In 34 reports, some or all of the scores come from other reports. Twelve reports include an evaluation run by another party, such as an external leaderboard.
+
+\subsection{Data and Scale}
+
+The number of training tokens is given in 48 reports and the compute in 21. Ten give the data mixture in full, and 51 more give it in part, as categories or some of the sources. Five reports give all three.
+
+\subsection{Do the Results Depend on the Coding?}
+
+Table~\ref{tab:robust} repeats the main results in parts of the data, on the claims that both coders listed, and for each coder alone. In every row, fewer than half of all claims and fewer than half of the claims about the reports' own parts come with a controlled test, and few reports give the data mixture, the token count and the compute together.
+
+The two rounds of coding differ in how the claims without a controlled test divide: 43\% of the claims of the first round have no test, against 21\% in the second. Each coder alone shows this (46\% against 27\% and 49\% against 24\%), and the first coder ran in the same way in both rounds, so the second coder's change of setup does not explain it. A permutation test that redraws the first 40 reports at random within each year gives p = 0.08 for this difference and at least 0.06 for the differences between the two rounds in the other columns of Table~\ref{tab:robust}. The gap may come from the reports or from the coding, and the split between a confounded test and no test is less certain than the share of controlled tests.
+
+\input{tables/tab_robust}
+
+\section{Reporting Rules for Technical Reports}\label{sec:rules}
+
+Model cards~\cite{mitchell2019}, datasheets~\cite{gebru2021}, the NeurIPS checklist~\cite{pineau2021} and the transparency indices~\cite{bommasani2023,liesenfeld2024} do not ask a report what kind of novelty it claims or where each new part comes from. Table~\ref{tab:rules} turns the evidence that Table~\ref{tab:kinds} lists for designs, results, data and access into seven rules. The coding measures Rule 5 and the first part of Rules 1 to 4. The table counts the reports that meet each, and Fig.~\ref{fig:scorecard} shows each report. ELECTRA, xLSTM and OLMo 2 meet three of the five, no report meets more, and 33 meet none. Rule 1 applies only to the 37 reports that present a part as their own, and the others can meet at most four.
+
+\input{tables/tab_rules}
+
+\begin{figure*}[!t]
+\centering
+\input{figs/fig_scorecard}
+\caption{The 64 reports on the five measured rules, in order of their arXiv date.}\label{fig:scorecard}
+\end{figure*}
+
+\textbf{Rule 1} applies to each claim the advice of Lipton and Steinhardt to show where a gain comes from~\cite{lipton2018}. A controlled test costs compute, but the reports of ELECTRA~\cite{rep_electra}, Mamba~\cite{mamba2023}, Nemotron-H~\cite{rep_nemotron_h} and Kimi Linear~\cite{rep_kimi_linear}, which meet the rule, ran theirs on smaller models or on fewer training tokens than the largest model they release. When no controlled test was run, the rule asks only for a sentence saying so. \textbf{Rules 2 and 3} tell readers how much weight a difference can carry. Rules 2, 4 and 5 restate items of existing checklists~\cite{pineau2021,bommasani2023}, and Rule 3 the advice of Melis et al.~\cite{melis2018}. A report can meet Rule 4 at release through early outside access or a public leaderboard.
+
+\textbf{Rules 6 and 7} are new and were not scored. Rule 6 asks a report to keep apart what it introduces and what it adopts, which the origin coding checks only for the parts named in novelty claims. Rule 7 asks it to describe the difference from the closest public model, as Fig.~\ref{fig:llama} does for five models, and this was not coded.
+
+Table~\ref{tab:examples} applies the measured rules to Mamba, which tests the two parts it presents as its own~\cite{mamba2023}, and to Mistral 7B, which presents none as its own and reruns all compared models in one setup~\cite{mistral2023}.
+
+\input{tables/tab_examples}
+
+\section{Limitations}\label{sec:limits}
+
+The study covers one library at one date. It leaves out closed models, the 80 architectures whose documentation links no arXiv paper, and releases that reuse the class of an earlier architecture, such as Llama 2 and Qwen2.5. The sample thus leans toward releases with a new architecture. Where the first linked paper was left out (Fig.~\ref{fig:flow}), we did not follow later links on the page. Table~\ref{tab:robust} also gives the results for the 44 text models from 2023 on.
+
+Language models did the coding. On some annotation tasks they match human coders, and on others they do not~\cite{gilardi2023,ziems2024}. A script confirmed that the quotes are in the reports, but no human has yet checked the coded values against the reports, so we do not know how many tests and disclosures the coders missed.
+
+The origin follows what a report says. A report that presents an earlier idea as its own without citing it counts as presenting its own part, because we did not search the earlier literature, so the count of the reports' own parts may be too high.
+
+In 7 of the 37 confounded claims the quote points to a figure or a curve (Section~\ref{sec:method}-B). Counting these as controlled would raise the share of controlled tests from 31 to 37\% over all claims, and from 32 to 39\% for the reports' own parts. The protocol does not separate tests at reduced scale from tests at full scale.
+
+The third model was developed by Google, which wrote six of the reports, and Table~\ref{tab:robust} gives the results without them.
+
+We do not measure the quality of any model, and an untested claim may still be true.
+
+\section{Conclusion}\label{sec:conclusion}
+
+In the library code, most language-model architectures added in 2025 recombine blocks of earlier models. The reports present many parts as their own, but only 23 of the 71 claims about these parts come with a controlled test. No report states that such a test was repeated over more than one pre-training run. What counts as new depends on the kind of claim, and each kind needs its own evidence (Table~\ref{tab:kinds}). For designs, results and data, the reports studied here seldom give it. Only 5 of the 64 reports give the data mixture, the token count and the compute together. Model hubs and the venues that publish such reports could ask each report to state, for each claim, where any adopted part comes from and which test supports it, or that there is none.
+
+\section*{Data and Code Availability}
+
+The list of architectures, the list of reports with the reasons for leaving papers out, the coding instructions, both coders' outputs with every quote and page, the settled coding, the agreement analysis, the code comparisons and all scripts are public at https://github.com/bturkoglu/llm-novelty-exposed and archived on Zenodo (doi: 10.5281/zenodo.24340454). Release v2.0.0 holds this version, including the scripts that write every number and table of the paper. Release v1.0.0 holds the 40 reports of the first arXiv version. The report PDFs are not redistributed. Each is identified by its arXiv number.
+
+\section*{Use of AI Tools}
+
+Two language models coded the reports, including the kind of each claim and the origin of each part of the architecture or training, and a third settled their disagreements on the first coding, as described in Section~\ref{sec:method}. Language models also helped to write the analysis scripts and to draft and edit the text. All numbers in the text, figures and tables are produced by scripts from the coded data, and every reference was resolved against Crossref, DataCite or arXiv records. The author is responsible for the content.
+
+\appendix[The Coded Reports]
+
+Table~\ref{tab:reports} lists every report with its coded values, and the references give the arXiv version that was coded.
+
+\input{tables/tab_reports}

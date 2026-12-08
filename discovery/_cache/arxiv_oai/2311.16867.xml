@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-09T01:24:33Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2311.16867" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2311.16867</identifier>
+        <datestamp>2023-12-01</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2311.16867</id>
+        <created>2023-11-29</created>
+            <updated>2023-12-01</updated>
+        <authors>
+                <author>
+                    <keyname>Almazrouei</keyname>
+                        <forenames>Ebtesam</forenames>
+                </author>
+                <author>
+                    <keyname>Alobeidli</keyname>
+                        <forenames>Hamza</forenames>
+                </author>
+                <author>
+                    <keyname>Alshamsi</keyname>
+                        <forenames>Abdulaziz</forenames>
+                </author>
+                <author>
+                    <keyname>Cappelli</keyname>
+                        <forenames>Alessandro</forenames>
+                </author>
+                <author>
+                    <keyname>Cojocaru</keyname>
+                        <forenames>Ruxandra</forenames>
+                </author>
+                <author>
+                    <keyname>Debbah</keyname>
+                        <forenames>Mérouane</forenames>
+                </author>
+                <author>
+                    <keyname>Goffinet</keyname>
+                        <forenames>Étienne</forenames>
+                </author>
+                <author>
+                    <keyname>Hesslow</keyname>
+                        <forenames>Daniel</forenames>
+                </author>
+                <author>
+                    <keyname>Launay</keyname>
+                        <forenames>Julien</forenames>
+                </author>
+                <author>
+                    <keyname>Malartic</keyname>
+                        <forenames>Quentin</forenames>
+                </author>
+                <author>
+                    <keyname>Mazzotta</keyname>
+                        <forenames>Daniele</forenames>
+                </author>
+                <author>
+                    <keyname>Noune</keyname>
+                        <forenames>Badreddine</forenames>
+                </author>
+                <author>
+                    <keyname>Pannier</keyname>
+                        <forenames>Baptiste</forenames>
+                </author>
+                <author>
+                    <keyname>Penedo</keyname>
+                        <forenames>Guilherme</forenames>
+                </author>
+        </authors>
+        <title>The Falcon Series of Open Language Models</title>
+            <categories>cs.CL cs.AI</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We introduce the Falcon series: 7B, 40B, and 180B parameters causal decoder-only models trained on a diverse high-quality corpora predominantly assembled from web data. The largest model, Falcon-180B, has been trained on over 3.5 trillion tokens of text--the largest openly documented pretraining run. Falcon-180B significantly outperforms models such as PaLM or Chinchilla, and improves upon concurrently developed models such as LLaMA 2 or Inflection-1. It nears the performance of PaLM-2-Large at a reduced pretraining and inference cost, making it, to our knowledge, one of the three best language models in the world along with GPT-4 and PaLM-2-Large. We report detailed evaluations, as well as a deep dive into the methods and custom tooling employed to pretrain Falcon. Notably, we report on our custom distributed training codebase, allowing us to efficiently pretrain these models on up to 4,096 A100s on cloud AWS infrastructure with limited interconnect. We release a 600B tokens extract of our web dataset, as well as the Falcon-7/40/180B models under a permissive license to foster open-science and accelerate the development of an open ecosystem of large language models.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

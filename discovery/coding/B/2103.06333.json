@@ -1,0 +1,116 @@
+{
+ "arxiv": "2103.06333",
+ "model": "plbart",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Introduces PLBART through unified pre-training on unlabeled programming and natural language data.",
+    "category": "TRAIN",
+    "quote": "BART), a bidirectional and autoregressive trans-\ning PL and NL syntax and semantics. Leveraging  former pre-trained on unlabeled data across PL and\nunlabelled data to pretrain a model to learn PL  NL",
+    "page": 2,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Transformer baseline has the same number of\nPLBART’s effectiveness in program understanding  parameters as PLBART. Hence, a comparison with\n3.2  Evaluation Metrics  this baseline demonstrates the direct usefulness of\n  pre-training PLBART.",
+    "ablation_page": 5
+   },
+   {
+    "claim": "PLBART outperforms or rivals state-of-the-art models on code summarization, generation, and translation.",
+    "category": "OTHER",
+    "quote": "guages show that PLBART outperforms or ri-\n  Figure 1: Example motivating the need to understand\n  vals state-of-the-art models.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Discriminative task results demonstrate PLBART's effectiveness in program understanding.",
+    "category": "OTHER",
+    "quote": "repair, clone detection, and vulnerable code de-\n  tection, demonstrate PLBART’s effectiveness\n  in program understanding. Furthermore, anal-",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Analysis shows that PLBART learns program syntax, identifier naming style, and logical flow.",
+    "category": "OTHER",
+    "quote": "ysis reveals that PLBART learns program syn-\n  tax, style (e.g., identifier naming convention),  is quite different than colloquially written and spo-\n  logical flow (e.g., if block inside an else",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "PLBART excels even when limited annotations are available.",
+    "category": "OTHER",
+    "quote": "able to program semantics, and excels even when\nof parallel data to train the decoder. To overcome  limited annotations are available. We release our",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Seq2Seq",
+   "Transformer",
+   "RoBERTa",
+   "CodeBERT",
+   "Guo et al. (2019)",
+   "Iyer et al. (2019)",
+   "GPT-2",
+   "CodeGPT-2",
+   "CodeGPT-adapted",
+   "Naive Copy",
+   "PBSMT",
+   "RoBERTa (code)",
+   "GraphCodeBERT"
+  ],
+  "rerun": {
+   "value": "NO",
+   "quote": "Table 5: Results on source code summarization, evaluated with smoothed BLEU-4 score. The baseline results are\nreported from Feng et al. (2020).",
+   "page": 6
+  },
+  "scores_copied": {
+   "value": "YES",
+   "quote": "Table 5: Results on source code summarization, evaluated with smoothed BLEU-4 score. The baseline results are\nreported from Feng et al. (2020).",
+   "page": 6
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "on a large-collection of Java and Python functions",
+   "page": 2
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "All - Nb of tokens  36.4 B  28 B 6.7 B",
+   "page": 2
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "276 hours (11.5 days). All experiments are done",
+   "page": 4
+  },
+  "renames": [],
+  "note": "Quotes preserve the supplied interleaved columns and hyphenation. The same-size scratch Transformer comparison is PARTIAL because pre-training adds data and tokens; joint PL/NL denoising is not separately isolated. Data disclosure is conservatively PARTIAL: sources, counts, and sampling are described, but the exact GitHub snapshot is unspecified. Token counts describe the corpus, not cumulative tokens processed. Training uses eight RTX 2080 Ti GPUs (page 3) for approximately 276 hours (page 4). Copied comparator results do not constitute independent evaluation of PLBART."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "37c42c6ef096191f19465f0f61226b1176bdb5df7b12330731d4788214af7c54",
+  "timestamp": "2026-12-04T13:21:50+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

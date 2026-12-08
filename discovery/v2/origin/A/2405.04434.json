@@ -1,0 +1,49 @@
+{
+ "arxiv": "2405.04434",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "For Feed-Forward Networks (FFNs), we follow the DeepSeekMoE architecture (Dai et al., 2024), which adopts fine-grained expert segmentation and shared expert isolation for higher potential in expert specialization.",
+    "page": 4,
+    "source": "Dai et al., 2024 (DeepSeekMoE)",
+    "note": "The authors reuse the architecture from their own earlier paper without changing it. Page 9 confirms this: 'we employ the DeepSeekMoE architecture (Dai et al., 2024)'."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "For DeepSeek-V2, we design an innovative attention mechanism called Multi-head Latent Attention (MLA).",
+    "page": 6,
+    "source": "",
+    "note": "Presented as new. MHA, GQA and MQA are cited only as motivation and for comparison, not as the source of MLA."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Then, inspired by Riquelme et al. (2021), we drop tokens with the lowest affinity scores on each device until reaching the computational budget.",
+    "page": 11,
+    "source": "Riquelme et al., 2021; Fedus et al., 2021; Lepikhin et al., 2021",
+    "note": "Mixed bundle. Device-limited routing and the device-level and communication balance losses are presented as the authors' own design ('We design'). The expert-level balance loss is cited to Fedus et al. and Lepikhin et al. Token dropping is 'inspired by' Riquelme et al. ADAPTED was chosen over OWN because the report names earlier work for parts of the bundle."
+   },
+   {
+    "id": "C4",
+    "origin": "OWN",
+    "quote": "In order to achieve the best of both worlds, we introduce MLA, an attention mechanism equipped with low-rank key-value joint compression.",
+    "page": 4,
+    "source": "",
+    "note": "Same part as C2. The report introduces MLA as its own work and names no earlier work for the low-rank joint compression."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "44f07ef356f5f7c73164c1d2661ef615957b139ab4ee44489356952c8f5ffced",
+  "session_id": "a65d003d-abc4-42bc-9fdf-4d5bcbbe0713",
+  "cost_usd": 0.505477,
+  "timestamp": "2026-12-07T22:59:48+00:00"
+ }
+}

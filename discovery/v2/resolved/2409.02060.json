@@ -1,0 +1,46 @@
+{
+ "arxiv": "2409.02060",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 12,
+    "quote": "In Figure 8, we compare sparse upcycling OLMo-1B (0724) [65] with training an MoE from scratch. We find that after 500B tokens, an otherwise equivalent MoE trained from scratch already catches up with the upcycled model",
+    "reason": "Section 4.1.5 and Figure 8 (p. 12) run a controlled comparison of sparse upcycling (OLMo-1B 0724 upcycled into an 8-expert, 2-active MoE) against an otherwise equivalent MoE trained from scratch, both trained for 610B tokens with the exact same configuration (explicitly matching architecture and hyperparameters, including no QK-Norm and no truncated normal init). Starting from the 2T-token dense checkpoint is the sparse upcycling treatment being ablated rather than a confounder, and Figure 8 evaluates downstream benchmarks (HellaSwag and MMLU Var) in addition to training and validation loss curves, meeting the YES criteria."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Excluded (keep=false): MoEs training faster than dense LMs is a training-efficiency (EFF) observation confirming established prior work rather than a novel ARCH/TRAIN contribution the authors state as their own. The paper explicitly cites prior work showing MoE efficiency and 2-7x speedups / 2-4x FLOP savings (p. 3 [154, 205]; §4.1.1 p. 8-9), and on p. 3 this sentence appears alongside inference cost and GPU memory rather than in paragraph 4's key design choices and findings challenging prior work. Although §4.1.1/Figure 4 (p. 9) reports a controlled 130B-token comparison, ablation is set to NO with empty quote and page 0 because the claim is not kept."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 12962,
+   "output_tokens": 51165,
+   "thinking_tokens": 50684,
+   "cache_read_tokens": 11648,
+   "total_tokens": 64127
+  },
+  "status": "SUCCESS"
+ }
+}

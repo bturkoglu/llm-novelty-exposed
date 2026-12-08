@@ -1,0 +1,111 @@
+{
+ "arxiv": "2504.03624",
+ "model": "nemotron_h",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Nemotron-H introduces hybrid Mamba-Transformer models that replace most self-attention layers with Mamba layers.",
+    "category": "ARCH",
+    "quote": "To achieve this goal, we replace the majority of self-attention layers in the\n  common Transformer model architecture with Mamba layers that perform constant computation and",
+    "page": 1,
+    "ablation": "YES",
+    "ablation_quote": "To compare Nemotron-H-8B-Base to a Transformer\nmodel in an apples-to-apples fashion, we also trained Nemotron-T-8B-Base on exactly the same\ndata.",
+    "ablation_page": 6
+   },
+   {
+    "claim": "Nemotron-H achieves comparable or better accuracy with up to threefold faster inference than similarly sized Transformer models.",
+    "category": "EFF",
+    "quote": "models (e.g., Qwen-2.5-7B/72B and Llama-3.1-8B/70B), while being up to 3× faster at inference.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "MiniPuzzle combines pruning and distillation to compress models for deployment constraints while largely preserving accuracy.",
+    "category": "POST",
+    "quote": "To efficiently tailor Nemotron-H models for different deployment scenarios, we introduce a new\ncompression via pruning and distillation paradigm, called MiniPuzzle, that combines the simplicity",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "An FP8 training recipe achieves accuracy on par with BF16 training and is used to pretrain the 56B model.",
+    "category": "TRAIN",
+    "quote": "In addition, we introduce an FP8-based training recipe and show that it\n  can achieve on par results with BF16-based training.",
+    "page": 1,
+    "ablation": "YES",
+    "ablation_quote": "Downstream task accuracies for a pair of 8B-parameter Transformer models trained on\n15 trillion tokens with BF16 and mixed precision FP8.",
+    "ablation_page": 18
+   },
+   {
+    "claim": "Nemotron-H base models support effective post-training for vision-language, instruction following, and long-context capabilities.",
+    "category": "POST",
+    "quote": "The Nemotron-H base models can also be effectively post-trained to produce models with high\naccuracies on vision-language, instruction following, and long-context (e.g., RULER) benchmarks.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Qwen-2.5-72B-Base",
+   "Llama-3.1-70B-Base",
+   "DeepSeek-V3-671B-Base",
+   "Llama-3.1-405B-Base",
+   "Nemotron-T-8B-Base",
+   "Qwen-2.5-7B-Base",
+   "Llama-3.1-8B-Base",
+   "Gemma-3-12B-Base"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "Numbers in italics are from the DeepSeek-V3 report (DeepSeek-AI, 2025c), all other\nnumbers are run by us.",
+   "page": 20
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "Numbers in italics are from the DeepSeek-V3 report (DeepSeek-AI, 2025c), all other\nnumbers are run by us.",
+   "page": 20
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "We have separate data curation pipelines for four broad data categories: general web crawl data,\nmath data, code data, and “academic” data.",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We trained Nemotron-H-8B-Base on a token horizon of 15 trillion tokens and Nemotron-H-56B-Base\non a token horizon of 20 trillion tokens.",
+   "page": 18
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "Comparators are from primary base-model Tables 4–5. Architecture ablation concerns the overall hybrid design, not individual layer choices. FP8 evidence includes matched downstream accuracy comparisons, not only loss curves. Different experimental conditions do not establish repeated seeds. Data categories and phase proportions are disclosed, but underlying sources are insufficient to reconstruct the corpus. Hardware count lacks duration or total compute. No independent evaluation of Nemotron-H is reported. MiniPuzzle combines prior methods; the text does not establish a rename of an existing technique."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "92c4d24f6dc29eaf4efa1235fdc96e070885f758203c76f02f59c606accbd469",
+  "timestamp": "2026-12-04T13:28:45+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

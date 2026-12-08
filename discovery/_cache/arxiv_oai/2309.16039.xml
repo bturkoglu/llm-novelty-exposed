@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-10T15:13:50Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2309.16039" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2309.16039</identifier>
+        <datestamp>2023-11-15</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2309.16039</id>
+        <created>2023-11-14</created>
+            <updated>2023-11-15</updated>
+        <authors>
+                <author>
+                    <keyname>Xiong</keyname>
+                        <forenames>Wenhan</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Jingyu</forenames>
+                </author>
+                <author>
+                    <keyname>Molybog</keyname>
+                        <forenames>Igor</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Hejia</forenames>
+                </author>
+                <author>
+                    <keyname>Bhargava</keyname>
+                        <forenames>Prajjwal</forenames>
+                </author>
+                <author>
+                    <keyname>Hou</keyname>
+                        <forenames>Rui</forenames>
+                </author>
+                <author>
+                    <keyname>Martin</keyname>
+                        <forenames>Louis</forenames>
+                </author>
+                <author>
+                    <keyname>Rungta</keyname>
+                        <forenames>Rashi</forenames>
+                </author>
+                <author>
+                    <keyname>Sankararaman</keyname>
+                        <forenames>Karthik Abinav</forenames>
+                </author>
+                <author>
+                    <keyname>Oguz</keyname>
+                        <forenames>Barlas</forenames>
+                </author>
+                <author>
+                    <keyname>Khabsa</keyname>
+                        <forenames>Madian</forenames>
+                </author>
+                <author>
+                    <keyname>Fang</keyname>
+                        <forenames>Han</forenames>
+                </author>
+                <author>
+                    <keyname>Mehdad</keyname>
+                        <forenames>Yashar</forenames>
+                </author>
+                <author>
+                    <keyname>Narang</keyname>
+                        <forenames>Sharan</forenames>
+                </author>
+                <author>
+                    <keyname>Malik</keyname>
+                        <forenames>Kshitiz</forenames>
+                </author>
+                <author>
+                    <keyname>Fan</keyname>
+                        <forenames>Angela</forenames>
+                </author>
+                <author>
+                    <keyname>Bhosale</keyname>
+                        <forenames>Shruti</forenames>
+                </author>
+                <author>
+                    <keyname>Edunov</keyname>
+                        <forenames>Sergey</forenames>
+                </author>
+                <author>
+                    <keyname>Lewis</keyname>
+                        <forenames>Mike</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Sinong</forenames>
+                </author>
+                <author>
+                    <keyname>Ma</keyname>
+                        <forenames>Hao</forenames>
+                </author>
+        </authors>
+        <title>Effective Long-Context Scaling of Foundation Models</title>
+            <categories>cs.CL</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We present a series of long-context LLMs that support effective context windows of up to 32,768 tokens. Our model series are built through continual pretraining from Llama 2 with longer training sequences and on a dataset where long texts are upsampled. We perform extensive evaluation on language modeling, synthetic context probing tasks, and a wide range of research benchmarks. On research benchmarks, our models achieve consistent improvements on most regular tasks and significant improvements on long-context tasks over Llama 2. Notably, with a cost-effective instruction tuning procedure that does not require human-annotated long instruction data, the 70B variant can already surpass gpt-3.5-turbo-16k&#39;s overall performance on a suite of long-context tasks. Alongside these results, we provide an in-depth analysis on the individual components of our method. We delve into Llama&#39;s position encodings and discuss its limitation in modeling long dependencies. We also examine the impact of various design choices in the pretraining process, including the data mix and the training curriculum of sequence lengths -- our ablation experiments suggest that having abundant long texts in the pretrain dataset is not the key to achieving strong performance, and we empirically verify that long context continual pretraining is more efficient and similarly effective compared to pretraining from scratch with long sequences.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

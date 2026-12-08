@@ -1,0 +1,41 @@
+{
+ "arxiv": "2504.03624",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Nemotron-H models consist of a mixture of Mamba-2 (Dao & Gu, 2024), self-attention, and FFN layers as summarized in Figure 2 and Table 1. As suggested by prior work (Waleffe et al., 2024),",
+    "page": 5,
+    "source": "Waleffe et al., 2024; Dao & Gu, 2024",
+    "note": "The report says it introduces the Nemotron-H hybrid family (p.1), but it credits the hybrid layout to prior hybrid models. It cites Waleffe et al. (2024) for the ~8% attention ratio and Dao & Gu (2024) for Mamba-2. The authors also add their own layer-order rules (first layer Mamba-2, last layer FFN, attention before FFN). A new part with a named base is coded ADAPTED."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "As in Micikevicius et al. (2022), we use a hybrid FP8 approach which uses E4M3 for weight and activation tensors, and E5M2 for the gradient tensors.",
+    "page": 13,
+    "source": "Micikevicius et al., 2022",
+    "note": "The recipe is presented as the authors' own ('we introduce an FP8-based training recipe', 'Our recipe, called per-tensor current scaling'). It builds on the hybrid E4M3/E5M2 FP8 approach of Micikevicius et al. (2022), so ADAPTED rather than OWN."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "In addition, we find it important for training stability and convergence to leave the first and last 4 GEMMs of the model in BF16.",
+    "page": 4,
+    "source": "",
+    "note": "The report gives this as the authors' own finding within their FP8 recipe and cites no source. It says 'we find' rather than 'we propose', so this could be borderline OWN/UNSTATED. I chose OWN because it is part of the recipe they present as their own."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "b7a269ef4ef49d25e975b0a1e8a3f51b81c3e98b805fc8400521cef986a74645",
+  "session_id": "cc8d61a5-6d3e-4894-aca1-6d190cd78ad8",
+  "cost_usd": 0.421777,
+  "timestamp": "2026-12-07T23:02:23+00:00"
+ }
+}

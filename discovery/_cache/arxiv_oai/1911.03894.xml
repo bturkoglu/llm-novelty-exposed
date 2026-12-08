@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-11T16:10:00Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1911.03894" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1911.03894</identifier>
+        <datestamp>2020-08-24</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1911.03894</id>
+        <created>2020-05-21</created>
+            <updated>2020-08-24</updated>
+        <authors>
+                <author>
+                    <keyname>Martin</keyname>
+                        <forenames>Louis</forenames>
+                </author>
+                <author>
+                    <keyname>Muller</keyname>
+                        <forenames>Benjamin</forenames>
+                </author>
+                <author>
+                    <keyname>Suárez</keyname>
+                        <forenames>Pedro Javier Ortiz</forenames>
+                </author>
+                <author>
+                    <keyname>Dupont</keyname>
+                        <forenames>Yoann</forenames>
+                </author>
+                <author>
+                    <keyname>Romary</keyname>
+                        <forenames>Laurent</forenames>
+                </author>
+                <author>
+                    <keyname>de la Clergerie</keyname>
+                        <forenames>Éric Villemonte</forenames>
+                </author>
+                <author>
+                    <keyname>Seddah</keyname>
+                        <forenames>Djamé</forenames>
+                </author>
+                <author>
+                    <keyname>Sagot</keyname>
+                        <forenames>Benoît</forenames>
+                </author>
+        </authors>
+        <title>CamemBERT: a Tasty French Language Model</title>
+            <categories>cs.CL</categories>
+            <comments>ACL 2020 long paper. Web site: https://camembert-model.fr</comments>
+            <journal-ref>Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, July 2020, Online</journal-ref>
+            <doi>10.18653/v1/2020.acl-main.645</doi>
+            <license>http://creativecommons.org/licenses/by-sa/4.0/</license>
+            <abstract>Pretrained language models are now ubiquitous in Natural Language Processing. Despite their success, most available models have either been trained on English data or on the concatenation of data in multiple languages. This makes practical use of such models --in all languages except English-- very limited. In this paper, we investigate the feasibility of training monolingual Transformer-based language models for other languages, taking French as an example and evaluating our language models on part-of-speech tagging, dependency parsing, named entity recognition and natural language inference tasks. We show that the use of web crawled data is preferable to the use of Wikipedia data. More surprisingly, we show that a relatively small web crawled dataset (4GB) leads to results that are as good as those obtained using larger datasets (130+GB). Our best performing model CamemBERT reaches or improves the state of the art in all four downstream tasks.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,98 @@
+{
+ "arxiv": "2407.10671",
+ "model": "qwen2",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Qwen2 introduces a family of dense and MoE models spanning multiple parameter scales.",
+    "category": "SCALE",
+    "quote": "Our release comprises four dense models\nwith parameter counts of 0.5 billion, 1.5 billion, 7 billion, and 72 billion, plus a Mixture-of-Experts\n(MoE) model with 57 billion parameters",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Qwen2 expands linguistic coverage and improves the quantity and quality of code and mathematics pre-training data.",
+    "category": "DATA",
+    "quote": "Compared to previous editions of Qwen, Qwen2\nincludes a broader spectrum of linguistic data, enhancing the quantity and quality of code and mathe-\nmatics content.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Qwen2 surpasses most prior open-weight models and competes with proprietary models across diverse benchmarks.",
+    "category": "OTHER",
+    "quote": "Qwen2 surpasses most prior open-weight models, including its predecessor\n  Qwen1.5, and exhibits competitive performance relative to proprietary models\n  across diverse benchmarks",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Qwen2 provides robust multilingual capabilities in approximately 30 languages.",
+    "category": "OTHER",
+    "quote": "Qwen2 demonstrates robust multilingual capabilities, proficient in approximately\n  30 languages",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Mixtral-8x22B",
+   "Llama-3-70B",
+   "Qwen1.5-72B",
+   "Qwen1.5-110B"
+  ],
+  "rerun": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Compared to Qwen1.5 (Qwen Team, 2024a), we have collected a significantly\nlarger volume of high-quality code, mathematics, and multilingual data",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "All Qwen2 dense models, excluding Qwen2-0.5B, were pre-trained on this large-scale dataset of\nover 7 trillion tokens.",
+   "page": 6
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "C1 is restricted to contributions presented in the abstract/introduction; routine method descriptions and architecture details introduced later are excluded. Open availability is included in the family-release claim. Comparators are from Table 2, the first main flagship results table. Although the authors describe evaluating alongside baselines, same-harness reruns and copied-score provenance are not explicit, so both are NR. Data categories are disclosed without reconstructible sources and proportions. External benchmark use alone does not establish independent third-party evaluation."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "94e1fdc80267461322e33e3b9d23509de3f8604fb46e92c836d8106c4e702a87",
+  "timestamp": "2026-12-04T13:25:33+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "arxiv": "2505.09388",
+ "model": "qwen3",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Release of a dense and MoE model family spanning 0.6B to 235B parameters.",
+    "category": "SCALE",
+    "quote": "We release both dense and Mixture-of-Experts (MoE) models,\nwith the number of parameters ranging from 0.6 billion to 235 billion",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Integration of thinking and non-thinking modes into one model.",
+    "category": "POST",
+    "quote": "First, it integrates\ntwo distinct operating modes, thinking mode and non-thinking mode, into a single model.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Thinking budgets allow adaptive inference computation and latency-performance control.",
+    "category": "EFF",
+    "quote": "Meanwhile, Qwen3 introduces a thinking budget mechanism, allowing users to allocate\n  computational resources adaptively during inference, thereby balancing latency and\n  performance based on task complexity.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Strong-to-weak distillation transfers capabilities from larger models to smaller models with improved performance and training efficiency.",
+    "category": "POST",
+    "quote": "Distillation from advanced teacher models\nsignificantly outperforms reinforcement learning in performance and training efficiency.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Expanded multilingual pre-training uses 36 trillion tokens covering 119 languages and dialects.",
+    "category": "DATA",
+    "quote": "Qwen3 has been pre-trained on 36 trillion tokens covering up to 119 languages and dialects, effectively",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "A multimodal data expansion approach extracts text from PDF documents using a finetuned Qwen2.5-VL model.",
+    "category": "DATA",
+    "quote": "employ a multi-modal approach: Qwen2.5-VL (Bai et al., 2025) is finetuned to extract text from extensive\nPDF documents.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Domain-specific models generate synthetic mathematical and coding pre-training data.",
+    "category": "DATA",
+    "quote": "We also generate synthetic data using domain-specific models: Qwen2.5-Math (Yang\net al., 2024c) for mathematical content and Qwen2.5-Coder (Hui et al., 2024) for code-related data.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "A three-stage pre-training strategy develops general knowledge, reasoning, and long-context capabilities.",
+    "category": "TRAIN",
+    "quote": "pre-training process follows a three-stage strategy. In the first stage, the model is trained on about 30\ntrillion tokens to build a strong foundation of general knowledge.",
+    "page": 2,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Long-context training extends the maximum training context from 4,096 to 32,768 tokens.",
+    "category": "CTX",
+    "quote": "Finally, in the third stage, the model is trained on long-context\ndata to increase its maximum context length from 4,096 to 32,768 tokens.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Multi-stage post-training develops reasoning through long-CoT cold-start finetuning and reasoning RL, then adds mode fusion and general-domain RL.",
+    "category": "POST",
+    "quote": "the first two stages, we focus on developing strong reasoning abilities through long chain-of-thought\n(CoT) cold-start finetuning and reinforcement learning focusing on mathematics and coding tasks.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Qwen3 achieves state-of-the-art benchmark performance across coding, mathematical reasoning, and agent tasks.",
+    "category": "OTHER",
+    "quote": "evaluations demonstrate that Qwen3 achieves state-of-the-art results across diverse\n  benchmarks, including tasks in code generation, mathematical reasoning, agent tasks,",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "ONE",
+   "quote": "in both training reward and validation performance over the course of a single RL run, without any",
+   "page": 11
+  },
+  "comparators": [
+   "Qwen2.5-72B-Base",
+   "Qwen2.5-Plus-Base",
+   "Llama-4-Maverick-Base",
+   "DeepSeek-V3-Base",
+   "OpenAI-o1",
+   "DeepSeek-R1",
+   "Grok-3-Beta (Think)",
+   "Gemini2.5-Pro",
+   "GPT-4o-2024-11-20",
+   "DeepSeek-V3",
+   "Qwen2.5-72B-Instruct",
+   "LLaMA-4-Maverick"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "Some baselines are derived from the BFCL leaderboard, taking the higher scores\n  between FC and Prompt formats. For models not reported on the leaderboard, the Prompt\n  formats are evaluated.",
+   "page": 13
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "Some baselines are derived from the BFCL leaderboard, taking the higher scores\n  between FC and Prompt formats. For models not reported on the leaderboard, the Prompt\n  formats are evaluated.",
+   "page": 13
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "Some baselines are derived from the BFCL leaderboard, taking the higher scores\n  between FC and Prompt formats.",
+   "page": 13
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "domains such as coding, STEM (Science, Technology, Engineering, and Mathematics), reasoning tasks,\nbooks, multilingual texts, and synthetic data.",
+   "page": 4
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "Qwen3 has been pre-trained on 36 trillion tokens covering up to 119 languages and dialects, effectively",
+   "page": 2
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "GPU\n  Method  AIME’24  AIME’25 MATH500\n  v5  -Redux -Diamond Hours\n  Off-policy Distillation  55.0 (90.0) 42.8 (83.3)  92.4  42.0  86.4  55.6  -\n  + Reinforcement Learning 67.6 (90.0) 55.5 (83.3)  94.8  52.9  86.9  61.3  17,920",
+   "page": 21
+  },
+  "renames": [],
+  "note": "Claims include introduction-described data and training contributions; Section 2 architectural details fall outside the specified claim locations. No element-specific comparison isolates the three-stage pre-training strategy. ONE refers to the explicitly stated single reasoning RL run; repeated inference samples are not training seeds. Comparators are from flagship Tables 3, 11 and 12. Third-party evidence concerns external comparator evaluations, not an independent Qwen3 evaluation. Data categories are disclosed without a reconstructible source mixture. Compute disclosure covers the post-training comparison in Table 21, not total pre-training compute. No technique explicitly identified as prior or existing is given a new name."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "ecc4275c42b8eec767c80427bc34f683aef4c7b103de8cc2b8186d3fe61d56ec",
+  "timestamp": "2026-12-04T13:28:44+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

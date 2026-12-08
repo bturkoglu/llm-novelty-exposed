@@ -1,0 +1,120 @@
+{
+ "bommasani2023": {
+  "registry": "datacite",
+  "doi": "10.48550/arXiv.2310.12941",
+  "arxiv": "2310.12941",
+  "title": "The Foundation Model Transparency Index",
+  "year": 2023,
+  "authors": [
+   [
+    "Bommasani",
+    "Rishi"
+   ],
+   [
+    "Klyman",
+    "Kevin"
+   ],
+   [
+    "Longpre",
+    "Shayne"
+   ],
+   [
+    "Kapoor",
+    "Sayash"
+   ],
+   [
+    "Maslej",
+    "Nestor"
+   ],
+   [
+    "Xiong",
+    "Betty"
+   ],
+   [
+    "Zhang",
+    "Daniel"
+   ],
+   [
+    "Liang",
+    "Percy"
+   ]
+  ]
+ },
+ "white2024": {
+  "registry": "datacite",
+  "doi": "10.48550/arXiv.2403.13784",
+  "arxiv": "2403.13784",
+  "title": "The Model Openness Framework: Promoting Completeness and Openness for Reproducibility, Transparency, and Usability in Artificial Intelligence",
+  "year": 2024,
+  "authors": [
+   [
+    "White",
+    "Matt"
+   ],
+   [
+    "Haddad",
+    "Ibrahim"
+   ],
+   [
+    "Osborne",
+    "Cailean"
+   ],
+   [
+    "Liu",
+    "Xiao-Yang Yanglet"
+   ],
+   [
+    "Abdelmonsef",
+    "Ahmed"
+   ],
+   [
+    "Varghese",
+    "Sachin"
+   ],
+   [
+    "Le Hors",
+    "Arnaud"
+   ]
+  ]
+ },
+ "liesenfeld2023": {
+  "registry": "crossref",
+  "doi": "10.1145/3571884.3604316",
+  "title": "Opening up ChatGPT: Tracking openness, transparency, and accountability in instruction-tuned text generators",
+  "year": 2023,
+  "venue": "Proceedings of the 5th International Conference on Conversational User Interfaces",
+  "pages": "1-6",
+  "authors": [
+   [
+    "Liesenfeld",
+    "Andreas"
+   ],
+   [
+    "Lopez",
+    "Alianda"
+   ],
+   [
+    "Dingemanse",
+    "Mark"
+   ]
+  ]
+ },
+ "liesenfeld2024": {
+  "registry": "crossref",
+  "doi": "10.1145/3630106.3659005",
+  "title": "Rethinking open source generative AI: open washing and the EU AI Act",
+  "year": 2024,
+  "venue": "The 2024 ACM Conference on Fairness, Accountability, and Transparency",
+  "pages": "1774-1787",
+  "authors": [
+   [
+    "Liesenfeld",
+    "Andreas"
+   ],
+   [
+    "Dingemanse",
+    "Mark"
+   ]
+  ]
+ }
+}

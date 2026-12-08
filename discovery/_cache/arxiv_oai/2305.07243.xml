@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:14:16Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2305.07243" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2305.07243</identifier>
+        <datestamp>2023-05-25</datestamp>
+            <setSpec>cs:cs:SD</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>eess:eess:AS</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2305.07243</id>
+        <created>2023-05-23</created>
+            <updated>2023-05-25</updated>
+        <authors>
+                <author>
+                    <keyname>Betker</keyname>
+                        <forenames>James</forenames>
+                </author>
+        </authors>
+        <title>Better speech synthesis through scaling</title>
+            <categories>cs.SD cs.CL eess.AS</categories>
+            <license>http://creativecommons.org/publicdomain/zero/1.0/</license>
+            <abstract>In recent years, the field of image generation has been revolutionized by the application of autoregressive transformers and DDPMs. These approaches model the process of image generation as a step-wise probabilistic processes and leverage large amounts of compute and data to learn the image distribution. This methodology of improving performance need not be confined to images. This paper describes a way to apply advances in the image generative domain to speech synthesis. The result is TorToise -- an expressive, multi-voice text-to-speech system.
+  All model code and trained weights have been open-sourced at https://github.com/neonbjb/tortoise-tts.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

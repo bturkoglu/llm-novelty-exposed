@@ -1,0 +1,122 @@
+{
+ "arxiv": "2402.19173",
+ "model": "starcoder2",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Build The Stack v2 with Software Heritage, spanning 619 programming languages plus other curated sources; training set 4x larger than the first StarCoder dataset",
+    "category": "DATA",
+    "quote": "we build The Stack v2 on top of the digital commons of their source code archive. Alongside the SWH repositories spanning 619 programming languages,",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Train StarCoder2 models of 3B, 7B and 15B parameters on 3.3 to 4.3 trillion tokens",
+    "category": "SCALE",
+    "quote": "We train StarCoder2 models with 3B, 7B, and 15B parameters on 3.3 to 4.3 trillion tokens and thoroughly evaluate them on a comprehensive set of Code LLM benchmarks.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "StarCoder2-3B outperforms similar-size Code LLMs and StarCoderBase-15B; StarCoder2-15B outperforms comparable models and matches or beats CodeLlama-34B",
+    "category": "OTHER",
+    "quote": "We find that our small model, StarCoder2-3B, outperforms other Code LLMs of similar size on most benchmarks, and also outperforms StarCoderBase-15B.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Release model weights under OpenRAIL and provide full training-data transparency via SWHIDs",
+    "category": "OTHER",
+    "quote": "We make the model weights available under an OpenRAIL license and ensure full transparency regarding the training data by releasing the SoftWare Heritage persistent IDentifiers (SWHIDs) of the source code data.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Two-stage training: base training with 4k context, then fine-tuning with 16k context",
+    "category": "CTX",
+    "quote": "We start base model training with a 4k context window and subsequently fine-tune the model with a 16k context window.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Train well beyond the Chinchilla compute-optimal token count while keeping at most about 5 epochs over the data",
+    "category": "SCALE",
+    "quote": "the number of training tokens far beyond the compute-optimal number suggested by Chinchilla (Harm’s law; de Vries, 2023) and train relatively small models within the range of 3.3 to 4.3 trillion tokens.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "StableCode-3B",
+   "DeepSeekCoder-1.3B",
+   "StarCoderBase-3B",
+   "StarCoderBase-7B",
+   "CodeLlama-7B",
+   "DeepSeekCoder-6.7B",
+   "StarCoderBase-15B",
+   "CodeLlama-13B",
+   "CodeLlama-34B",
+   "DeepSeekCoder-33B"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "While StarCoder2 uses special tokens for repository- level training, we ensured uniformity in prompt construction across all models by following the official implementation",
+   "page": 31
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "The results for non-StarCoder2 models are from the benchmark paper.",
+   "page": 28
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "FULL",
+   "quote": "In Table 4, we summarize the data composition for the 3B, 7B, and 15B models.",
+   "page": 16
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We train StarCoder2 models with 3B, 7B, and 15B parameters on 3.3 to 4.3 trillion tokens",
+   "page": 1
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "A cumulative of 97,120 hours of computation was performed on hardware of type A100 SXM4 80 GB",
+   "page": 21
+  },
+  "renames": [],
+  "note": "Claims were taken only from the abstract and introduction. The architecture changes (RoPE and GQA) are described only in Section 6.1, so they were not coded as claims. Section 6.1 mentions a \"preliminary ablation study\" for RoPE but gives no table. The epoch-cap / beyond-Chinchilla claim was coded as SCALE, not TRAIN. Rerun and scores_copied are MIXED: most tables appear to come from the authors' own evaluation runs, but the CanItEdit comparator scores are copied from the benchmark paper, and the CodeLlama FIM scores are copied from Rozière et al. Data disclosure is FULL because Table 4 lists per-source token counts for each model size and the SWHIDs are released. This is a borderline call: the sampling weights across epochs are not given, so PARTIAL is also defensible. Tokens are disclosed in Table 7. Compute is reported in GPU hours for the 3B and 7B models only; the 15B is pending. No seeds or run variance are reported."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "cb1f47c7bbd897687f012014471ee9a71d83b497327f753d53517a264769d98a",
+  "session_id": "30e80908-24c1-4a21-81b3-e7b81f40d66e",
+  "cost_usd": 0.7994542,
+  "timestamp": "2026-12-04T13:20:14+00:00"
+ }
+}

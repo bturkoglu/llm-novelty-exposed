@@ -1,0 +1,252 @@
+{
+ "arxiv": "2406.12793",
+ "model": "glm",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Introduction of the ChatGLM language-model family.",
+    "category": "OTHER",
+    "quote": "We introduce ChatGLM, an evolving family of large language models that we have",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "GLM architecture featuring an autoregressive blank-infilling objective.",
+    "category": "TRAIN",
+    "quote": "we proposed the General\nLanguage Model (GLM) architecture [11] featured with the autoregressive blank infilling objective",
+    "page": 2,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "GLM-4 pre-training at approximately ten trillion tokens, predominantly Chinese and English.",
+    "category": "SCALE",
+    "quote": "pre-trained on ten trillions of tokens mostly in Chinese and English, along with",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Multi-stage post-training combining SFT, RLHF, and safety alignment.",
+    "category": "POST",
+    "quote": "The first cutoff checkpoint then underwent a multi-stage post-training process (e.g., SFT, RLHF,\nsafety alignment) with a focus on the Chinese and English language for now.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "GLM-4-Air offers comparable performance to GLM-4 (0116) with lower latency and inference cost.",
+    "category": "EFF",
+    "quote": "GLM-4-Air achieves comparable performance to GLM-4 (0116) with lower latency and inference\ncost.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "GLM-4 All Tools is aligned to understand intent and autonomously select tools.",
+    "category": "POST",
+    "quote": "The GLM-4 All Tools model is specifically aligned to better understand user intent and autonomously\nselect the most appropriate tool(s) for task completion.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Open release of GLM-4-9B with 128K and 1M context variants.",
+    "category": "OTHER",
+    "quote": "Following our three generations of open ChatGLM-6B models, we also openly released the GLM-4-\n9B (128K and 1M context length) model.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Experimental GLM-4-9B-Chat-1M supports a one-million-token context.",
+    "category": "CTX",
+    "quote": "model GLM-4-9B-Chat-1M with 1 million (1M) context length (about 2 million Chinese characters).",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Models with the same pre-training loss exhibit the same downstream performance across different sizes and training-token counts.",
+    "category": "SCALE",
+    "quote": "We examined the relationship between pre-training loss and\n  performance on downstream tasks and found that with the same pre-training loss, LLMs of different\n  model sizes and training tokens generate the same downtream performance.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "A pre-training-loss threshold explains the emergence of above-chance performance on some tasks.",
+    "category": "OTHER",
+    "quote": "some tasks (such as MMLU and GSM8K), the performance improves beyond random chance only\n  when the pre-training loss falls below a certain threshold.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "LongAlign provides a comprehensive recipe for long-context alignment.",
+    "category": "CTX",
+    "quote": "To extend LLMs’ context window size, we proposed LongAlign—a comprehensive\n  recipe for long context alignment.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "ChatGLM-Math uses self-critique for mathematical training-data selection.",
+    "category": "POST",
+    "quote": "To improve math problem solving in LLMs, we introduced ChatGLM-Math\n  that leverages self-critique rather than external models or manual annotations for data selection.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "ChatGLM-RLHF describes practices for applying PPO and DPO to language-model alignment.",
+    "category": "POST",
+    "quote": "To align LLMs with human feedback, we introduced ChatGLM-RLHF—\n  our practices of applying PPO and DPO into LLMs.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Self-Contrast enables feedback-free alignment through self-generated negative samples.",
+    "category": "POST",
+    "quote": "a feedback-free alignment strategy Self-Contrast. It utilizes the target LLM to self-generate massive\n  negative samples for its RLHF alignment.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "AgentTuning and AgentInstruct improve agent capabilities using interaction trajectories.",
+    "category": "POST",
+    "quote": "we developed the AgentTurning frame-\n  work with the AgentInstruct instruction-tuning dataset that includes high-quality interaction trajec-\n  tories between agents and environment.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "APAR trains models to plan and execute parallel autoregressive generation.",
+    "category": "EFF",
+    "quote": "we presented an auto-parallel auto-regressive (APAR) generation approach. It leverages instruct\n  tuning to train LLMs to plan their (parallel) generation process and execute APAR generation.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "AgentBench evaluates language models as agents.",
+    "category": "EVAL",
+    "quote": "We also developed several open LLM benchmarks, including AgentBench [25] for\n  evaluating LLMs as agents,",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "LongBench evaluates long-context handling.",
+    "category": "EVAL",
+    "quote": "LongBench [2] for evaluating the long context handling performance\n  of LLMs",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "AlignBench evaluates Chinese-language alignment.",
+    "category": "EVAL",
+    "quote": "AlignBench [1] to measure the alignment quality of ChatGLM with Chinese language\n  content",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "HumanEval-X extends HumanEval evaluation to programming languages beyond Python.",
+    "category": "EVAL",
+    "quote": "HumanEval-X [58] to evaluate HumanEval [4] problems in programming languages\n  beyond Python",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "NaturalCodeBench evaluates practical programming tasks.",
+    "category": "EVAL",
+    "quote": "NaturalCodeBench (NCB) to measure models’ capacities to solve\n  practical programming tasks.",
+    "page": 6,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "GPT-4 (0314)",
+   "GPT-4 Turbo (1106)",
+   "GPT-4 Turbo (2024-04-09)",
+   "Claude 3 Opus",
+   "Gemini 1.5 Pro"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "all of which were extracted from the corresponding technical\nreports or tested through their public APIs.",
+   "page": 7
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "all of which were extracted from the corresponding technical\nreports or tested through their public APIs.",
+   "page": 7
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "According to HELM in November 2022,\nGLM-130B matches GPT-3 (davinci) across various dimensions [20].",
+   "page": 2
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "documents from a mixture of different sources, including webpages, Wikipedia, books, code, and\nresearch papers.",
+   "page": 5
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "end, the pre-training corpus consists of around ten trillion tokens.",
+   "page": 5
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "Table 2 supplies the main external comparators. C1 includes the explicitly introduced/developed techniques and benchmarks listed on page 6. Architectural adoptions on page 5 are not explicitly claimed as novel. No controlled ablation of the blank-infilling objective appears in this report. Repeated evaluations on page 9 do not establish independent training runs. Data sources lack reconstructible mixture proportions. ChatGLM-RLHF names a set of practices; the text does not explicitly establish a renaming of PPO or DPO."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "b5cb30e8a471977a31097a068db45a9944d6dd30768ade7937a02eca11905185",
+  "timestamp": "2026-12-04T13:27:26+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

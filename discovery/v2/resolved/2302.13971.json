@@ -1,0 +1,42 @@
+{
+ "arxiv": "2302.13971",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Page 1 (Abstract and Introduction) never claims transformer architecture modifications as a new, novel, first, or key contribution, nor does it even mention pre-norm RMSNorm, SwiGLU, or RoPE. The sole mention on p. 1 ('In the rest of this paper, we present an overview of the modifications we made to the transformer architecture (Vaswani et al., 2017), as well as our training method') is a standard paper-outline sentence summarizing Section 2 rather than a novelty claim; the Abstract and Introduction state the paper's focus and contributions as training smaller models on more tokens for inference efficiency using exclusively publicly available data and releasing the models. Under the strict rule to keep unaligned claims only if the authors state them as their own ARCH/TRAIN novelty contribution, keep=false (and no ablation is reported, so ablation=NO)."
+   }
+  ],
+  "fields": [
+   {
+    "field": "seeds",
+    "page": 0,
+    "quote": "",
+    "reason": "The paper does not report the number of independent training runs or random seeds for any main pre-training result (LLaMA 7B-65B, Section 3) or ablation (variance mentioned on p. 6-7 refers to training-checkpoint fluctuations on SIQA in Figure 2, and k=256/100 on p. 6 refers to inference sampling). The p. 7 sentence cited by coder2 ('Since this is not the focus of this paper, we only conducted a single experiment following the same protocol as Chung et al. (2022) to train an instruct model, LLaMA-I') refers to doing only one side instruction-finetuning setup rather than a full instruction-tuning study, is explicitly disclaimed as 'not the focus of this paper' (and omitted from the Abstract and Introduction), and does not report seed/run counts for any main result or ablation. Applying the definition strictly and conservatively, the lower level NR is appropriate.",
+    "value": "NR"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 21002,
+   "output_tokens": 22407,
+   "thinking_tokens": 21940,
+   "cache_read_tokens": 0,
+   "total_tokens": 43409
+  },
+  "status": "SUCCESS"
+ }
+}

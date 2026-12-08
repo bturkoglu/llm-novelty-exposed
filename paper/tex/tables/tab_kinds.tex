@@ -1,0 +1,16 @@
+\begin{table*}[!t]
+\caption{Six Kinds of Novelty an LLM Release Can Claim and the Evidence That Shows Each}\label{tab:kinds}
+\centering\footnotesize\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}P{1.85cm}LLP{3.1cm}@{}}
+\toprule
+\thead{Kind} & \thead{What the report adds, with an example from the coded reports} & \thead{Evidence that shows it} & \thead{Evidence coded in this study}\\
+\midrule
+Design & A part of the architecture or of the training method that the report introduces, changes or newly combines. Mamba: state-space parameters that depend on the input~\cite{mamba2023} & The model trained with and without the part, all else fixed, over more than one run~\cite{lipton2018,bouthillier2021}. A part taken from earlier work is named with its source & Test and origin of each claim about architecture or training, and training runs of each report\\
+Data or scale & Training data, model size, token count or context length. StarCoder2: The Stack v2, built from a code archive spanning 619 programming languages~\cite{rep_starcoder2} & The data sources with their shares, the token count and the compute, and a comparison at equal compute when the data or scale is said to help~\cite{hoffmann2022} & Data mixture, token count and compute\\
+Lower cost & Faster or cheaper training or use. DeepSeek-V2: training cost 42.5\% lower than that of DeepSeek 67B~\cite{rep_deepseek_v2} & Cost measured against a named baseline at the same quality & --\\
+Evaluation & A new benchmark or evaluation method. KOSMOS-2.5: the OCREval and MarkdownEval benchmarks~\cite{rep_kosmos2_5} & The benchmark released, with how it was built and checked~\cite{gebru2021} & --\\
+Result & A score, an ability or a finding. Mistral 7B: better than Llama 2 13B on every benchmark evaluated~\cite{mistral2023} & All compared models evaluated in one setup~\cite{melis2018}, and an evaluation by another party & Rerun, copied scores, third-party evaluation\\
+Access & Released weights, data or code. OLMo: training data, code and checkpoints released with the model~\cite{rep_olmo} & The released files~\cite{white2024} & --\\
+\bottomrule
+\end{tabularx}
+\end{table*}

@@ -1,0 +1,32 @@
+{
+ "arxiv": "2403.19887",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Jamba is based on a novel\n  hybrid architecture, which combines Transformer layers [51] with Mamba layers [17], a recent\n  state-space model [18, 19], as well as a mixture-of-experts (MoE) module [14, 46].",
+    "page": 1,
+    "source": "Transformer (Vaswani et al., 2017); Mamba (Gu and Dao, 2023)",
+    "note": "The hybrid is presented as a novel combination of named, cited earlier architectures."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "These choices were\n  inspired by prior work on MoE [8, 54] and verified in preliminary experiments.",
+    "page": 5,
+    "source": "Clark et al., 2022; Zoph et al., 2022",
+    "note": "The specified placement and expert configuration are the authors' choices explicitly inspired by earlier MoE work; the general MoE module is adopted."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "358f5662455dc357e8d3d87383682c2569bf00fe5f4d49af64f35cde37617ad6",
+  "timestamp": "2026-12-07T23:01:43+00:00"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "reports": 34,
+ "claim_keep": {
+  "same": 49,
+  "n": 62
+ },
+ "claim_level": {
+  "same": 19,
+  "n": 21
+ },
+ "fields": {
+  "same": 13,
+  "n": 21
+ },
+ "items": {
+  "same": 62,
+  "n": 83
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "arxiv": "2104.09864",
+ "model": "roformer",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Novel Rotary Position Embedding (RoPE) encoding absolute position with a rotation matrix while incorporating explicit relative position dependency in self-attention",
+    "category": "ARCH",
+    "quote": "we propose a novel method named Rotary Position Embedding(RoPE) to effectively leverage the positional information.",
+    "page": 1,
+    "ablation": "YES",
+    "ablation_quote": "We train the baseline model and our RoFormer under the same settings and report the results in Table (1). As can be seen, our model gives better BLEU scores compared to the baseline Transformer.",
+    "ablation_page": 9
+   },
+   {
+    "claim": "RoPE has long-term decay with relative distance and is compatible with linear self-attention, unlike prior relative position encodings",
+    "category": "ARCH",
+    "quote": "We study the properties of RoPE and show that it decays with the relative distance increased, which is desired for natural language encoding.",
+    "page": 2,
+    "ablation": "PARTIAL",
+    "ablation_quote": "To better illustrate the efficacy of RoPE, we report the loss curves of the pre-training process with and without RoPE under the same settings",
+    "ablation_page": 11
+   },
+   {
+    "claim": "RoFormer evaluated on various long text benchmarks consistently achieves better performance than alternatives",
+    "category": "EVAL",
+    "quote": "We evaluate the proposed RoFormer on various long text benchmark datasets. Our experiments show that it consistently achieves better performance compared to its alternatives.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Transformer-base",
+   "BERT",
+   "WoBERT"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We train the baseline model and our RoFormer under the same settings and report the results in Table (1).",
+   "page": 9
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "We pre-train RoFormer on approximately 34GB of data collected from Chinese Wikipedia, news and forums.",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "The paper mainly presents a method, but it trained RoFormer models and released them through HuggingFace, so I coded it as a release report. Compute is coded N because the paper names the hardware (4xV100 servers) but not the training duration. Rerun is coded YES because the paper says the Transformer baseline was trained under the same settings and that BERT and WoBERT were pre-trained on the same data for Table 5. Scores_copied is NR because the paper never says where the BERT GLUE numbers in Table 2 came from. The linear-attention claim is coded PARTIAL because the Performer comparison is shown only as loss curves, with no table."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "e473e7e568c2e9622ac51b49d0c1602155b9149560526284300d64b63496af82",
+  "session_id": "b8c4456b-78ce-481d-89fa-dde1c790814f",
+  "cost_usd": 0.228128,
+  "timestamp": "2026-12-04T13:18:21+00:00"
+ }
+}

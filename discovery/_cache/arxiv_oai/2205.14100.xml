@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:13:47Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2205.14100" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2205.14100</identifier>
+        <datestamp>2022-12-19</datestamp>
+            <setSpec>cs:cs:CV</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2205.14100</id>
+        <created>2022-12-15</created>
+            <updated>2022-12-19</updated>
+        <authors>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Jianfeng</forenames>
+                </author>
+                <author>
+                    <keyname>Yang</keyname>
+                        <forenames>Zhengyuan</forenames>
+                </author>
+                <author>
+                    <keyname>Hu</keyname>
+                        <forenames>Xiaowei</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Linjie</forenames>
+                </author>
+                <author>
+                    <keyname>Lin</keyname>
+                        <forenames>Kevin</forenames>
+                </author>
+                <author>
+                    <keyname>Gan</keyname>
+                        <forenames>Zhe</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Zicheng</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Ce</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Lijuan</forenames>
+                </author>
+        </authors>
+        <title>GIT: A Generative Image-to-text Transformer for Vision and Language</title>
+            <categories>cs.CV</categories>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>In this paper, we design and train a Generative Image-to-text Transformer, GIT, to unify vision-language tasks such as image/video captioning and question answering. While generative models provide a consistent network architecture between pre-training and fine-tuning, existing work typically contains complex structures (uni/multi-modal encoder/decoder) and depends on external modules such as object detectors/taggers and optical character recognition (OCR). In GIT, we simplify the architecture as one image encoder and one text decoder under a single language modeling task. We also scale up the pre-training data and the model size to boost the model performance. Without bells and whistles, our GIT establishes new state of the arts on 12 challenging benchmarks with a large margin. For instance, our model surpasses the human performance for the first time on TextCaps (138.2 vs. 125.5 in CIDEr). Furthermore, we present a new scheme of generation-based image classification and scene text recognition, achieving decent performance on standard benchmarks. Codes are released at \url{https://github.com/microsoft/GenerativeImage2Text}.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

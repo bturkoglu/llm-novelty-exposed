@@ -1,0 +1,34 @@
+{
+ "arxiv": "2503.01743",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "The Mixture-of-LoRAs modality extension with modality-specific LoRAs and routers on a frozen base LM is explicitly claimed as a novel architectural contribution on pp. 1-2 (keep=true). However, no ablation comparison (controlled, confounded, or loss curves) is reported for this mechanism. The p. 11 sentence cited by coder2 is an unsupported qualitative prose assertion in the discussion of Tables 1-2; Tables 1-3 only report standard cross-model benchmark comparisons against different external or prior-generation models (e.g., Phi-3.5-Vision, Qwen2.5-VL, InternVL2.5, InternOmni, WhisperV3, Qwen2-audio, Gemini, GPT-4o) rather than comparing with vs. without Mixture-of-LoRAs (e.g., frozen LoRA vs. full fine-tuning, cross-attention, or a single shared LoRA on the Phi-4-Mini backbone), and include neither cross-attention comparators nor pure-text degradation measurements. Applying the protocol strictly and conservatively, this is NO ablation."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 22348,
+   "output_tokens": 16253,
+   "thinking_tokens": 15968,
+   "cache_read_tokens": 18234,
+   "total_tokens": 38601
+  },
+  "status": "SUCCESS"
+ }
+}

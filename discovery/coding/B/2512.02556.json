@@ -1,0 +1,90 @@
+{
+ "arxiv": "2512.02556",
+ "model": "deepseek_v32",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "DeepSeek Sparse Attention reduces attention computation while preserving long-context performance.",
+    "category": "ARCH",
+    "quote": "To address these critical limitations, we first introduce DSA, a highly efficient attention\nmechanism designed to substantially reduce computational complexity.",
+    "page": 2,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Both DeepSeek-V3.1-Terminus and\nDeepSeek-V3.2-Exp share an identical post-training strategy, and their Elo scores, obtained from\nevaluations conducted on 10 November 2025, are closely matched.",
+    "ablation_page": 5
+   },
+   {
+    "claim": "A stable, scalable reinforcement learning framework enables increased post-training compute and improved reasoning.",
+    "category": "POST",
+    "quote": "Second, we develop a stable and scalable RL protocol that allows for significant\ncomputational expansion during the post-training phase.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "A novel large-scale agentic task synthesis pipeline generates training data to improve tool-use generalization and instruction following.",
+    "category": "DATA",
+    "quote": "To integrate reasoning into tool-use scenarios, we developed a novel synthesis pipeline that\n  systematically generates training data at scale.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Claude-4.5-Sonnet",
+   "GPT-5 High",
+   "Gemini-3.0 Pro",
+   "Kimi-K2 Thinking",
+   "MiniMax M2"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "For MCP-Universe\n(Luo et al., 2025) and MCP-Mark (EvalSys, 2025), we evaluate all models with our internal\nenvironment, because the search and playwright environment might be slightly different from\nthe official setting.",
+   "page": 13
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "YES",
+   "quote": "Following the release of DeepSeek-V3.2-Exp, several independent long-context\nevaluations were conducted using previously unseen test sets.",
+   "page": 5
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "We constructed large-scale, executable environments for software issue resolution\nby mining millions of issue-Pull Request (PR) pairs from GitHub.",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "both the main model and the indexer for 15000 steps, with each step consisting of 480 sequences\nof 128K tokens, resulting in a total of 943.7B tokens.",
+   "page": 4
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "The three enumerated breakthroughs are coded as distinct contributions. DSA comparisons do not establish matched training data/tokens, so ablation is PARTIAL. RL is categorized POST. Comparator reruns are explicit for MCP-Universe and MCP-Mark; provenance elsewhere is unstated. Token disclosure covers continued pre-training. Data sources are partially disclosed, without a reconstructable overall mixture. Relative compute budgets and inference hardware do not disclose absolute training compute."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "26fd75329f4ce423bec6ad853ca7c5b33ee68a459c7177a08f735e5a588e87e9",
+  "timestamp": "2026-12-04T13:27:01+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

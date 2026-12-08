@@ -1,0 +1,41 @@
+{
+ "arxiv": "2206.12131",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "To mitigate this potential issue, we propose to learn task-specific prompts based on the MVP model, following the structure of prefix-tuning (Li and Liang, 2021).",
+    "page": 2,
+    "source": "Li and Liang, 2021 (prefix-tuning)",
+    "note": "Authors propose task-specific prompt pre-training (own) built on the prefix-tuning structure, which is named as the base; also reiterated on p.4 'we follow prefix-tuning (Li and Liang, 2021)'."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "Inspired by the recent success of supervised pre-training, we propose Multi-task superVised Pre-training (MVP) for natural language generation by leveraging a variety of labeled text generation datasets.",
+    "page": 1,
+    "source": "",
+    "note": "Multi-task supervised pre-training is presented as the authors' proposal; Aribandi et al. (2022) is cited as motivation and Muppet only as a similar idea (comparison), so neither is a source. Could be argued ADAPTED."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "In this paper, we propose to pre-train a universal NLG model in a supervised manner with collections of labeled datasets (23GB).",
+    "page": 2,
+    "source": "Lin et al., 2020b; Feng et al., 2022",
+    "note": "Proposed as new for NLG, but explicitly inspired by prior supervised pre-training (mRASP, Lin et al. 2020b; term from Feng et al. 2022), so new + named origin -> ADAPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "9787889309dd0534e53cc7a7c25635fe23f76385302258d0b4da28d820e26c51",
+  "session_id": "a3f04319-272f-4b10-b125-70e12785c26c",
+  "cost_usd": 0.563925,
+  "timestamp": "2026-12-07T22:59:05+00:00"
+ }
+}

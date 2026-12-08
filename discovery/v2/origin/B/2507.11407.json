@@ -1,0 +1,24 @@
+{
+ "arxiv": "2507.11407",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Notably, we modify the approach to the attention mechanism. In the previous EXAONE\n3.5 model, every layer utilized global attention, whereas the EXAONE 4.0 model employs a hybrid attention mechanism",
+    "page": 2,
+    "source": "EXAONE 3.5",
+    "note": "The hybrid mechanism is presented as the authors' modification of EXAONE 3.5's all-global attention architecture."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "010aa45ee3e6a6ef2a4d197d1660e1be912e51df8506cbc7a32370af808b5007",
+  "timestamp": "2026-12-08T04:05:49+00:00"
+ }
+}

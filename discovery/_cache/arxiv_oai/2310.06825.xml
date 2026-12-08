@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-06T14:30:39Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2310.06825" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2310.06825</identifier>
+        <datestamp>2023-10-11</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2310.06825</id>
+        <created>2023-10-10</created>
+            <updated>2023-10-11</updated>
+        <authors>
+                <author>
+                    <keyname>Jiang</keyname>
+                        <forenames>Albert Q.</forenames>
+                </author>
+                <author>
+                    <keyname>Sablayrolles</keyname>
+                        <forenames>Alexandre</forenames>
+                </author>
+                <author>
+                    <keyname>Mensch</keyname>
+                        <forenames>Arthur</forenames>
+                </author>
+                <author>
+                    <keyname>Bamford</keyname>
+                        <forenames>Chris</forenames>
+                </author>
+                <author>
+                    <keyname>Chaplot</keyname>
+                        <forenames>Devendra Singh</forenames>
+                </author>
+                <author>
+                    <keyname>Casas</keyname>
+                        <forenames>Diego de las</forenames>
+                </author>
+                <author>
+                    <keyname>Bressand</keyname>
+                        <forenames>Florian</forenames>
+                </author>
+                <author>
+                    <keyname>Lengyel</keyname>
+                        <forenames>Gianna</forenames>
+                </author>
+                <author>
+                    <keyname>Lample</keyname>
+                        <forenames>Guillaume</forenames>
+                </author>
+                <author>
+                    <keyname>Saulnier</keyname>
+                        <forenames>Lucile</forenames>
+                </author>
+                <author>
+                    <keyname>Lavaud</keyname>
+                        <forenames>Lélio Renard</forenames>
+                </author>
+                <author>
+                    <keyname>Lachaux</keyname>
+                        <forenames>Marie-Anne</forenames>
+                </author>
+                <author>
+                    <keyname>Stock</keyname>
+                        <forenames>Pierre</forenames>
+                </author>
+                <author>
+                    <keyname>Scao</keyname>
+                        <forenames>Teven Le</forenames>
+                </author>
+                <author>
+                    <keyname>Lavril</keyname>
+                        <forenames>Thibaut</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Thomas</forenames>
+                </author>
+                <author>
+                    <keyname>Lacroix</keyname>
+                        <forenames>Timothée</forenames>
+                </author>
+                <author>
+                    <keyname>Sayed</keyname>
+                        <forenames>William El</forenames>
+                </author>
+        </authors>
+        <title>Mistral 7B</title>
+            <categories>cs.CL cs.AI cs.LG</categories>
+            <comments>Models and code are available at https://mistral.ai/news/announcing-mistral-7b/</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We introduce Mistral 7B v0.1, a 7-billion-parameter language model engineered for superior performance and efficiency. Mistral 7B outperforms Llama 2 13B across all evaluated benchmarks, and Llama 1 34B in reasoning, mathematics, and code generation. Our model leverages grouped-query attention (GQA) for faster inference, coupled with sliding window attention (SWA) to effectively handle sequences of arbitrary length with a reduced inference cost. We also provide a model fine-tuned to follow instructions, Mistral 7B -- Instruct, that surpasses the Llama 2 13B -- Chat model both on human and automated benchmarks. Our models are released under the Apache 2.0 license.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-12T21:55:30Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2204.06745" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2204.06745</identifier>
+        <datestamp>2022-04-15</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2204.06745</id>
+        <created>2022-04-14</created>
+            <updated>2022-04-15</updated>
+        <authors>
+                <author>
+                    <keyname>Black</keyname>
+                        <forenames>Sid</forenames>
+                </author>
+                <author>
+                    <keyname>Biderman</keyname>
+                        <forenames>Stella</forenames>
+                </author>
+                <author>
+                    <keyname>Hallahan</keyname>
+                        <forenames>Eric</forenames>
+                </author>
+                <author>
+                    <keyname>Anthony</keyname>
+                        <forenames>Quentin</forenames>
+                </author>
+                <author>
+                    <keyname>Gao</keyname>
+                        <forenames>Leo</forenames>
+                </author>
+                <author>
+                    <keyname>Golding</keyname>
+                        <forenames>Laurence</forenames>
+                </author>
+                <author>
+                    <keyname>He</keyname>
+                        <forenames>Horace</forenames>
+                </author>
+                <author>
+                    <keyname>Leahy</keyname>
+                        <forenames>Connor</forenames>
+                </author>
+                <author>
+                    <keyname>McDonell</keyname>
+                        <forenames>Kyle</forenames>
+                </author>
+                <author>
+                    <keyname>Phang</keyname>
+                        <forenames>Jason</forenames>
+                </author>
+                <author>
+                    <keyname>Pieler</keyname>
+                        <forenames>Michael</forenames>
+                </author>
+                <author>
+                    <keyname>Prashanth</keyname>
+                        <forenames>USVSN Sai</forenames>
+                </author>
+                <author>
+                    <keyname>Purohit</keyname>
+                        <forenames>Shivanshu</forenames>
+                </author>
+                <author>
+                    <keyname>Reynolds</keyname>
+                        <forenames>Laria</forenames>
+                </author>
+                <author>
+                    <keyname>Tow</keyname>
+                        <forenames>Jonathan</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Ben</forenames>
+                </author>
+                <author>
+                    <keyname>Weinbach</keyname>
+                        <forenames>Samuel</forenames>
+                </author>
+        </authors>
+        <title>GPT-NeoX-20B: An Open-Source Autoregressive Language Model</title>
+            <categories>cs.CL</categories>
+            <comments>To appear in the Proceedings of the ACL Workshop on Challenges &amp; Perspectives in Creating Large Language Models</comments>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>We introduce GPT-NeoX-20B, a 20 billion parameter autoregressive language model trained on the Pile, whose weights will be made freely and openly available to the public through a permissive license. It is, to the best of our knowledge, the largest dense autoregressive model that has publicly available weights at the time of submission. In this work, we describe \model{}&#39;s architecture and training and evaluate its performance on a range of language-understanding, mathematics, and knowledge-based tasks. We find that GPT-NeoX-20B is a particularly powerful few-shot reasoner and gains far more in performance when evaluated five-shot than similarly sized GPT-3 and FairSeq models. We open-source the training and evaluation code, as well as the model weights, at https://github.com/EleutherAI/gpt-neox.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

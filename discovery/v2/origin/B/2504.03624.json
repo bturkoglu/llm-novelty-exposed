@@ -1,0 +1,40 @@
+{
+ "arxiv": "2504.03624",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Nemotron-H models consist of a mixture of Mamba-2 (Dao & Gu, 2024), self-attention, and FFN\nlayers as summarized in Figure 2 and Table 1.",
+    "page": 5,
+    "source": "Dao & Gu, 2024; Waleffe et al., 2024",
+    "note": "The introduced architecture combines existing components; its attention-layer proportion and placement also follow Waleffe et al., 2024 (pages 5–6)."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "As in Micikevicius et al.\n(2022), we use a hybrid FP8 approach which uses E4M3 for weight and activation tensors, and E5M2\nfor the gradient tensors.",
+    "page": 13,
+    "source": "Micikevicius et al., 2022",
+    "note": "The report introduces its own training recipe, incorporating the explicitly sourced hybrid FP8 approach."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "In addition, we find it important for\ntraining stability and convergence to leave the first and last 4 GEMMs of the model in BF16.",
+    "page": 4,
+    "source": "",
+    "note": "Presented as the authors' finding and stability choice within their introduced recipe; no earlier source is named for this choice."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "d53fbada0af15916068cae9d1e9520b30f44927c1befb64cd3c38605687377b1",
+  "timestamp": "2026-12-08T04:04:26+00:00"
+ }
+}

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:14:32Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2309.11419" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2309.11419</identifier>
+        <datestamp>2024-08-22</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:CV</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2309.11419</id>
+        <created>2024-08-21</created>
+            <updated>2024-08-22</updated>
+        <authors>
+                <author>
+                    <keyname>Lv</keyname>
+                        <forenames>Tengchao</forenames>
+                </author>
+                <author>
+                    <keyname>Huang</keyname>
+                        <forenames>Yupan</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Jingye</forenames>
+                </author>
+                <author>
+                    <keyname>Zhao</keyname>
+                        <forenames>Yuzhong</forenames>
+                </author>
+                <author>
+                    <keyname>Jia</keyname>
+                        <forenames>Yilin</forenames>
+                </author>
+                <author>
+                    <keyname>Cui</keyname>
+                        <forenames>Lei</forenames>
+                </author>
+                <author>
+                    <keyname>Ma</keyname>
+                        <forenames>Shuming</forenames>
+                </author>
+                <author>
+                    <keyname>Chang</keyname>
+                        <forenames>Yaoyao</forenames>
+                </author>
+                <author>
+                    <keyname>Huang</keyname>
+                        <forenames>Shaohan</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Wenhui</forenames>
+                </author>
+                <author>
+                    <keyname>Dong</keyname>
+                        <forenames>Li</forenames>
+                </author>
+                <author>
+                    <keyname>Luo</keyname>
+                        <forenames>Weiyao</forenames>
+                </author>
+                <author>
+                    <keyname>Wu</keyname>
+                        <forenames>Shaoxiang</forenames>
+                </author>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Guoxin</forenames>
+                </author>
+                <author>
+                    <keyname>Zhang</keyname>
+                        <forenames>Cha</forenames>
+                </author>
+                <author>
+                    <keyname>Wei</keyname>
+                        <forenames>Furu</forenames>
+                </author>
+        </authors>
+        <title>KOSMOS-2.5: A Multimodal Literate Model</title>
+            <categories>cs.CL cs.CV</categories>
+            <license>http://creativecommons.org/licenses/by-nc-sa/4.0/</license>
+            <abstract>The automatic reading of text-intensive images represents a significant advancement toward achieving Artificial General Intelligence (AGI). In this paper we present KOSMOS-2.5, a multimodal literate model for machine reading of text-intensive images. Pre-trained on a large-scale corpus of text-intensive images, KOSMOS-2.5 excels in two distinct yet complementary transcription tasks: (1) generating spatially-aware text blocks, where each block of text is assigned spatial coordinates within the image, and (2) producing structured text output that captures both style and structure in markdown format. This unified multimodal literate capability is achieved through a shared decoder-only autoregressive Transformer architecture and task-specific prompts. Building on this foundation, we fine-tune KOSMOS-2.5 for document understanding tasks, resulting in a document understanding generalist named KOSMOS-2.5-CHAT. Additionally, a large corpus of 357.4 million document pages spanning diverse domains was curated for pre-training. We evaluate KOSMOS-2.5 on two newly proposed benchmarks, OCREval and MarkdownEval, for document-level text recognition and image-to-markdown generation, demonstrating impressive literate capabilities comparable to GPT-4o. KOSMOS-2.5-CHAT achieves performance comparable to other state-of-the-art generalists that are five times larger (1.3B vs. 7B) across nine text-rich visual question answering benchmarks. Models and code have been available at \url{https://aka.ms/kosmos25}.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

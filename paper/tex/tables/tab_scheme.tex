@@ -1,0 +1,23 @@
+\begin{table}[!t]
+\caption{What Was Coded in Each Report}\label{tab:scheme}
+\centering\footnotesize\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\columnwidth}{@{}P{2.3cm}L@{}}
+\toprule
+\thead{Item} & \thead{Values and meaning}\\
+\midrule
+\grp{cBlue}{2}{@{}l}{\textbf{For each claim}}\\
+Category & Architecture, training, data, scale, post-training, tokenizer, context length, efficiency, evaluation, other\\
+Kind & One of the six kinds of Table~\ref{tab:kinds}, or none\\
+Evidence & Controlled, confounded or none (architecture and training claims only)\\
+Origin & The report's own part, its own change to or combination of earlier parts, taken from earlier work, or not stated (architecture and training claims only)\\
+\grp{cBlue}{2}{@{}l}{\textbf{For each report}}\\
+Training runs & Not reported, one, more than one, or a spread across runs, as stated for any ablation or main result\\
+Compared models rerun & Yes (all), mixed (some), no or not reported: did the authors evaluate the other models themselves in one setup?\\
+Scores copied & Yes (all), mixed (some), no or not reported: were scores of other models taken from other reports?\\
+Third-party evaluation & Yes or no: is any evaluation run by another party reported, such as an external leaderboard?\\
+Data mixture & Full (enough to rebuild the mixture, such as every source with its share or a single public dataset), partial (categories or some sources) or none\\
+Token count & Yes or no: number of training tokens\\
+Compute & Yes or no: hardware and duration, GPU hours or FLOPs\\
+\bottomrule
+\end{tabularx}
+\end{table}

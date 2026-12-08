@@ -1,0 +1,46 @@
+{
+ "arxiv": "2309.11419",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not an ARCH novelty claim stated as the authors' own contribution. The cited quote is from the Figure 2 caption on p. 3 (not the abstract, introduction, or contribution list) and states that KOSMOS-2.5 'leverages' a shared Transformer architecture. On p. 1 (Introduction) and p. 2 (Section 2.1), every architectural component is explicitly attributed to or initialized from prior work: ViT / Pix2Struct-Large vision encoder with Pix2Struct's variable-resolution strategy (Dosovitskiy et al. 2021; Lee et al. 2023), a Flamingo resampler (Alayrac et al. 2022), and a standard Transformer decoder. The authors' contribution list on p. 2 makes no architectural claim (listing only the two pre-training tasks, the 357.4M document corpus, and the OCREval/MarkdownEval benchmarks). No ablation of the architecture appears in the cited pages."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Not an ARCH/TRAIN novelty claim stated as the authors' own contribution. Although the quote appears in the Abstract (p. 1), it merely describes the standard backbone and prompting setup ('a shared decoder-only autoregressive Transformer architecture and task-specific prompts') used to achieve the unified capability across the two pre-training tasks, without claiming architectural novelty. On p. 1 (Introduction) and p. 2 (Section 2.1), the authors explicitly state they are 'leveraging' prior architectural components (Pix2Struct-Large ViT encoder, Flamingo resampler, standard Transformer decoder; Dosovitskiy et al. 2021; Lee et al. 2023; Alayrac et al. 2022), and p. 4 cites Radford et al. (2018) for the standard autoregressive next-token prediction objective. The explicit contribution list on p. 2 lists only the two cooperative document reading pre-training tasks, the 357.4M-page corpus, and the OCREval/MarkdownEval benchmarks, with no architectural contribution claimed. This entry also overlaps with A_only0 in describing the same reused backbone. No architectural ablation is reported in the cited pages."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 8039,
+   "output_tokens": 15612,
+   "thinking_tokens": 15051,
+   "cache_read_tokens": 11648,
+   "total_tokens": 23651
+  },
+  "status": "SUCCESS"
+ }
+}

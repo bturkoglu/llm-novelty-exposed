@@ -1,0 +1,35 @@
+{
+ "arxiv": "2205.01068",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "scores_copied",
+    "page": 18,
+    "quote": "Full evaluations on all 16 NLP tasks, with comparisons to the GPT-3 reported performance.",
+    "reason": "Page 18 explicitly states that the 16-task multishot NLP evaluations compare against 'the GPT-3 reported performance' (and page 17 similarly shows zero-shot comparisons 'where available' against GPT, PaLM, Chinchilla, Gopher, Eleuther, and Jurassic), refuting coder2's NR. None of the provided pages show that any comparator was evaluated directly by the authors rather than copied from another report, so coder1's MIXED is not supported by the provided text; strictly applying the protocol supports YES.",
+    "value": "YES"
+   },
+   {
+    "field": "compute_disclosed",
+    "page": 0,
+    "quote": "",
+    "reason": "The protocol defines compute_disclosed strictly as GPU/TPU hours, total FLOPs, or hardware x duration. Coder1's page 1 quote ('on 992 80GB A100 GPUs, reaching 147 TFLOP/s utilization per GPU') states hardware count and per-GPU throughput rate (FLOP/s), not total FLOPs, GPU/TPU hours, or training duration; the relative carbon footprint ('1/7th the carbon footprint of GPT-3') and generic background ('hundreds of thousands of compute days') also do not disclose OPT's compute. Strictly and conservatively applying the definition to the provided pages yields N.",
+    "value": "N"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 19940,
+   "output_tokens": 36185,
+   "thinking_tokens": 35832,
+   "cache_read_tokens": 0,
+   "total_tokens": 56125
+  },
+  "status": "SUCCESS"
+ }
+}

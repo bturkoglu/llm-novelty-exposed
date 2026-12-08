@@ -1,0 +1,78 @@
+{
+ "arxiv": "2405.21060",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 35,
+    "quote": "Table 5 ablates choices of the multi-head structure for the Mamba-2 architecture.",
+    "reason": "Section 9.4.2 (p. 35) and Table 5 (p. 36) run a controlled ablation across five multi-head structures (MIS/MVA, MCS/MQA, MES/MKA, MHS/MHA, MSS) with matched N=64, P=64, parameter counts (126.5M-129.6M at 2.5B tokens; 357.3M-361.8M at 7B tokens, with MVA/MQA/MKA identically matched at 126.5M/24 layers and 361.8M/48 layers), same data (the Pile), and same token budgets."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "pair1",
+    "keep": true,
+    "page": 35,
+    "quote": "Table 4 ablates these architecture changes to the block, which occur outside of the core SSM layer.",
+    "reason": "Table 4 (p. 35) ablates parallel vs. sequential (A, B, C, X) projections and extra normalization, but does not ablate the grouped-value attention (GVA) head structure included in this claim (nor does Table 5 test multi-group GVA). Additionally, parameter counts differ slightly between Sequential (129.3M) and Parallel (126.5M) rows, though Parallel achieves better perplexity with fewer parameters. Because only part of the compound block claim is ablated, PARTIAL is appropriate under the conservative protocol."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "On p. 2, generalizing linear attention to structured masked attention (SMA) is explicitly framed as a theoretical framework contribution under State Space Duality ('We significantly improve the theory of linear attention... Beyond its intrinsic theoretical value, our framework...'; cf. Appendix C.2 p. 52), separate from the Architecture Design contributions. It belongs to OTHER (theory) rather than a concrete ARCH/TRAIN component of Mamba-2, so keep=false (and SMA beyond the SSD special case is not ablated)."
+   },
+   {
+    "ablation": "YES",
+    "item_id": "B_only1",
+    "keep": false,
+    "page": 35,
+    "quote": "Table 5 ablates choices of the multi-head structure for the Mamba-2 architecture.",
+    "reason": "Duplicate of pair0 ('Introduce heads from multi-head attention to SSMs (head structure design, MVA/MIS pattern)'): both extract the exact same p. 2 contribution introducing attention-like heads and head structures to SSMs and refer to the same Table 5 ablation (p. 35-36). Set keep=false to maintain one entry per distinct claim."
+   }
+  ],
+  "fields": [
+   {
+    "field": "data_disclosure",
+    "page": 53,
+    "quote": "All models were trained on the Pile. For the scaling law experiments, we use the GPT2 tokenizer.",
+    "reason": "All models are trained exclusively on a single standard, publicly defined dataset with fixed published composition (the Pile), with the released Mamba-2 models trained on 300B tokens on the Pile using the GPT-NeoX tokenizer (p. 54; same dataset as Pythia, p. 3 and Table 10 p. 55). Because 100% of training data comes from one fully specified public corpus rather than broad categories or partial sources, disclosure is sufficient to reconstruct the dataset (FULL).",
+    "value": "FULL"
+   }
+  ]
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "pair1",
+   "pair"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ],
+  [
+   "B_only1",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 27785,
+   "output_tokens": 44249,
+   "thinking_tokens": 43403,
+   "cache_read_tokens": 0,
+   "total_tokens": 72034
+  },
+  "status": "SUCCESS"
+ }
+}

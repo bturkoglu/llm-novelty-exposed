@@ -1,0 +1,107 @@
+{
+ "arxiv": "2210.10341",
+ "model": "biogpt",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "BioGPT is a domain-specific generative language model pre-trained on biomedical literature.",
+    "category": "DATA",
+    "quote": "this paper, we propose BioGPT, a domain-specific generative Transformer language model pre-trained on large scale\n  biomedical literature.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "BioGPT achieves state-of-the-art results on biomedical relation extraction and PubMedQA.",
+    "category": "EVAL",
+    "quote": "DDI end-to-end relation extraction tasks respectively, and 78.2% accuracy on PubMedQA, creating a new record.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "BioGPT demonstrates improved biomedical text generation.",
+    "category": "EVAL",
+    "quote": "case study on text generation further demonstrates the advantage of BioGPT on biomedical literature to generate fluent",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "The authors design and analyze downstream prompts and target sequence formats, finding natural-language targets preferable to structured formats.",
+    "category": "POST",
+    "quote": "design and analyze the target sequence format and the prompt",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "GLRE (gt+pred)",
+   "GLRE (pred+pred)",
+   "GPT-2medium",
+   "REBEL",
+   "REBELpt",
+   "seq2rel",
+   "Transformer + PubMedBERT-attn",
+   "PubMedBERT",
+   "BioELECTRA",
+   "BioLinkBERTbase",
+   "BioLinkBERTlarge",
+   "BioBERT",
+   "PubMedBERTlarge"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "try our best to run the baseline methods and evaluate them.",
+   "page": 5
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "PubMedBERT-attn evaluated in [14] and REBEL. It can be",
+   "page": 5
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "FULL",
+   "quote": "We collected all the PubMed items3 that were updated before",
+   "page": 3
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "The contribution list's joint prompt/target-design contribution is coded as POST; its ablations therefore receive NA. GPT-2 architecture and standard language modeling are adopted rather than claimed as novel. Main comparator tables are Tables 2–6. MIXED reflects author-run baselines alongside the comparator explicitly evaluated in [14]. FULL reflects a single-source PubMed corpus with cutoff, title/abstract inclusion and filtering disclosed. Conservatively, total pre-training tokens are not explicitly stated, although derivable from steps and batch size; GPU count and steps do not disclose compute duration. Checkpoint averaging does not establish independent runs."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "2409901ac685280cbe0197e06d81c86571eb3dc2843f42e49c44c76181e41211",
+  "timestamp": "2026-12-04T13:19:23+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

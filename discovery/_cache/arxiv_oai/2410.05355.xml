@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T11:16:13Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2410.05355" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2410.05355</identifier>
+        <datestamp>2024-10-10</datestamp>
+            <setSpec>cs:cs:CL</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2410.05355</id>
+        <created>2024-10-07</created>
+            <updated>2024-10-10</updated>
+        <authors>
+                <author>
+                    <keyname>Zuo</keyname>
+                        <forenames>Jingwei</forenames>
+                </author>
+                <author>
+                    <keyname>Velikanov</keyname>
+                        <forenames>Maksim</forenames>
+                </author>
+                <author>
+                    <keyname>Rhaiem</keyname>
+                        <forenames>Dhia Eddine</forenames>
+                </author>
+                <author>
+                    <keyname>Chahed</keyname>
+                        <forenames>Ilyas</forenames>
+                </author>
+                <author>
+                    <keyname>Belkada</keyname>
+                        <forenames>Younes</forenames>
+                </author>
+                <author>
+                    <keyname>Kunsch</keyname>
+                        <forenames>Guillaume</forenames>
+                </author>
+                <author>
+                    <keyname>Hacid</keyname>
+                        <forenames>Hakim</forenames>
+                </author>
+        </authors>
+        <title>Falcon Mamba: The First Competitive Attention-free 7B Language Model</title>
+            <categories>cs.CL cs.AI</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>In this technical report, we present Falcon Mamba 7B, a new base large language model based on the novel Mamba architecture. Falcon Mamba 7B is trained on 5.8 trillion tokens with carefully selected data mixtures. As a pure Mamba-based model, Falcon Mamba 7B surpasses leading open-weight models based on Transformers, such as Mistral 7B, Llama3.1 8B, and Falcon2 11B. It is on par with Gemma 7B and outperforms models with different architecture designs, such as RecurrentGemma 9B and RWKV-v6 Finch 7B/14B. Currently, Falcon Mamba 7B is the best-performing Mamba model in the literature at this scale, surpassing both existing Mamba and hybrid Mamba-Transformer models, according to the Open LLM Leaderboard. Due to its architecture, Falcon Mamba 7B is significantly faster at inference and requires substantially less memory for long sequence generation. Despite recent studies suggesting that hybrid Mamba-Transformer models outperform pure architecture designs, we demonstrate that even the pure Mamba design can achieve similar, or even superior results compared to the Transformer and hybrid designs. We make the weights of our implementation of Falcon Mamba 7B publicly available on https://huggingface.co/tiiuae/falcon-mamba-7b, under a permissive license.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

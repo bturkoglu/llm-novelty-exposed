@@ -1,0 +1,24 @@
+{
+ "arxiv": "2407.10671",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "The architecture of Qwen2 MoE models closely mirrors that of Qwen1.5-MoE-A2.7B (Qwen Team,\n2024c).",
+    "page": 4,
+    "source": "Qwen1.5-MoE-A2.7B (Qwen Team, 2024c)",
+    "note": "The report directly attributes the MoE architecture to its earlier model; the 57B/14B counts specify its configuration."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "ada2ee8e1a83f7e3a9d10b912056c69003d4f2bf7d9a99c90d9279c251a0374b",
+  "timestamp": "2026-12-07T23:04:08+00:00"
+ }
+}

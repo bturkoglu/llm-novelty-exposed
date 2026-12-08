@@ -1,0 +1,54 @@
+{
+ "arxiv": "2606.19348",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "Valid ARCH novelty claim stated by the authors as their own contribution in both the abstract (p.1: key upgrades in architecture including a hybrid attention architecture combining CSA and HCA) and introduction (p.4: key innovations in architecture, stating 'we design a hybrid attention mechanism combining Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA)' with no external citation). Both coders coded ablation=NO; the provided pages only give whole-model FLOP/KV-cache comparisons of DeepSeek-V4 models (which also differ in size, precision optimizations, mHC, and Muon) against DeepSeek-V3.2 (p.1, p.5), not an ablation isolating the hybrid attention element."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Duplicate of A_only0: both unaligned entries capture the exact same ARCH contribution (hybrid attention combining Compressed Sparse Attention and Heavily Compressed Attention), with A_only0 quoting the abstract (p.1) and B_only0 quoting the introduction (p.4). Per the protocol rule 'One entry per distinct claim', we keep A_only0 (which has the cleaner, untruncated quote and complete description) and drop B_only0 to avoid double-counting. Its ablation status is likewise NO."
+   }
+  ],
+  "fields": [
+   {
+    "field": "rerun",
+    "page": 37,
+    "quote": "We re-evaluate Claude Opus 4.6 and Gemini 3.1 Pro on these tasks with the goal of standardizing the configuration across all models.",
+    "reason": "The report explicitly states that the authors re-evaluated comparators themselves on the 1M-token context benchmarks (Claude Opus 4.6 and Gemini 3.1 Pro on MRCR and CorpusQA, while GPT-5.4 failed to respond via API) and queried APIs for K2.6 and GLM-5.1 on some tasks (p.37), ruling out NR and NO. However, they do not claim to re-evaluate all comparators under the same harness across all benchmarks in Table 6—they explicitly qualify re-evaluation as 'on these tasks', state for code agent tasks that 'we evaluate DeepSeek-V4 series using an internally developed evaluation framework' and 'report our performance', and include external leaderboard metrics such as GDPval-AA (p.37-38). Thus MIXED is supported.",
+    "value": "MIXED"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 23095,
+   "output_tokens": 18165,
+   "thinking_tokens": 17586,
+   "cache_read_tokens": 0,
+   "total_tokens": 41260
+  },
+  "status": "SUCCESS"
+ }
+}

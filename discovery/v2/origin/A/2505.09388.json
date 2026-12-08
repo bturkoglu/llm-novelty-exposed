@@ -1,0 +1,25 @@
+{
+ "arxiv": "2505.09388",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "UNSTATED",
+    "quote": "",
+    "page": 0,
+    "source": "",
+    "note": "The report describes the three-stage pre-training plan without calling it new and without naming a source for it. The plain wording is 'The pre-training process follows a three-stage strategy' (p.2) and 'pre-trained through a three-stage process' (p.4). 'Following Qwen2.5' (p.4) covers only the RoPE ABF base-frequency change inside the long-context stage. 'Similar to Qwen2.5' (p.4) covers only the hyper-parameter scaling laws. Neither is a source for the staging strategy itself."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "4937bfbef73cfe6c6690c1588126c2a4dc08bd818d402f53b066e0c46a055a7e",
+  "session_id": "136c72bd-6c41-4828-b8cd-4bcf2a0444ec",
+  "cost_usd": 0.5167930000000001,
+  "timestamp": "2026-12-07T23:02:24+00:00"
+ }
+}

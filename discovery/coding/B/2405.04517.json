@@ -1,0 +1,106 @@
+{
+ "arxiv": "2405.04517",
+ "model": "xlstm",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Exponential gating with normalization and stabilization.",
+    "category": "ARCH",
+    "quote": "Firstly, we introduce exponential gating\n  with appropriate normalization and stabilization techniques.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Adding Up-Projection Backbone  ✗  ✗  505.9  26.01\n xLSTM[0:1]  Adding Exponential Gating  ✓  ✗  427.3  17.70",
+    "ablation_page": 10
+   },
+   {
+    "claim": "sLSTM introduces new memory mixing with scalar memory and scalar updates.",
+    "category": "ARCH",
+    "quote": "sLSTM with a scalar memory, a scalar\n  update, and new memory mixing",
+    "page": 1,
+    "ablation": "NO",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Fully parallelizable mLSTM with matrix memory and a covariance update rule.",
+    "category": "ARCH",
+    "quote": "mLSTM that is fully parallelizable with a\n  matrix memory and a covariance update rule.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "xLSTM[0:1]  Adding Exponential Gating  ✓  ✗  427.3  17.70\n xLSTM[7:1]  Adding Matrix Memory  ✓  ✓  408.4  13.48",
+    "ablation_page": 10
+   },
+   {
+    "claim": "xLSTM blocks integrate the extended cells into residual backbones and stack them into architectures.",
+    "category": "ARCH",
+    "quote": "Integrating these LSTM extensions\n  into residual block backbones yields xLSTM blocks that are then residually stacked\n  into xLSTM architectures.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Vanilla Multi-Layer LSTM  ✗  ✗  607.8  2417.86\n LSTM  Adding Resnet Backbone  ✗  ✗  506.1  35.46\n  Adding Up-Projection Backbone  ✗  ✗  505.9  26.01",
+    "ablation_page": 10
+   }
+  ],
+  "seeds": {
+   "value": "VAR",
+   "quote": "and 5 seeds each. The reported values in Figure 2 are\nmean values for the best learning rate and 99% confidence intervals.",
+   "page": 31
+  },
+  "comparators": [
+   "GPT-3",
+   "Llama",
+   "H3",
+   "Mamba",
+   "Hyena",
+   "RWKV-4",
+   "RWKV-5",
+   "RWKV-6",
+   "RetNet",
+   "HGRN",
+   "GLA",
+   "HGRN2"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We evaluate all models in full float32, full bfloat16 and bfloat16 Mixed Precision with weights\nin float32.",
+   "page": 43
+  },
+  "scores_copied": {
+   "value": "NO",
+   "quote": "we train xLSTMs, Transformers, State Space Models, and other methods\non 15B tokens from SlimPajama in the same auto-regressive setting.",
+   "page": 9
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "We therefore increase the amount of training data and train on 300B tokens\nfrom SlimPajama.",
+   "page": 11
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We therefore increase the amount of training data and train on 300B tokens\nfrom SlimPajama.",
+   "page": 11
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "We developed and trained all our models and baselines over the course of\nthree months on a cluster with 128 nodes of eight NVIDIA A100 GPUs each.",
+   "page": 31
+  },
+  "renames": [],
+  "note": "The authors describe and train the xLSTM family, satisfying the release-report definition. Table 2 comparisons change parameter counts, so ablations are PARTIAL; new memory mixing is not isolated. Comparators cover Tables 1 and 3. SlimPajama is named without mixture proportions, so disclosure is PARTIAL. Compute describes aggregate development hardware and duration. Using an external harness is not an independent third-party evaluation. Prior covariance updates are acknowledged, but no explicit renaming of an unchanged prior technique is established."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "05fe1c661a9dbf7a498e82e197e1b6a148cfb64c7e7fea921de0d1fe0e574f59",
+  "timestamp": "2026-12-04T13:23:13+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

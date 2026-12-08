@@ -1,0 +1,41 @@
+{
+ "arxiv": "2412.09871",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "To efficiently allocate compute, we propose a dynamic, learnable method for grouping bytes into patches (§2) and a new model architecture that mixes byte and patch information.",
+    "page": 1,
+    "source": "",
+    "note": "Entropy patching is presented as the authors' own on p.1 and p.4 ('We introduce entropy patching'). Nawrot et al. (2023) comes up only as a contrast on p.5 ('This is different from') and in related work on p.19 ('similar to BLT'). Neither passage presents it as the source of the method."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Our work draws inspiration and is most closely related to MegaByte (Yu et al., 2023), which is a decoder only causal LLM that uses a fixed static patching",
+    "page": 20,
+    "source": "MegaByte (Yu et al., 2023)",
+    "note": "BLT is called 'a new byte-level LLM architecture' (p.1), and the report also says it draws inspiration from MegaByte, so this is ADAPTED. The encoder cross-attention also 'closely follow[s]' the Perceiver (Jaegle et al., 2021), with changes (p.6)."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Our work draws inspiration and is most closely related to MegaByte (Yu et al., 2023), which is a decoder only causal LLM that uses a fixed static patching",
+    "page": 20,
+    "source": "MegaByte (Yu et al., 2023)",
+    "note": "The tokenizer-free architecture that mixes byte and patch information is presented as new on p.1 ('a new model architecture that mixes byte and patch information'). The report also says it draws inspiration from MegaByte, and the cross-attention that mixes the two is adapted from the Perceiver (p.6)."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "7665c72e88ebb0683935fbf6f07c010e6b7444c705087edaf81ebf50c3ac42c9",
+  "session_id": "fc94e071-925b-4949-8379-a2cceb7a0e69",
+  "cost_usd": 0.317689,
+  "timestamp": "2026-12-07T23:01:58+00:00"
+ }
+}

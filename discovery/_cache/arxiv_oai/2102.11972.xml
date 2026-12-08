@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-14T14:05:22Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2102.11972" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2102.11972</identifier>
+        <datestamp>2021-09-14</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:CL</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2102.11972</id>
+        <created>2021-09-10</created>
+            <updated>2021-09-14</updated>
+        <authors>
+                <author>
+                    <keyname>Narang</keyname>
+                        <forenames>Sharan</forenames>
+                </author>
+                <author>
+                    <keyname>Chung</keyname>
+                        <forenames>Hyung Won</forenames>
+                </author>
+                <author>
+                    <keyname>Tay</keyname>
+                        <forenames>Yi</forenames>
+                </author>
+                <author>
+                    <keyname>Fedus</keyname>
+                        <forenames>William</forenames>
+                </author>
+                <author>
+                    <keyname>Fevry</keyname>
+                        <forenames>Thibault</forenames>
+                </author>
+                <author>
+                    <keyname>Matena</keyname>
+                        <forenames>Michael</forenames>
+                </author>
+                <author>
+                    <keyname>Malkan</keyname>
+                        <forenames>Karishma</forenames>
+                </author>
+                <author>
+                    <keyname>Fiedel</keyname>
+                        <forenames>Noah</forenames>
+                </author>
+                <author>
+                    <keyname>Shazeer</keyname>
+                        <forenames>Noam</forenames>
+                </author>
+                <author>
+                    <keyname>Lan</keyname>
+                        <forenames>Zhenzhong</forenames>
+                </author>
+                <author>
+                    <keyname>Zhou</keyname>
+                        <forenames>Yanqi</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Wei</forenames>
+                </author>
+                <author>
+                    <keyname>Ding</keyname>
+                        <forenames>Nan</forenames>
+                </author>
+                <author>
+                    <keyname>Marcus</keyname>
+                        <forenames>Jake</forenames>
+                </author>
+                <author>
+                    <keyname>Roberts</keyname>
+                        <forenames>Adam</forenames>
+                </author>
+                <author>
+                    <keyname>Raffel</keyname>
+                        <forenames>Colin</forenames>
+                </author>
+        </authors>
+        <title>Do Transformer Modifications Transfer Across Implementations and Applications?</title>
+            <categories>cs.LG cs.CL</categories>
+            <comments>To appear at EMNLP 2021 as a conference paper</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>The research community has proposed copious modifications to the Transformer architecture since it was introduced over three years ago, relatively few of which have seen widespread adoption. In this paper, we comprehensively evaluate many of these modifications in a shared experimental setting that covers most of the common uses of the Transformer in natural language processing. Surprisingly, we find that most modifications do not meaningfully improve performance. Furthermore, most of the Transformer variants we found beneficial were either developed in the same codebase that we used or are relatively minor changes. We conjecture that performance improvements may strongly depend on implementation details and correspondingly make some recommendations for improving the generality of experimental results.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

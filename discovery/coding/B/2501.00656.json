@@ -1,0 +1,154 @@
+{
+ "arxiv": "2501.00656",
+ "model": "olmo2",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Release the fully open OLMo 2 family at 7B, 13B and 32B scales with complete training artifacts.",
+    "category": "OTHER",
+    "quote": "a family of dense autoregressive language models at 7B, 13B and 32B scales with fully released\n  artifacts—model weights, full training data, training code and recipes, training logs and thousands\n  of intermediate checkpoints.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Modify the model architecture to improve training stability and per-token efficiency.",
+    "category": "ARCH",
+    "quote": "In this work, we describe our modified model architecture and training\n  recipe, focusing on techniques for achieving better training stability and improved per-token efficiency.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Applying layer norm after the attention and feedforward layers along with a QK-norm improves stability\ncompared to a more standard pre-attention layer norm.",
+    "ablation_page": 16
+   },
+   {
+    "claim": "Develop training interventions that improve pretraining stability.",
+    "category": "TRAIN",
+    "quote": "We discuss techniques we\n  used to improve training stability, which was critical to ensuring performance of the final trained model",
+    "page": 4,
+    "ablation": "PARTIAL",
+    "ablation_quote": "In our ablation, the new initialization had no loss spikes,\nand the spike score for the L2 norm of the gradient went from 0.40 to 0.03.",
+    "ablation_page": 14
+   },
+   {
+    "claim": "Introduce Dolmino Mix 1124, a specialized mixture that improves downstream capabilities during late-stage curriculum training.",
+    "category": "DATA",
+    "quote": "Our updated pretraining data mixture introduces a new, specialized data mix called Dolmino Mix\n  1124, which significantly improves model capabilities across many downstream task benchmarks when\n  introduced via late-stage curriculum training",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Split pretraining into two stages, using mid-training to add knowledge and address capability deficiencies.",
+    "category": "TRAIN",
+    "quote": "We discuss the advantages of splitting pretraining into two stages, with the latter mid-training stage being\n  used to infuse new knowledge and patch deficiencies in capabilities.",
+    "page": 4,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Evaluations comparing OLMo 2 1B, 7B, 13B and 32B at the end of pretraining and mid-training stages",
+    "ablation_page": 20
+   },
+   {
+    "claim": "Introduce micro-annealing to assess individual mid-training data sources at reduced experimentation cost.",
+    "category": "EFF",
+    "quote": "we show how data sources for\n  mid-training can be independently assessed to reduce experimentation cost through a technique we call\n  micro-annealing",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Introduce OLMo 2-Instruct using the Tülu 3 recipe and demonstrate that base-model improvements transfer to chat models.",
+    "category": "POST",
+    "quote": "We introduce OLMo 2-Instruct built on the Tülu 3 recipe (Lambert et al., 2024),\n  and show how improvements in base models translated to better chat variants.",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Emphasize permissive post-training data and extend RLVR to multiple stages.",
+    "category": "POST",
+    "quote": "We focus on permissive\n  data and expand the reinforcement learning with verifiable rewards (RLVR) pipeline to multiple stages for\n  maximum performance",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Improve infrastructure monitoring and orchestration to reduce failures and increase cluster utilization.",
+    "category": "EFF",
+    "quote": "how investing in\n  solutions that let us monitor and orchestrate infrastructure helped us reduce failure rates and increase\n  cluster utilization",
+    "page": 4,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "MULTI",
+   "quote": "each stage we experiment with 1 random seed initially to arrive on a configuration and up to 4 with final\nhyperparameters.",
+   "page": 28
+  },
+  "comparators": [
+   "Mistral 7B",
+   "Llama 3.1 8B",
+   "Qwen 2.5 7B",
+   "Qwen 3 8B",
+   "Gemma 2 9B",
+   "Llama 2 13B",
+   "Mistral Nemo 12B",
+   "Qwen 2.5 14B",
+   "Qwen 3 14B",
+   "Gemma 2 27B",
+   "Qwen 2.5 32B",
+   "Qwen 3 32B",
+   "Mistral Small 24B",
+   "Gemma 3 27B",
+   "Llama 3.1 70B"
+  ],
+  "rerun": {
+   "value": "YES",
+   "quote": "We evaluated OLMo 2 and other baseline models using the OLMES evaluation\nsuite (Gu et al., 2024)",
+   "page": 9
+  },
+  "scores_copied": {
+   "value": "NO",
+   "quote": "We evaluated OLMo 2 and other baseline models using the OLMES evaluation\nsuite (Gu et al., 2024)",
+   "page": 9
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "FULL",
+   "quote": "The Mix % column describes the proportion of the Dolmino mix that is composed of this source, i.e., this\ncolumn should sum to 100%.",
+   "page": 25
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "In total, OLMo 2 7B is trained on 4.05 trillion tokens (3.90 trillion for pretraining stage),",
+   "page": 7
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "Training FLOPs are computed using the approximation from Kaplan et al. (2020) and",
+   "page": 9
+  },
+  "renames": [],
+  "note": "Claims follow abstract/introduction/contribution-list granularity. Architecture and stability evidence is component-level and lacks controlled results tables, so PARTIAL; the pretraining-versus-mid-training comparison also changes token budgets. Comparators are the first 15 comparator rows in Table 6; rerun and copied-score coding refer to that table. FULL data disclosure rests on source quantities and mixtures in Tables 4, 5 and 13. Compute is disclosed as estimated FLOPs. No explicit renaming of an identified prior technique was established: micro-annealing adds a small-subset procedure, while mid-training and souping are attributed existing terms."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "a2113c07051e9459fdf4a94a1efe9dd5930c8d6e668367a8359d7ba0d67dd6bc",
+  "timestamp": "2026-12-04T13:30:19+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}

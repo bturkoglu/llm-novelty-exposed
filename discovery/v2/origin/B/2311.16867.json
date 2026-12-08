@@ -1,0 +1,24 @@
+{
+ "arxiv": "2311.16867",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "The architecture\nof the models is based on PaLM (Chowdhery et al., 2022), although we independently validated each\ndecision, ultimately resulting in some minor tweaks–see Section 4 for details.",
+    "page": 2,
+    "source": "PaLM (Chowdhery et al., 2022)",
+    "note": "The architecture modifies PaLM; the authors' changes include extending multiquery into multigroup attention and omitting SwiGLU."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "8f138d6378e8a50ad8fdf8b577105865f9801aebec03b7bba27c43c6e31cc3e2",
+  "timestamp": "2026-12-07T23:00:57+00:00"
+ }
+}

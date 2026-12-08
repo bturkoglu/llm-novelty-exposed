@@ -1,0 +1,49 @@
+{
+ "arxiv": "2306.05284",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "To improve controllability of the generated samples, we additionally introduce unsupervised melody conditioning, which allows the model to generate music that matches a given harmonic and melodic structure.",
+    "page": 2,
+    "source": "",
+    "note": "The report presents unsupervised chromagram melody conditioning as its own work. It cites Agostinelli et al. (2023) only as a supervised approach to compare against, not as the source of this method."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "We propose a general framework for modeling multiple parallel streams of acoustic tokens, which serves as a generalization of previous studies (see Figure 1).",
+    "page": 2,
+    "source": "Kharitonov et al., 2022",
+    "note": "The report calls the interleaving framework new but says it generalizes earlier work. The delay pattern itself is credited on p.4: \"introduce a 'delay' between the codebooks, as in Kharitonov et al. [2022]\"."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "We show how this framework allows to extend generation to stereo audio at no extra computational cost.",
+    "page": 2,
+    "source": "",
+    "note": "The stereo extension, with its 'stereo delay' and 'stereo partial delay' variants, is presented as the authors' own. On p.8 they say they reuse their own delay pattern and name no outside source for the stereo variants. ADAPTED would also be defensible because the delay pattern goes back to Kharitonov et al."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "It is also possible to introduce a “delay” between the codebooks, as in Kharitonov et al. [2022], e.g.,",
+    "page": 4,
+    "source": "Kharitonov et al., 2022",
+    "note": "The report presents the single-stage LM with interleaving patterns as its own contribution (p.2) but credits the delay interleaving to Kharitonov et al. Coded ADAPTED to match C2."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "946a7a9c0c342f68975674585340ed304ad9244a9b3a9b56ceefbb88273ab867",
+  "session_id": "3dba372e-aeeb-4ca6-9422-26cbbfbb7738",
+  "cost_usd": 0.252289,
+  "timestamp": "2026-12-07T22:59:08+00:00"
+ }
+}

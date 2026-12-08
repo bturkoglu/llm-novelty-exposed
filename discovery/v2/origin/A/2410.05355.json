@@ -1,0 +1,33 @@
+{
+ "arxiv": "2410.05355",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADOPTED",
+    "quote": "The Falcon Mamba 7B model architecture is based on Mamba (Gu & Dao, 2023). The core parameters of the architectures are summarized in Table 1.",
+    "page": 2,
+    "source": "Gu & Dao, 2023 (Mamba)",
+    "note": "The model is introduced as new ('We introduce Falcon Mamba 7B', p.2), but its pure, attention-free architecture is credited to Mamba (Gu & Dao, 2023). The small changes (untied embeddings; RMSNorm after B, C and Δ, aligned with Jamba) are not part of this claim. The 'first competitive' wording is a performance claim, not a new architectural part."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "The Falcon Mamba 7B model architecture is based on Mamba (Gu & Dao, 2023). The core parameters of the architectures are summarized in Table 1.",
+    "page": 2,
+    "source": "Gu & Dao, 2023 (Mamba)",
+    "note": "This is a performance finding ('we demonstrate that even the pure Mamba design can achieve similar, even superior results', p.1), not a new part. The architectural part it refers to, the pure Mamba design, is credited to Gu & Dao (2023). I chose ADOPTED over UNSTATED because the report names a source for that part."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "8c816d37d04dcb28aba1cb38c0ea59f14875b637c12a834a1b8cd2db28919a44",
+  "session_id": "3a7b96f9-3976-46d7-9434-b134e085e0b0",
+  "cost_usd": 0.16692900000000002,
+  "timestamp": "2026-12-07T23:01:09+00:00"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "arxiv": "2410.05993",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "In this report, we present A RIA, the first open mixture-of-experts (MoE) model that is multimodal native.",
+    "page": 1,
+    "source": "",
+    "note": "Presented as a first-of-its-kind contribution. MoE in general is cited on p.2-3 as background, but the report names no source for the multimodal-native open MoE. Page 3 also stresses that it differs from earlier multimodal MoEs."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "We design a 4-stage training pipeline, including language pre-training, multimodal pre-training, multimodal long-context pre-training, and multimodal post-training.",
+    "page": 2,
+    "source": "",
+    "note": "Presented as the authors' own design. No source is cited for the pipeline."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "Drawing inspiration from previous work [Li et al., 2023, Bai et al., 2023, Laurençon et al., 2024], our visual encoder consists of a Vision Transformer (ViT) and a projection module.",
+    "page": 3,
+    "source": "Li et al., 2023; Bai et al., 2023; Laurençon et al., 2024",
+    "note": "The authors say they designed the encoder, while drawing inspiration from cited earlier work. Native aspect ratio and variable-length patches are cited to Lee et al., 2023 and Dehghani et al., 2023. The ViT is initialized from SigLIP-SO400M."
+   },
+   {
+    "id": "C4",
+    "origin": "ADOPTED",
+    "quote": "To this end, we use a large number of fine-grained experts with smaller FFN hidden dimension than standard FFNs, similar to [Dai et al., 2024].",
+    "page": 3,
+    "source": "Dai et al., 2024 (DeepSeekMoE)",
+    "note": "The fine-grained experts (plus shared experts) are presented as similar to DeepSeekMoE. ADAPTED is possible, because the report adds its own modality-generic experts trained from scratch and group-level load balancing. The quote supports ADOPTED most directly for the fine-grained MoE itself."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "4c9c8fd31342c0d68dfcc913e81f98974d27be07e600db97d16f9d69da790806",
+  "session_id": "a2a4ed2d-019c-42b1-bca2-711f3a3d3abd",
+  "cost_usd": 0.190749,
+  "timestamp": "2026-12-07T23:01:14+00:00"
+ }
+}

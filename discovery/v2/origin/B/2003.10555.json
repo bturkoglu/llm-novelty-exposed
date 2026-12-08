@@ -1,0 +1,64 @@
+{
+ "arxiv": "2003.10555",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "In fact, ELECTRA can be viewed as a massively scaled-up version of Continuous Bag-\nof-Words (CBOW) with Negative Sampling.",
+    "page": 10,
+    "source": "CBOW with Negative Sampling",
+    "note": "Although introduced as new, ELECTRA is also explicitly characterized as a scaled-up version of this earlier method."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "A key advantage of our discriminative task is that the model learns from all input tokens\n  instead of just the small masked-out subset, making it more computationally efficient.",
+    "page": 1,
+    "source": "",
+    "note": "Learning over all positions is presented as an advantage of their task; no earlier source is named for this specific feature."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "We propose improving the efficiency of the pre-training by sharing weights be-\ntween the generator and discriminator.",
+    "page": 4,
+    "source": "",
+    "note": "Cross-network sharing is proposed here. The nearby BERT attribution concerns tying the generator’s input and output embeddings."
+   },
+   {
+    "id": "C4",
+    "origin": "OWN",
+    "quote": "We suggest using a smaller generator to reduce this factor. Specifically, we make models\n smaller by decreasing the layer sizes while keeping the other hyperparameters constant.",
+    "page": 5,
+    "source": "",
+    "note": "The smaller generator is presented as their suggested extension, with no earlier source named."
+   },
+   {
+    "id": "C5",
+    "origin": "OWN",
+    "quote": "The proposed training objective jointly trains the generator and\n discriminator. We experiment with instead using the following two-stage training procedure:",
+    "page": 5,
+    "source": "",
+    "note": "Codes the proposed joint training arrangement. Citations concerning adversarial alternatives do not establish a source for this arrangement."
+   },
+   {
+    "id": "C6",
+    "origin": "ADAPTED",
+    "quote": "In fact, ELECTRA can be viewed as a massively scaled-up version of Continuous Bag-\nof-Words (CBOW) with Negative Sampling.",
+    "page": 10,
+    "source": "CBOW with Negative Sampling",
+    "note": "As for C1, the explicit scaled-up-version characterization supports ADAPTED despite the task’s novelty language."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "471e3cd2fb4a0ac0d50ce4a507911f3ef924e86a38e325feaf225955ad69d6ad",
+  "timestamp": "2026-12-07T22:58:24+00:00"
+ }
+}

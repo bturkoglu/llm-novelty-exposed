@@ -1,0 +1,64 @@
+{
+ "arxiv": "2410.00037",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "This can be seen as an extension of the hierarchical semantic-\nto-acoustic generation introduced by Borsos et al. (2022).",
+    "page": 16,
+    "source": "Borsos et al., 2022",
+    "note": "Inner Monologue extends the earlier semantic-to-acoustic hierarchy with text tokens as a prefix."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "Unlike Lee et al. (2022); Yang et al. (2023); Zhu et al. (2024), we use\ndifferent parameters per index k for the linear layers, projection and fully connected, in\nthe Depth Transformer.",
+    "page": 14,
+    "source": "Lee et al., 2022; Yang et al., 2023; Zhu et al., 2024",
+    "note": "The hierarchical architecture modifies earlier RQ-Transformers through depthwise parameterization."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "We furthermore introduce the first multi-stream\naudio language model, i.e. a model that explicitly processes the input and output audio\nstreams jointly into two autoregressive token streams.",
+    "page": 2,
+    "source": "",
+    "note": "The joint multi-stream design is introduced as this work's contribution; dGSLM is discussed as a comparison."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "We rather\n  extend the approach of Zhang et al. (2024b) by distilling semantic information into the\n  first level of acoustic tokens and introduce improved training tricks.",
+    "page": 3,
+    "source": "Zhang et al., 2024b (SpeechTokenizer)",
+    "note": "The report presents the training improvements within its extension of SpeechTokenizer."
+   },
+   {
+    "id": "C5",
+    "origin": "ADAPTED",
+    "quote": "Compared with (Zhu et al., 2024) which\nfirst generates all the semantic tokens, we generate them jointly with the acoustic tokens,\nwhich allows for the first time a streaming modeling of semantic and acoustic tokens jointly.",
+    "page": 15,
+    "source": "Zhu et al., 2024",
+    "note": "The streaming architecture changes earlier hierarchical modeling to generate semantic and acoustic tokens jointly."
+   },
+   {
+    "id": "C6",
+    "origin": "OWN",
+    "quote": "Moshi benefits\nfrom a novel multi-stream architectures which removes the concept of speaker turns and\nallows for modeling any type of overlap, interruptions and interjections.",
+    "page": 5,
+    "source": "",
+    "note": "The report calls this multi-stream architecture novel and names no earlier work as its source."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "19e3b5aaf12b750fe80ac41aaa3219b36da39d9c7a28d9fa876c6c579aee10b9",
+  "timestamp": "2026-12-07T23:05:44+00:00"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "arxiv": "2301.03988",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "PARTIAL",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 7,
+    "quote": "We compare our base model to a similar model using MHA instead, with the same hyper-parameters otherwise. Note that the MHA model has more parameters (1.3B) than the base model in this setting.",
+    "reason": "In the explicit contribution list (p. 3, bullet 2), the authors claim as a key architectural contribution running ablations for Multi Query Attention (MQA) and finding it only slightly deteriorates downstream performance while speeding up inference. This is an ARCH claim (attention design) stated as their own contribution and ablated in Section 5.2 / Table 5 (p. 9). The ablation is PARTIAL because the MHA baseline has more parameters (1.3B) than the MQA model (1.1B), confounding the comparison (acknowledged on p. 7 and p. 10)."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 10,
+    "quote": "However, it should be noted that the MHA model has more parameters (1.3B) than the MQA model (1.1B), and a head-to-head comparison might, therefore, not be entirely fair.",
+    "reason": "Duplicate of A_only0: both A_only0 and B_only0 extract the exact same MQA vs. MHA architecture ablation claim from p. 3 bullet 2 (failed automated alignment due to wording/acronym differences). Marked keep=false to preserve one entry per distinct claim (retaining A_only0); the underlying ablation is PARTIAL due to the 1.3B vs. 1.1B parameter-count confound."
+   }
+  ],
+  "fields": [
+   {
+    "field": "rerun",
+    "page": 12,
+    "quote": "Table 7 compares our SantaCoder model to comparably-sized code generation models from previous work on the MultiPL-E benchmark, using the methodology described in Section 5.4.",
+    "reason": "MIXED: p. 12 states Table 7 compares SantaCoder to comparably-sized prior models on MultiPL-E using the Section 5.4 methodology—which includes a fill-in-the-middle benchmark newly constructed by the authors using code-davinci-002 solutions (p. 9) on which InCoder 6.7B is evaluated in Table 7—whereas Codex 2.5B was not rerun and its score was taken from Chen et al. (2021) (p. 10, footnote 12).",
+    "value": "MIXED"
+   },
+   {
+    "field": "scores_copied",
+    "page": 10,
+    "quote": "This is the performance of a Codex model reported by Chen et al. (2021). It is not clear if this model is available via the OpenAI API.",
+    "reason": "MIXED: Codex 2.5B's Python score in Table 7 is explicitly copied from Chen et al. (2021) (p. 10, footnote 12), while the open-source comparators (InCoder 6.7B—including on the newly constructed MultiPL-E fill-in-the-middle benchmark from p. 9—and CodeGen) were evaluated under the authors' Section 5.4 methodology (p. 12) rather than copied.",
+    "value": "MIXED"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 25545,
+   "output_tokens": 38302,
+   "thinking_tokens": 37539,
+   "cache_read_tokens": 0,
+   "total_tokens": 63847
+  },
+  "status": "SUCCESS"
+ }
+}

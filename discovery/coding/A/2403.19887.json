@@ -1,0 +1,116 @@
+{
+ "arxiv": "2403.19887",
+ "model": "jamba",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "Novel hybrid architecture interleaving Transformer and Mamba layers; first production-grade Attention-SSM hybrid",
+    "category": "ARCH",
+    "quote": "We present Jamba, a new base large language model based on a novel hybrid Transformer-Mamba mixture-of-experts (MoE) architecture.",
+    "page": 1,
+    "ablation": "YES",
+    "ablation_quote": "We first investigate the ratio of Attention to Mamba layers (a : m), with 1.3B parameters models trained for 250B tokens. As Table 4 shows, the hybrid Jamba model outperforms the pure attention or Mamba models.",
+    "ablation_page": 9
+   },
+   {
+    "claim": "MoE added to some layers (every other layer, 16 experts, top-2) to increase capacity while keeping active parameters manageable",
+    "category": "ARCH",
+    "quote": "MoE is added in some of these layers to increase model capacity while keeping active parameter usage manageable.",
+    "page": 1,
+    "ablation": "YES",
+    "ablation_quote": "Indeed, Table 7 shows that MoE improves the performance of the hybrid Attention-Mamba architecture at large scale (7B parameters trained on 50B tokens).",
+    "ablation_page": 11
+   },
+   {
+    "claim": "High throughput and small memory footprint; fits in a single 80GB GPU, 3x Mixtral throughput on long contexts",
+    "category": "EFF",
+    "quote": "Built at large scale, Jamba provides high throughput and small memory footprint compared to vanilla Transformers",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Supports 256K-token context, the longest for production-grade publicly available models",
+    "category": "CTX",
+    "quote": "In addition, our model supports a context length of 256K tokens – the longest supported context length for production-grade publicly available models.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "State-of-the-art performance on standard benchmarks, comparable to Mixtral-8x7B and Llama-2 70B",
+    "category": "OTHER",
+    "quote": "We evaluated our implementation of Jamba on a wide range of benchmarks and found it performs comparably to Mixtral-8x7B [24], which has a similar number of parameters, and also to the larger Llama-2 70B",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Release of weights under Apache 2.0 and planned release of ablation checkpoints",
+    "category": "OTHER",
+    "quote": "We make the weights of our implementation of Jamba publicly available under a permissive license.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Llama-2 13B",
+   "Llama-2 70B",
+   "Gemma",
+   "Mixtral"
+  ],
+  "rerun": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Jamba is trained on an in-house dataset that contains text data from the Web, books, and code, with the last update in March 2024.",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "The paper gives token counts only for the ablation runs (250B and 50B), not for pretraining the released model, so tokens_disclosed is N. It names H100 hardware but gives no duration, so compute_disclosed is N. It never says how the comparator scores in Table 2 were obtained, so rerun and scores_copied are NR. The OLLM numbers are the authors' own reproduction, not an external leaderboard, so third_party is NO. Mamba-internal RMSNorm (backed only by the loss curve in Fig. 9) and dropping positional encoding (Table 8) appear only in Section 6, not in the abstract or introduction, so I did not code them as claims. The 'first production-grade hybrid' claim is merged into the ARCH hybrid claim. 'Jamba block' names a new combination of existing parts, not a renamed prior technique, so renames is empty."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "353d469f712b9def5ce400a5191e5a56fe55da94fb585393fba3cb5f5e286dd1",
+  "session_id": "46080a1a-df0e-4f76-a9de-73a6ce0e5f6e",
+  "cost_usd": 0.2264422,
+  "timestamp": "2026-12-04T13:19:49+00:00"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "arxiv": "2103.06333",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Similar to BART, PLBART uses denoising pre-training to cope with generative tasks and learns multilingual",
+    "page": 8,
+    "source": "BART (Lewis et al., 2020)",
+    "note": "The report introduces PLBART ('Program and Language BART') as new. It says the denoising objective and the three noising strategies come from BART (Lewis et al., 2020); p.3 cites them as 'token infilling (Lewis et al., 2020)'. The authors' own part is applying this pre-training jointly to PL (Java/Python) and NL data. Because the report presents the part as new and also names its source, I coded ADAPTED rather than ADOPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "58046509d1a965f49c1eedffbaf31c08735a4ab14ef90c0308406fd043256fdf",
+  "session_id": "13be9731-5dcd-479c-8be7-f18c4b277d22",
+  "cost_usd": 0.219689,
+  "timestamp": "2026-12-07T22:58:09+00:00"
+ }
+}

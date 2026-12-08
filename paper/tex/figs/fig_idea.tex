@@ -1,0 +1,43 @@
+% Fig.: two kinds of comparison. Designed for \textwidth = 18.2 cm.
+\begin{tikzpicture}[x=0.995cm,y=1cm]
+\def\cw{2.95}\def\chh{0.44}\def\cgap{0.09}
+\newcommand{\ck}{\tikz[baseline=-0.55ex]\draw[cAqua!80!black,line width=1.1pt,line cap=round,line join=round] (0,0)--(0.07,-0.08)--(0.2,0.1);}
+\newcommand{\cx}{\tikz[baseline=-0.55ex]\draw[cOrange!90!black,line width=1.1pt,line cap=round] (0,-0.08)--(0.16,0.08) (0,0.08)--(0.16,-0.08);}
+% chip: #1 x, #2 row, #3 fill colour, #4 border colour, #5 text
+\newcommand{\ichip}[5]{\pgfmathsetmacro{\yy}{-1.55-#2*(\chh+\cgap)}
+  \node[draw=#4,fill=#3,rounded corners=1.5pt,line width=0.45pt,minimum width=\cw cm-0.36cm,minimum height=\chh cm,anchor=north west,font=\scriptsize\sffamily,text=cInk,inner sep=0pt] at (#1+0.18,\yy) {#5};}
+% card: #1 x, #2 title, #3 colour for changed chips (or none), #4 list of changed rows
+\newcommand{\card}[2]{\node[draw=cMuted!55,fill=white,rounded corners=3pt,line width=0.5pt,minimum width=\cw cm,minimum height=4.02cm,anchor=north west] at (#1,-0.95) {};
+  \node[anchor=north,font=\scriptsize\sffamily\bfseries,text=cInk,inner sep=0pt] at (#1+0.5*\cw,-1.08) {#2};}
+\newcommand{\grey}[3]{\ichip{#1}{#2}{cPaper}{cMuted!45}{#3}}
+\newcommand{\cchip}[4]{\ichip{#1}{#2}{#4!22}{#4!85!black}{#3}}
+\newcommand{\rows}[1]{\grey{#1}{0}{Architecture}\grey{#1}{1}{Training data}\grey{#1}{2}{Model size}\grey{#1}{3}{Training recipe}\grey{#1}{4}{Post-training}}
+% ---------- panel (a)
+\node[hbox=cOrange,minimum width=8.85cm,minimum height=0.6cm,anchor=north west] at (0,0) {\sffamily (a)\enspace Comparing finished models: many things change at once};
+\node[draw=cOrange!45,fill=cOrange!4,rounded corners=3pt,line width=0.5pt,minimum width=8.85cm,minimum height=5.36cm,anchor=north west] at (0,-0.68) {};
+\card{0.2}{Earlier model}\rows{0.2}
+\card{3.45}{New model}
+\cchip{3.45}{0}{Architecture}{cOrange}\cchip{3.45}{1}{Training data}{cOrange}\cchip{3.45}{2}{Model size}{cOrange}\cchip{3.45}{3}{Training recipe}{cOrange}\cchip{3.45}{4}{Post-training}{cOrange}
+\node[fill=cInk!85,text=white,rounded corners=1pt,font=\tiny\sffamily\bfseries,inner sep=1.6pt,anchor=east] at (3.45+\cw-0.1,-1.53) {new part};
+% bars
+\draw[cMuted,line width=0.5pt] (6.85,-4.72)--(8.55,-4.72);
+\fill[cMuted!45] (7.0,-4.72) rectangle (7.55,-3.3);\fill[cOrange] (7.85,-4.72) rectangle (8.4,-1.95);
+\node[font=\tiny\sffamily,text=cMuted,anchor=north] at (7.275,-4.76) {earlier};\node[font=\tiny\sffamily,text=cMuted,anchor=north] at (8.125,-4.76) {new};
+\node[font=\scriptsize\sffamily\bfseries,text=cInk,anchor=south] at (7.7,-1.6) {Test score};
+\node[anchor=north west,font=\scriptsize\sffamily,text=cInk,inner sep=0pt,align=left] at (0.3,-5.2) {\ck\enspace Shows which model scores higher.\\[2pt]\cx\enspace Cannot show which of the five changes helped.};
+% ---------- panel (b)
+\begin{scope}[xshift=9.35cm]
+\node[hbox=cAqua!85!black,minimum width=8.85cm,minimum height=0.6cm,anchor=north west] at (0,0) {\sffamily (b)\enspace Controlled comparison: only the new part changes};
+\node[draw=cAqua!55,fill=cAqua!4,rounded corners=3pt,line width=0.5pt,minimum width=8.85cm,minimum height=5.36cm,anchor=north west] at (0,-0.68) {};
+\card{0.2}{Without the new part}\rows{0.2}
+\card{3.45}{With the new part}\rows{3.45}
+\cchip{3.45}{0}{Architecture}{cAqua}
+\node[fill=cInk!85,text=white,rounded corners=1pt,font=\tiny\sffamily\bfseries,inner sep=1.6pt,anchor=east] at (3.45+\cw-0.1,-1.53) {new part};
+\draw[cMuted,line width=0.5pt] (6.85,-4.72)--(8.55,-4.72);
+\fill[cMuted!45] (7.0,-4.72) rectangle (7.55,-2.5);\fill[cAqua!85!black] (7.85,-4.72) rectangle (8.4,-1.95);
+\draw[cInk,line width=0.5pt] (7.62,-2.5)--(7.78,-2.5) (7.7,-2.5)--(7.7,-1.95) (7.62,-1.95)--(7.78,-1.95);
+\node[font=\tiny\sffamily,text=cMuted,anchor=north] at (7.275,-4.76) {without};\node[font=\tiny\sffamily,text=cMuted,anchor=north] at (8.125,-4.76) {with};
+\node[font=\scriptsize\sffamily\bfseries,text=cInk,anchor=south] at (7.7,-1.6) {Test score};
+\node[anchor=north west,font=\scriptsize\sffamily,text=cInk,inner sep=0pt,align=left] at (0.3,-5.2) {\ck\enspace Shows what the new part adds.\\[2pt]\ck\enspace All else the same: data, size, recipe and post-training.};
+\end{scope}
+\end{tikzpicture}

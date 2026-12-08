@@ -1,0 +1,49 @@
+{
+ "arxiv": "2001.04063",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "we present a new large-scale pre-trained Seq2Seq model called ProphetNet with a novel self-supervised objective future n-gram prediction",
+    "page": 1,
+    "source": "",
+    "note": "The report calls future n-gram prediction 'novel' in the abstract, the introduction and §2. It names no earlier work as the source of the objective. The cited related work (Li et al., Serdyuk et al.) is only motivation. The two-column page layout may split this quote in the extracted text."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "we extend the two-stream self-attention proposed in XLNet (Yang et al., 2019) to n-stream self-attention",
+    "page": 2,
+    "source": "XLNet (Yang et al., 2019)",
+    "note": "The report calls n-stream self-attention 'proposed', but it explicitly extends XLNet's two-stream attention. Its main stream is the standard Transformer masked self-attention (Vaswani et al., 2017)."
+   },
+   {
+    "id": "C3",
+    "origin": "ADOPTED",
+    "quote": "This paper uses token span masking as our denoising task, which is the same as the MASS (Song et al., 2019).",
+    "page": 4,
+    "source": "MASS (Song et al., 2019)",
+    "note": "Page 4 also calls the denoising task 'widely used for Seq2Seq pre-training (Song et al., 2019; Lewis et al., 2019; Raffel et al., 2019)'. The authors predict n future tokens per span, but that comes from the future n-gram objective (C1), not from changing the masking task itself."
+   },
+   {
+    "id": "C4",
+    "origin": "OWN",
+    "quote": "The future n-gram prediction explicitly encourages the model to plan for the future tokens and prevent overfitting on strong local correlations.",
+    "page": 1,
+    "source": "",
+    "note": "This is the same part as C1. Abstract and §2 present the objective as novel and new. Page 1 cites earlier works (Pascanu, Serdyuk, etc.) only to motivate the problem, not as a source of the objective. The quote is the abstract's goal sentence; the 'novel objective' sentence is in C1."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "9498fbfd0b46ac700392b73795cec95a0994839fe0ad6ad08638f6e26b1e5294",
+  "session_id": "44dbe7de-6ff6-45f0-a7ab-1678ddf70af3",
+  "cost_usd": 0.192109,
+  "timestamp": "2026-12-07T22:58:00+00:00"
+ }
+}

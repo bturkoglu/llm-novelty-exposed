@@ -1,0 +1,298 @@
+{
+ "henry2020": {
+  "registry": "crossref",
+  "doi": "10.18653/v1/2020.findings-emnlp.379",
+  "type": "proceedings-article",
+  "title": "Query-Key Normalization for Transformers",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2020",
+  "pages": "4246-4253",
+  "year": 2020,
+  "authors": [
+   [
+    "Henry",
+    "Alex"
+   ],
+   [
+    "Dachapally",
+    "Prudhvi Raj"
+   ],
+   [
+    "Pawar",
+    "Shubham Shantaram"
+   ],
+   [
+    "Chen",
+    "Yuxuan"
+   ]
+  ]
+ },
+ "pramanick2025": {
+  "registry": "crossref",
+  "doi": "10.18653/v1/2025.acl-long.1224",
+  "type": "proceedings-article",
+  "title": "The Nature of NLP: Analyzing Contributions in NLP Papers",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  "pages": "25169-25191",
+  "year": 2025,
+  "authors": [
+   [
+    "Pramanick",
+    "Aniket"
+   ],
+   [
+    "Hou",
+    "Yufang"
+   ],
+   [
+    "Mohammad",
+    "Saif M."
+   ],
+   [
+    "Gurevych",
+    "Iryna"
+   ]
+  ]
+ },
+ "gilardi2023": {
+  "registry": "crossref",
+  "doi": "10.1073/pnas.2305016120",
+  "type": "journal-article",
+  "title": "ChatGPT Outperforms Crowd Workers for Text-Annotation Tasks",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "volume": "120",
+  "number": "30",
+  "pages": "e2305016120",
+  "year": 2023,
+  "authors": [
+   [
+    "Gilardi",
+    "Fabrizio"
+   ],
+   [
+    "Alizadeh",
+    "Meysam"
+   ],
+   [
+    "Kubli",
+    "Maël"
+   ]
+  ]
+ },
+ "ziems2024": {
+  "registry": "crossref",
+  "doi": "10.1162/coli_a_00502",
+  "type": "journal-article",
+  "title": "Can Large Language Models Transform Computational Social Science?",
+  "journal": "Computational Linguistics",
+  "volume": "50",
+  "number": "1",
+  "pages": "237-291",
+  "year": 2024,
+  "authors": [
+   [
+    "Ziems",
+    "Caleb"
+   ],
+   [
+    "Held",
+    "William"
+   ],
+   [
+    "Shaikh",
+    "Omar"
+   ],
+   [
+    "Chen",
+    "Jiaao"
+   ],
+   [
+    "Zhang",
+    "Zhehao"
+   ],
+   [
+    "Yang",
+    "Diyi"
+   ]
+  ]
+ },
+ "liu2022swin": {
+  "registry": "crossref",
+  "doi": "10.1109/CVPR52688.2022.01170",
+  "type": "proceedings-article",
+  "title": "Swin Transformer V2: Scaling Up Capacity and Resolution",
+  "venue": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "pages": "11999-12009",
+  "year": 2022,
+  "authors": [
+   [
+    "Liu",
+    "Ze"
+   ],
+   [
+    "Hu",
+    "Han"
+   ],
+   [
+    "Lin",
+    "Yutong"
+   ],
+   [
+    "Yao",
+    "Zhuliang"
+   ],
+   [
+    "Xie",
+    "Zhenda"
+   ],
+   [
+    "Wei",
+    "Yixuan"
+   ],
+   [
+    "Ning",
+    "Jia"
+   ],
+   [
+    "Cao",
+    "Yue"
+   ],
+   [
+    "Zhang",
+    "Zheng"
+   ],
+   [
+    "Dong",
+    "Li"
+   ],
+   [
+    "Wei",
+    "Furu"
+   ],
+   [
+    "Guo",
+    "Baining"
+   ]
+  ]
+ },
+ "sellam2021": {
+  "registry": "datacite",
+  "doi": "10.48550/arXiv.2106.16163",
+  "arxiv": "2106.16163",
+  "type": "posted-content",
+  "title": "The MultiBERTs: BERT Reproductions for Robustness Analysis",
+  "year": 2021,
+  "authors": [
+   [
+    "Sellam",
+    "Thibault"
+   ],
+   [
+    "Yadlowsky",
+    "Steve"
+   ],
+   [
+    "Wei",
+    "Jason"
+   ],
+   [
+    "Saphra",
+    "Naomi"
+   ],
+   [
+    "D'Amour",
+    "Alexander"
+   ],
+   [
+    "Linzen",
+    "Tal"
+   ],
+   [
+    "Bastings",
+    "Jasmijn"
+   ],
+   [
+    "Turc",
+    "Iulia"
+   ],
+   [
+    "Eisenstein",
+    "Jacob"
+   ],
+   [
+    "Das",
+    "Dipanjan"
+   ],
+   [
+    "Tenney",
+    "Ian"
+   ],
+   [
+    "Pavlick",
+    "Ellie"
+   ]
+  ]
+ },
+ "weitzman1998": {
+  "registry": "crossref",
+  "doi": "10.1162/003355398555595",
+  "type": "journal-article",
+  "title": "Recombinant Growth",
+  "journal": "The Quarterly Journal of Economics",
+  "volume": "113",
+  "number": "2",
+  "pages": "331-360",
+  "year": 1998,
+  "authors": [
+   [
+    "Weitzman",
+    "M. L."
+   ]
+  ]
+ },
+ "fleming2001": {
+  "registry": "crossref",
+  "doi": "10.1287/mnsc.47.1.117.10671",
+  "type": "journal-article",
+  "title": "Recombinant Uncertainty in Technological Search",
+  "journal": "Management Science",
+  "volume": "47",
+  "number": "1",
+  "pages": "117-132",
+  "year": 2001,
+  "authors": [
+   [
+    "Fleming",
+    "Lee"
+   ]
+  ]
+ },
+ "uzzi2013": {
+  "registry": "crossref",
+  "doi": "10.1126/science.1240474",
+  "type": "journal-article",
+  "title": "Atypical Combinations and Scientific Impact",
+  "journal": "Science",
+  "volume": "342",
+  "number": "6157",
+  "pages": "468-472",
+  "year": 2013,
+  "authors": [
+   [
+    "Uzzi",
+    "Brian"
+   ],
+   [
+    "Mukherjee",
+    "Satyam"
+   ],
+   [
+    "Stringer",
+    "Michael"
+   ],
+   [
+    "Jones",
+    "Ben"
+   ]
+  ]
+ }
+}

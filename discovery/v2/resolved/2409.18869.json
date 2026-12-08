@@ -1,0 +1,34 @@
+{
+ "arxiv": "2409.18869",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "The authors state training unified multimodal (image, text, and video) models solely with the next-token prediction objective—dispensing with diffusion and compositional CLIP+LLM approaches—as their central new/key contribution in the title, abstract (p. 1: 'a new suite of state-of-the-art multimodal models trained solely with next-token prediction'), and introduction (p. 2: 'a new set of state-of-the-art multimodal models based solely on next-token prediction, eliminating the need for diffusion or compositional approaches entirely'). This is a TRAIN (objective) contribution claim stated as the authors' own contribution (keep=true). However, the cited pages contain no controlled ablation comparing pure next-token prediction against diffusion or compositional alternatives at matched size, data, and tokens—only benchmark comparisons against external flagship models (SDXL, LLaVA-1.6-7B, OpenSora-1.2)—so ablation is NO."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 4556,
+   "output_tokens": 57144,
+   "thinking_tokens": 56891,
+   "cache_read_tokens": 11655,
+   "total_tokens": 61700
+  },
+  "status": "SUCCESS"
+ }
+}

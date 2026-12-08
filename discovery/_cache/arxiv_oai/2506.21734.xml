@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-11T23:16:07Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2506.21734" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2506.21734</identifier>
+        <datestamp>2026-10-01</datestamp>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2506.21734</id>
+        <created>2026-09-30</created>
+            <updated>2026-10-01</updated>
+        <authors>
+                <author>
+                    <keyname>Wang</keyname>
+                        <forenames>Guan</forenames>
+                </author>
+                <author>
+                    <keyname>Li</keyname>
+                        <forenames>Jin</forenames>
+                </author>
+                <author>
+                    <keyname>Sun</keyname>
+                        <forenames>Yuhao</forenames>
+                </author>
+                <author>
+                    <keyname>Chen</keyname>
+                        <forenames>Xing</forenames>
+                </author>
+                <author>
+                    <keyname>Liu</keyname>
+                        <forenames>Changling</forenames>
+                </author>
+                <author>
+                    <keyname>Wu</keyname>
+                        <forenames>Yue</forenames>
+                </author>
+                <author>
+                    <keyname>Lu</keyname>
+                        <forenames>Meng</forenames>
+                </author>
+                <author>
+                    <keyname>Song</keyname>
+                        <forenames>Sen</forenames>
+                </author>
+                <author>
+                    <keyname>Yadkori</keyname>
+                        <forenames>Yasin Abbasi</forenames>
+                </author>
+        </authors>
+        <title>Hierarchical Reasoning Model</title>
+            <categories>cs.AI cs.LG</categories>
+            <license>http://creativecommons.org/licenses/by/4.0/</license>
+            <abstract>Reasoning, the process of devising and executing complex goal-oriented action sequences, remains a critical challenge in AI. Current large language models (LLMs) primarily employ Chain-of-Thought (CoT) techniques, which suffer from brittle task decomposition, extensive data requirements, and high latency. Inspired by the hierarchical and multi-timescale processing in the human brain, we propose the Hierarchical Reasoning Model (HRM), a novel recurrent architecture that attains significant computational depth while maintaining both training stability and efficiency. HRM executes sequential reasoning tasks in a single forward pass without explicit supervision of the intermediate process, through two interdependent recurrent modules: a high-level module responsible for slow, abstract planning, and a low-level module handling rapid, detailed computations. With only 27 million parameters, HRM achieves exceptional performance on complex reasoning tasks using only 1000 training samples. The model operates without pre-training or CoT data, yet achieves nearly perfect performance on challenging tasks including complex Sudoku puzzles and optimal path finding in large mazes. Furthermore, HRM outperforms much larger models with significantly longer context windows on the Abstraction and Reasoning Corpus (ARC), a key benchmark for measuring artificial general intelligence capabilities. These results underscore HRM&#39;s potential as a transformative advancement toward universal computation and general-purpose reasoning systems.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

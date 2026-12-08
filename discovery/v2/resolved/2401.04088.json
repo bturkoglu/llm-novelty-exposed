@@ -1,0 +1,54 @@
+{
+ "arxiv": "2401.04088",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": true,
+    "page": 0,
+    "quote": "",
+    "reason": "Keep as the report's central ARCH contribution: the abstract and introduction (p. 1) and Section 2 (p. 2-3) introduce Mixtral 8x7B's Sparse MoE architecture (replacing every layer's FFN in Mistral 7B with 8 SwiGLU experts and top-2 softmax routing, explicitly contrasted with Mistral 7B on p. 1-2 and with GShard on p. 3). Kept over B_only0 because both describe the exact same claim and A_only0 has the fuller specification and complete-sentence verbatim quote on p. 1. Ablation is NO: no ablation of the MoE design is conducted (no comparison to a dense model at matched active or total parameters, nor ablations of expert count, top-k, all-layer vs every-other-layer placement, or gating). Although Table 2 and Figure 3 (p. 4) include the earlier Mistral 7B model alongside Llama baselines, Section 3 frames Table 2 as a general benchmark comparison ('Comparison of Mixtral with Llama') rather than an ablation of MoE, never discusses Mixtral vs Mistral 7B to isolate MoE, and Mistral 7B differs simultaneously in parameter count (7B vs 13B active / 47B total), context/attention design (sliding window vs fully dense 32k, p. 2), and pretraining data (upsampled multilingual data, p. 5). Strictly and conservatively, no ablation evidence exists."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Duplicate of A_only0: both items capture the exact same ARCH contribution (Mixtral's Sparse MoE architecture with 8 feedforward experts per layer and top-2 routing) and cite the same sentence on p. 1 (B_only0 quotes only a trailing fragment of A_only0's full sentence). Per the protocol ('One entry per distinct claim'), A_only0 is kept and B_only0 is dropped to prevent double-counting. Its ablation status is likewise NO because the report contains no ablation of the MoE architecture."
+   }
+  ],
+  "fields": [
+   {
+    "field": "data_disclosure",
+    "page": 0,
+    "quote": "",
+    "reason": "The report discloses neither pretraining data sources (e.g., datasets, web crawls) nor content/domain categories (e.g., web, code, books, math). The only mentions of pretraining data in the provided pages are p. 1 ('Mixtral is pretrained with multilingual data using a context size of 32k tokens.') and p. 5 ('Compared to Mistral 7B, we significantly upsample the proportion of multilingual data during pretraining.'). Describing the corpus merely as 'multilingual data' (without listing sources, content categories, proportions, or even pretraining languages, and relative to Mistral 7B whose data is also undisclosed) does not meet PARTIAL ('categories or some sources'); applying the definition strictly and conservatively (choosing the lower level when borderline), data_disclosure is NONE.",
+    "value": "NONE"
+   }
+  ]
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 19699,
+   "output_tokens": 30035,
+   "thinking_tokens": 29313,
+   "cache_read_tokens": 0,
+   "total_tokens": 49734
+  },
+  "status": "SUCCESS"
+ }
+}

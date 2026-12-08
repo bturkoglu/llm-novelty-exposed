@@ -1,0 +1,70 @@
+{
+ "arxiv": "2503.19786",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Knowledge distillation is neither claimed as a novel/new/key contribution of Gemma 3 nor a TRAIN novelty claim: page 1 states that the pre-training optimization recipe is similar to Gemma 2 and cites Hinton et al. (2015), and the protocol categorizes distillation under POST rather than TRAIN. Even if kept, no ablation compares distillation vs. no distillation (Section 5.4 only compares small vs. large teachers)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Introducing multimodal Gemma 3 models with image understanding is a model-release and capability-scope claim (OTHER) rather than an ARCH (layer/attention/normalisation/position/MoE/recurrence) novelty claim. The vision encoder is an existing frozen SigLIP encoder (Zhai et al., 2023) rather than a novel architecture designed by the authors."
+   },
+   {
+    "ablation": "PARTIAL",
+    "item_id": "B_only1",
+    "keep": true,
+    "page": 7,
+    "quote": "We consider a 2B model with different local to\nglobal ratios and sliding window sizes (sw).",
+    "reason": "Keeping the local attention sliding window span short (1024 tokens) is explicitly stated as a key architectural change in both the abstract and introduction and is a distinct ARCH (attention) design choice from the 5:1 local-to-global ratio. Section 5.2 provides PARTIAL ablation evidence: Figure 4 varies sliding window sizes (512-4096) on 2B text-only models (1:1 and 1:3 ratios, not 5:1) using validation perplexity curves without a table, and Figure 5 compares KV-cache inference memory across ratios and sliding window sizes (sw=4096 vs. sw=1024) on a 2B text-only model as a chart without a table (while the prose and Figure 6 confound ratio and window size)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "B_only2",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Condensing vision embeddings into 256 vectors is not stated as a new/novel/first/key architectural contribution: it is absent from the abstract and Section 2 (Model Architecture), framed in the introduction as an inference-cost reduction (EFF), and implemented via standard 4x4 average pooling on the frozen SigLIP output (p. 8). Even if kept, there is no ablation of the 256-token condensation (Table 7 holds output fixed at 256 tokens while varying input resolution)."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "A_only0",
+   "A_only"
+  ],
+  [
+   "B_only0",
+   "B_only"
+  ],
+  [
+   "B_only1",
+   "B_only"
+  ],
+  [
+   "B_only2",
+   "B_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 10511,
+   "output_tokens": 65909,
+   "thinking_tokens": 65276,
+   "cache_read_tokens": 29693,
+   "total_tokens": 76420
+  },
+  "status": "SUCCESS"
+ }
+}

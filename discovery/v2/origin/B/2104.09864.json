@@ -1,0 +1,48 @@
+{
+ "arxiv": "2104.09864",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Since RoPE injects position information by rotation, which keeps the norm of hidden\nrepresentations unchanged, we can combine RoPE with linear attention by multiplying the rotation matrix with the\noutputs of the non-negative functions.",
+    "page": 6,
+    "source": "Katharopoulos et al., 2020; Vaswani et al., 2017",
+    "note": "The linear-attention compatibility is the authors' combination with earlier linear attention, attributed to Katharopoulos on this page. The decay-producing frequency setting separately follows Vaswani (p. 5)."
+   },
+   {
+    "id": "C2",
+    "origin": "OWN",
+    "quote": "Then, we propose a novel method named Rotary\n  Position Embedding(RoPE) to effectively leverage the positional information.",
+    "page": 1,
+    "source": "",
+    "note": "The rotation-based positional encoding itself is introduced as novel; earlier sinusoidal frequencies are a separate setting."
+   },
+   {
+    "id": "C3",
+    "origin": "OWN",
+    "quote": "In this paper, we introduce a novel method, namely Rotary Position Embedding(RoPE), to leverage the positional\ninformation into the learning process of PLMS.",
+    "page": 2,
+    "source": "",
+    "note": "The report presents the rotation-based encoding method as its own introduction."
+   },
+   {
+    "id": "C4",
+    "origin": "ADOPTED",
+    "quote": "Long-term decay: Following Vaswani et al. [2017], we set θi = 10000−2i/d . One can prove that this setting provides\na long-term decay property",
+    "page": 5,
+    "source": "Vaswani et al., 2017",
+    "note": "The specific setting producing decay explicitly follows Vaswani; the authors provide the decay analysis."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "5b5a376215ba3215aad8938a00b69e083283664dfdc9053451cc11f8e8b1d33a",
+  "timestamp": "2026-12-07T22:59:12+00:00"
+ }
+}

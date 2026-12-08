@@ -1,0 +1,41 @@
+{
+ "arxiv": "2507.07024",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "OWN",
+    "quote": "We introduce a training algorithm where each data owner independently trains an expert module using the frozen public model as a shared anchor (Figure 1).",
+    "page": 2,
+    "source": "",
+    "note": "Presented as introduced in this work; BTM [52] is cited only as the straightforward alternative they improve on, not as the source."
+   },
+   {
+    "id": "C2",
+    "origin": "ADAPTED",
+    "quote": "This method is motivated by prior model merging work that leverages domain embeddings for routing [68, 42, 69, 70, 71, 72, 73].",
+    "page": 5,
+    "source": "Gritsch et al., 2024 (Nexus) and other domain-embedding routing work",
+    "note": "Called a 'novel router embedding concatenation' (p.2) but explicitly motivated by prior domain-embedding routing work; the GRIT embedder [13/67] is a tool, not the source of the routing method. New + named base -> ADAPTED."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "We draw inspiration from this work, as we also integrate independently trained models into a MoE.",
+    "page": 4,
+    "source": "DEMix, BTX; MoE (Shazeer et al., 2017; OLMoE)",
+    "note": "Presented as 'a new class of LMs' (p.1/p.2) but built on cited MoE architecture [8,9] and inspired by DEMix/BTX expert-merging work; new + named base -> ADAPTED."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "24bc35c1e2010b575ab9ecf3c3970e86d3253e3847e8c6839673662186cbaadf",
+  "session_id": "419118ec-b318-4b97-823a-57d0bc487b98",
+  "cost_usd": 0.36074100000000003,
+  "timestamp": "2026-12-07T23:02:44+00:00"
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "all": {
+  "seeds": {
+   "kappa": 0.776,
+   "n": 64,
+   "agree": 0.938
+  },
+  "rerun": {
+   "kappa": 0.812,
+   "n": 64,
+   "agree": 0.875
+  },
+  "scores_copied": {
+   "kappa": 0.721,
+   "n": 64,
+   "agree": 0.812
+  },
+  "third_party": {
+   "kappa": 0.742,
+   "n": 64,
+   "agree": 0.906
+  },
+  "data_disclosure": {
+   "kappa": 0.509,
+   "n": 64,
+   "agree": 0.859
+  },
+  "tokens_disclosed": {
+   "kappa": 1.0,
+   "n": 64,
+   "agree": 1.0
+  },
+  "compute_disclosed": {
+   "kappa": 0.864,
+   "n": 64,
+   "agree": 0.938
+  },
+  "C2_ablation_aligned": {
+   "kappa": 0.705,
+   "n": 81,
+   "agree": 0.802,
+   "A_only": 49,
+   "B_only": 36
+  }
+ },
+ "first40": {
+  "seeds": {
+   "kappa": 0.814,
+   "n": 40,
+   "agree": 0.95
+  },
+  "rerun": {
+   "kappa": 0.881,
+   "n": 40,
+   "agree": 0.925
+  },
+  "scores_copied": {
+   "kappa": 0.733,
+   "n": 40,
+   "agree": 0.825
+  },
+  "third_party": {
+   "kappa": 0.778,
+   "n": 40,
+   "agree": 0.925
+  },
+  "data_disclosure": {
+   "kappa": 0.442,
+   "n": 40,
+   "agree": 0.85
+  },
+  "tokens_disclosed": {
+   "kappa": 1.0,
+   "n": 40,
+   "agree": 1.0
+  },
+  "compute_disclosed": {
+   "kappa": 0.881,
+   "n": 40,
+   "agree": 0.95
+  },
+  "C2_ablation_aligned": {
+   "kappa": 0.66,
+   "n": 54,
+   "agree": 0.778,
+   "A_only": 31,
+   "B_only": 22
+  }
+ },
+ "added24": {
+  "seeds": {
+   "kappa": 0.721,
+   "n": 24,
+   "agree": 0.917
+  },
+  "rerun": {
+   "kappa": 0.703,
+   "n": 24,
+   "agree": 0.792
+  },
+  "scores_copied": {
+   "kappa": 0.693,
+   "n": 24,
+   "agree": 0.792
+  },
+  "third_party": {
+   "kappa": 0.69,
+   "n": 24,
+   "agree": 0.875
+  },
+  "data_disclosure": {
+   "kappa": 0.6,
+   "n": 24,
+   "agree": 0.875
+  },
+  "tokens_disclosed": {
+   "kappa": 1.0,
+   "n": 24,
+   "agree": 1.0
+  },
+  "compute_disclosed": {
+   "kappa": 0.833,
+   "n": 24,
+   "agree": 0.917
+  },
+  "C2_ablation_aligned": {
+   "kappa": 0.759,
+   "n": 27,
+   "agree": 0.852,
+   "A_only": 18,
+   "B_only": 14
+  }
+ }
+}

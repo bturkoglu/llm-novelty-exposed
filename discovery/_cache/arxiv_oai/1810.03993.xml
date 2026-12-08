@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-09T20:52:11Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:1810.03993" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:1810.03993</identifier>
+        <datestamp>2019-01-16</datestamp>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>1810.03993</id>
+        <created>2019-01-14</created>
+            <updated>2019-01-16</updated>
+        <authors>
+                <author>
+                    <keyname>Mitchell</keyname>
+                        <forenames>Margaret</forenames>
+                </author>
+                <author>
+                    <keyname>Wu</keyname>
+                        <forenames>Simone</forenames>
+                </author>
+                <author>
+                    <keyname>Zaldivar</keyname>
+                        <forenames>Andrew</forenames>
+                </author>
+                <author>
+                    <keyname>Barnes</keyname>
+                        <forenames>Parker</forenames>
+                </author>
+                <author>
+                    <keyname>Vasserman</keyname>
+                        <forenames>Lucy</forenames>
+                </author>
+                <author>
+                    <keyname>Hutchinson</keyname>
+                        <forenames>Ben</forenames>
+                </author>
+                <author>
+                    <keyname>Spitzer</keyname>
+                        <forenames>Elena</forenames>
+                </author>
+                <author>
+                    <keyname>Raji</keyname>
+                        <forenames>Inioluwa Deborah</forenames>
+                </author>
+                <author>
+                    <keyname>Gebru</keyname>
+                        <forenames>Timnit</forenames>
+                </author>
+        </authors>
+        <title>Model Cards for Model Reporting</title>
+            <categories>cs.LG cs.AI</categories>
+            <journal-ref>FAT* &#39;19: Conference on Fairness, Accountability, and Transparency, January 29--31, 2019, Atlanta, GA, USA</journal-ref>
+            <doi>10.1145/3287560.3287596</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Trained machine learning models are increasingly used to perform high-impact tasks in areas such as law enforcement, medicine, education, and employment. In order to clarify the intended use cases of machine learning models and minimize their usage in contexts for which they are not well suited, we recommend that released models be accompanied by documentation detailing their performance characteristics. In this paper, we propose a framework that we call model cards, to encourage such transparent model reporting. Model cards are short documents accompanying trained machine learning models that provide benchmarked evaluation in a variety of conditions, such as across different cultural, demographic, or phenotypic groups (e.g., race, geographic location, sex, Fitzpatrick skin type) and intersectional groups (e.g., age and race, or sex and Fitzpatrick skin type) that are relevant to the intended application domains. Model cards also disclose the context in which models are intended to be used, details of the performance evaluation procedures, and other relevant information. While we focus primarily on human-centered machine learning models in the application fields of computer vision and natural language processing, this framework can be used to document any trained machine learning model. To solidify the concept, we provide cards for two supervised models: One trained to detect smiling faces in images, and one trained to detect toxic comments in text. We propose model cards as a step towards the responsible democratization of machine learning and related AI technology, increasing transparency into how well AI technology works. We hope this work encourages those releasing trained machine learning models to accompany model releases with similar detailed evaluation numbers and other relevant documentation.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

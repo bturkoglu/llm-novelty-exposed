@@ -1,0 +1,35 @@
+{
+ "arxiv": "2405.04517",
+ "resolution": {
+  "claims": [],
+  "fields": [
+   {
+    "field": "scores_copied",
+    "page": 11,
+    "quote": "Secondly, for all model sizes, we evaluate the performance of xLSTM, RWKV-4, Llama, and Mamba models on the SlimPajama validation set for next token prediction and on downstream tasks that measure common sense reasoning.",
+    "reason": "The authors explicitly report training and evaluating all comparator models themselves in both the 15B method comparison (p.9, Table 1) and the 300B main LLM benchmarks (p.11-12, Tables 3-4), directly establishing that comparator scores were not copied from other reports (NO rather than NR).",
+    "value": "NO"
+   },
+   {
+    "field": "data_disclosure",
+    "page": 11,
+    "quote": "We therefore increase the amount of training data and train on 300B tokens from SlimPajama.",
+    "reason": "All pre-training data (15B tokens in Section 4.2 and 300B tokens in Section 4.3) comes exclusively (100%) from a single publicly available, open-source dataset, SlimPajama (Soboleva et al., 2023, cited on p.9), whose constituent sources and proportions are published and downloadable, making the training data reconstructible (FULL rather than PARTIAL categories or some sources).",
+    "value": "FULL"
+   }
+  ]
+ },
+ "items": [],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 12109,
+   "output_tokens": 30093,
+   "thinking_tokens": 29779,
+   "cache_read_tokens": 11655,
+   "total_tokens": 42202
+  },
+  "status": "SUCCESS"
+ }
+}

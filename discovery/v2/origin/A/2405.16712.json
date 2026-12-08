@@ -1,0 +1,65 @@
+{
+ "arxiv": "2405.16712",
+ "coding": {
+  "items": [
+   {
+    "id": "C1",
+    "origin": "ADAPTED",
+    "quote": "Our novel architecture was inspired by the relation between the cortex and hippocampus in the brain (Whittington et al., 2020, 2021)",
+    "page": 3,
+    "source": "Whittington et al., 2020, 2021",
+    "note": "Presented as novel but explicitly 'inspired by' cited work (cortex-hippocampus models); also related to recurrent models (Dehghani et al., 2018). New + named inspiration -> ADAPTED. Could be read as OWN if inspiration is treated as motivation only."
+   },
+   {
+    "id": "C2",
+    "origin": "ADOPTED",
+    "quote": "first open description of this form of training was miniCPM",
+    "page": 2,
+    "source": "miniCPM (Hu et al., 2024)",
+    "note": "Two-phase training is explicitly a replication of miniCPM's method (p.8 'independent replication of the claims of miniCPM'); also follows Nemotron and OLMo-1.7."
+   },
+   {
+    "id": "C3",
+    "origin": "ADAPTED",
+    "quote": "and in contrast to Hu et al. (2024), we find it better to rewarm the learning rate followed by a rapid exponential (instead of linear) decay.",
+    "page": 3,
+    "source": "Ibrahim et al., 2024; miniCPM (Hu et al., 2024)",
+    "note": "Modifies miniCPM's linear-decay annealing by using rewarming plus exponential decay, following Ibrahim et al. (2024) (co-author's prior work). The authors change a named base recipe -> ADAPTED; could be argued ADOPTED from Ibrahim."
+   },
+   {
+    "id": "C4",
+    "origin": "ADAPTED",
+    "quote": "Zamba’s unique architecture combines a Mamba backbone with a global shared self-attention layer",
+    "page": 3,
+    "source": "Mamba (Gu and Dao, 2023)",
+    "note": "Presented as novel/unique, but as a combination of the cited Mamba backbone with a shared attention+MLP block -> ADAPTED (combining A and B)."
+   },
+   {
+    "id": "C5",
+    "origin": "OWN",
+    "quote": "attention. We find that this gives a consistent improvement in",
+    "page": 4,
+    "source": "",
+    "note": "Concatenation of initial embeddings with residual stream is described as the authors' own design choice within their novel GSA block ('This was done to ensure...'); no source cited. Borderline OWN vs UNSTATED."
+   },
+   {
+    "id": "C6",
+    "origin": "ADOPTED",
+    "quote": "finding to Ibrahim et al. (2024) in the continual pretraining",
+    "page": 5,
+    "source": "Ibrahim et al., 2024",
+    "note": "Rewarming is presented as a finding similar to Ibrahim et al. (2024) ('Like Ibrahim et al. (2024)' on p.3), i.e., a technique taken from earlier (co-author) work."
+   }
+  ]
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "origin-coder",
+  "agent_version": "de4eee9808f2",
+  "prompt_sha256": "173c20b9d43cf1517ddbb3766fe775c9cdc360070fd31cb851a4ec3da3cd9ecf",
+  "session_id": "bb1f5b1f-b735-4d3b-a33c-453f6c214e72",
+  "cost_usd": 0.317969,
+  "timestamp": "2026-12-07T23:00:37+00:00"
+ }
+}

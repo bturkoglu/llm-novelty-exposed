@@ -1,0 +1,46 @@
+{
+ "arxiv": "2504.03624",
+ "resolution": {
+  "claims": [
+   {
+    "ablation": "YES",
+    "item_id": "pair0",
+    "keep": true,
+    "page": 18,
+    "quote": "Downstream task accuracies for a pair of 8B-parameter Transformer models trained on 15 trillion tokens with BF16 and mixed precision FP8. FP8 accuracies are consistently equal to or better than BF16 ones.",
+    "reason": "Figure 6 (p. 18) provides a controlled with-vs-without comparison of mixed-precision FP8 against BF16 at matched settings: two 8B-parameter Transformer models trained on the same 15 trillion tokens with the same Phase 1 to Phase 2 data mixture switch at 9 trillion tokens. Because it evaluates downstream task accuracies rather than merely loss curves and has no confound in size, data, or tokens between the two arms, it strictly meets YES (though note the results are presented as accuracy curves without a table and tested on 8B Transformers rather than the 56B hybrid model)."
+   },
+   {
+    "ablation": "NO",
+    "item_id": "A_only0",
+    "keep": false,
+    "page": 0,
+    "quote": "",
+    "reason": "Leaving the first and last 4 GEMMs in BF16 is an implementation detail of the FP8 per-tensor current scaling recipe already captured by pair0, not a distinct novelty claim stated by the authors as a standalone contribution (absent from the abstract and contribution summary, and not framed as new/novel/first on p. 4). No ablation isolating this choice appears in the provided pages."
+   }
+  ],
+  "fields": []
+ },
+ "items": [
+  [
+   "pair0",
+   "pair"
+  ],
+  [
+   "A_only0",
+   "A_only"
+  ]
+ ],
+ "run_info": {
+  "backend": "agy_cli",
+  "model": "gemini-4-neon-xhigh",
+  "usage": {
+   "input_tokens": 7392,
+   "output_tokens": 33279,
+   "thinking_tokens": 32933,
+   "cache_read_tokens": 11648,
+   "total_tokens": 40671
+  },
+  "status": "SUCCESS"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "arxiv": "2301.03988",
+ "model": "gpt_bigcode",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "PII redaction pipeline and a PII benchmark of 400 annotated code files",
+    "category": "DATA",
+    "quote": "We describe the current state of the PII redaction pipeline. We detail how we create a PII benchmark of 400 code files",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Ablation of Multi Query Attention vs Multi Head Attention; MQA only slightly deteriorates performance while speeding inference",
+    "category": "ARCH",
+    "quote": "We run ablations for Multi Query Attention (MQA) (Shazeer, 2019; Chowdhery et al., 2022; Li et al., 2022) and Fill-in-the-Middle (FIM)",
+    "page": 3,
+    "ablation": "PARTIAL",
+    "ablation_quote": "We compare our base model to a similar model using MHA instead, with the same hyper-parameters otherwise. Note that the MHA model has more parameters (1.3B) than the base model in this setting.",
+    "ablation_page": 7
+   },
+   {
+    "claim": "Ablation of Fill-in-the-Middle training objective; FIM only slightly deteriorates left-to-right performance",
+    "category": "TRAIN",
+    "quote": "We find that both changes only slightly deteriorate downstream performance compared to baseline models.",
+    "page": 3,
+    "ablation": "YES",
+    "ablation_quote": "We compare our base model to a model that was trained with the standard left-to-right objective only (No-FIM).",
+    "ablation_page": 7
+   },
+   {
+    "claim": "More aggressive near-deduplication boosts performance and GitHub-stars filtering deteriorates performance",
+    "category": "DATA",
+    "quote": "We find that more aggressive filtering of near-duplicates can further boost performance and, surprisingly, that selecting files from repositories with 5+ GitHub stars deteriorates performance significantly.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Final 1.1B SantaCoder model outperforms InCoder-6.7B and CodeGen-Multi-2.7B despite being smaller; released under OpenRAIL",
+    "category": "OTHER",
+    "quote": "Using the findings from these experiments, we train a final 1.1B parameter model, dubbed SantaCoder, on Python, JavaScript, and Java.",
+    "page": 3,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "InCoder-6.7B",
+   "CodeGen-multi-2.7B",
+   "CodeGen-mono-2.7B",
+   "Codex-2.5B"
+  ],
+  "rerun": {
+   "value": "MIXED",
+   "quote": "Table 7 compares our SantaCoder model to comparably-sized code generation models from previous work on the MultiPL-E benchmark, using the methodology described in Section 5.4.",
+   "page": 12
+  },
+  "scores_copied": {
+   "value": "MIXED",
+   "quote": "This is the performance of a Codex model reported by Chen et al. (2021).",
+   "page": 10
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "The base training dataset for the experiments in this paper contains 268 GB of Python, Java and JavaScript files from The Stack v1.1",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "Y",
+   "quote": "We train this model for 600K iterations (236B tokens) and keep all other hyper-parameters the same.",
+   "page": 11
+  },
+  "compute_disclosed": {
+   "value": "Y",
+   "quote": "Each training run takes 3.1 days to complete on 96 Tesla V100 GPUs for a total of 1.05 × 1021 FLOPs.",
+   "page": 6
+  },
+  "renames": [],
+  "note": "MQA ablation coded PARTIAL because the MHA model has more parameters (1.3B vs 1.1B) and the authors note the comparison may not be fair. Rerun and scores_copied are MIXED: InCoder and CodeGen were evaluated with the authors' own methodology, while the Codex score was copied from Chen et al. Data disclosure is PARTIAL: per-language volumes are given but not an exact mixture."
+ },
+ "run_info": {
+  "backend": "claude_cli",
+  "model": "claude-opus-5-5",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "78af0027a12802fd0bc663d848d0b9b0d5d07ca08a0fa6ef04b9ec9745ef2c72",
+  "session_id": "c34fea8e-95ec-4b46-98ea-3fb70ad6ff84",
+  "cost_usd": 0.3047102,
+  "timestamp": "2026-12-04T13:19:52+00:00"
+ }
+}

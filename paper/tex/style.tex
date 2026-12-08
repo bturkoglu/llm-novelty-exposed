@@ -1,0 +1,42 @@
+% Colours, TikZ styles, boxes and table helpers (colour palette checked for colour-vision deficiency)
+\definecolor{cBlue}{HTML}{2A78D6}\definecolor{cOrange}{HTML}{EB6834}\definecolor{cAqua}{HTML}{1BAF7A}
+\definecolor{cYellow}{HTML}{EDA100}\definecolor{cViolet}{HTML}{6250D6}\definecolor{cMagenta}{HTML}{E87BA4}
+\definecolor{cInk}{HTML}{0B0B0B}\definecolor{cMuted}{HTML}{52514E}\definecolor{cGrid}{HTML}{E5E4E0}\definecolor{cPaper}{HTML}{F7F6F3}
+\usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds,shapes.geometric,decorations.pathreplacing,patterns}
+\tikzset{
+  >={Stealth[length=2.2mm,width=1.6mm]},
+  box/.style={draw=#1!80!black,fill=#1!8,rounded corners=2pt,line width=0.6pt,align=center,font=\footnotesize,inner sep=3pt},
+  hbox/.style={draw=none,fill=#1,rounded corners=2pt,text=white,align=center,font=\footnotesize\bfseries,inner sep=3pt},
+  arr/.style={->,line width=0.7pt,draw=cMuted},
+  darr/.style={->,line width=0.7pt,draw=cMuted,dashed},
+  lbl/.style={font=\scriptsize,text=cMuted,align=center},
+}
+\pgfplotsset{compat=1.18,
+  svaxis/.style={axis line style={cMuted,line width=0.5pt},tick style={cMuted},tick label style={font=\scriptsize,text=cInk},
+    label style={font=\footnotesize,text=cInk},grid style={cGrid,line width=0.4pt},title style={font=\footnotesize\bfseries,text=cInk},
+    legend style={font=\scriptsize,draw=none,fill=none},axis x line*=bottom,axis y line*=left}}
+% boxes
+\newtcolorbox{lessons}{enhanced,breakable,colback=cBlue!5,colframe=cBlue!70!black,boxrule=0.5pt,arc=1.5pt,
+  left=4pt,right=4pt,top=2pt,bottom=3pt,fontupper=\small,before skip=6pt,after skip=6pt,
+  title={Lessons learned},fonttitle=\small\bfseries,coltitle=white,colbacktitle=cBlue!75!black,toptitle=1pt,bottomtitle=1pt}
+\newtcolorbox{keyfindings}{enhanced,breakable,colback=cOrange!6,colframe=cOrange!80!black,boxrule=0.6pt,arc=1.5pt,
+  left=4pt,right=4pt,top=2pt,bottom=3pt,fontupper=\small,before skip=8pt,after skip=8pt,
+  title={Key findings},fonttitle=\small\bfseries,coltitle=white,colbacktitle=cOrange!85!black,toptitle=1pt,bottomtitle=1pt}
+% table helpers
+\newcommand{\thead}[1]{\textbf{#1}}
+\newcommand{\grp}[2]{\rowcolor{#1!12}[0pt][0pt]\multicolumn{#2}}
+\DeclareRobustCommand{\dotE}{\tikz[baseline=-0.6ex]\fill[cAqua!85!black] (0,0) circle (2.3pt);}
+\DeclareRobustCommand{\dotL}{\tikz[baseline=-0.6ex]\fill[cYellow] (0,0) circle (2.3pt);}
+\DeclareRobustCommand{\dotM}{\tikz[baseline=-0.6ex]\fill[cOrange] (0,0) circle (2.3pt);}
+\DeclareRobustCommand{\matE}{\dotE\,Established}\DeclareRobustCommand{\matL}{\dotL\,Limited}\DeclareRobustCommand{\matM}{\dotM\,Emerging}
+\DeclareRobustCommand{\chip}[2]{\tikz[baseline=-0.6ex]\node[fill=#1,text=white,rounded corners=1pt,inner sep=1.4pt,minimum width=9pt,minimum height=8pt,font=\tiny\bfseries]{#2};}
+\DeclareRobustCommand{\tU}{\chip{cBlue}{U}}\DeclareRobustCommand{\tC}{\chip{cAqua!85!black}{C}}\DeclareRobustCommand{\tM}{\chip{cViolet}{M}}
+\newcommand{\sbar}[1]{\textcolor{cBlue!70}{\rule[0.1ex]{\dimexpr #1\dimexpr 0.017cm\relax\relax}{1.1ex}}}
+\newcommand{\sbarthin}[1]{\textcolor{cOrange}{\rule[0.1ex]{\dimexpr #1\dimexpr 0.017cm\relax\relax}{1.1ex}}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+% yes / no marks for tables
+\DeclareRobustCommand{\yes}{\tikz[baseline=-0.55ex]\draw[cAqua!80!black,line width=1.1pt,line cap=round,line join=round] (0,0)--(0.07,-0.08)--(0.2,0.1);}
+\DeclareRobustCommand{\no}{\tikz[baseline=-0.55ex]\draw[cMuted!60,line width=0.9pt,line cap=round] (0,0)--(0.16,0);}
+\DeclareRobustCommand{\nope}{\tikz[baseline=-0.55ex]\draw[cOrange!90!black,line width=1.1pt,line cap=round] (0,-0.08)--(0.16,0.08) (0,0.08)--(0.16,-0.08);}
+\newcommand{\rbar}[2]{\tikz[baseline=0.1ex]{\fill[cGrid] (0,0) rectangle (2.4,0.19);\fill[cAqua!85!black] (0,0) rectangle ({2.4*#1/#2},0.19);}}

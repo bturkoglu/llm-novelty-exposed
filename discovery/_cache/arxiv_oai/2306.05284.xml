@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-11-07T06:59:01Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2306.05284" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2306.05284</identifier>
+        <datestamp>2024-01-31</datestamp>
+            <setSpec>cs:cs:SD</setSpec>
+            <setSpec>cs:cs:AI</setSpec>
+            <setSpec>cs:cs:LG</setSpec>
+            <setSpec>eess:eess:AS</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2306.05284</id>
+        <created>2024-01-30</created>
+            <updated>2024-01-31</updated>
+        <authors>
+                <author>
+                    <keyname>Copet</keyname>
+                        <forenames>Jade</forenames>
+                </author>
+                <author>
+                    <keyname>Kreuk</keyname>
+                        <forenames>Felix</forenames>
+                </author>
+                <author>
+                    <keyname>Gat</keyname>
+                        <forenames>Itai</forenames>
+                </author>
+                <author>
+                    <keyname>Remez</keyname>
+                        <forenames>Tal</forenames>
+                </author>
+                <author>
+                    <keyname>Kant</keyname>
+                        <forenames>David</forenames>
+                </author>
+                <author>
+                    <keyname>Synnaeve</keyname>
+                        <forenames>Gabriel</forenames>
+                </author>
+                <author>
+                    <keyname>Adi</keyname>
+                        <forenames>Yossi</forenames>
+                </author>
+                <author>
+                    <keyname>Défossez</keyname>
+                        <forenames>Alexandre</forenames>
+                </author>
+        </authors>
+        <title>Simple and Controllable Music Generation</title>
+            <categories>cs.SD cs.AI cs.LG eess.AS</categories>
+            <comments>Published at Neurips 2023</comments>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>We tackle the task of conditional music generation. We introduce MusicGen, a single Language Model (LM) that operates over several streams of compressed discrete music representation, i.e., tokens. Unlike prior work, MusicGen is comprised of a single-stage transformer LM together with efficient token interleaving patterns, which eliminates the need for cascading several models, e.g., hierarchically or upsampling. Following this approach, we demonstrate how MusicGen can generate high-quality samples, both mono and stereo, while being conditioned on textual description or melodic features, allowing better controls over the generated output. We conduct extensive empirical evaluation, considering both automatic and human studies, showing the proposed approach is superior to the evaluated baselines on a standard text-to-music benchmark. Through ablation studies, we shed light over the importance of each of the components comprising MusicGen. Music samples, code, and models are available at https://github.com/facebookresearch/audiocraft</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

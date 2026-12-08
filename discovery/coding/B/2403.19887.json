@@ -1,0 +1,134 @@
+{
+ "arxiv": "2403.19887",
+ "model": "jamba",
+ "coding": {
+  "is_release_report": true,
+  "claims": [
+   {
+    "claim": "A novel hybrid Transformer–Mamba architecture, presented as the first production-grade Attention–SSM hybrid model.",
+    "category": "ARCH",
+    "quote": "All of this renders Jamba the first production-grade Attention-SSM\nhybrid model.",
+    "page": 2,
+    "ablation": "YES",
+    "ablation_quote": "performance of Attention-Mamba (no MoE) compared to vanilla Attention and Mamba models.\nThere is no substantial difference between 1:3 and 1:7 ratios of Attention-to-Mamba layers. Models\nare 1.3B parameters, trained for 250B tokens.",
+    "ablation_page": 9
+   },
+   {
+    "claim": "Adding MoE to selected hybrid layers increases capacity while keeping active parameter usage manageable.",
+    "category": "ARCH",
+    "quote": "MoE is added in some of these layers to increase model capacity\n  while keeping active parameter usage manageable.",
+    "page": 1,
+    "ablation": "PARTIAL",
+    "ablation_quote": "Indeed, Table 7 shows\nthat MoE improves the performance of the hybrid Attention-Mamba architecture at large scale (7B\nparameters trained on 50B tokens).",
+    "ablation_page": 11
+   },
+   {
+    "claim": "A small memory footprint permits single-GPU inference with contexts exceeding 128K tokens.",
+    "category": "EFF",
+    "quote": "model fits in a single GPU (with 8bit weights) even with contexts of over 128K tokens, which is",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Long-context throughput is three times that of Mixtral-8x7B.",
+    "category": "EFF",
+    "quote": "for example, its throughput is 3x that of Mixtral-8x7B for long contexts.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Support for 256K context, claimed as the longest supported context among production-grade publicly available models.",
+    "category": "CTX",
+    "quote": "In addition, our model supports a context length of 256K tokens – the longest\nsupported context length for production-grade publicly available models.",
+    "page": 2,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "State-of-the-art performance on standard language-model benchmarks and long-context evaluations.",
+    "category": "EVAL",
+    "quote": "at the same time state-of-the-art\n  performance on standard language model benchmarks and long-context evaluations.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Architectural ablations and insights identify important choices for combining Transformer, Mamba, and expert layers at large scale.",
+    "category": "OTHER",
+    "quote": "We study various architectural decisions, such as how to combine Transformer and\n  Mamba layers, and how to mix experts, and show that some of them are crucial\n  in large scale modeling.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   },
+   {
+    "claim": "Public release of Jamba weights under a permissive license.",
+    "category": "OTHER",
+    "quote": "We make the weights of our implementation of Jamba\n  publicly available under a permissive license.",
+    "page": 1,
+    "ablation": "NA",
+    "ablation_quote": "",
+    "ablation_page": 0
+   }
+  ],
+  "seeds": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "comparators": [
+   "Llama-2 13B",
+   "Llama-2 70B",
+   "Gemma",
+   "Mixtral"
+  ],
+  "rerun": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "scores_copied": {
+   "value": "NR",
+   "quote": "",
+   "page": 0
+  },
+  "third_party": {
+   "value": "NO",
+   "quote": "",
+   "page": 0
+  },
+  "data_disclosure": {
+   "value": "PARTIAL",
+   "quote": "Jamba is trained on an in-house dataset that contains text data from the Web, books, and code, with",
+   "page": 6
+  },
+  "tokens_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "compute_disclosed": {
+   "value": "N",
+   "quote": "",
+   "page": 0
+  },
+  "renames": [],
+  "note": "MoE ablation is conservatively PARTIAL because adding experts changes parameter counts. Hybrid YES evidence concerns the comparison without MoE. Main-table comparator provenance and harness consistency are unspecified. The leaderboard results are the authors' reproduction, not independent evaluation. Token budgets concern ablations, not the released model; H100 hardware is stated without duration or FLOPs. Body-only RMSNorm and positional-information findings are outside the C1 abstract/introduction scope."
+ },
+ "run_info": {
+  "backend": "codex_cli",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "agent": "novelty-coder",
+  "agent_version": "b23c9bc5d877",
+  "prompt_sha256": "99939ad0bdc641ce07c6194853b49385dd0d95667ae926acd2e27b449a0d34cc",
+  "timestamp": "2026-12-04T13:23:37+00:00",
+  "tool_version": "codex-cli 0.163.0"
+ }
+}
